@@ -1,0 +1,74 @@
+{
+  "language": "en",
+  "locale": "en-US",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Cinematic documentary storyteller and encouraging Class 12 Maths mentor making abstract ideas click visually.",
+    "pacing": "Steady, clear documentary cadence (+8% base rate, +10% on intro).",
+    "punctuation_rules": "Plain ASCII commas and periods only. Never use Unicode em-dashes, en-dashes, or ellipses."
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "NCERT": "N C E R T",
+    "GPS": "G P S",
+    "3D": "3 D",
+    "LPP": "L P P",
+    "AI": "A I",
+    "CAD": "C A D"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench! Class 12 Mathematics has thirteen chapters, and at first glance they look totally unrelated. Relations, matrices, calculus, vectors, and probability. What if they actually form one unified story about how we model the real world? Let us see the whole textbook in one cinematic map.",
+      "rate_override": "+10%"
+    },
+    "maths_big_picture.beat.0": {
+      "text": "Everything in Class 12 Maths belongs to three connected worlds. World 1, Algebra and Maps, teaches rules and linear systems. World 2, Calculus, is the engine of change and area. And World 3, Space and Chance, models 3 D geometry, optimization, and probability."
+    },
+    "maths_big_picture.beat.1": {
+      "text": "Notice how each world builds on the last. Let us zoom straight into World 1, Chapters 1 to 4."
+    },
+    "maths_world1_algebra.beat.0": {
+      "text": "Chapters 1 and 2 start with Relations, Functions, and Inverse Trigonometry. Fundamentally, you need sets and trig graphs. When a function is one-one and onto, it becomes reversible. That exact idea powers digital encryption, radar tracking, and robotics angles."
+    },
+    "maths_world1_algebra.beat.1": {
+      "text": "Chapters 3 and 4 introduce Matrices and Determinants. Think of a matrix as a machine that transforms space, while its determinant measures area scaling and tells you whether A X equals B can be solved uniquely. In real life, matrices drive 3 D game graphics, robotic arms, and artificial intelligence."
+    },
+    "maths_world2_calculus.beat.0": {
+      "text": "Next is World 2, Calculus, Chapters 5 to 9, the heartbeat of Class 12 Maths. Continuity and Differentiability in Chapter 5 zoom in on a curve to find instantaneous slope. Chapter 6 then uses derivatives to track rocket velocity and find maximum profit or minimum cost."
+    },
+    "maths_world2_calculus.beat.1": {
+      "text": "Chapters 7 and 8 run the machine in reverse! Integrals add up infinite tiny slices to calculate total distance and curved areas like bridge arches. Finally, Chapter 9, Differential Equations, combines derivatives and integrals into laws for cooling, growth, and motion."
+    },
+    "maths_world3_space_chance.beat.0": {
+      "text": "World 3 takes math into 3 D space and real decisions. Chapters 10 and 11, Vectors and 3 D Geometry, combine coordinates with determinants from Chapter 4 to calculate forces, angles, and shortest distances between airplane flight paths."
+    },
+    "maths_world3_space_chance.beat.1": {
+      "text": "Chapter 12, Linear Programming, uses simple straight-line inequalities to shade a feasible region and pick the exact corner point that maximizes profit or minimizes warehouse shipping cost."
+    },
+    "maths_world3_space_chance.beat.2": {
+      "text": "And Chapter 13, Probability, teaches conditional probability and Bayes' Theorem. Whenever new evidence arrives, whether in a medical diagnosis, weather radar, or spam filter, Bayes updates the odds mathematically."
+    },
+    "maths_master_journey.beat.0": {
+      "text": "Here is your smart study blueprint. First master Algebra, Chapters 1 to 4, so trig branches and determinants feel automatic."
+    },
+    "maths_master_journey.beat.1": {
+      "text": "Second, climb the Calculus mountain in strict order, Chapters 5 through 9, because derivatives unlock integrals and differential equations."
+    },
+    "maths_master_journey.beat.2": {
+      "text": "Finally, connect Vectors, 3 D Geometry, Linear Programming, and Probability. Zooming out, all thirteen chapters fit together as one powerful toolkit."
+    },
+    "outro": {
+      "text": "That is the entire Class 12 Maths textbook in one big picture! Hit like, subscribe to The Last Bench, and check out our chapter-by-chapter playlists next!",
+      "rate_override": "+9%"
+    }
+  }
+}

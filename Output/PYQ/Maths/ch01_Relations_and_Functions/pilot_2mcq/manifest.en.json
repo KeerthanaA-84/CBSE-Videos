@@ -1,0 +1,123 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-12-24T10:22:03.515128+00:00",
+  "subject": "Mathematics",
+  "mode": "pyq",
+  "chapter_id": "ch01",
+  "chapter_number": 1,
+  "chapter_title": "Relations and Functions",
+  "language": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes_file": "scenes.json",
+  "narration_file": "narration.en.json",
+  "default_merged_filename": "ch01_Relations_and_Functions_MCQ_TrackA_Pilot.mp4",
+  "clip_count": 4,
+  "total_duration_seconds": 140.49,
+  "clips": [
+    {
+      "order": 0,
+      "clip_id": "intro",
+      "kind": "intro",
+      "title": "Relations & Functions",
+      "file": "clips/en/00_intro.mp4",
+      "sha256": "be4beecf93a0093adb3ea021bc38100d7c7523df9c75e765cfdb8bf75d903329",
+      "size_mb": 2.74,
+      "duration_seconds": 9.449,
+      "resolution": "1920x1080",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.53,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "c7faeda6b6f022ac51ddb2742c9d550a1ff42dee9613dad0a812f53d641fce6a"
+    },
+    {
+      "order": 1,
+      "clip_id": "math-ch01-linear-domain-mcq",
+      "kind": "mcq",
+      "title": "MCQ 01 / 02 — Which description of f is correct?",
+      "file": "clips/en/01_math-ch01-linear-domain-mcq.mp4",
+      "sha256": "e5668e5a898e43ac976f0ed2a88b64921a6b77f6834ddad2ac4a80b0d9ca51c2",
+      "size_mb": 12.36,
+      "duration_seconds": 69.316,
+      "resolution": "1920x1080",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-1-q01",
+          "year": 2024,
+          "paper_code": "65/1/1",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "content_signature": "c13b7eef2d1d7c44000a5cda7f5391eaaea18abc2e3eaa7ffa92ee36a3e55a0b"
+    },
+    {
+      "order": 2,
+      "clip_id": "math-ch01-singleton-classes-mcq",
+      "kind": "mcq",
+      "title": "MCQ 02 / 02 — How many equivalence classes does R have?",
+      "file": "clips/en/02_math-ch01-singleton-classes-mcq.mp4",
+      "sha256": "73ea0c741897567c7aeceddb373dc0f1240a4438ad1bf1b6945c77512bc32269",
+      "size_mb": 9.28,
+      "duration_seconds": 52.39,
+      "resolution": "1920x1080",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-2-q13",
+          "year": 2024,
+          "paper_code": "65/1/2",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "content_signature": "d74b467330f61e526d7d491ac8f491f54dc09678f4f77fbc7adcdbc137427811"
+    },
+    {
+      "order": 3,
+      "clip_id": "outro",
+      "kind": "outro",
+      "title": "2 / 2 Board MCQs Mastered",
+      "file": "clips/en/03_outro.mp4",
+      "sha256": "e29b13bfc160c9649d15206e45bf71ca92767c7ae28eedbe80c5f0a663c5b6b6",
+      "size_mb": 2.41,
+      "duration_seconds": 9.335,
+      "resolution": "1920x1080",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.93,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "d42cb3780532ce267415e2b331f680d6faa3c0e643724b9ca0bf8472189e03b3"
+    }
+  ]
+}

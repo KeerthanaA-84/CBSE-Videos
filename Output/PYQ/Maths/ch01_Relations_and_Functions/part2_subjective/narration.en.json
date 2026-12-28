@@ -1,0 +1,782 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep subjective prompts under 22 seconds and each proof beat crisp (6 to 14 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'C B S E', 'V S A', 'N C E R T').",
+      "Read algebraic notation naturally in spoken form ('f of x equals four x plus three', 'x minus two over x minus three').",
+      "Follow official CBSE Marking Scheme steps faithfully and highlight exam traps decisively."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; avoid Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols and step labels aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T",
+    "VSA": "V S A"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench. In Part Two of Chapter One, Relations and Functions, we solve all thirty one subjective board questions from twenty twenty three to twenty twenty six across forty three focused clips, giving every OR alternative its own dedicated clip with complete question text and exact C B S E marking scheme steps."
+    },
+    "sec_2m.narration": {
+      "text": "Section A: five clips covering all three two-mark Very Short Answer questions, with each A and B alternative solved in its own clip."
+    },
+    "math-q-efec904b655a1798e98a__a.prompt": {
+      "text": "Two-mark question one, part a, twenty twenty three series. A function f from A to B defined as f of x equals two x is both one-one and onto. If A equals one, two, three, four, then find the set B."
+    },
+    "math-q-efec904b655a1798e98a__a.beat.0": {
+      "text": "Following the official C B S E marking scheme, compute the image of each element in A: f of one equals two, f of two equals four, f of three equals six, and f of four equals eight, for one and a half marks."
+    },
+    "math-q-efec904b655a1798e98a__a.beat.1": {
+      "text": "Since f is onto, the codomain B must equal the range of f, giving set B equals two, four, six, eight for the final half mark."
+    },
+    "math-q-efec904b655a1798e98a__a.beat.2": {
+      "text": "Notice one goes to two, two to four, three to six, and four to eight, confirming both one-one and onto."
+    },
+    "math-q-efec904b655a1798e98a__a.beat.3": {
+      "text": "Exam trick: whenever a function is onto, Codomain equals Range, so no extra element can sit in B."
+    },
+    "math-q-efec904b655a1798e98a__b.prompt": {
+      "text": "Two-mark question one, OR option part b, twenty twenty three series. Evaluate sin inverse of sin three pi by four plus cos inverse of cos three pi by four plus tan inverse of one."
+    },
+    "math-q-efec904b655a1798e98a__b.beat.0": {
+      "text": "First evaluate sin inverse of sin three pi by four for half a mark. Since three pi by four is outside the principal branch minus pi by two to pi by two, write sin three pi by four as sin pi minus pi by four, giving pi by four."
+    },
+    "math-q-efec904b655a1798e98a__b.beat.1": {
+      "text": "Second, three pi by four lies inside zero to pi, so cos inverse of cos three pi by four stays three pi by four, worth half a mark."
+    },
+    "math-q-efec904b655a1798e98a__b.beat.2": {
+      "text": "Third, tan inverse one is pi by four for half a mark, and adding pi by four plus three pi by four plus pi by four gives five pi by four for the final half mark."
+    },
+    "math-q-efec904b655a1798e98a__b.beat.3": {
+      "text": "Exam trap: students often cancel sin inverse and sin blindly to get three pi by four. Always check the principal value range first."
+    },
+    "math-ch01-rational-bijection-two-marks.prompt": {
+      "text": "Two-mark question two, repeated across all three sets of twenty twenty five sixty five seven. Let f from A to B be defined by f of x equals x minus two over x minus three, where A equals R minus three and B equals R minus one. Discuss the bijectivity of the function."
+    },
+    "math-ch01-rational-bijection-two-marks.beat.0": {
+      "text": "First prove one-one following the C B S E marking scheme. Let x one and x two belong to A such that f of x one equals f of x two, giving x one minus two over x one minus three equals x two minus two over x two minus three."
+    },
+    "math-ch01-rational-bijection-two-marks.beat.1": {
+      "text": "Cross-multiplying cancels x one x two and six, leaving x one equals x two, so f is one-one for one mark."
+    },
+    "math-ch01-rational-bijection-two-marks.beat.2": {
+      "text": "Next for onto, for each y in B there exists x equals three y minus two over y minus one in R minus three, since y is not one and three y minus two never equals three y minus three, such that f of x equals y. Thus f is onto for one mark."
+    },
+    "math-ch01-rational-bijection-two-marks.beat.3": {
+      "text": "Therefore f is both one-one and onto, hence a bijective function. Remember the shortcut: exclude minus d by c in the domain and a by c in the codomain."
+    },
+    "math-q-b9a99f780f802d8a2e4a__a.prompt": {
+      "text": "Two-mark question three, part a, twenty twenty six series sixty five two. Check whether f from R minus three to R defined as f of x equals x minus two over x minus three is onto or not."
+    },
+    "math-q-b9a99f780f802d8a2e4a__a.beat.0": {
+      "text": "Following the C B S E marking scheme, let y equal x minus two over x minus three, and solve for x to get x equals three y minus two over y minus one, worth one mark."
+    },
+    "math-q-b9a99f780f802d8a2e4a__a.beat.1": {
+      "text": "Here y cannot equal one, so the range of f is R minus one, which is not equal to the codomain R. Hence f is not onto, worth the second mark."
+    },
+    "math-q-b9a99f780f802d8a2e4a__a.beat.2": {
+      "text": "As a quick check, setting f of x equal to one gives minus two equals minus three, a contradiction."
+    },
+    "math-q-b9a99f780f802d8a2e4a__a.beat.3": {
+      "text": "Exam trap: compare this with the twenty twenty five question. Changing codomain R minus one to R flips the answer to not onto."
+    },
+    "math-q-b9a99f780f802d8a2e4a__b.prompt": {
+      "text": "Two-mark question three, OR option part b, twenty twenty six series sixty five two. Check whether f from Z cross Z to Z cross Z, where Z is the set of integers, defined as f of x comma y equals two y comma three x is injective or not."
+    },
+    "math-q-b9a99f780f802d8a2e4a__b.beat.0": {
+      "text": "Following the C B S E marking scheme, let x one comma y one and x two comma y two belong to Z cross Z such that f of x one comma y one equals f of x two comma y two."
+    },
+    "math-q-b9a99f780f802d8a2e4a__b.beat.1": {
+      "text": "This gives two y one comma three x one equals two y two comma three x two. Equating components gives y one equals y two and x one equals x two."
+    },
+    "math-q-b9a99f780f802d8a2e4a__b.beat.2": {
+      "text": "Thus x one comma y one equals x two comma y two, proving f is injective."
+    },
+    "math-q-b9a99f780f802d8a2e4a__b.beat.3": {
+      "text": "Exam note: swapped coordinates two y comma three x remain one-one, even though f would not be onto Z cross Z since two y equals one has no integer solution."
+    },
+    "sec_3m.narration": {
+      "text": "Section B: thirteen clips covering all eight three-mark Short Answer questions, with separate clips for every A and B alternative."
+    },
+    "math-ch01-relation-or-linear-three-marks__a.prompt": {
+      "text": "Three-mark question one, part a, repeated across all three sets of twenty twenty four sixty five one. A relation R on set A equals one, two, three, four, five is defined as R equals pairs x comma y where absolute x squared minus y squared is less than eight. Check whether R is reflexive, symmetric and transitive."
+    },
+    "math-ch01-relation-or-linear-three-marks__a.beat.0": {
+      "text": "First, for reflexivity worth half a mark: absolute x squared minus x squared equals zero, which is less than eight for all x in A, so R is reflexive."
+    },
+    "math-ch01-relation-or-linear-three-marks__a.beat.1": {
+      "text": "Second, for symmetry worth one mark: if x comma y is in R then absolute x squared minus y squared is less than eight, so absolute y squared minus x squared is also less than eight. Thus y comma x is in R, and R is symmetric."
+    },
+    "math-ch01-relation-or-linear-three-marks__a.beat.2": {
+      "text": "Third, for transitivity worth one and a half marks: one comma two is in R since three is less than eight, and two comma three is in R since five is less than eight. Yet absolute one minus nine equals eight, which is not strictly less than eight, so one comma three is not in R. Thus R is not transitive."
+    },
+    "math-ch01-relation-or-linear-three-marks__a.beat.3": {
+      "text": "Exam trick: strict inequality less than eight rejects boundary eight at one comma three, so always test consecutive small integers first."
+    },
+    "math-ch01-relation-or-linear-three-marks__b.prompt": {
+      "text": "Three-mark question one, OR option part b, twenty twenty four sixty five one. A function f is defined from R to R as f of x equals a x plus b, such that f of one equals one and f of two equals three. Find f of x, and check whether f of x is one-one and onto or not."
+    },
+    "math-ch01-relation-or-linear-three-marks__b.beat.0": {
+      "text": "First find f of x for one mark. Substituting one and two gives a plus b equals one and two a plus b equals three. Subtracting gives a equals two and b equals minus one, so f of x equals two x minus one."
+    },
+    "math-ch01-relation-or-linear-three-marks__b.beat.1": {
+      "text": "Second, prove one-one for one mark. Setting two x one minus one equal to two x two minus one gives x one equals x two."
+    },
+    "math-ch01-relation-or-linear-three-marks__b.beat.2": {
+      "text": "Third, prove onto for one mark. Setting y equals two x minus one gives pre-image x equals y plus one by two in R, and f of y plus one by two equals y. So f is onto."
+    },
+    "math-ch01-relation-or-linear-three-marks__b.beat.3": {
+      "text": "Exam trick: any non-constant linear function a x plus b from R to R is always bijective."
+    },
+    "math-q-f51eb724441c9f6634e6.prompt": {
+      "text": "Three-mark question two, twenty twenty five set three. Let R be a relation on the set of real numbers defined as pairs x comma y where x minus y plus root three is an irrational number. Verify R for reflexivity, symmetry and transitivity."
+    },
+    "math-q-f51eb724441c9f6634e6.beat.0": {
+      "text": "First, for any real x, x minus x plus root three equals root three, which is irrational. So R is reflexive for one mark."
+    },
+    "math-q-f51eb724441c9f6634e6.beat.1": {
+      "text": "Next, disprove symmetry for one mark. Root three comma two belongs to R because two root three minus two is irrational, yet two minus root three plus root three equals two, which is rational. So R is not symmetric."
+    },
+    "math-q-f51eb724441c9f6634e6.beat.2": {
+      "text": "Finally, using the exact C B S E marking scheme counterexample for one mark: minus root three comma root three and root three comma two are both in R, but minus root three comma two gives minus two, which is rational. So R is not transitive."
+    },
+    "math-q-f51eb724441c9f6634e6.beat.3": {
+      "text": "Exam trick: choose values where x minus z cancels plus root three into an integer, such as minus root three and two."
+    },
+    "math-ch01-multiples-relation.prompt": {
+      "text": "Three-mark question three, twenty twenty five set one. On natural numbers N, m relates to n if and only if m is a multiple of n. Find whether R is reflexive, symmetric and transitive or not."
+    },
+    "math-ch01-multiples-relation.beat.0": {
+      "text": "First, every natural number x is a multiple of itself, so x R x and R is reflexive for one mark."
+    },
+    "math-ch01-multiples-relation.beat.1": {
+      "text": "Second, taking two and eight in N, eight is a multiple of two so eight R two holds, but two is not a multiple of eight. Thus R is not symmetric for one mark."
+    },
+    "math-ch01-multiples-relation.beat.2": {
+      "text": "Third, if m equals k one n and n equals k two p for natural numbers k one and k two, then m equals k one k two times p, so m R p. Thus R is transitive for one mark."
+    },
+    "math-ch01-multiples-relation.beat.3": {
+      "text": "Exam trick: multiple-of on natural numbers is always reflexive and transitive, never symmetric."
+    },
+    "math-q-a1c8bbc227b1ae326448.prompt": {
+      "text": "Three-mark question four, twenty twenty five set two. Prove that f from N to N defined as f of x equals a x plus b, where a and b belong to N, is one-one but not onto."
+    },
+    "math-q-a1c8bbc227b1ae326448.beat.0": {
+      "text": "First prove one-one for one and a half marks. Let x one, x two belong to N with f of x one equals f of x two. Then a x one plus b equals a x two plus b gives x one equals x two, so f is one-one."
+    },
+    "math-q-a1c8bbc227b1ae326448.beat.1": {
+      "text": "Next test onto for one and a half marks. Setting f of x equals y gives x equals y minus b over a, which need not belong to N."
+    },
+    "math-q-a1c8bbc227b1ae326448.beat.2": {
+      "text": "Specifically, for y equals one in N, since a and b are at least one, x equals one minus b over a is less than or equal to zero, not in N. Hence f is not onto."
+    },
+    "math-q-a1c8bbc227b1ae326448.beat.3": {
+      "text": "Exam trick: always test y equals one for linear functions on natural numbers, because f of x is always at least two."
+    },
+    "math-q-4a8a7401fae6c0fe6ab8__a.prompt": {
+      "text": "Three-mark question five, part a, repeated across all three sets of twenty twenty five sixty five four. If f from R plus to R is defined as f of x equals log base a of x, where a is positive and not one, prove that f is a bijection."
+    },
+    "math-q-4a8a7401fae6c0fe6ab8__a.beat.0": {
+      "text": "First prove one-one for one and a half marks. For x one, x two in R plus, log base a of x one equals log base a of x two implies x one equals x two."
+    },
+    "math-q-4a8a7401fae6c0fe6ab8__a.beat.1": {
+      "text": "Second, prove onto for one and a half marks. For any real y in the codomain, choose x equals a to the y, which is strictly positive and in R plus, giving f of a to the y equals log base a of a to the y, which equals y."
+    },
+    "math-q-4a8a7401fae6c0fe6ab8__a.beat.2": {
+      "text": "Since f is both one-one and onto, f is a bijection."
+    },
+    "math-q-4a8a7401fae6c0fe6ab8__a.beat.3": {
+      "text": "Exam trick: state explicitly that a to the y is strictly positive for all real y so x belongs to R plus."
+    },
+    "math-q-4a8a7401fae6c0fe6ab8__b.prompt": {
+      "text": "Three-mark question five, OR option part b, twenty twenty five sixty five four. Let A equal one, two, three and B equal four, five, six. Relation R from A to B has pairs x comma y where x plus y equals six. Write all elements of R, check if R is a function, and determine its domain and range."
+    },
+    "math-q-4a8a7401fae6c0fe6ab8__b.beat.0": {
+      "text": "For subpart one worth one mark, testing x in one, two, three and y in four, five, six for x plus y equals six gives R equals one comma five and two comma four."
+    },
+    "math-q-4a8a7401fae6c0fe6ab8__b.beat.1": {
+      "text": "For subpart two worth one mark, R is not a function because three in set A has no image in set B, since six minus three equals three is not in B."
+    },
+    "math-q-4a8a7401fae6c0fe6ab8__b.beat.2": {
+      "text": "For subpart three worth one mark, the domain of R is one comma two and the range of R is four comma five."
+    },
+    "math-q-4a8a7401fae6c0fe6ab8__b.beat.3": {
+      "text": "Exam trick: whenever the domain of R is strictly smaller than set A, R fails to be a function immediately."
+    },
+    "math-q-f6bc9754a1c238d86f51__a.prompt": {
+      "text": "Three-mark question six, part a, repeated across all three sets of twenty twenty five sixty five six. A student pairs up natural numbers satisfying two x plus y equals forty one. Find domain and range, check reflexivity, symmetry and transitivity, and state if it is an equivalence relation."
+    },
+    "math-q-f6bc9754a1c238d86f51__a.beat.0": {
+      "text": "First find domain and range for one mark. Since y equals forty one minus two x must be at least one, x runs from one to twenty. So domain is one through twenty and range is all odd numbers from one to thirty nine."
+    },
+    "math-q-f6bc9754a1c238d86f51__a.beat.1": {
+      "text": "Second, two times one plus one equals three, not forty one, so one comma one is not in R, failing reflexivity. And one comma thirty nine is in R while thirty nine comma one is not, failing symmetry."
+    },
+    "math-q-f6bc9754a1c238d86f51__a.beat.2": {
+      "text": "Third, eleven comma nineteen and nineteen comma three belong to R, yet eleven comma three gives twenty five, not forty one. So R is not transitive, and hence not an equivalence relation."
+    },
+    "math-q-f6bc9754a1c238d86f51__a.beat.3": {
+      "text": "Exam trick: three x equals forty one has no natural solution, so R contains zero reflexive pairs, and choosing odd b like nineteen gives a quick transitivity counterexample."
+    },
+    "math-q-f6bc9754a1c238d86f51__b.prompt": {
+      "text": "Three-mark question six, OR option part b, twenty twenty five sixty five six. Show that f from N to N given by f of n equals n minus one if n is even, and n plus one if n is odd, is a bijection."
+    },
+    "math-q-f6bc9754a1c238d86f51__b.beat.0": {
+      "text": "First prove one-one using parity cases. If x and y are both odd or both even, f of x equals f of y directly gives x equals y."
+    },
+    "math-q-f6bc9754a1c238d86f51__b.beat.1": {
+      "text": "If x is odd and y is even, x plus one equals y minus one implies y minus x equals two, which is impossible because an even minus an odd is always odd. Thus f is one-one for one and a half marks."
+    },
+    "math-q-f6bc9754a1c238d86f51__b.beat.2": {
+      "text": "Next prove onto for one and a half marks. For any odd y in N, even x equals y plus one maps to y; for any even y in N, odd x equals y minus one is at least one in N and maps to y. Hence f is a bijection."
+    },
+    "math-q-f6bc9754a1c238d86f51__b.beat.3": {
+      "text": "Exam trick: f simply swaps adjacent pairs one and two, three and four, and so on, making it its own inverse."
+    },
+    "math-q-c510fc5f37be7cfee644__a.prompt": {
+      "text": "Three-mark question seven, part a, repeated across all three sets of twenty twenty five sixty five seven. Show that the function f from R to R defined by f of x equals four x cubed minus five for all x in R is one-one and onto."
+    },
+    "math-q-c510fc5f37be7cfee644__a.beat.0": {
+      "text": "First prove one-one for one and a half marks. Let x one, x two belong to R such that f of x one equals f of x two. Then four x one cubed minus five equals four x two cubed minus five gives x one cubed equals x two cubed, hence x one equals x two."
+    },
+    "math-q-c510fc5f37be7cfee644__a.beat.1": {
+      "text": "Second, following the C B S E marking scheme for onto worth one and a half marks: as x spans all of R, x cubed and four x cubed minus five span all of R, so range equals codomain."
+    },
+    "math-q-c510fc5f37be7cfee644__a.beat.2": {
+      "text": "Equivalently, solving y equals four x cubed minus five gives pre-image x equals cube root of y plus five by four in R, and f of x equals y."
+    },
+    "math-q-c510fc5f37be7cfee644__a.beat.3": {
+      "text": "Exam trick: odd-degree cubics a x cubed plus b on R to R are always bijective, unlike even-degree quadratics."
+    },
+    "math-q-c510fc5f37be7cfee644__b.prompt": {
+      "text": "Three-mark question seven, OR option part b, twenty twenty five sixty five seven. Let R be a relation on natural numbers N where x y is a square of a natural number. Determine if R is an equivalence relation."
+    },
+    "math-q-c510fc5f37be7cfee644__b.beat.0": {
+      "text": "First, for reflexivity worth one mark: for any x in N, x times x equals x squared, which is the square of natural number x, so R is reflexive."
+    },
+    "math-q-c510fc5f37be7cfee644__b.beat.1": {
+      "text": "Second, for symmetry worth one mark: if x y is a square, then y x equals x y is also a square, so R is symmetric."
+    },
+    "math-q-c510fc5f37be7cfee644__b.beat.2": {
+      "text": "Third, following the exact C B S E marking scheme for transitivity: let x y equal a squared and y z equal b squared for natural numbers a and b, so x equals a squared by y and z equals b squared by y."
+    },
+    "math-q-c510fc5f37be7cfee644__b.beat.3": {
+      "text": "Multiplying gives x z equals a b over y, whole squared. Since x z is a natural number, a b over y must also belong to N, so x comma z is in R. Thus R is an equivalence relation."
+    },
+    "math-q-c510fc5f37be7cfee644__b.beat.4": {
+      "text": "Exam trick: never stop at a b over y whole squared without stating that a b over y belongs to N."
+    },
+    "math-q-2b3fdc4d92c9ba07f24c__a.prompt": {
+      "text": "Three-mark question eight, part a, twenty twenty six series sixty five four. Let A equal R minus three and B equal R minus one. Function f from A to B is defined by x minus two over x minus three. Find whether f is one-one and onto."
+    },
+    "math-q-2b3fdc4d92c9ba07f24c__a.beat.0": {
+      "text": "Following the C B S E marking scheme, let f of a equal f of b for a, b in R minus three. Cross-multiplying gives a b minus two b minus three a plus six equals a b minus three b minus two a plus six."
+    },
+    "math-q-2b3fdc4d92c9ba07f24c__a.beat.1": {
+      "text": "Cancelling a b and six simplifies to a equals b, so f is one-one for one and a half marks."
+    },
+    "math-q-2b3fdc4d92c9ba07f24c__a.beat.2": {
+      "text": "For onto, take y in R minus one and solve y equals x minus two over x minus three to get x equals three y minus two over y minus one in R minus three."
+    },
+    "math-q-2b3fdc4d92c9ba07f24c__a.beat.3": {
+      "text": "Therefore range equals R minus one equals codomain B, so f is onto for one and a half marks."
+    },
+    "math-q-2b3fdc4d92c9ba07f24c__b.prompt": {
+      "text": "Three-mark question eight, OR option part b, twenty twenty six series sixty five four. Let n be a fixed positive integer. A relation R is defined in set Z such that x comma y belongs to R if x minus y is divisible by n. Determine if R is an equivalence relation."
+    },
+    "math-q-2b3fdc4d92c9ba07f24c__b.beat.0": {
+      "text": "Following the C B S E marking scheme, for any a in Z, a minus a equals zero, which is divisible by n. So a comma a is in R and R is reflexive for half a mark."
+    },
+    "math-q-2b3fdc4d92c9ba07f24c__b.beat.1": {
+      "text": "For symmetry worth one mark, if a comma b is in R then a minus b equals n p for integer p, so b minus a equals n times minus p equals n q for integer q. Thus b comma a is in R."
+    },
+    "math-q-2b3fdc4d92c9ba07f24c__b.beat.2": {
+      "text": "For transitivity worth one and a half marks, let a minus b equal n p and b minus c equal n r for integers p and r. Adding gives a minus c equals n times p plus r, divisible by n."
+    },
+    "math-q-2b3fdc4d92c9ba07f24c__b.beat.3": {
+      "text": "Therefore a comma c belongs to R, and R is an equivalence relation."
+    },
+    "sec_4m.narration": {
+      "text": "Section C: four four-mark Case Study questions with complete stems and official C B S E marking scheme steps."
+    },
+    "math-q-68cc129a2a4943c6b36e.prompt": {
+      "text": "Four-mark case study one, twenty twenty three series sixty five five. Three boys B equals b one, b two, b three and two girls G equals g one, g two are selected for the final bike race. Answer subparts one, two, and three."
+    },
+    "math-q-68cc129a2a4943c6b36e.beat.0": {
+      "text": "For subpart one worth one mark, n of B is three and n of G is two, so total relations from B to G equals two raised to three times two, which is two power six, or sixty four."
+    },
+    "math-q-68cc129a2a4943c6b36e.beat.1": {
+      "text": "For subpart two worth one mark, each of the three boys has two image choices in G, giving two cubed, which is eight functions."
+    },
+    "math-q-68cc129a2a4943c6b36e.beat.2": {
+      "text": "For subpart three first option worth two marks, R on B for same sex is reflexive since x has the same sex as x, and symmetric since x and y same sex means y and x same sex."
+    },
+    "math-q-68cc129a2a4943c6b36e.beat.3": {
+      "text": "It is also transitive because x, y same sex and y, z same sex imply x, z same sex. Hence R is an equivalence relation."
+    },
+    "math-q-68cc129a2a4943c6b36e.beat.4": {
+      "text": "In the OR option for subpart three, f sends both b one and b three to g one while b one is not equal to b three. So f is not one-one, and hence not bijective."
+    },
+    "math-q-68cc129a2a4943c6b36e.beat.5": {
+      "text": "Exam trick: functions from A to B is always codomain size raised to domain size, so here it is two cubed, never three squared."
+    },
+    "math-ch01-classroom-case-study.prompt": {
+      "text": "Four-mark case study two, repeated across all three sets of twenty twenty five sixty five one. A teacher writes five relations R one through R five on set one, two, three. Answer subparts one, two, and three."
+    },
+    "math-ch01-classroom-case-study.beat.0": {
+      "text": "For subpart one worth one mark, R four has all three self-loops plus one comma two, so it is reflexive and transitive, not symmetric."
+    },
+    "math-ch01-classroom-case-study.beat.1": {
+      "text": "For subpart two worth one mark, R five has all self-loops and bidirectional edges between one and two, and two and three, but lacks one comma three, so it is reflexive and symmetric, not transitive."
+    },
+    "math-ch01-classroom-case-study.beat.2": {
+      "text": "For subpart three a worth two marks, first R one equals two three and three two is symmetric, not reflexive, and not transitive since two two is missing."
+    },
+    "math-ch01-classroom-case-study.beat.3": {
+      "text": "Second, R three equals one two, two one, and one one is also symmetric, not reflexive, and not transitive because two two is missing. So both R one and R three are required for full marks!"
+    },
+    "math-ch01-classroom-case-study.beat.4": {
+      "text": "In the OR option three b, add one one, two two, three three, plus two one, three one, and two three, six pairs in total, to make R two an equivalence relation."
+    },
+    "math-ch01-classroom-case-study.beat.5": {
+      "text": "Exam trap: the question asks for relations plural in three a, so listing only R one loses one full mark."
+    },
+    "math-q-95e68c89db7daf89fc3a.prompt": {
+      "text": "Four-mark case study three, repeated across all three sets of twenty twenty five sixty five five. A is the set of thirty students of class twelve, and f from A to N maps student x to their roll number. Answer subparts one, two, and three."
+    },
+    "math-q-95e68c89db7daf89fc3a.beat.0": {
+      "text": "For subpart one worth one mark, state clearly that f is not bijective."
+    },
+    "math-q-95e68c89db7daf89fc3a.beat.1": {
+      "text": "For subpart two worth one mark, distinct students have distinct roll numbers so f is one-one, yet roll numbers thirty one and above in N have no pre-image, so f is not onto."
+    },
+    "math-q-95e68c89db7daf89fc3a.beat.2": {
+      "text": "For subpart three a, listing roll-number pairs with y equals three x inside one to thirty gives ten pairs from one three up to ten thirty."
+    },
+    "math-q-95e68c89db7daf89fc3a.beat.3": {
+      "text": "Testing properties: one one is missing so not reflexive, three one is missing so not symmetric, and one three with three nine lacks one nine so not transitive."
+    },
+    "math-q-95e68c89db7daf89fc3a.beat.4": {
+      "text": "In the OR option three b, y equals x cubed gives only one one, two eight, and three twenty seven. Since roll numbers four through thirty have no image, R is not a function."
+    },
+    "math-q-95e68c89db7daf89fc3a.beat.5": {
+      "text": "Exam trick: always cap y at thirty before listing pairs, and remember thirty elements can never map onto infinite N."
+    },
+    "math-q-ed1452bbc54fd3e10a2f.prompt": {
+      "text": "Four-mark case study four, repeated across all three sets of twenty twenty six sixty five five. Four girls belong to set A and three boys belong to set B for a sustainability project. Answer subparts one, two, and three."
+    },
+    "math-q-ed1452bbc54fd3e10a2f.beat.0": {
+      "text": "For subpart one worth one mark, n of A is four and n of B is three, so total relations from A to B equals two power four times three, or two power twelve, which is four thousand ninety six."
+    },
+    "math-q-ed1452bbc54fd3e10a2f.beat.1": {
+      "text": "For subpart two worth one mark, G one is paired with both B one and B two, so R is not even a function, and hence cannot be injective."
+    },
+    "math-q-ed1452bbc54fd3e10a2f.beat.2": {
+      "text": "For subpart three a worth two marks, living in the same colony is reflexive, symmetric, and transitive on set A, making it an equivalence relation."
+    },
+    "math-q-ed1452bbc54fd3e10a2f.beat.3": {
+      "text": "In the OR option three b, no function from B to A can be bijective because B has only three elements while A has four, leaving at least one girl unmapped so onto fails."
+    },
+    "math-q-ed1452bbc54fd3e10a2f.beat.4": {
+      "text": "Exam trick: two finite sets admit a bijection if and only if they have equal sizes."
+    },
+    "sec_5m.narration": {
+      "text": "Section D: twenty one clips covering all sixteen five-mark Long Answer questions, with each A and B alternative solved in its own clip following exact C B S E marking scheme steps."
+    },
+    "math-ch01-irrational-product-relation.prompt": {
+      "text": "Five-mark question one, repeated across all three sets of twenty twenty three sixty five one. A relation R is defined on a set of real numbers as R equals pairs x comma y where x times y is an irrational number. Check whether R is reflexive, symmetric and transitive or not."
+    },
+    "math-ch01-irrational-product-relation.beat.0": {
+      "text": "First, following the C B S E marking scheme, one comma one is not in R since one squared equals one is rational. So R is not reflexive, worth one and a half marks."
+    },
+    "math-ch01-irrational-product-relation.beat.1": {
+      "text": "Second, if x comma y is in R then x y is irrational, so y x is irrational and y comma x is in R. Thus R is symmetric, worth one and a half marks."
+    },
+    "math-ch01-irrational-product-relation.beat.2": {
+      "text": "Third, test transitivity with x equals one, y equals root two, and z equals two. Both one root two and root two times two are irrational."
+    },
+    "math-ch01-irrational-product-relation.beat.3": {
+      "text": "Yet one times two equals two, which is rational, so one comma two is not in R. Thus R is not transitive, worth two marks."
+    },
+    "math-ch01-irrational-product-relation.beat.4": {
+      "text": "Exam trick: picking one, root two, and two collapses the outer product cleanly to rational two."
+    },
+    "math-q-4710560d063901ebc9cb.prompt": {
+      "text": "Five-mark question two, repeated in twenty twenty three sixty five two sets two and three. A function f from minus four comma four to zero comma four is given by f of x equals square root of sixteen minus x squared. Show that f is onto but not one-one, and find all values of a for which f of a equals root seven."
+    },
+    "math-q-4710560d063901ebc9cb.beat.0": {
+      "text": "First follow the C B S E marking scheme for onto. Let y equal square root sixteen minus x squared, so y is non-negative. Squaring gives x squared equals sixteen minus y squared, so x equals plus or minus root sixteen minus y squared in minus four to four."
+    },
+    "math-q-4710560d063901ebc9cb.beat.1": {
+      "text": "Substituting x equals root sixteen minus y squared gives f of x equals root y squared, which is y since y is non-negative. Thus f is onto for two marks."
+    },
+    "math-q-4710560d063901ebc9cb.beat.2": {
+      "text": "Next, f of one equals root fifteen equals f of minus one, while one is not minus one, so f is not one-one for one and a half marks."
+    },
+    "math-q-4710560d063901ebc9cb.beat.3": {
+      "text": "Finally, f of a equals root seven gives sixteen minus a squared equals seven, so a squared equals nine, giving a equals plus three or minus three, both in minus four to four."
+    },
+    "math-q-4710560d063901ebc9cb.beat.4": {
+      "text": "Exam trap: never forget minus three, since the domain extends down to minus four."
+    },
+    "math-q-83ac4cc77061520c8d6b.prompt": {
+      "text": "Five-mark question three, twenty twenty three set three. Check whether a function f from R to closed interval minus half to half defined as f of x equals x over one plus x squared is one-one and onto or not."
+    },
+    "math-q-83ac4cc77061520c8d6b.beat.0": {
+      "text": "First check one-one following the C B S E marking scheme. Equating f of x one and f of x two factors into x one minus x two times one minus x one x two equals zero."
+    },
+    "math-q-83ac4cc77061520c8d6b.beat.1": {
+      "text": "For x one equals two and x two equals one half, one minus x one x two is zero, so f of two equals f of half equals two fifths. Thus f is not one-one, worth two and a half marks."
+    },
+    "math-q-83ac4cc77061520c8d6b.beat.2": {
+      "text": "Next check onto for two and a half marks. For y equals zero, x equals zero in R works. For non-zero y, rearrange to y x squared minus x plus y equals zero and apply the quadratic formula."
+    },
+    "math-q-83ac4cc77061520c8d6b.beat.3": {
+      "text": "Since y lies in minus half to half, the discriminant one minus four y squared is non-negative, giving a real x in R for every y in the codomain. Thus f is onto."
+    },
+    "math-q-83ac4cc77061520c8d6b.beat.4": {
+      "text": "Exam trick: remember f of one by x equals f of x, and always handle y equals zero separately before dividing by two y."
+    },
+    "math-q-49d041feb1c280b7b868.prompt": {
+      "text": "Five-mark question four, twenty twenty three set one. Show that a function f from R to R defined as f of x equals five x minus three over four is both one-one and onto."
+    },
+    "math-q-49d041feb1c280b7b868.beat.0": {
+      "text": "First prove one-one for two marks. Let x one, x two belong to R such that f of x one equals f of x two, giving five x one minus three over four equals five x two minus three over four, hence x one equals x two."
+    },
+    "math-q-49d041feb1c280b7b868.beat.1": {
+      "text": "Second, for onto, let y belong to R. Setting y equals five x minus three over four gives x equals four y plus three over five, which lies in R."
+    },
+    "math-q-49d041feb1c280b7b868.beat.2": {
+      "text": "Verify explicitly: f of four y plus three over five equals four y over four, which equals y. Thus f is onto for three marks, and hence bijective."
+    },
+    "math-q-49d041feb1c280b7b868.beat.3": {
+      "text": "Exam trick: in five-mark onto proofs, always substitute the pre-image back into f of x to show it simplifies to y."
+    },
+    "math-q-cf844a8e43ebd2bf172f.prompt": {
+      "text": "Five-mark question five, twenty twenty three set two. Prove that a function f from zero to infinity closed-open to minus five to infinity closed-open defined as f of x equals four x squared plus four x minus five is both one-one and onto."
+    },
+    "math-q-cf844a8e43ebd2bf172f.beat.0": {
+      "text": "First prove one-one following the C B S E marking scheme. Equating f of x one and f of x two, dividing by four, and factoring gives x one minus x two times x one plus x two plus one equals zero."
+    },
+    "math-q-cf844a8e43ebd2bf172f.beat.1": {
+      "text": "Since x one and x two belong to zero to infinity, x one plus x two plus one is at least one, never zero. Thus x one equals x two, proving one-one for two and a half marks."
+    },
+    "math-q-cf844a8e43ebd2bf172f.beat.2": {
+      "text": "Next for onto, the C B S E marking scheme writes four x squared plus four x minus five plus y equals zero and applies the quadratic formula to get x equals minus one plus root six plus y, all over two."
+    },
+    "math-q-cf844a8e43ebd2bf172f.beat.3": {
+      "text": "Since x is non-negative, root six plus y is at least one, so y is in minus five to infinity, matching the codomain. Thus f is onto for two and a half marks."
+    },
+    "math-q-cf844a8e43ebd2bf172f.beat.4": {
+      "text": "Exam trick: justify choosing the plus root over the minus root using x greater than or equal to zero."
+    },
+    "math-q-998a9c84788e8c5b67f5__a.prompt": {
+      "text": "Five-mark question six, part a, repeated across all three sets of twenty twenty three sixty five four. If N denotes the set of natural numbers and R on N cross N relates a comma b to c comma d if a d times b plus c equals b c times a plus d, show that R is an equivalence relation."
+    },
+    "math-q-998a9c84788e8c5b67f5__a.beat.0": {
+      "text": "First, for reflexivity worth one mark, a b times b plus a equals b a times a plus b, so a comma b relates to itself."
+    },
+    "math-q-998a9c84788e8c5b67f5__a.beat.1": {
+      "text": "Second, for symmetry worth one and a half marks, a d times b plus c equals b c times a plus d rewrites by commutativity as c b times d plus a equals d a times c plus b, so c comma d relates to a comma b."
+    },
+    "math-q-998a9c84788e8c5b67f5__a.beat.2": {
+      "text": "Third, following the C B S E marking scheme for transitivity, divide the condition by a b c d, which is non-zero in N. It becomes one by c plus one by b equals one by d plus one by a, or one by a minus one by b equals one by c minus one by d."
+    },
+    "math-q-998a9c84788e8c5b67f5__a.beat.3": {
+      "text": "Chaining with c comma d relating to e comma f equates one by a minus one by b to one by e minus one by f. Multiplying by a b e f gives a f times b plus e equals b e times a plus f, proving R is an equivalence relation."
+    },
+    "math-q-998a9c84788e8c5b67f5__a.beat.4": {
+      "text": "Exam trick: dividing by a b c d turns the entire transitivity proof into three clean lines."
+    },
+    "math-q-998a9c84788e8c5b67f5__b.prompt": {
+      "text": "Five-mark question six, OR option part b, repeated across all three sets of twenty twenty three sixty five four. Let f from R minus minus four thirds to R be defined as four x over three x plus four. Show that f is one-one, and check whether f is onto or not."
+    },
+    "math-q-998a9c84788e8c5b67f5__b.beat.0": {
+      "text": "First prove one-one for two and a half marks. Set four x one over three x one plus four equal to four x two over three x two plus four. Cross-multiplying cancels twelve x one x two, leaving sixteen x one equals sixteen x two, so x one equals x two."
+    },
+    "math-q-998a9c84788e8c5b67f5__b.beat.1": {
+      "text": "Thus f is one-one."
+    },
+    "math-q-998a9c84788e8c5b67f5__b.beat.2": {
+      "text": "Next check onto for two and a half marks. Solving y equals four x over three x plus four gives x equals four y over four minus three y."
+    },
+    "math-q-998a9c84788e8c5b67f5__b.beat.3": {
+      "text": "At y equals four thirds in the codomain R, the denominator becomes zero, so four thirds has no pre-image. Range is R minus four thirds, not equal to R, so f is not onto."
+    },
+    "math-q-998a9c84788e8c5b67f5__b.beat.4": {
+      "text": "Exam trap: always inspect the codomain. Had it been R minus four thirds, f would be onto."
+    },
+    "math-q-edc22f8ba5b90c10546d__a.prompt": {
+      "text": "Five-mark question seven, part a, twenty twenty four sixty five two sets one and two. Show that f from R to R defined by two x over one plus x squared is neither one-one nor onto, and find set A so that f from R to A becomes onto."
+    },
+    "math-q-edc22f8ba5b90c10546d__a.beat.0": {
+      "text": "First prove not one-one for two marks. Setting f of x one equal to f of x two factors into x one minus x two times one minus x one x two equals zero, giving f of two equals f of half equals four fifths. So f is not one-one."
+    },
+    "math-q-edc22f8ba5b90c10546d__a.beat.1": {
+      "text": "Second, solve y equals two x over one plus x squared as y x squared minus two x plus y equals zero. Using the quadratic formula gives x equals one plus or minus root one minus y squared, all over y."
+    },
+    "math-q-edc22f8ba5b90c10546d__a.beat.2": {
+      "text": "For x to be real, one minus y squared must be non-negative, giving y in closed interval minus one to one, along with y equals zero at x equals zero. Since range minus one to one is not R, f is not onto."
+    },
+    "math-q-edc22f8ba5b90c10546d__a.beat.3": {
+      "text": "Finally, setting A equal to the range, closed interval minus one to one, makes f from R to A onto."
+    },
+    "math-q-edc22f8ba5b90c10546d__a.beat.4": {
+      "text": "Exam trick: remember one plus x squared is always at least two times absolute x, giving the range minus one to one instantly."
+    },
+    "math-q-edc22f8ba5b90c10546d__b.prompt": {
+      "text": "Five-mark question seven, OR option part b, twenty twenty four sixty five two sets one and two. A relation R on N cross N is defined by a comma b relates to c comma d if and only if a minus c equals b minus d. Show that R is an equivalence relation."
+    },
+    "math-q-edc22f8ba5b90c10546d__b.beat.0": {
+      "text": "First, for reflexivity worth one mark, a minus a equals zero equals b minus b, so every pair a comma b relates to itself."
+    },
+    "math-q-edc22f8ba5b90c10546d__b.beat.1": {
+      "text": "Second, for symmetry worth two marks, if a minus c equals b minus d, multiplying by minus one gives c minus a equals d minus b, so c comma d relates to a comma b."
+    },
+    "math-q-edc22f8ba5b90c10546d__b.beat.2": {
+      "text": "Third, for transitivity worth two marks, let a minus c equal b minus d and c minus e equal d minus f."
+    },
+    "math-q-edc22f8ba5b90c10546d__b.beat.3": {
+      "text": "Adding both equations cancels c and d, leaving a minus e equals b minus f, so a comma b relates to e comma f. Hence R is an equivalence relation."
+    },
+    "math-q-edc22f8ba5b90c10546d__b.beat.4": {
+      "text": "Exam trick: notice a minus c equals b minus d is equivalent to a minus b equals c minus d, making transitivity immediate."
+    },
+    "math-q-a2eb06e2888bbb81e13a__a.prompt": {
+      "text": "Five-mark question eight, part a, twenty twenty four set three. Show that a function f from R to R defined as f of x equals x squared plus x plus one is neither one-one nor onto. Also find all values of x for which f of x equals three."
+    },
+    "math-q-a2eb06e2888bbb81e13a__a.beat.0": {
+      "text": "Following the exact C B S E marking scheme, let f of x one equal f of x two. Then x one squared plus x one plus one equals x two squared plus x two plus one, which factors into x one minus x two times one plus x one plus x two equals zero. Thus x one equals x two or x one plus x two equals minus one, so f is not one-one."
+    },
+    "math-q-a2eb06e2888bbb81e13a__a.beat.1": {
+      "text": "For onto, let y equal x squared plus x plus one, so x squared plus x plus one minus y equals zero. Applying the quadratic formula gives x equals minus one plus or minus square root of four y minus three, all over two."
+    },
+    "math-q-a2eb06e2888bbb81e13a__a.beat.2": {
+      "text": "For x to be real, four y minus three must be non-negative, so y is at least three fourths. Thus range is three fourths to infinity, not equal to codomain R, so f is not onto."
+    },
+    "math-q-a2eb06e2888bbb81e13a__a.beat.3": {
+      "text": "Finally, f of x equals three gives x squared plus x minus two equals zero. Using the quadratic formula gives minus one plus or minus root nine, all over two, yielding x equals minus two and one."
+    },
+    "math-q-a2eb06e2888bbb81e13a__a.beat.4": {
+      "text": "Exam trick: using the quadratic formula directly gives the discriminant condition four y minus three greater than or equal to zero, locking in the range cleanly."
+    },
+    "math-q-a2eb06e2888bbb81e13a__b.prompt": {
+      "text": "Five-mark question eight, OR option part b, twenty twenty four set three. A relation R is defined on N cross N as a comma b relates to c comma d if and only if a d equals b c. Show that R is an equivalence relation."
+    },
+    "math-q-a2eb06e2888bbb81e13a__b.beat.0": {
+      "text": "First, for reflexivity worth one mark, a b equals b a for every a comma b in N cross N, so a comma b relates to itself."
+    },
+    "math-q-a2eb06e2888bbb81e13a__b.beat.1": {
+      "text": "Second, for symmetry worth two marks, a d equals b c implies c b equals d a, so c comma d relates to a comma b."
+    },
+    "math-q-a2eb06e2888bbb81e13a__b.beat.2": {
+      "text": "Third, for transitivity worth two marks, a d equals b c and c f equals d e multiply to give a d c f equals b c d e."
+    },
+    "math-q-a2eb06e2888bbb81e13a__b.beat.3": {
+      "text": "Since c and d are natural numbers, c d is non-zero and cancels out, leaving a f equals b e, so R is transitive and an equivalence relation."
+    },
+    "math-q-a2eb06e2888bbb81e13a__b.beat.4": {
+      "text": "Exam trick: think of a d equals b c as equal fractions a by b equals c by d."
+    },
+    "math-q-be406f45e53834c9db1e.prompt": {
+      "text": "Five-mark question nine, twenty twenty four set one. A relation R on set A equals minus four to four is defined as x comma y where x plus y is an integer divisible by two. Show that R is an equivalence relation, and write the equivalence class of two."
+    },
+    "math-q-be406f45e53834c9db1e.beat.0": {
+      "text": "First, for reflexivity worth one mark, x plus x equals two x, which is divisible by two, so R is reflexive."
+    },
+    "math-q-be406f45e53834c9db1e.beat.1": {
+      "text": "Second, for symmetry worth one and a half marks, if x plus y equals two k then y plus x equals two k, so R is symmetric."
+    },
+    "math-q-be406f45e53834c9db1e.beat.2": {
+      "text": "Third, for transitivity worth one and a half marks, if x plus y equals two k one and y plus z equals two k two, adding them and subtracting two y gives x plus z equals two times k one plus k two minus y, so R is transitive."
+    },
+    "math-q-be406f45e53834c9db1e.beat.3": {
+      "text": "Finally, for one mark, the equivalence class of two is all x in A such that x plus two is even, giving minus four, minus two, zero, two, four."
+    },
+    "math-q-be406f45e53834c9db1e.beat.4": {
+      "text": "Exam trick: adding x plus y and y plus z leaves plus two y, which stays even when subtracted."
+    },
+    "math-q-de740db6e75a936f74b6.prompt": {
+      "text": "Five-mark question ten, twenty twenty four set two. A relation R on set A equals integers from minus ten to ten is defined as x comma y where x minus y is divisible by five. Show that R is an equivalence relation, and write the equivalence class of five."
+    },
+    "math-q-de740db6e75a936f74b6.beat.0": {
+      "text": "First, x minus x equals zero, which is divisible by five, so R is reflexive for one mark."
+    },
+    "math-q-de740db6e75a936f74b6.beat.1": {
+      "text": "Second, if x minus y equals five k, then y minus x equals five times minus k, so R is symmetric for one and a half marks."
+    },
+    "math-q-de740db6e75a936f74b6.beat.2": {
+      "text": "Third, adding x minus y equals five k one and y minus z equals five k two gives x minus z equals five times k one plus k two, so R is transitive for one and a half marks."
+    },
+    "math-q-de740db6e75a936f74b6.beat.3": {
+      "text": "Finally, the equivalence class of five is minus ten, minus five, zero, five, and ten, worth one mark."
+    },
+    "math-q-de740db6e75a936f74b6.beat.4": {
+      "text": "Exam trick: since five itself is divisible by five, include zero and negative multiples down to minus ten."
+    },
+    "math-q-6237841172c1a863b06c.prompt": {
+      "text": "Five-mark question eleven, twenty twenty four set three. Let A equal R minus three and B equal R minus a. Find the value of a such that f from A to B defined by x minus two over x minus three is onto, and also check whether the function is one-one or not."
+    },
+    "math-q-6237841172c1a863b06c.beat.0": {
+      "text": "Following the C B S E marking scheme for onto, set x minus two over x minus three equal to y. Rearranging gives x times one minus y equals two minus three y, so x equals two minus three y over one minus y."
+    },
+    "math-q-6237841172c1a863b06c.beat.1": {
+      "text": "This exists in R minus three for all y not equal to one, so range is R minus one. Equating with codomain R minus a gives a equals one, worth two and a half marks."
+    },
+    "math-q-6237841172c1a863b06c.beat.2": {
+      "text": "Next check one-one for two and a half marks by setting f of x one equal to f of x two and cross-multiplying."
+    },
+    "math-q-6237841172c1a863b06c.beat.3": {
+      "text": "Expanding cancels x one x two and six, leaving x one equals x two. Therefore f is one-one."
+    },
+    "math-q-6237841172c1a863b06c.beat.4": {
+      "text": "Exam trick: the ratio of x coefficients in x minus two over x minus three is one over one, confirming a equals one instantly."
+    },
+    "math-q-4dc5376bad66cb5db057__a.prompt": {
+      "text": "Five-mark question twelve, part a, repeated across all three sets of twenty twenty four sixty five four. Let A equal R minus five and B equal R minus one. Show that f from A to B defined by x minus three over x minus five is one-one and onto."
+    },
+    "math-q-4dc5376bad66cb5db057__a.beat.0": {
+      "text": "First prove one-one for two and a half marks. Setting f of x one equal to f of x two and cross-multiplying cancels x one x two and fifteen."
+    },
+    "math-q-4dc5376bad66cb5db057__a.beat.1": {
+      "text": "This simplifies to minus two x one equals minus two x two, so x one equals x two and f is one-one."
+    },
+    "math-q-4dc5376bad66cb5db057__a.beat.2": {
+      "text": "Second, for onto worth two and a half marks, solving y equals x minus three over x minus five gives x equals five y minus three over y minus one, which lies in R minus five for every y not equal to one."
+    },
+    "math-q-4dc5376bad66cb5db057__a.beat.3": {
+      "text": "Substituting back yields two y over two, which equals y, proving f is onto and bijective."
+    },
+    "math-q-4dc5376bad66cb5db057__b.prompt": {
+      "text": "Five-mark question twelve, OR option part b, repeated across all three sets of twenty twenty four sixty five four. Check whether the relation S on real numbers defined by a comma b where a minus b plus root two is irrational is reflexive, symmetric or transitive."
+    },
+    "math-q-4dc5376bad66cb5db057__b.beat.0": {
+      "text": "First, for any real a, a minus a plus root two equals root two, which is irrational. So S is reflexive for one and a half marks."
+    },
+    "math-q-4dc5376bad66cb5db057__b.beat.1": {
+      "text": "Second, root two comma one belongs to S since two root two minus one is irrational, yet one comma root two gives one, which is rational. So S is not symmetric for one and a half marks."
+    },
+    "math-q-4dc5376bad66cb5db057__b.beat.2": {
+      "text": "Third, minus root two comma root two and root two comma one both belong to S, yet minus root two comma one gives minus one, which is rational. So S is not transitive for two marks."
+    },
+    "math-q-4dc5376bad66cb5db057__b.beat.3": {
+      "text": "Exam trick: pick minus root two, root two, and one so the outer pair cancels root two straight to minus one."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__a.prompt": {
+      "text": "Five-mark question thirteen, part a, repeated across all three sets of twenty twenty six sixty five one. A relation R on integers Z is defined by absolute x minus y is divisible by a prime number p. Check whether R is an equivalence relation or not."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__a.beat.0": {
+      "text": "First, for reflexivity worth one and a half marks, absolute x minus x equals zero, which is divisible by prime p, so R is reflexive."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__a.beat.1": {
+      "text": "Second, for symmetry worth one and a half marks, absolute y minus x equals absolute x minus y, so y comma x also belongs to R."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__a.beat.2": {
+      "text": "Third, for transitivity, drop the absolute value properly: x minus y equals k one p and y minus z equals k two p for integers k one and k two."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__a.beat.3": {
+      "text": "Adding both equations gives x minus z equals k one plus k two times p, so absolute x minus z is divisible by p. Hence R is transitive and an equivalence relation."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__a.beat.4": {
+      "text": "Exam trick: never add absolute values directly. Drop the modulus into signed multiples k one p and k two p first."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__b.prompt": {
+      "text": "Five-mark question thirteen, OR option part b, repeated across all three sets of twenty twenty six sixty five one. Show that f from R minus three fifths to R minus three fifths defined as three x plus two over five x minus three is one-one and onto."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__b.beat.0": {
+      "text": "First prove one-one for two and a half marks. Setting f of x one equal to f of x two and cross-multiplying cancels fifteen x one x two and minus six."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__b.beat.1": {
+      "text": "This leaves minus nineteen x one equals minus nineteen x two, so x one equals x two and f is one-one."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__b.beat.2": {
+      "text": "Second, for onto worth two and a half marks, solving y equals three x plus two over five x minus three gives x equals three y plus two over five y minus three, which lies in R minus three fifths for every y not equal to three fifths."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__b.beat.3": {
+      "text": "Substituting back confirms f of x equals y, so f is onto and bijective."
+    },
+    "math-ch01-fixed-prime-or-rational-five-marks__b.beat.4": {
+      "text": "Exam trick: whenever diagonal coefficients in a x plus b over c x plus d satisfy d equals minus a, the function is its own inverse."
+    },
+    "math-q-190a3e30bd2bdf1aba98.prompt": {
+      "text": "Five-mark question fourteen, twenty twenty six set three. Note the official C B S E marking scheme concession. Show that f from R plus to A subset of N defined by four x squared plus twelve x plus fifteen is one-one, find A so f is onto, and check if f of a equals seven."
+    },
+    "math-q-190a3e30bd2bdf1aba98.beat.0": {
+      "text": "First, the official C B S E marking scheme states that f defined in the question is not a function, so full five marks are awarded for attempting the question."
+    },
+    "math-q-190a3e30bd2bdf1aba98.beat.1": {
+      "text": "Here is why it fails: R plus is the continuous interval zero to infinity, while A is a subset of natural numbers. At x equals zero point one, f of zero point one equals sixteen point two four, which is not in N."
+    },
+    "math-q-190a3e30bd2bdf1aba98.beat.2": {
+      "text": "If the codomain were a subset of R, completing the square gives two x plus three whole squared plus six, strictly increasing on zero to infinity with range fifteen to infinity."
+    },
+    "math-q-190a3e30bd2bdf1aba98.beat.3": {
+      "text": "And solving f of a equals seven gives two a plus three whole squared equals one, yielding minus one and minus two, neither inside R plus."
+    },
+    "math-q-190a3e30bd2bdf1aba98.beat.4": {
+      "text": "Exam strategy: when you spot a misprint like R plus to N in the exam, state it clearly and attempt the full algebra so you earn full concession marks."
+    },
+    "math-q-485883cea86a728fdb9f.prompt": {
+      "text": "Five-mark question fifteen, twenty twenty six set two. Show that f from R plus to minus five to infinity given by four x squared plus four x minus five is both one-one and onto where R plus is zero to infinity. Also find p in R plus such that f of p equals three."
+    },
+    "math-q-485883cea86a728fdb9f.beat.0": {
+      "text": "Following the C B S E marking scheme for one-one worth two marks, equating f of x one and f of x two factors into x one minus x two times x one plus x two plus one equals zero, giving x one equals x two since x one plus x two plus one is non-zero."
+    },
+    "math-q-485883cea86a728fdb9f.beat.1": {
+      "text": "For onto, completing the square yields x equals root y plus six minus one, all over two. Since x is non-negative, root y plus six is at least one, giving range minus five to infinity."
+    },
+    "math-q-485883cea86a728fdb9f.beat.2": {
+      "text": "Substituting back gives f of x equals y, proving f is onto for two marks."
+    },
+    "math-q-485883cea86a728fdb9f.beat.3": {
+      "text": "Finally, f of p equals three gives four p squared plus four p minus eight equals zero, factoring into p minus one times p plus two equals zero. Rejecting minus two outside R plus leaves p equals one for the final mark."
+    },
+    "math-q-485883cea86a728fdb9f.beat.4": {
+      "text": "Exam trap: explicitly reject p equals minus two because p must lie in zero to infinity."
+    },
+    "math-q-5e31ce7c879f15e9ce4a.prompt": {
+      "text": "Five-mark question sixteen, twenty twenty six set one. Show that f from R to R defined as f of x equals x over square root of one plus x squared is one-one but not onto."
+    },
+    "math-q-5e31ce7c879f15e9ce4a.beat.0": {
+      "text": "First prove one-one following the C B S E marking scheme. Since square root one plus x squared is positive, f of x one equals f of x two forces x one and x two to have the same sign."
+    },
+    "math-q-5e31ce7c879f15e9ce4a.beat.1": {
+      "text": "Squaring both sides gives x one squared times one plus x two squared equals x two squared times one plus x one squared, so x one squared equals x two squared. Rejecting x one equals minus x two by the same-sign rule leaves x one equals x two, worth two and a half marks."
+    },
+    "math-q-5e31ce7c879f15e9ce4a.beat.2": {
+      "text": "Next prove not onto for two and a half marks. Since x squared is strictly less than one plus x squared, absolute f of x is strictly less than one."
+    },
+    "math-q-5e31ce7c879f15e9ce4a.beat.3": {
+      "text": "Thus y equals one in codomain R has no pre-image, range is open interval minus one to one, and f is not onto."
+    },
+    "math-q-5e31ce7c879f15e9ce4a.beat.4": {
+      "text": "Exam trick: always state that x one and x two have the same sign before squaring, because that rules out x one equals minus x two."
+    },
+    "outro": {
+      "text": "That wraps up all forty three clips covering every subjective board question in Chapter One across sixty five paper occurrences from twenty twenty three to twenty twenty six. Master the exact C B S E marking scheme steps, keep your counterexamples sharp, and I will see you in Chapter Two!"
+    }
+  }
+}

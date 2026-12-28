@@ -1,0 +1,1351 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 15 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E', 'N C E R T').",
+      "Read calculus notation naturally in spoken form ('d y by d x', 'f prime of x', 'mod x', 'greatest integer bracket x', 'sin inverse x', 'e to the x').",
+      "Cue the student to scan options during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; never use Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', 'dy/dx', 'LHL', 'RHL') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench. Class Twelve Maths, Chapter Five: Continuity and Differentiability. In Part One, we solve all seventy two unique board MCQs and Assertion Reason questions from twenty twenty three to twenty twenty six, covering all one hundred and twenty eight paper occurrences, fast, visual, and exam ready.",
+      "voice_note": "Upbeat, confident opener."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: 69 single correct board MCQs, covering 121 paper occurrences. We progress step by step from continuity, piecewise limits, and greatest integer jumps, through differentiability corners and chain rule shortcuts, all the way to implicit, parametric, and second order derivatives. Lock your answer on the three second timer."
+    },
+    "math-q-30e118010745703ca53f.beat.0": {
+      "text": "For x less than 1 and x greater than 1, f is polynomial or constant, so it is continuous at x = 0, 2, and 5."
+    },
+    "math-q-30e118010745703ca53f.beat.1": {
+      "text": "Now test the boundary x = 1. The left hand limit is 1, while the right hand limit jumps to 5."
+    },
+    "math-q-30e118010745703ca53f.beat.2": {
+      "text": "Since the left and right limits are unequal, f is not continuous at x = 1, which is Option B."
+    },
+    "math-q-30e118010745703ca53f.beat.3": {
+      "text": "Exam trick, polynomial pieces never break on their own, so immediately plug the split point x = 1 into both branches."
+    },
+    "math-q-30e118010745703ca53f.prompt": {
+      "text": "Question one, twenty twenty five paper, all three sets. For the piecewise function f of x equals x for x less than or equal to 1, and 5 for x greater than 1, where is f not continuous? Three seconds."
+    },
+    "math-q-30e118010745703ca53f.reveal": {
+      "text": "Answer: Option B, x equals 1. The left and right limits jump from 1 to 5."
+    },
+    "math-q-077db09aab636188409e.beat.0": {
+      "text": "First check the limit at x equals 0. As x tends to 0, x squared plus 3 approaches 3."
+    },
+    "math-q-077db09aab636188409e.beat.1": {
+      "text": "But the given value f of 0 is 1, which does not equal 3. So f is discontinuous at x equals 0."
+    },
+    "math-q-077db09aab636188409e.beat.2": {
+      "text": "For every x other than 0, f of x is the polynomial x squared plus 3, which is both continuous and differentiable."
+    },
+    "math-q-077db09aab636188409e.beat.3": {
+      "text": "Exam trick, changing a polynomial at one isolated point creates a single removable hole, so the answer is R minus zero, Option C."
+    },
+    "math-q-077db09aab636188409e.prompt": {
+      "text": "Question two, twenty twenty four paper. For f of x equals x squared plus 3 when x is not 0, and 1 at x equals 0, which statement is true? Three seconds."
+    },
+    "math-q-077db09aab636188409e.reveal": {
+      "text": "Answer: Option C, continuous and differentiable for all real x except zero."
+    },
+    "math-q-20bf911383c774b6d7a4.beat.0": {
+      "text": "Each piece is continuous on its own interval, so we only need to check the two split points, minus 3 and 3."
+    },
+    "math-q-20bf911383c774b6d7a4.beat.1": {
+      "text": "At x equals minus 3, both modulus of minus 3 plus 3 and minus 2 times minus 3 give 6. So it is continuous at minus 3."
+    },
+    "math-q-20bf911383c774b6d7a4.beat.2": {
+      "text": "At x equals 3, the left limit is minus 6 while the right limit is 20. So there is exactly 1 discontinuity."
+    },
+    "math-q-20bf911383c774b6d7a4.beat.3": {
+      "text": "Exam trick, two boundary points do not automatically mean two discontinuities. Check both, minus 3 matches at 6, leaving only 1 break at 3."
+    },
+    "math-q-20bf911383c774b6d7a4.prompt": {
+      "text": "Question three, twenty twenty four paper, all three sets. Find the number of points of discontinuity of this three piece function split at minus 3 and 3. Three seconds."
+    },
+    "math-q-20bf911383c774b6d7a4.reveal": {
+      "text": "Answer: Option B, 1 point of discontinuity, only at x equals 3."
+    },
+    "math-q-ea43bf33af334b30755f.beat.0": {
+      "text": "Write f as a composition. Inside, 1 minus x and mod x are both continuous everywhere, so their sum g is continuous everywhere."
+    },
+    "math-q-ea43bf33af334b30755f.beat.1": {
+      "text": "Since the outer modulus function is also continuous everywhere, the composite function f is continuous on all of R."
+    },
+    "math-q-ea43bf33af334b30755f.beat.2": {
+      "text": "Check x equals 0 directly. For x positive, f is 1. For x negative, f is mod 1 minus 2x, which approaches 1 at zero."
+    },
+    "math-q-ea43bf33af334b30755f.beat.3": {
+      "text": "Exam trick, modulus creates sharp corners that break differentiability, never continuity. So f is continuous everywhere, Option D."
+    },
+    "math-q-ea43bf33af334b30755f.prompt": {
+      "text": "Question four, twenty twenty four paper, all three sets. The function f of x equals modulus of 1 minus x plus mod x is continuous where? Three seconds."
+    },
+    "math-q-ea43bf33af334b30755f.reveal": {
+      "text": "Answer: Option D, continuous everywhere."
+    },
+    "math-q-0c18834008cca09d7c18.beat.0": {
+      "text": "At x equals 0, the left hand limit is k times 0, which equals 0 regardless of k."
+    },
+    "math-q-0c18834008cca09d7c18.beat.1": {
+      "text": "Meanwhile, the right hand limit is cosine of 0, which is 1."
+    },
+    "math-q-0c18834008cca09d7c18.beat.2": {
+      "text": "Equating the two gives 0 equals 1, which is impossible for any real value of k."
+    },
+    "math-q-0c18834008cca09d7c18.beat.3": {
+      "text": "Exam trick, whenever plugging in the boundary point makes k multiply zero, check if the other branch is nonzero. Zero cannot equal 1, so Option D, no value."
+    },
+    "math-q-0c18834008cca09d7c18.prompt": {
+      "text": "Question five, twenty twenty three paper. For what value of k can this function, k times 3 x squared minus 5 x for x at most 0, and cos x for x greater than 0, become continuous? Three seconds."
+    },
+    "math-q-0c18834008cca09d7c18.reveal": {
+      "text": "Answer: Option D, no value. Zero can never equal 1."
+    },
+    "math-q-87c692782947672adad3.beat.0": {
+      "text": "For continuity at x equals 2, first evaluate 3 x plus 5 at 2, giving 11."
+    },
+    "math-q-87c692782947672adad3.beat.1": {
+      "text": "Next, the left hand limit as x approaches 2 of k x squared is 4 k."
+    },
+    "math-q-87c692782947672adad3.beat.2": {
+      "text": "Equating 4 k to 11 gives k equals 11 by 4, which is Option D."
+    },
+    "math-q-87c692782947672adad3.beat.3": {
+      "text": "Exam trap, watch out for minus 11 by 4 and the flipped 4 by 11 in the options. Keep 4 in the denominator for Option D."
+    },
+    "math-q-87c692782947672adad3.prompt": {
+      "text": "Question six, twenty twenty three paper. Find the value of k so that f of x, defined as 3 x plus 5 for x at least 2 and k x squared for x less than 2, is continuous. Three seconds."
+    },
+    "math-q-87c692782947672adad3.reveal": {
+      "text": "Answer: Option D, 11 by 4."
+    },
+    "math-q-a2c37be08634cb0cea93.beat.0": {
+      "text": "On the open interval 0 to 2, the only split point is x equals 1. The left branch gives 3 times 1 minus 2, which is 1."
+    },
+    "math-q-a2c37be08634cb0cea93.beat.1": {
+      "text": "Plugging x equals 1 into 2 x squared plus a x gives 2 plus a."
+    },
+    "math-q-a2c37be08634cb0cea93.beat.2": {
+      "text": "Setting 2 plus a equal to 1 gives a equals minus 1, which is Option D."
+    },
+    "math-q-a2c37be08634cb0cea93.beat.3": {
+      "text": "Exam trick, because both pieces are polynomials, just plug x equals 1 into both expressions and equate: 1 equals 2 plus a, so a is minus 1."
+    },
+    "math-q-a2c37be08634cb0cea93.prompt": {
+      "text": "Question seven, twenty twenty five paper, all three sets. If this piecewise function split at x equals 1 is continuous on open 0 to 2, find the value of a. Three seconds."
+    },
+    "math-q-a2c37be08634cb0cea93.reveal": {
+      "text": "Answer: Option D, a equals minus 1."
+    },
+    "math-q-b6d30411ac06912df309.beat.0": {
+      "text": "Equate the two branches at x equals 4. Left limit is 16 minus c squared, and right limit is 4 c plus 20."
+    },
+    "math-q-b6d30411ac06912df309.beat.1": {
+      "text": "Rearranging gives c squared plus 4 c plus 4 equals 0."
+    },
+    "math-q-b6d30411ac06912df309.beat.2": {
+      "text": "That factors as c plus 2 whole squared equals 0, giving the unique value c equals minus 2."
+    },
+    "math-q-b6d30411ac06912df309.beat.3": {
+      "text": "Exam trick, verify by plugging c equals minus 2 back in: 16 minus 4 is 12, and minus 8 plus 20 is also 12. Option A."
+    },
+    "math-q-b6d30411ac06912df309.prompt": {
+      "text": "Question eight, twenty twenty four paper. Find the constant c that makes f of x, defined as x squared minus c squared below 4 and c x plus 20 from 4 upward, continuous everywhere. Three seconds."
+    },
+    "math-q-b6d30411ac06912df309.reveal": {
+      "text": "Answer: Option A, c equals minus 2."
+    },
+    "math-q-cdfb6b217df559feb880.beat.0": {
+      "text": "At x equals 3, the middle linear piece must meet 1, so 3 a plus b equals 1."
+    },
+    "math-q-cdfb6b217df559feb880.beat.1": {
+      "text": "At x equals 5, it must meet 7, so 5 a plus b equals 7."
+    },
+    "math-q-cdfb6b217df559feb880.beat.2": {
+      "text": "Subtract the first equation from the second: 2 a equals 6, so a equals 3, and b equals 1 minus 9, which is minus 8."
+    },
+    "math-q-cdfb6b217df559feb880.beat.3": {
+      "text": "Exam trick, ax plus b just joins the points 3, 1 and 5, 7. Slope is 7 minus 1 over 5 minus 3, which is 3, and 9 minus 8 is 1. Option A."
+    },
+    "math-q-cdfb6b217df559feb880.prompt": {
+      "text": "Question nine, twenty twenty five paper. Find a and b so that f of x, which is 1 up to 3, a x plus b between 3 and 5, and 7 from 5 onward, is continuous on R. Three seconds."
+    },
+    "math-q-cdfb6b217df559feb880.reveal": {
+      "text": "Answer: Option A, a equals 3 and b equals minus 8."
+    },
+    "math-q-e2d0a3aeb9768db67acc.beat.0": {
+      "text": "At x equals 1, the right branch gives 3 a minus b equals 11."
+    },
+    "math-q-e2d0a3aeb9768db67acc.beat.1": {
+      "text": "The left branch gives minus 5 a minus 2 b equals 11."
+    },
+    "math-q-e2d0a3aeb9768db67acc.beat.2": {
+      "text": "Substitute b equals 3 a minus 11 into the second equation to get minus 11 a equals minus 11, so a is 1 and b is minus 8."
+    },
+    "math-q-e2d0a3aeb9768db67acc.beat.3": {
+      "text": "Exam trick, testing Option C directly gives 3 minus minus 8 equals 11, and minus 5 plus 16 equals 11. Both match instantly."
+    },
+    "math-q-e2d0a3aeb9768db67acc.prompt": {
+      "text": "Question ten, twenty twenty five paper. If f of x equals 3 a x minus b for x above 1, 11 at x equals 1, and minus 5 a x minus 2 b below 1 is continuous at 1, find a and b. Three seconds."
+    },
+    "math-q-e2d0a3aeb9768db67acc.reveal": {
+      "text": "Answer: Option C, a equals 1 and b equals minus 8."
+    },
+    "math-q-98475a619e792b78ff23.beat.0": {
+      "text": "Plugging x equals minus 1 gives 0 over 0, which means x plus 1 is a common factor."
+    },
+    "math-q-98475a619e792b78ff23.beat.1": {
+      "text": "Factor the numerator as x minus 5 times x plus 1, and cancel x plus 1 for x not equal to minus 1."
+    },
+    "math-q-98475a619e792b78ff23.beat.2": {
+      "text": "Now take the limit as x goes to minus 1: minus 1 minus 5 equals minus 6, which is Option D."
+    },
+    "math-q-98475a619e792b78ff23.beat.3": {
+      "text": "Exam trick, you can verify any 0 over 0 limit by differentiating top and bottom: 2 x minus 4 at x equals minus 1 gives minus 6 instantly."
+    },
+    "math-q-98475a619e792b78ff23.prompt": {
+      "text": "Question eleven, twenty twenty six paper, all three sets. If f of x equals x squared minus 4 x minus 5 over x plus 1 for x not minus 1, and k at x equals minus 1, is continuous at minus 1, find k. Three seconds."
+    },
+    "math-q-98475a619e792b78ff23.reveal": {
+      "text": "Answer: Option D, k equals minus 6."
+    },
+    "math-q-a38428fb6ecf8c79e33a.beat.0": {
+      "text": "At x equals 0 this is 0 over 0, so rationalize the numerator using its conjugate root 4 plus x, plus 2."
+    },
+    "math-q-a38428fb6ecf8c79e33a.beat.1": {
+      "text": "The numerator simplifies to x, which cancels the denominator x."
+    },
+    "math-q-a38428fb6ecf8c79e33a.beat.2": {
+      "text": "As x goes to 0, we get 1 over 2 plus 2, which is 1 by 4, Option B."
+    },
+    "math-q-a38428fb6ecf8c79e33a.beat.3": {
+      "text": "Exam trick, this limit is literally the derivative of root 4 plus x at x equals 0, which is 1 over 2 root 4, or 1 by 4."
+    },
+    "math-q-a38428fb6ecf8c79e33a.prompt": {
+      "text": "Question twelve, twenty twenty four paper. For what value of k is f of x, defined as root 4 plus x minus 2 over x when x is nonzero and k at zero, continuous at x equals zero? Three seconds."
+    },
+    "math-q-a38428fb6ecf8c79e33a.reveal": {
+      "text": "Answer: Option B, 1 by 4."
+    },
+    "math-q-4066cc736ab0fc9692c5.beat.0": {
+      "text": "Split the limit at x equals 0 into sine x over x plus cosine x."
+    },
+    "math-q-4066cc736ab0fc9692c5.beat.1": {
+      "text": "The standard limit of sine x over x as x goes to 0 is 1, and cos 0 is also 1."
+    },
+    "math-q-4066cc736ab0fc9692c5.beat.2": {
+      "text": "Adding them gives k equals 1 plus 1, which is 2, Option D."
+    },
+    "math-q-4066cc736ab0fc9692c5.beat.3": {
+      "text": "Exam trap, remember that cosine of zero is 1, not zero, so 1 plus 1 equals 2."
+    },
+    "math-q-4066cc736ab0fc9692c5.prompt": {
+      "text": "Question thirteen, twenty twenty six paper, all three sets. If f of x equals sine x over x plus cos x for x not zero, and k at zero, is continuous at zero, find k. Three seconds."
+    },
+    "math-q-4066cc736ab0fc9692c5.reveal": {
+      "text": "Answer: Option D, k equals 2."
+    },
+    "math-q-d8d880f3ba8cb1c586ec.beat.0": {
+      "text": "Rewrite sine squared a x over x squared as a squared times sine a x over a x whole squared."
+    },
+    "math-q-d8d880f3ba8cb1c586ec.beat.1": {
+      "text": "As x approaches 0, the standard sine limit equals 1, so the limit is a squared."
+    },
+    "math-q-d8d880f3ba8cb1c586ec.beat.2": {
+      "text": "Equating to f of 0 equals 1 gives a squared equals 1, so a equals plus or minus 1."
+    },
+    "math-q-d8d880f3ba8cb1c586ec.beat.3": {
+      "text": "Exam trap, do not stop at a equals 1. Because a is squared, minus 1 works too, giving Option C, plus or minus 1."
+    },
+    "math-q-d8d880f3ba8cb1c586ec.prompt": {
+      "text": "Question fourteen, twenty twenty five paper, sets 65 5 1, 2, and 3. If sine squared a x over x squared for x nonzero and 1 at zero is continuous at zero, find a. Three seconds."
+    },
+    "math-q-d8d880f3ba8cb1c586ec.reveal": {
+      "text": "Answer: Option C, plus or minus 1."
+    },
+    "math-q-c00b41c47b19e01ab32f.beat.0": {
+      "text": "Scale by a squared just like before, so the limit at x equals 0 equals a squared."
+    },
+    "math-q-c00b41c47b19e01ab32f.beat.1": {
+      "text": "Equating a squared to 1 yields both plus 1 and minus 1."
+    },
+    "math-q-c00b41c47b19e01ab32f.beat.2": {
+      "text": "Check the options carefully in this set: plus or minus 1 is Option A."
+    },
+    "math-q-c00b41c47b19e01ab32f.beat.3": {
+      "text": "Exam trick, CBSE shuffles option letters across series, so spot plus or minus 1 before bubbling your answer. Here it is Option A."
+    },
+    "math-q-c00b41c47b19e01ab32f.prompt": {
+      "text": "Question fifteen, twenty twenty five paper, set 65 7 2. Same continuity condition at zero for sine squared a x over x squared, watch the option order. Three seconds."
+    },
+    "math-q-c00b41c47b19e01ab32f.reveal": {
+      "text": "Answer: Option A, plus or minus 1."
+    },
+    "math-q-8566d3c95dc65e4b1aa3.beat.0": {
+      "text": "At pi by 2, both top and bottom vanish. Factor 1 minus sine cubed as 1 minus sine x times 1 plus sine x plus sine squared x, and write cos squared as 1 minus sine squared."
+    },
+    "math-q-8566d3c95dc65e4b1aa3.beat.1": {
+      "text": "Cancel the common factor 1 minus sine x from numerator and denominator."
+    },
+    "math-q-8566d3c95dc65e4b1aa3.beat.2": {
+      "text": "Now put sine of pi by 2 equals 1: 3 over 3 times 2, which simplifies to 1 by 2, Option C."
+    },
+    "math-q-8566d3c95dc65e4b1aa3.beat.3": {
+      "text": "Exam trick, substitute t equals sine x tending to 1, then differentiate top and bottom: minus 3 t squared over minus 6 t gives 1 by 2 instantly."
+    },
+    "math-q-8566d3c95dc65e4b1aa3.prompt": {
+      "text": "Question sixteen, twenty twenty five paper. Find k if 1 minus sine cubed x over 3 cos squared x for x not pi by 2, and k at pi by 2, is continuous at pi by 2. Three seconds."
+    },
+    "math-q-8566d3c95dc65e4b1aa3.reveal": {
+      "text": "Answer: Option C, k equals 1 by 2."
+    },
+    "math-q-9ae4416d00c586108ccb.beat.0": {
+      "text": "Split the fraction into log 1 plus a x over x, plus log 1 minus b x over x."
+    },
+    "math-q-9ae4416d00c586108ccb.beat.1": {
+      "text": "Multiply and divide by a in the first term and minus b in the second term. Each standard log limit approaches 1."
+    },
+    "math-q-9ae4416d00c586108ccb.beat.2": {
+      "text": "Adding both limits gives k equals a minus b, Option C."
+    },
+    "math-q-9ae4416d00c586108ccb.beat.3": {
+      "text": "Exam trick, log of 1 plus m x over x always limits to m, so just read off the coefficients of x: plus a and minus b, giving a minus b."
+    },
+    "math-q-9ae4416d00c586108ccb.prompt": {
+      "text": "Question seventeen, twenty twenty five paper, all three sets. If log of 1 plus a x plus log of 1 minus b x, divided by x for x nonzero and k at zero, is continuous at zero, find k. Three seconds."
+    },
+    "math-q-9ae4416d00c586108ccb.reveal": {
+      "text": "Answer: Option C, a minus b."
+    },
+    "math-q-e2301daacf93838e6e0e.beat.0": {
+      "text": "Since sine of 1 by x always lies between minus 1 and 1, x squared sine 1 by x is squeezed between minus x squared and plus x squared."
+    },
+    "math-q-e2301daacf93838e6e0e.beat.1": {
+      "text": "As x goes to 0, both bounds go to 0, so the limit is 0."
+    },
+    "math-q-e2301daacf93838e6e0e.beat.2": {
+      "text": "Now evaluate the x equals 0 branch: k times 0 plus 1 equals k. Equating to 0 gives k equals 0, Option D."
+    },
+    "math-q-e2301daacf93838e6e0e.beat.3": {
+      "text": "Exam trick, x to the power n times sine 1 by x always tends to 0 for n at least 1, and k times 0 plus 1 is just k, so k equals 0."
+    },
+    "math-q-e2301daacf93838e6e0e.prompt": {
+      "text": "Question eighteen, twenty twenty six paper, all three sets. If f of x equals x squared sine 1 by x for x nonzero, and k times x plus 1 at x equals zero, is continuous, find k. Three seconds."
+    },
+    "math-q-e2301daacf93838e6e0e.reveal": {
+      "text": "Answer: Option D, k equals zero."
+    },
+    "math-q-0b081b69b5c17f4a76ec.beat.0": {
+      "text": "At every integer n, the greatest integer function jumps from n minus 1 on the left to n on the right."
+    },
+    "math-q-0b081b69b5c17f4a76ec.beat.1": {
+      "text": "So x equals 1, minus 2, and 4 are all discontinuous."
+    },
+    "math-q-0b081b69b5c17f4a76ec.beat.2": {
+      "text": "Between 1 and 2, the floor function stays constant at 1, so it is continuous at 1.5, Option B."
+    },
+    "math-q-0b081b69b5c17f4a76ec.beat.3": {
+      "text": "Exam trick, the greatest integer function is continuous at every non-integer and discontinuous at every integer. Simply pick the lone non-integer, 1.5."
+    },
+    "math-q-0b081b69b5c17f4a76ec.prompt": {
+      "text": "Question nineteen, twenty twenty three paper, all three sets. The greatest integer function f of x equals bracket x is continuous at which of these points? Three seconds."
+    },
+    "math-q-0b081b69b5c17f4a76ec.reveal": {
+      "text": "Answer: Option B, x equals 1.5."
+    },
+    "math-q-fc847c44dae64946001b.beat.0": {
+      "text": "Watch carefully: an odd function integrates to 0 only over symmetric limits like minus a to a, not from 0 to 2 a."
+    },
+    "math-q-fc847c44dae64946001b.beat.1": {
+      "text": "Substitute t equals minus x, so d x is minus d t and the limits become 0 to minus 2 a."
+    },
+    "math-q-fc847c44dae64946001b.beat.2": {
+      "text": "The two negatives from g of minus t and minus d t cancel, and flipping the limits from 0 to minus 2 a brings out a minus sign, Option D."
+    },
+    "math-q-fc847c44dae64946001b.beat.3": {
+      "text": "Exam trick, for any odd curve, the signed area on 0 to 2 a is the negative of the signed area on minus 2 a to 0. Option D."
+    },
+    "math-q-fc847c44dae64946001b.prompt": {
+      "text": "Question twenty, twenty twenty four paper. If g of x is a continuous odd function satisfying g of minus x equals minus g of x, what is the integral from 0 to 2 a of g of x d x? Three seconds."
+    },
+    "math-q-fc847c44dae64946001b.reveal": {
+      "text": "Answer: Option D, minus the integral from minus 2 a to 0 of g of x d x."
+    },
+    "math-q-2c7212321ea7159f5fc7.beat.0": {
+      "text": "Three pi by 4 lies in the second quadrant, where cosine equals minus 1 by root 2."
+    },
+    "math-q-2c7212321ea7159f5fc7.beat.1": {
+      "text": "Taking the absolute value turns minus 1 by root 2 into plus 1 by root 2, Option D."
+    },
+    "math-q-2c7212321ea7159f5fc7.beat.2": {
+      "text": "Even as a bonus check, if a problem asked for f prime at 3 pi by 4, f is minus cos x there, whose derivative is sine 3 pi by 4, still 1 by root 2."
+    },
+    "math-q-2c7212321ea7159f5fc7.beat.3": {
+      "text": "Exam trick, modulus is never negative, so B and C are instantly out, leaving 1 by root 2 in Option D."
+    },
+    "math-q-2c7212321ea7159f5fc7.prompt": {
+      "text": "Question twenty one, twenty twenty three paper. If f of x equals modulus of cos x, what is f of 3 pi by 4? Three seconds."
+    },
+    "math-q-2c7212321ea7159f5fc7.reveal": {
+      "text": "Answer: Option D, 1 by root 2."
+    },
+    "math-q-beb8b6654ebb8aa2ead1.beat.0": {
+      "text": "By the fundamental NCERT theorem, every differentiable function is continuous, which means set B lies inside set A."
+    },
+    "math-q-beb8b6654ebb8aa2ead1.beat.1": {
+      "text": "The converse is false because f of x equals mod x is continuous everywhere, yet not differentiable at zero. So B is a proper subset of A."
+    },
+    "math-q-beb8b6654ebb8aa2ead1.beat.2": {
+      "text": "In Option B, circle B is strictly inside circle A, matching B subset A."
+    },
+    "math-q-beb8b6654ebb8aa2ead1.beat.3": {
+      "text": "Exam trick, think D inside C, Differentiable inside Continuous. That locks in Option B immediately."
+    },
+    "math-q-beb8b6654ebb8aa2ead1.prompt": {
+      "text": "Question twenty two, twenty twenty five paper, all three sets. If A is the set of continuous functions and B is the set of differentiable functions, which Venn diagram is correct? Three seconds."
+    },
+    "math-q-beb8b6654ebb8aa2ead1.reveal": {
+      "text": "Answer: Option B, set B strictly inside set A."
+    },
+    "math-q-377d23978ee11a4d079b.beat.0": {
+      "text": "Mod x has no jump anywhere; at x equals 0 both left and right limits equal 0."
+    },
+    "math-q-377d23978ee11a4d079b.beat.1": {
+      "text": "For x negative, the slope is minus 1; for x positive, the slope is plus 1. So left and right derivatives differ at x equals 0."
+    },
+    "math-q-377d23978ee11a4d079b.beat.2": {
+      "text": "Away from 0, mod x is linear on both sides, so it is differentiable everywhere except at x equals 0, Option C."
+    },
+    "math-q-377d23978ee11a4d079b.beat.3": {
+      "text": "Exam trick, mod x minus a is always continuous everywhere and fails differentiability only at its vertex x equals a. Here a is 0, Option C."
+    },
+    "math-q-377d23978ee11a4d079b.prompt": {
+      "text": "Question twenty three, twenty twenty three paper. The function f of x equals modulus of x satisfies which property? Three seconds."
+    },
+    "math-q-377d23978ee11a4d079b.reveal": {
+      "text": "Answer: Option C, continuous everywhere, but differentiable everywhere except at x equals zero."
+    },
+    "math-q-d3821e9004038ed3551c.beat.0": {
+      "text": "Mod x is always at least 0 with minimum 0 at x equals 0, and grows without bound, so it has no maximum. Thus A and B are true."
+    },
+    "math-q-d3821e9004038ed3551c.beat.1": {
+      "text": "At x equals 0, left limit, right limit, and f of 0 all equal 0, so C is true."
+    },
+    "math-q-d3821e9004038ed3551c.beat.2": {
+      "text": "Only statement D is false, because left and right derivatives at 0 are minus 1 and plus 1."
+    },
+    "math-q-d3821e9004038ed3551c.beat.3": {
+      "text": "Exam trap, a sharp corner can still be a global minimum! Always read whether the question asks for the incorrect statement. Here it is Option D."
+    },
+    "math-q-d3821e9004038ed3551c.prompt": {
+      "text": "Question twenty four, twenty twenty five paper. Let f of x equal mod x on R. Which of the four statements is incorrect? Three seconds."
+    },
+    "math-q-d3821e9004038ed3551c.reveal": {
+      "text": "Answer: Option D, f is differentiable at x equals zero is the incorrect statement."
+    },
+    "math-q-90aeb32bcdd86fc5a93e.beat.0": {
+      "text": "For every real x, x squared is at least 0, and f of 0 equals 0. So the minimum value exists and equals 0, making Option A false."
+    },
+    "math-q-90aeb32bcdd86fc5a93e.beat.1": {
+      "text": "Meanwhile, x squared grows to infinity so it has no maximum, and as a polynomial it is continuous and differentiable at 0."
+    },
+    "math-q-90aeb32bcdd86fc5a93e.beat.2": {
+      "text": "Since we want the incorrect statement, Option A is the answer."
+    },
+    "math-q-90aeb32bcdd86fc5a93e.beat.3": {
+      "text": "Exam trick, both mod x and x squared have minimum 0 at 0 and no maximum, but x squared is smooth at 0, so Option A is the false claim."
+    },
+    "math-q-90aeb32bcdd86fc5a93e.prompt": {
+      "text": "Question twenty five, twenty twenty five paper. Let f of x equal x squared on R. Which statement is incorrect? Three seconds."
+    },
+    "math-q-90aeb32bcdd86fc5a93e.reveal": {
+      "text": "Answer: Option A, minimum value of f does not exist is incorrect."
+    },
+    "math-q-6acf3b1fc13ccc4d059e.beat.0": {
+      "text": "Write f piecewise: for x negative, mod x is minus x, so f is minus 2 x. For x at least 0, mod x is x, so f is 0."
+    },
+    "math-q-6acf3b1fc13ccc4d059e.beat.1": {
+      "text": "At x equals 0, left limit, right limit, and f of 0 all equal 0, so it is continuous."
+    },
+    "math-q-6acf3b1fc13ccc4d059e.beat.2": {
+      "text": "However, the left hand derivative is minus 2 while the right hand derivative is 0. So it is not differentiable at x equals 0, Option A."
+    },
+    "math-q-6acf3b1fc13ccc4d059e.beat.3": {
+      "text": "Exam trick, subtracting x shifts both slopes by minus 1, from minus 1 and plus 1 to minus 2 and 0. The corner jump of 2 remains, Option A."
+    },
+    "math-q-6acf3b1fc13ccc4d059e.prompt": {
+      "text": "Question twenty six, twenty twenty three paper. The function f of x equals mod x minus x at x equals zero is what? Three seconds."
+    },
+    "math-q-6acf3b1fc13ccc4d059e.reveal": {
+      "text": "Answer: Option A, continuous but not differentiable at x equals zero."
+    },
+    "math-q-338b3025a4ec4f250a38.beat.0": {
+      "text": "Write x mod x piecewise: it is x squared for x at least 0, and minus x squared for x less than 0."
+    },
+    "math-q-338b3025a4ec4f250a38.beat.1": {
+      "text": "Both left and right limits equal 0 at the origin, so it is continuous."
+    },
+    "math-q-338b3025a4ec4f250a38.beat.2": {
+      "text": "Differentiate both halves: minus 2 x on the left and 2 x on the right both equal 0 at x equals 0. So f is differentiable at 0, Option A."
+    },
+    "math-q-338b3025a4ec4f250a38.beat.3": {
+      "text": "Exam trick, multiplying mod x by x flattens the slope to zero from both sides, making x mod x both continuous and differentiable at zero. Option A."
+    },
+    "math-q-338b3025a4ec4f250a38.prompt": {
+      "text": "Question twenty seven, twenty twenty three paper, all three sets. The function f of x equals x times mod x at x equals zero is what? Three seconds."
+    },
+    "math-q-338b3025a4ec4f250a38.reveal": {
+      "text": "Answer: Option A, continuous and differentiable at x equals zero."
+    },
+    "math-q-65fcf30cc8a3b5737989.beat.0": {
+      "text": "Away from 0, f is either x squared or minus x squared, so it is differentiable for all nonzero x."
+    },
+    "math-q-65fcf30cc8a3b5737989.beat.1": {
+      "text": "At x equals 0, the left and right derivative quotients are minus h squared over h and h squared over h, which both tend to 0."
+    },
+    "math-q-65fcf30cc8a3b5737989.beat.2": {
+      "text": "Therefore, f prime of x equals 2 mod x exists for all real numbers, Option C."
+    },
+    "math-q-65fcf30cc8a3b5737989.beat.3": {
+      "text": "Exam trap, mod x fails at 0, so students accidentally pick R minus zero. With x mod x, the extra x rescues x equals 0, making it differentiable in R, Option C."
+    },
+    "math-q-65fcf30cc8a3b5737989.prompt": {
+      "text": "Question twenty eight, twenty twenty three paper. Where is f of x equals x mod x differentiable on R? Three seconds."
+    },
+    "math-q-65fcf30cc8a3b5737989.reveal": {
+      "text": "Answer: Option C, differentiable in R."
+    },
+    "math-q-978f764704f8e84591fc.beat.0": {
+      "text": "Both mod x and mod x minus 1 are continuous everywhere, so their sum is continuous at 0 and 1."
+    },
+    "math-q-978f764704f8e84591fc.beat.1": {
+      "text": "Writing f piecewise gives 1 minus 2 x below 0, a flat 1 between 0 and 1, and 2 x minus 1 above 1."
+    },
+    "math-q-978f764704f8e84591fc.beat.2": {
+      "text": "At x equals 0 the slope jumps from minus 2 to 0, and at x equals 1 from 0 to plus 2. So it is not differentiable at either point, Option C."
+    },
+    "math-q-978f764704f8e84591fc.beat.3": {
+      "text": "Exam trick, for a sum of distinct modulus terms, simply set each inside expression to zero: x equals 0 and x equals 1 are the exact corner points. Option C."
+    },
+    "math-q-978f764704f8e84591fc.prompt": {
+      "text": "Question twenty nine, twenty twenty five paper, all three sets. For f of x equals mod x plus mod x minus 1, which statement about x equals 0 and 1 is correct? Three seconds."
+    },
+    "math-q-978f764704f8e84591fc.reveal": {
+      "text": "Answer: Option C, continuous but not differentiable at x equals zero and x equals one."
+    },
+    "math-q-edfd431da6ebc663f995.beat.0": {
+      "text": "As a sum of two modulus functions, f is continuous everywhere."
+    },
+    "math-q-edfd431da6ebc663f995.beat.1": {
+      "text": "Piecewise, f is 2 minus 2 x below 0, flat at 2 between 0 and 2, and 2 x minus 2 above 2."
+    },
+    "math-q-edfd431da6ebc663f995.beat.2": {
+      "text": "So the slope jumps at both x equals 0 and x equals 2, matching Option A."
+    },
+    "math-q-edfd431da6ebc663f995.beat.3": {
+      "text": "Exam trick, both inside terms x and x minus 2 produce corners, so never pick at 0 only. Choose Option A."
+    },
+    "math-q-edfd431da6ebc663f995.prompt": {
+      "text": "Question thirty, twenty twenty four paper. For f of x equals mod x plus mod x minus 2, which statement is true? Three seconds."
+    },
+    "math-q-edfd431da6ebc663f995.reveal": {
+      "text": "Answer: Option A, continuous, but not differentiable at x equals zero and x equals two."
+    },
+    "math-q-72ff74adabe5f5a54c99.beat.0": {
+      "text": "Just to the right of 0, both x and sine x are positive, so we drop both absolute values with plus signs."
+    },
+    "math-q-72ff74adabe5f5a54c99.beat.1": {
+      "text": "So for x slightly above 0, f of x is 2 x plus 3 sine x plus 6. Differentiating gives 2 plus 3 cosine x."
+    },
+    "math-q-72ff74adabe5f5a54c99.beat.2": {
+      "text": "Plugging in x equals 0 gives 2 plus 3 times 1, which equals 5, Option B."
+    },
+    "math-q-72ff74adabe5f5a54c99.beat.3": {
+      "text": "Exam trick, using the limit definition, 2 h plus 3 sine h all over h as h approaches 0 from the right gives 2 plus 3 equals 5. Never pick the constant 6."
+    },
+    "math-q-72ff74adabe5f5a54c99.prompt": {
+      "text": "Question thirty one, twenty twenty three paper. If f of x equals 2 mod x plus 3 mod sine x plus 6, find the right hand derivative of f at x equals zero. Three seconds."
+    },
+    "math-q-72ff74adabe5f5a54c99.reveal": {
+      "text": "Answer: Option B, 5."
+    },
+    "math-q-36860a4930c3f0b5b072.beat.0": {
+      "text": "Notice f is continuous at x equals 0 for every real k, which tempts students into Option C. But the question asks for differentiability."
+    },
+    "math-q-36860a4930c3f0b5b072.beat.1": {
+      "text": "From the right, the slope of x squared at 0 is 2 times 0, which is 0."
+    },
+    "math-q-36860a4930c3f0b5b072.beat.2": {
+      "text": "From the left, the slope of k x is k. Equating left and right derivatives forces k equals 0, Option D."
+    },
+    "math-q-36860a4930c3f0b5b072.beat.3": {
+      "text": "Exam trap, continuity puts no restriction on k here, so Option C is a decoy. Differentiability equates the slopes, giving k equals 0, Option D."
+    },
+    "math-q-36860a4930c3f0b5b072.prompt": {
+      "text": "Question thirty two, twenty twenty three paper, all three sets. For what value of k is f of x, defined as x squared for x at least 0 and k x for x negative, differentiable at x equals zero? Three seconds."
+    },
+    "math-q-36860a4930c3f0b5b072.reveal": {
+      "text": "Answer: Option D, k equals zero."
+    },
+    "math-q-885409fd2006b179ba74.beat.0": {
+      "text": "The greatest integer function jumps at every integer, so it is non-differentiable at every integer inside its domain."
+    },
+    "math-q-885409fd2006b179ba74.beat.1": {
+      "text": "Read the inequality carefully: 0 less than x less than 3 is an open interval. The only integers strictly inside are 1 and 2."
+    },
+    "math-q-885409fd2006b179ba74.beat.2": {
+      "text": "Everywhere else in 0 to 3, the function is constant with derivative 0. So there are 2 points, Option B."
+    },
+    "math-q-885409fd2006b179ba74.beat.3": {
+      "text": "Exam trick, on an open interval from 0 to n, the number of interior integers is n minus 1. For 0 to 3, that is 2 points, Option B."
+    },
+    "math-q-885409fd2006b179ba74.prompt": {
+      "text": "Question thirty three, twenty twenty four paper. How many points in open 0 to 3 is the greatest integer function f of x equals bracket x not differentiable? Three seconds."
+    },
+    "math-q-885409fd2006b179ba74.reveal": {
+      "text": "Answer: Option B, 2 points, namely x equals 1 and x equals 2."
+    },
+    "math-q-72c5119135423b5d9ca1.beat.0": {
+      "text": "Because differentiability requires continuity, every jump of the greatest integer function at an integer is non-differentiable."
+    },
+    "math-q-72c5119135423b5d9ca1.beat.1": {
+      "text": "The only integers strictly between 0 and 3 are 1 and 2."
+    },
+    "math-q-72c5119135423b5d9ca1.beat.2": {
+      "text": "That gives exactly two points, Option B."
+    },
+    "math-q-72c5119135423b5d9ca1.beat.3": {
+      "text": "Exam trick, this exact problem repeated from 2024 into 2026. Open 0 to 3 holds just two integers, 1 and 2, so pick Option B."
+    },
+    "math-q-72c5119135423b5d9ca1.prompt": {
+      "text": "Question thirty four, twenty twenty six paper, all three sets. The greatest integer function f of x equals bracket x on open 0 to 3 is not differentiable at how many points? Three seconds."
+    },
+    "math-q-72c5119135423b5d9ca1.reveal": {
+      "text": "Answer: Option B, at only two points, x equals 1 and x equals 2."
+    },
+    "math-q-1a534e9ce23d9d25b8f4.beat.0": {
+      "text": "Just to the left of 2, bracket x equals 1; just to the right of 2, bracket x equals 2. Since 1 does not equal 2, f is not continuous at 2."
+    },
+    "math-q-1a534e9ce23d9d25b8f4.beat.1": {
+      "text": "Since a discontinuous function can never be differentiable, f is not differentiable at x equals 2 either."
+    },
+    "math-q-1a534e9ce23d9d25b8f4.beat.2": {
+      "text": "Thus f is neither continuous nor differentiable at x equals 2, Option B."
+    },
+    "math-q-1a534e9ce23d9d25b8f4.beat.3": {
+      "text": "Exam trick, Option D is logically impossible for any function. And at any integer, the floor function fails both continuity and differentiability. Option B."
+    },
+    "math-q-1a534e9ce23d9d25b8f4.prompt": {
+      "text": "Question thirty five, twenty twenty five paper, all three sets. For the greatest integer function f of x equals bracket x, which statement is correct at x equals 2? Three seconds."
+    },
+    "math-q-1a534e9ce23d9d25b8f4.reveal": {
+      "text": "Answer: Option B, f is neither continuous nor differentiable at x equals 2."
+    },
+    "math-q-7f82437f4020c7c9fa03.beat.0": {
+      "text": "Differentiate f of x equals minus 2 x to the 8 to get f prime of x equals minus 16 x to the 7."
+    },
+    "math-q-7f82437f4020c7c9fa03.beat.1": {
+      "text": "At 1 by 2, f prime is minus 1 by 8. At minus 1 by 2, the odd power 7 flips the sign, giving plus 1 by 8."
+    },
+    "math-q-7f82437f4020c7c9fa03.beat.2": {
+      "text": "Therefore f prime of 1 by 2 equals minus f prime of minus 1 by 2, which is Option B."
+    },
+    "math-q-7f82437f4020c7c9fa03.beat.3": {
+      "text": "Exam trick, the derivative of any even function is always odd, so f prime of minus x equals minus f prime of x immediately. Option B."
+    },
+    "math-q-7f82437f4020c7c9fa03.prompt": {
+      "text": "Question thirty six, twenty twenty five paper, all three sets. If f of x equals minus 2 x to the power 8, which statement is true? Three seconds."
+    },
+    "math-q-7f82437f4020c7c9fa03.reveal": {
+      "text": "Answer: Option B, f prime of 1 by 2 equals minus f prime of minus 1 by 2."
+    },
+    "math-q-389e88ccf935a791914f.beat.0": {
+      "text": "Apply the chain rule from the outside in. First, the square brings down 2 sine x cubed."
+    },
+    "math-q-389e88ccf935a791914f.beat.1": {
+      "text": "Next multiply by cosine x cubed, and finally by the derivative of x cubed, which is 3 x squared."
+    },
+    "math-q-389e88ccf935a791914f.beat.2": {
+      "text": "Multiply 2 by 3 x squared to get 6 x squared sine x cubed cosine x cubed, Option C."
+    },
+    "math-q-389e88ccf935a791914f.beat.3": {
+      "text": "Exam trick, multiplying the outer exponent 2 by the inner derivative 3 x squared gives coefficient 6 x squared, which uniquely spots Option C."
+    },
+    "math-q-389e88ccf935a791914f.prompt": {
+      "text": "Question thirty seven, twenty twenty three paper. If y equals sine squared of x cubed, what is d y by d x? Three seconds."
+    },
+    "math-q-389e88ccf935a791914f.reveal": {
+      "text": "Answer: Option C, 6 x squared sine x cubed cos x cubed."
+    },
+    "math-q-43fc17c0b11f2f62f79c.beat.0": {
+      "text": "Differentiate sine of x squared by the chain rule to get 2 x cosine of x squared."
+    },
+    "math-q-43fc17c0b11f2f62f79c.beat.1": {
+      "text": "Substitute x equals root pi: x squared becomes pi, giving 2 root pi times cosine pi."
+    },
+    "math-q-43fc17c0b11f2f62f79c.beat.2": {
+      "text": "Since cosine of pi is minus 1, the answer is minus 2 root pi, Option C."
+    },
+    "math-q-43fc17c0b11f2f62f79c.beat.3": {
+      "text": "Exam trap, remember cosine of pi is minus 1, and do not drop the 2 x factor from the chain rule. Option C, minus 2 root pi."
+    },
+    "math-q-43fc17c0b11f2f62f79c.prompt": {
+      "text": "Question thirty eight, twenty twenty four paper. Find the derivative of sine of x squared with respect to x at x equals root pi. Three seconds."
+    },
+    "math-q-43fc17c0b11f2f62f79c.reveal": {
+      "text": "Answer: Option C, minus 2 root pi."
+    },
+    "math-q-a173eca55d8fa228f36d.beat.0": {
+      "text": "Differentiate the outer natural log first: 1 over sine of e to the x."
+    },
+    "math-q-a173eca55d8fa228f36d.beat.1": {
+      "text": "Next differentiate sine e to the x as cosine e to the x times e to the x."
+    },
+    "math-q-a173eca55d8fa228f36d.beat.2": {
+      "text": "Cosine over sine simplifies to cotangent, giving e to the x cot e to the x, Option C."
+    },
+    "math-q-a173eca55d8fa228f36d.beat.3": {
+      "text": "Exam trick, the derivative of log sine u is always u prime cot u. Putting u equals e to the x gives e to the x cot e to the x, Option C."
+    },
+    "math-q-a173eca55d8fa228f36d.prompt": {
+      "text": "Question thirty nine, twenty twenty three paper. If y equals log of sine e to the x, what is d y by d x? Three seconds."
+    },
+    "math-q-a173eca55d8fa228f36d.reveal": {
+      "text": "Answer: Option C, e to the x cot e to the x."
+    },
+    "math-q-cbbcc637dc7d6ea2968f.beat.0": {
+      "text": "Use the chain rule for e to the u, which is e to the u times d u by d x, where u is e to the x."
+    },
+    "math-q-cbbcc637dc7d6ea2968f.beat.1": {
+      "text": "Differentiating the inner e to the x gives another e to the x, so the answer is e to the e to the x times e to the x."
+    },
+    "math-q-cbbcc637dc7d6ea2968f.beat.2": {
+      "text": "Notice this is not e to the x whole squared, so Option D is wrong. Option C matches exactly."
+    },
+    "math-q-cbbcc637dc7d6ea2968f.beat.3": {
+      "text": "Exam trap, Option B forgets the chain rule factor e to the x. Always multiply by the derivative of the exponent for Option C."
+    },
+    "math-q-cbbcc637dc7d6ea2968f.prompt": {
+      "text": "Question forty, twenty twenty six paper, all three sets. What is the derivative of e to the power e to the x with respect to x? Three seconds."
+    },
+    "math-q-cbbcc637dc7d6ea2968f.reveal": {
+      "text": "Answer: Option C, e to the e to the x times e to the x."
+    },
+    "math-q-84b0a509e7c6df0e7fe3.beat.0": {
+      "text": "Do not differentiate right away! Write root 2 x as 2 x to the power half."
+    },
+    "math-q-84b0a509e7c6df0e7fe3.beat.1": {
+      "text": "By the log power rule, half comes in front, and log base 2 x of 2 x is just 1. So y equals the constant half."
+    },
+    "math-q-84b0a509e7c6df0e7fe3.beat.2": {
+      "text": "The derivative of the constant 1 by 2 is 0, Option A."
+    },
+    "math-q-84b0a509e7c6df0e7fe3.beat.3": {
+      "text": "Exam trick, using change of base gives half ln 2 x over ln 2 x, which cancels to half, a pure constant! So its derivative is 0, Option A."
+    },
+    "math-q-84b0a509e7c6df0e7fe3.prompt": {
+      "text": "Question forty one, twenty twenty five paper. If y equals log base 2 x of square root 2 x, what is d y by d x? Three seconds."
+    },
+    "math-q-84b0a509e7c6df0e7fe3.reveal": {
+      "text": "Answer: Option A, zero."
+    },
+    "math-q-1d765c5888d466582638.beat.0": {
+      "text": "Whenever x is in both the base and exponent, take natural log: log y equals 2 x log x."
+    },
+    "math-q-1d765c5888d466582638.beat.1": {
+      "text": "Differentiate both sides using the product rule: 1 over y times d y by d x equals 2 times 1 plus log x."
+    },
+    "math-q-1d765c5888d466582638.beat.2": {
+      "text": "Multiply through by y equals x to the 2 x to get 2 x to the 2 x times 1 plus log x, Option C."
+    },
+    "math-q-1d765c5888d466582638.beat.3": {
+      "text": "Exam trick, notice x to the 2 x is just x to the x squared. Its derivative is 2 x to the x times x to the x into 1 plus log x, giving Option C immediately."
+    },
+    "math-q-1d765c5888d466582638.prompt": {
+      "text": "Question forty two, twenty twenty three paper. Find the derivative of x to the power 2 x with respect to x. Three seconds."
+    },
+    "math-q-1d765c5888d466582638.reveal": {
+      "text": "Answer: Option C, 2 x to the 2 x times 1 plus log x."
+    },
+    "math-q-89f9be437519dbf8d2e9.beat.0": {
+      "text": "Expand the 2 by 2 determinant: x squared times minus 1 minus p times sine x, which is minus x squared minus p sine x."
+    },
+    "math-q-89f9be437519dbf8d2e9.beat.1": {
+      "text": "Differentiate with respect to x to get f prime of x equals minus 2 x minus p cosine x."
+    },
+    "math-q-89f9be437519dbf8d2e9.beat.2": {
+      "text": "Put x equals 0: minus p equals 1, which gives p equals minus 1, Option D."
+    },
+    "math-q-89f9be437519dbf8d2e9.beat.3": {
+      "text": "Exam trick, since row 2 is constant, differentiate only row 1 to get 2 x and cos x, plug in x equals 0 to get 0, 1, p, minus 1, whose determinant is minus p. Setting it to 1 gives p equals minus 1."
+    },
+    "math-q-89f9be437519dbf8d2e9.prompt": {
+      "text": "Question forty three, twenty twenty four paper. Let f of x be the 2 by 2 determinant with top row x squared, sine x and bottom row p, minus 1. Find p if f prime of zero equals 1. Three seconds."
+    },
+    "math-q-89f9be437519dbf8d2e9.reveal": {
+      "text": "Answer: Option D, p equals minus 1."
+    },
+    "math-q-2b1db7e120cafc75009b.beat.0": {
+      "text": "Divide numerator and denominator by cosine x to get 1 minus tan x over 1 plus tan x, which is tan of pi by 4 minus x."
+    },
+    "math-q-2b1db7e120cafc75009b.beat.1": {
+      "text": "Differentiating tan of pi by 4 minus x gives secant squared of pi by 4 minus x, times minus 1 from the inner derivative."
+    },
+    "math-q-2b1db7e120cafc75009b.beat.2": {
+      "text": "Options C and D involve log secant, which come from integration, not differentiation. So Option A is correct."
+    },
+    "math-q-2b1db7e120cafc75009b.beat.3": {
+      "text": "Exam trick, at x equals 0, y is decreasing, so d y by d x must be negative. That immediately picks minus secant squared in Option A over plus in Option B."
+    },
+    "math-q-2b1db7e120cafc75009b.prompt": {
+      "text": "Question forty four, twenty twenty three paper, all three sets. If y equals cos x minus sine x over cos x plus sine x, find d y by d x. Three seconds."
+    },
+    "math-q-2b1db7e120cafc75009b.reveal": {
+      "text": "Answer: Option A, minus secant squared of pi by 4 minus x."
+    },
+    "math-q-b9a07feec0b8d21fb33b.beat.0": {
+      "text": "Pull out a minus sign so 1 minus tan x over 1 plus tan x becomes minus tan of pi by 4 minus x."
+    },
+    "math-q-b9a07feec0b8d21fb33b.beat.1": {
+      "text": "The integral of tan u is log mod sec u, and dividing by minus 1, the derivative of pi by 4 minus x, cancels the minus sign."
+    },
+    "math-q-b9a07feec0b8d21fb33b.beat.2": {
+      "text": "So we get plus log mod sec of pi by 4 minus x plus c, Option C."
+    },
+    "math-q-b9a07feec0b8d21fb33b.beat.3": {
+      "text": "Exam trick, plug x equals 0 into the integrand to get minus 1. Differentiating Option C at x equals 0 also gives minus tan pi by 4, which is minus 1."
+    },
+    "math-q-b9a07feec0b8d21fb33b.prompt": {
+      "text": "Question forty five, twenty twenty three paper. Find the anti-derivative of tan x minus 1 over tan x plus 1 with respect to x. Three seconds."
+    },
+    "math-q-b9a07feec0b8d21fb33b.reveal": {
+      "text": "Answer: Option C, log mod secant of pi by 4 minus x plus c."
+    },
+    "math-q-ea8a3e3aeb34ec7149d7.beat.0": {
+      "text": "Replace 1 with cos squared plus sine squared, and sine 2 x with 2 sine x cos x, forming cos x plus sine x whole squared."
+    },
+    "math-q-ea8a3e3aeb34ec7149d7.beat.1": {
+      "text": "On 0 to pi by 4, both cosine x and sine x are non-negative, so the square root simplifies to cos x plus sine x."
+    },
+    "math-q-ea8a3e3aeb34ec7149d7.beat.2": {
+      "text": "Integrating term by term gives sine x minus cosine x, which is Option B."
+    },
+    "math-q-ea8a3e3aeb34ec7149d7.beat.3": {
+      "text": "Exam trick, check the derivative at x equals 0, which must match root 1 plus 0 equals plus 1. Only minus cos x plus sine x differentiates to sine x plus cos x, giving plus 1. Option B."
+    },
+    "math-q-ea8a3e3aeb34ec7149d7.prompt": {
+      "text": "Question forty six, twenty twenty four paper. Find an anti-derivative of square root 1 plus sine 2 x for x in 0 to pi by 4. Three seconds."
+    },
+    "math-q-ea8a3e3aeb34ec7149d7.reveal": {
+      "text": "Answer: Option B, minus cos x plus sine x."
+    },
+    "math-q-5ebb8ba5efd233ac8f0d.beat.0": {
+      "text": "Use the inverse tangent rule: 1 over 1 plus u squared times d u by d x, with u equals x squared."
+    },
+    "math-q-5ebb8ba5efd233ac8f0d.beat.1": {
+      "text": "Squaring x squared gives x to the 4, and the derivative of x squared is 2 x."
+    },
+    "math-q-5ebb8ba5efd233ac8f0d.beat.2": {
+      "text": "Putting it together gives 2 x over 1 plus x to the 4, Option B."
+    },
+    "math-q-5ebb8ba5efd233ac8f0d.beat.3": {
+      "text": "Exam trick, Options A and D drop the 2 x from differentiating x squared. Keep 2 x on top for Option B."
+    },
+    "math-q-5ebb8ba5efd233ac8f0d.prompt": {
+      "text": "Question forty seven, twenty twenty four paper. Find the derivative of tan inverse x squared with respect to x. Three seconds."
+    },
+    "math-q-5ebb8ba5efd233ac8f0d.reveal": {
+      "text": "Answer: Option B, 2 x over 1 plus x to the 4."
+    },
+    "math-q-d7973d97a04749fbc7a6.beat.0": {
+      "text": "Differentiate cos inverse of e to the x: minus e to the x over square root 1 minus e to the 2 x. The minus sign already eliminates A and C."
+    },
+    "math-q-d7973d97a04749fbc7a6.beat.1": {
+      "text": "Inside the root, factor out e to the 2 x, which comes out of the square root as e to the x because e to the x is positive."
+    },
+    "math-q-d7973d97a04749fbc7a6.beat.2": {
+      "text": "Cancel e to the x top and bottom to get minus 1 over square root e to the minus 2 x minus 1, Option D."
+    },
+    "math-q-d7973d97a04749fbc7a6.beat.3": {
+      "text": "Exam trick, cos inverse gives a minus sign outside, and 1 minus u squared keeps a minus 1 inside the root. Both minus signs point straight to Option D."
+    },
+    "math-q-d7973d97a04749fbc7a6.prompt": {
+      "text": "Question forty eight, twenty twenty four paper. If y equals cos inverse of e to the x, what is d y by d x? Three seconds."
+    },
+    "math-q-d7973d97a04749fbc7a6.reveal": {
+      "text": "Answer: Option D, minus 1 over square root e to the minus 2 x minus 1."
+    },
+    "math-q-d198dadbd6af759e5d04.beat.0": {
+      "text": "Write 1 by root 2 cos x plus 1 by root 2 sine x as cos of pi by 4 minus x."
+    },
+    "math-q-d198dadbd6af759e5d04.beat.1": {
+      "text": "Because x lies between minus pi by 4 and pi by 4, pi by 4 minus x lies between 0 and pi by 2, which is inside the principal branch 0 to pi of cos inverse."
+    },
+    "math-q-d198dadbd6af759e5d04.beat.2": {
+      "text": "So the expression simplifies to pi by 4 minus x, whose derivative is minus 1, Option A."
+    },
+    "math-q-d198dadbd6af759e5d04.beat.3": {
+      "text": "Exam trap, many students write cos of x minus pi by 4 and differentiate to plus 1. But on minus pi by 4 to pi by 4, x minus pi by 4 is negative, so cos inverse returns pi by 4 minus x, whose derivative is minus 1, Option A."
+    },
+    "math-q-d198dadbd6af759e5d04.prompt": {
+      "text": "Question forty nine, twenty twenty six paper, all three sets. Find the derivative of cos inverse of sine x plus cos x over root 2 for x between minus pi by 4 and pi by 4. Three seconds."
+    },
+    "math-q-d198dadbd6af759e5d04.reveal": {
+      "text": "Answer: Option A, minus 1."
+    },
+    "math-q-a5b16717443bff1bede0.beat.0": {
+      "text": "Rewrite sine inverse x equals y as x equals sine y."
+    },
+    "math-q-a5b16717443bff1bede0.beat.1": {
+      "text": "Differentiate x with respect to y: d x by d y equals cosine y."
+    },
+    "math-q-a5b16717443bff1bede0.beat.2": {
+      "text": "Taking the reciprocal gives d y by d x equals 1 over cos y, which is secant y, Option D."
+    },
+    "math-q-a5b16717443bff1bede0.beat.3": {
+      "text": "Exam trick, Option C has 1 over 1 minus x squared without a square root. Writing root 1 minus x squared as cos y immediately gives sec y, Option D."
+    },
+    "math-q-a5b16717443bff1bede0.prompt": {
+      "text": "Question fifty, twenty twenty six paper. If sine inverse x equals y, what is d y by d x? Three seconds."
+    },
+    "math-q-a5b16717443bff1bede0.reveal": {
+      "text": "Answer: Option D, secant y."
+    },
+    "math-q-54d4bc72136be1573ac3.beat.0": {
+      "text": "Rewrite tan inverse x equals y as x equals tan y."
+    },
+    "math-q-54d4bc72136be1573ac3.beat.1": {
+      "text": "Differentiating with respect to y gives d x by d y equals secant squared y."
+    },
+    "math-q-54d4bc72136be1573ac3.beat.2": {
+      "text": "Taking the reciprocal gives 1 over secant squared y, which is cosine squared y, Option D."
+    },
+    "math-q-54d4bc72136be1573ac3.beat.3": {
+      "text": "Exam trap, secant squared y is d x by d y, not d y by d x. Flip it to cosine squared y for Option D."
+    },
+    "math-q-54d4bc72136be1573ac3.prompt": {
+      "text": "Question fifty one, twenty twenty six paper. If tan inverse x equals y, what is d y by d x? Three seconds."
+    },
+    "math-q-54d4bc72136be1573ac3.reveal": {
+      "text": "Answer: Option D, cosine squared y."
+    },
+    "math-q-068debe93ecf073f411c.beat.0": {
+      "text": "Divide by 2 and take cosine of both sides: x equals cos of y by 2."
+    },
+    "math-q-068debe93ecf073f411c.beat.1": {
+      "text": "Differentiating with respect to y gives minus half sine of y by 2, which is d x by d y."
+    },
+    "math-q-068debe93ecf073f411c.beat.2": {
+      "text": "Invert to get d y by d x equals minus 2 over sine y by 2, or minus 2 cosec y by 2, Option D."
+    },
+    "math-q-068debe93ecf073f411c.beat.3": {
+      "text": "Exam trick, directly differentiating 2 cos inverse x gives minus 2 over root 1 minus x squared, which equals minus 2 over sine y by 2, Option D."
+    },
+    "math-q-068debe93ecf073f411c.prompt": {
+      "text": "Question fifty two, twenty twenty six paper. If 2 cos inverse x equals y, what is d y by d x? Three seconds."
+    },
+    "math-q-068debe93ecf073f411c.reveal": {
+      "text": "Answer: Option D, minus 2 cosec y by 2."
+    },
+    "math-q-4e73e82a55179b07f510.beat.0": {
+      "text": "Let u equal x squared and v equal x cubed. Then d u by d x is 2 x and d v by d x is 3 x squared."
+    },
+    "math-q-4e73e82a55179b07f510.beat.1": {
+      "text": "Divide d u by d x by d v by d x: 2 x over 3 x squared simplifies to 2 over 3 x."
+    },
+    "math-q-4e73e82a55179b07f510.beat.2": {
+      "text": "Keep x in the denominator, giving Option A."
+    },
+    "math-q-4e73e82a55179b07f510.beat.3": {
+      "text": "Exam trick, derivative of f with respect to g is always f prime over g prime. 2 x over 3 x squared equals 2 over 3 x, Option A."
+    },
+    "math-q-4e73e82a55179b07f510.prompt": {
+      "text": "Question fifty three, twenty twenty four paper. Find the derivative of x squared with respect to x cubed. Three seconds."
+    },
+    "math-q-4e73e82a55179b07f510.reveal": {
+      "text": "Answer: Option A, 2 over 3 x."
+    },
+    "math-q-a85343d0be42a73d9883.beat.0": {
+      "text": "Let u equal e to the 2 x and v equal e to the x. Then u prime is 2 e to the 2 x and v prime is e to the x."
+    },
+    "math-q-a85343d0be42a73d9883.beat.1": {
+      "text": "Dividing gives 2 e to the 2 x over e to the x, which simplifies to 2 e to the x."
+    },
+    "math-q-a85343d0be42a73d9883.beat.2": {
+      "text": "So the answer is 2 e to the x, Option B."
+    },
+    "math-q-a85343d0be42a73d9883.beat.3": {
+      "text": "Exam trick, mentally put t equals e to the x. Then e to the 2 x is just t squared, and the derivative of t squared with respect to t is 2 t, or 2 e to the x, Option B."
+    },
+    "math-q-a85343d0be42a73d9883.prompt": {
+      "text": "Question fifty four, twenty twenty four paper. Find the derivative of e to the 2 x with respect to e to the x. Three seconds."
+    },
+    "math-q-a85343d0be42a73d9883.reveal": {
+      "text": "Answer: Option B, 2 e to the x."
+    },
+    "math-q-cdfd20b40aee63978cf2.beat.0": {
+      "text": "Differentiate 2 to the x as 2 to the x log 2, and 3 to the x as 3 to the x log 3."
+    },
+    "math-q-cdfd20b40aee63978cf2.beat.1": {
+      "text": "Take the ratio: 2 to the x over 3 to the x becomes 2 by 3 whole to the power x, times log 2 over log 3."
+    },
+    "math-q-cdfd20b40aee63978cf2.beat.2": {
+      "text": "Notice 2 stays on top in both 2 by 3 to the x and log 2 over log 3, matching Option C."
+    },
+    "math-q-cdfd20b40aee63978cf2.beat.3": {
+      "text": "Exam trick, for derivative of a to the x with respect to b to the x, a stays on top in both a by b to the x and log a over log b. So 2 is on top in both, Option C."
+    },
+    "math-q-cdfd20b40aee63978cf2.prompt": {
+      "text": "Question fifty five, twenty twenty four paper. Find the derivative of 2 to the power x with respect to 3 to the power x. Three seconds."
+    },
+    "math-q-cdfd20b40aee63978cf2.reveal": {
+      "text": "Answer: Option C, 2 by 3 whole to the x times log 2 over log 3."
+    },
+    "math-q-29b770bd456707cd3e17.beat.0": {
+      "text": "Differentiate 5 to the x to get 5 to the x log 5, and e to the x gives e to the x."
+    },
+    "math-q-29b770bd456707cd3e17.beat.1": {
+      "text": "Taking the ratio gives 5 by e whole to the power x times log 5."
+    },
+    "math-q-29b770bd456707cd3e17.beat.2": {
+      "text": "Keep 5 on top and log 5 in the numerator, Option C."
+    },
+    "math-q-29b770bd456707cd3e17.beat.3": {
+      "text": "Exam trick, using the exact same formula a by b to the x times log a over log b with a equals 5 and b equals e gives 5 by e to the x times log 5 immediately. Option C."
+    },
+    "math-q-29b770bd456707cd3e17.prompt": {
+      "text": "Question fifty six, twenty twenty four paper. Find the derivative of 5 to the power x with respect to e to the power x. Three seconds."
+    },
+    "math-q-29b770bd456707cd3e17.reveal": {
+      "text": "Answer: Option C, 5 by e whole to the x times log 5."
+    },
+    "math-q-1518260b46ebe40c686f.beat.0": {
+      "text": "Let u equal e to the sine squared x. Differentiating with respect to x gives e to the sine squared x times 2 sine x cos x."
+    },
+    "math-q-1518260b46ebe40c686f.beat.1": {
+      "text": "For v equals cosine x, d v by d x is minus sine x."
+    },
+    "math-q-1518260b46ebe40c686f.beat.2": {
+      "text": "Dividing cancels sine x, leaving minus 2 cosine x times e to the sine squared x, Option C."
+    },
+    "math-q-1518260b46ebe40c686f.beat.3": {
+      "text": "Exam trick, replace sine squared x with 1 minus t squared where t is cos x. Differentiating e to the 1 minus t squared with respect to t immediately gives minus 2 t e to the 1 minus t squared, Option C."
+    },
+    "math-q-1518260b46ebe40c686f.prompt": {
+      "text": "Question fifty seven, twenty twenty four paper, all three sets. Find the derivative of e to the sine squared x with respect to cos x. Three seconds."
+    },
+    "math-q-1518260b46ebe40c686f.reveal": {
+      "text": "Answer: Option C, minus 2 cosine x times e to the sine squared x."
+    },
+    "math-q-4764b90f09ff7deddd36.beat.0": {
+      "text": "Differentiate both equations with respect to parameter t: d x by d t equals a, and d y by d t equals minus a over t squared."
+    },
+    "math-q-4764b90f09ff7deddd36.beat.1": {
+      "text": "Divide d y by d t by d x by d t. The constant a cancels, leaving minus 1 over t squared."
+    },
+    "math-q-4764b90f09ff7deddd36.beat.2": {
+      "text": "Eliminating t gives the hyperbola x y equals a squared, confirming minus 1 over t squared, Option D."
+    },
+    "math-q-4764b90f09ff7deddd36.beat.3": {
+      "text": "Exam trick, x y equals a squared is a rectangular hyperbola whose slope is always negative, and x equals a t puts t squared in the denominator. Option D."
+    },
+    "math-q-4764b90f09ff7deddd36.prompt": {
+      "text": "Question fifty eight, twenty twenty four paper. If x equals a t and y equals a by t, what is d y by d x? Three seconds."
+    },
+    "math-q-4764b90f09ff7deddd36.reveal": {
+      "text": "Answer: Option D, minus 1 by t squared."
+    },
+    "math-q-fe824234b9b8dcf170c8.beat.0": {
+      "text": "Differentiate both sides with respect to x, using the product rule on x y: 1 plus y prime equals x y prime plus y."
+    },
+    "math-q-fe824234b9b8dcf170c8.beat.1": {
+      "text": "Keep x minus 1 on the right: 1 minus y equals x minus 1 times d y by d x."
+    },
+    "math-q-fe824234b9b8dcf170c8.beat.2": {
+      "text": "Dividing by x minus 1 gives 1 minus y over x minus 1, Option D."
+    },
+    "math-q-fe824234b9b8dcf170c8.beat.3": {
+      "text": "Exam trick, solving for y gives x over x minus 1, whose derivative at x equals 2, y equals 2 must be negative. Option D gives minus 1 while Option C gives plus 1."
+    },
+    "math-q-fe824234b9b8dcf170c8.prompt": {
+      "text": "Question fifty nine, twenty twenty six paper. If x plus y equals x y, find d y by d x. Three seconds."
+    },
+    "math-q-fe824234b9b8dcf170c8.reveal": {
+      "text": "Answer: Option D, 1 minus y over x minus 1."
+    },
+    "math-q-a6870706fae258e3b388.beat.0": {
+      "text": "Solve for y first: e to the y equals 1 by x, so taking natural log gives y equals minus log x."
+    },
+    "math-q-a6870706fae258e3b388.beat.1": {
+      "text": "Differentiate y equals minus log x to get d y by d x equals minus 1 by x."
+    },
+    "math-q-a6870706fae258e3b388.beat.2": {
+      "text": "At x equals 1, minus 1 by 1 is minus 1, Option A."
+    },
+    "math-q-a6870706fae258e3b388.beat.3": {
+      "text": "Exam trick, at x equals 1, e to the y is 1, so y is 0. Implicit differentiation immediately gives minus 1 by x, which is minus 1 at x equals 1. Option A."
+    },
+    "math-q-a6870706fae258e3b388.prompt": {
+      "text": "Question sixty, twenty twenty four paper. If x e to the y equals 1, what is d y by d x at x equals 1? Three seconds."
+    },
+    "math-q-a6870706fae258e3b388.reveal": {
+      "text": "Answer: Option A, minus 1."
+    },
+    "math-q-c2850f4abdb55ac2e8c5.beat.0": {
+      "text": "Since e to the x squared y equals a constant c, its exponent x squared y is also a constant, log c."
+    },
+    "math-q-c2850f4abdb55ac2e8c5.beat.1": {
+      "text": "Differentiate x squared y equals constant using the product rule: x squared y prime plus 2 x y equals 0."
+    },
+    "math-q-c2850f4abdb55ac2e8c5.beat.2": {
+      "text": "Solve for d y by d x and cancel x to get minus 2 y over x, Option B."
+    },
+    "math-q-c2850f4abdb55ac2e8c5.beat.3": {
+      "text": "Exam trick, whenever an invertible function of an expression equals a constant, the inner expression x squared y is constant too, so Option A with e to the x squared y is an instant decoy. Answer is minus 2 y over x, Option B."
+    },
+    "math-q-c2850f4abdb55ac2e8c5.prompt": {
+      "text": "Question sixty one, twenty twenty four paper. If e to the x squared y equals c, what is d y by d x? Three seconds."
+    },
+    "math-q-c2850f4abdb55ac2e8c5.reveal": {
+      "text": "Answer: Option B, minus 2 y over x."
+    },
+    "math-q-1c222fbb844f60115479.beat.0": {
+      "text": "Differentiate term by term: minus e to the minus x, minus e to the minus y times d y by d x, equals 0."
+    },
+    "math-q-1c222fbb844f60115479.beat.1": {
+      "text": "Move one term across and divide: d y by d x equals minus e to the minus x over e to the minus y."
+    },
+    "math-q-1c222fbb844f60115479.beat.2": {
+      "text": "Using exponent laws, minus x minus minus y equals y minus x, giving minus e to the y minus x, Option D."
+    },
+    "math-q-1c222fbb844f60115479.beat.3": {
+      "text": "Exam trick, as x increases, e to the minus x falls, so e to the minus y must rise, meaning y falls and the slope is negative. And 1 over e to the minus y puts plus y in the exponent, Option D."
+    },
+    "math-q-1c222fbb844f60115479.prompt": {
+      "text": "Question sixty two, twenty twenty six paper. If e to the minus x plus e to the minus y equals 2, find d y by d x. Three seconds."
+    },
+    "math-q-1c222fbb844f60115479.reveal": {
+      "text": "Answer: Option D, minus e to the y minus x."
+    },
+    "math-q-1cc26047c899dc90cdeb.beat.0": {
+      "text": "Differentiate implicitly: e to the x plus y times 1 plus d y by d x equals 3."
+    },
+    "math-q-1cc26047c899dc90cdeb.beat.1": {
+      "text": "Divide by e to the x plus y to isolate 1 plus d y by d x."
+    },
+    "math-q-1cc26047c899dc90cdeb.beat.2": {
+      "text": "Subtract 1 over a common denominator to get 3 minus e to the x plus y, divided by e to the x plus y, Option D."
+    },
+    "math-q-1cc26047c899dc90cdeb.beat.3": {
+      "text": "Exam trick, taking log gives y equals log 3 x minus x, so y prime is 1 by x minus 1, or 3 over 3 x minus 1. Replacing 3 x by e to the x plus y gives Option D instantly."
+    },
+    "math-q-1cc26047c899dc90cdeb.prompt": {
+      "text": "Question sixty three, twenty twenty six paper. If e to the x plus y equals 3 x, find d y by d x. Three seconds."
+    },
+    "math-q-1cc26047c899dc90cdeb.reveal": {
+      "text": "Answer: Option D, 3 minus e to the x plus y, over e to the x plus y."
+    },
+    "math-q-9aa52dc8c98fc2cc61e7.beat.0": {
+      "text": "Since sine of x y equals 1, the product x y must be a constant, like pi by 2."
+    },
+    "math-q-9aa52dc8c98fc2cc61e7.beat.1": {
+      "text": "Differentiating x y equals constant by the product rule gives x times d y by d x plus y equals 0."
+    },
+    "math-q-9aa52dc8c98fc2cc61e7.beat.2": {
+      "text": "Solving gives d y by d x equals minus y over x, Option D."
+    },
+    "math-q-9aa52dc8c98fc2cc61e7.beat.3": {
+      "text": "Exam trick, since sine x y equals 1 makes cos x y equal 0, you must not divide by cos x y. Instead use x y equals constant, which immediately gives d y by d x equals minus y over x, Option D."
+    },
+    "math-q-9aa52dc8c98fc2cc61e7.prompt": {
+      "text": "Question sixty four, twenty twenty four paper. If sine of x y equals 1, what is d y by d x? Three seconds."
+    },
+    "math-q-9aa52dc8c98fc2cc61e7.reveal": {
+      "text": "Answer: Option D, minus y over x."
+    },
+    "math-q-e332a2b7a8435117cfc7.beat.0": {
+      "text": "Do not differentiate tan inverse directly! Take tan of both sides: x squared minus y squared equals tan a, which is a constant."
+    },
+    "math-q-e332a2b7a8435117cfc7.beat.1": {
+      "text": "Differentiate with respect to x: 2 x minus 2 y times d y by d x equals 0."
+    },
+    "math-q-e332a2b7a8435117cfc7.beat.2": {
+      "text": "Solving gives d y by d x equals plus x over y, Option A."
+    },
+    "math-q-e332a2b7a8435117cfc7.beat.3": {
+      "text": "Exam trick, x squared plus y squared equals constant gives minus x over y, whereas x squared minus y squared equals constant gives plus x over y, Option A."
+    },
+    "math-q-e332a2b7a8435117cfc7.prompt": {
+      "text": "Question sixty five, twenty twenty five paper, all three sets. If tan inverse of x squared minus y squared equals a constant a, find d y by d x. Three seconds."
+    },
+    "math-q-e332a2b7a8435117cfc7.reveal": {
+      "text": "Answer: Option A, x over y."
+    },
+    "math-q-63338394bbaabd1eb7a6.beat.0": {
+      "text": "Take tan inverse of both sides: x plus y over x minus y equals a constant c."
+    },
+    "math-q-63338394bbaabd1eb7a6.beat.1": {
+      "text": "Solving for y gives y equals m x where m is a constant, a straight line through the origin."
+    },
+    "math-q-63338394bbaabd1eb7a6.beat.2": {
+      "text": "Its derivative d y by d x equals the constant m, which equals y over x, Option B."
+    },
+    "math-q-63338394bbaabd1eb7a6.beat.3": {
+      "text": "Exam trick, whenever an implicit equation depends only on the ratio y by x, then y by x is constant, so d y by d x is always plus y over x. Option B."
+    },
+    "math-q-63338394bbaabd1eb7a6.prompt": {
+      "text": "Question sixty six, twenty twenty three paper. If tan of x plus y over x minus y equals constant k, what is d y by d x? Three seconds."
+    },
+    "math-q-63338394bbaabd1eb7a6.reveal": {
+      "text": "Answer: Option B, y over x."
+    },
+    "math-q-c4d036dc2c1c12750dad.beat.0": {
+      "text": "Write x equals sine y, so d y by d x equals secant y."
+    },
+    "math-q-c4d036dc2c1c12750dad.beat.1": {
+      "text": "Differentiate secant y with respect to x, not y! By the chain rule, you get sec y tan y times d y by d x."
+    },
+    "math-q-c4d036dc2c1c12750dad.beat.2": {
+      "text": "Replace d y by d x with secant y to get secant squared y tan y, Option C."
+    },
+    "math-q-c4d036dc2c1c12750dad.beat.3": {
+      "text": "Exam trap, Option B, sec y tan y, is the derivative with respect to y, not x! Multiplying by d y by d x equals sec y gives secant squared y tan y, Option C."
+    },
+    "math-q-c4d036dc2c1c12750dad.prompt": {
+      "text": "Question sixty seven, twenty twenty four paper. If y equals sine inverse x, what is d 2 y by d x squared? Three seconds."
+    },
+    "math-q-c4d036dc2c1c12750dad.reveal": {
+      "text": "Answer: Option C, secant squared y tan y."
+    },
+    "math-q-139748dbedcae3b5912d.beat.0": {
+      "text": "First derivative y 1 is 1 over root 1 minus x squared. Cross-multiply and square to get 1 minus x squared times y 1 squared equals 1."
+    },
+    "math-q-139748dbedcae3b5912d.beat.1": {
+      "text": "Differentiate with respect to x: 1 minus x squared times 2 y 1 y 2, minus 2 x y 1 squared equals 0."
+    },
+    "math-q-139748dbedcae3b5912d.beat.2": {
+      "text": "Dividing by 2 y 1 gives 1 minus x squared times y 2 equals plus x y 1, Option A."
+    },
+    "math-q-139748dbedcae3b5912d.beat.3": {
+      "text": "Exam trick, recall the famous NCERT differential equation 1 minus x squared y 2 minus x y 1 equals 0. Moving minus x y 1 to the right flips it to plus x d y by d x, Option A."
+    },
+    "math-q-139748dbedcae3b5912d.prompt": {
+      "text": "Question sixty eight, twenty twenty five paper. If y equals sine inverse x, what does 1 minus x squared times d 2 y by d x squared equal? Three seconds."
+    },
+    "math-q-139748dbedcae3b5912d.reveal": {
+      "text": "Answer: Option A, x times d y by d x."
+    },
+    "math-q-c5f321dc4ccbb8794864.beat.0": {
+      "text": "Differentiate y to get y 1, then cross-multiply by x so x y 1 equals minus a sine log x plus b cos log x."
+    },
+    "math-q-c5f321dc4ccbb8794864.beat.1": {
+      "text": "Differentiate again by the product rule: x y 2 plus y 1 equals minus y over x."
+    },
+    "math-q-c5f321dc4ccbb8794864.beat.2": {
+      "text": "Multiply through by x to get x squared y 2 plus x y 1 equals minus y, Option C."
+    },
+    "math-q-c5f321dc4ccbb8794864.beat.3": {
+      "text": "Exam trick, with t equals log x, y is simple harmonic in t, so d 2 y by d t squared equals minus y, which directly translates to x squared y 2 plus x y 1 equals minus y, Option C."
+    },
+    "math-q-c5f321dc4ccbb8794864.prompt": {
+      "text": "Question sixty nine, twenty twenty five paper. If y equals a cos log x plus b sine log x, what does x squared y 2 plus x y 1 equal? Three seconds."
+    },
+    "math-q-c5f321dc4ccbb8794864.reveal": {
+      "text": "Answer: Option C, minus y."
+    },
+    "sec_ar.narration": {
+      "text": "Section B: 3 Assertion and Reason board questions, covering 7 paper occurrences. Always check Reason and Assertion independently first, watch domain restrictions on logarithms, and remember that when Assertion is false, Option D is your instant answer."
+    },
+    "math-q-b49a106d50e1a5655487.beat.0": {
+      "text": "First check Reason R: left limit equals right limit equals f of a is the exact NCERT definition of continuity, so Reason is true."
+    },
+    "math-q-b49a106d50e1a5655487.beat.1": {
+      "text": "Now test Assertion A at x equals 5: 3 times 5 minus 8 is 7, so 2 k must equal 7, giving k equals 7 by 2, not 5 by 2. So Assertion is false."
+    },
+    "math-q-b49a106d50e1a5655487.beat.2": {
+      "text": "Assertion is false and Reason is true, which is Option D."
+    },
+    "math-q-b49a106d50e1a5655487.beat.3": {
+      "text": "Exam trick, in CBSE Assertion Reason questions, only Option D has Assertion false. The moment k equals 7 by 2 disagrees with 5 by 2, lock in Option D."
+    },
+    "math-q-b49a106d50e1a5655487.prompt": {
+      "text": "Assertion Reason question one, twenty twenty five paper, all three sets. Assertion: f of x equals 3 x minus 8 for x at most 5, and 2 k for x above 5, is continuous at x equals 5 for k equals 5 by 2. Reason: for continuity at a, left limit equals right limit equals f of a. Three seconds."
+    },
+    "math-q-b49a106d50e1a5655487.reveal": {
+      "text": "Answer: Option D, Assertion is false, but Reason is true."
+    },
+    "math-q-f71dbb09d2788ae599d9.beat.0": {
+      "text": "Reason R states that the domain of f plus g is the intersection of their domains, which is always true."
+    },
+    "math-q-f71dbb09d2788ae599d9.beat.1": {
+      "text": "For f of x equals e to the x, the domain is R, but for log x, the domain is strictly positive reals 0 to infinity. Their intersection is 0 to infinity, not R, so Assertion is false."
+    },
+    "math-q-f71dbb09d2788ae599d9.beat.2": {
+      "text": "Assertion is false and Reason is true, giving Option D."
+    },
+    "math-q-f71dbb09d2788ae599d9.beat.3": {
+      "text": "Exam trick, log x is never defined at zero or negative numbers, so any sum containing log x can never have domain R. That immediately flags Assertion false, Option D."
+    },
+    "math-q-f71dbb09d2788ae599d9.prompt": {
+      "text": "Assertion Reason question two, twenty twenty five paper. Assertion: for f of x equals e to the x and g of x equals log x, the domain of f plus g is R. Reason: domain of f plus g equals domain of f intersection domain of g. Three seconds."
+    },
+    "math-q-f71dbb09d2788ae599d9.reveal": {
+      "text": "Answer: Option D, Assertion is false, but Reason is true."
+    },
+    "math-q-5a6b2787194d4792591f.beat.0": {
+      "text": "First check Reason R: for any nonzero x, sine of 1 by x always stays bounded between minus 1 and 1, so Reason is true."
+    },
+    "math-q-5a6b2787194d4792591f.beat.1": {
+      "text": "Multiplying that bounded value by x squeezes x sine 1 by x between minus mod x and plus mod x, forcing the limit to 0, which equals f of 0. So Assertion is true."
+    },
+    "math-q-5a6b2787194d4792591f.beat.2": {
+      "text": "And Reason R is the exact reason why the limit equals 0, so it directly explains Assertion A. Option A."
+    },
+    "math-q-5a6b2787194d4792591f.beat.3": {
+      "text": "Exam trick, x sine 1 by x is continuous at 0 precisely because sine 1 by x stays bounded in minus 1 to 1, giving Option A. Note that if it asked for differentiability, x sine 1 by x would fail."
+    },
+    "math-q-5a6b2787194d4792591f.prompt": {
+      "text": "Assertion Reason question three, twenty twenty five paper, all three sets. Assertion: f of x equals x sine 1 by x for x nonzero and 0 at zero is continuous at x equals 0. Reason: as x tends to 0, sine 1 by x is a finite value between minus 1 and 1. Three seconds."
+    },
+    "math-q-5a6b2787194d4792591f.reveal": {
+      "text": "Answer: Option A, both Assertion and Reason are true, and Reason is the correct explanation of Assertion."
+    },
+    "outro": {
+      "text": "And that completes all seventy two unique Chapter Five Continuity and Differentiability board MCQs and Assertion Reason questions from twenty twenty three to twenty twenty six, covering all one hundred and twenty eight paper occurrences! Revise boundary limits, modulus corners, greatest integer jumps, chain rule shortcuts, and second order differential identities, and you will sweep Section A in the board exam. See you in Part Two!",
+      "voice_note": "Energetic, encouraging closer."
+    }
+  }
+}

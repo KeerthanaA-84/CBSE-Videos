@@ -1,0 +1,1134 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 15 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E', 'N C E R T').",
+      "Read vectors, dot/cross products, and fractions naturally in spoken form ('i cap', 'j cap', 'k cap', 'a dot b', 'a cross b', '3 by 5').",
+      "Cue the student to scan options during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; never use Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', 'i cap', 'j cap') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench. Class Twelve Maths, Chapter Ten: Vector Algebra. In Part One, we cover all sixty unique board MCQs from twenty twenty three to twenty twenty six, spanning one hundred and twenty three paper occurrences, visual, fast, and exam ready.",
+      "voice_note": "Upbeat, confident opener."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: fifty three single correct board MCQs, covering one hundred and eight paper occurrences across vector addition, section formula, dot product, projection, and cross product. Lock your choice during the three second timer."
+    },
+    "math-q-62debfe7f619043dfe6c.prompt": {
+      "text": "Question one, twenty twenty three paper. For what value of lambda is the projection of i cap plus lambda j cap on i cap minus j cap equal to root 2? Three seconds."
+    },
+    "math-q-62debfe7f619043dfe6c.reveal": {
+      "text": "Answer: Option A, minus 1."
+    },
+    "math-q-62debfe7f619043dfe6c.beat.0": {
+      "text": "Projection of vector a on vector b equals a dot b divided by magnitude of b."
+    },
+    "math-q-62debfe7f619043dfe6c.beat.1": {
+      "text": "Here a dot b is 1 minus lambda, and magnitude of b is root 2."
+    },
+    "math-q-62debfe7f619043dfe6c.beat.2": {
+      "text": "Setting 1 minus lambda over root 2 equal to root 2 gives 1 minus lambda equals 2, so lambda is minus 1, Option A."
+    },
+    "math-q-62debfe7f619043dfe6c.beat.3": {
+      "text": "Exam trap, don't forget to divide by the magnitude of the target vector, otherwise you miss the root 2 times root 2 step."
+    },
+    "math-q-0300b95df83946da4d6a.prompt": {
+      "text": "Question two, twenty twenty three paper. If the vector i cap minus b j cap plus k cap is equally inclined to the coordinate axes, find the value of b. Three seconds."
+    },
+    "math-q-0300b95df83946da4d6a.reveal": {
+      "text": "Answer: Option A, minus 1."
+    },
+    "math-q-0300b95df83946da4d6a.beat.0": {
+      "text": "Equally inclined to the coordinate axes means all three direction cosines are equal."
+    },
+    "math-q-0300b95df83946da4d6a.beat.1": {
+      "text": "Equating the i, j, and k components gives 1 equals minus b equals 1."
+    },
+    "math-q-0300b95df83946da4d6a.beat.2": {
+      "text": "Therefore minus b equals 1, which gives b equals minus 1, Option A."
+    },
+    "math-q-0300b95df83946da4d6a.beat.3": {
+      "text": "Exam trick, read the minus sign in front of b j cap carefully so the final vector becomes i cap plus j cap plus k cap."
+    },
+    "math-q-f491fc8e3ef4cbd78588.prompt": {
+      "text": "Question three, twenty twenty three paper. Find the value of i cap cross j cap dot j cap, plus j cap cross i cap dot k cap. Three seconds."
+    },
+    "math-q-f491fc8e3ef4cbd78588.reveal": {
+      "text": "Answer: Option D, minus 1."
+    },
+    "math-q-f491fc8e3ef4cbd78588.beat.0": {
+      "text": "First, i cap cross j cap is k cap, and k cap dot j cap is zero."
+    },
+    "math-q-f491fc8e3ef4cbd78588.beat.1": {
+      "text": "Second, j cap cross i cap goes against cyclic order so it equals minus k cap, and minus k cap dot k cap is minus 1."
+    },
+    "math-q-f491fc8e3ef4cbd78588.beat.2": {
+      "text": "Adding zero and minus 1 gives minus 1, Option D."
+    },
+    "math-q-f491fc8e3ef4cbd78588.beat.3": {
+      "text": "Exam trick, use the cyclic circle i to j to k, clockwise is positive, reverse is negative."
+    },
+    "math-q-0235c149cf9eec929141.prompt": {
+      "text": "Question four, twenty twenty three paper, all three sets. Find p if 2 i cap plus p j cap plus k cap is perpendicular to minus 4 i cap minus 6 j cap plus 26 k cap. Three seconds."
+    },
+    "math-q-0235c149cf9eec929141.reveal": {
+      "text": "Answer: Option A, 3."
+    },
+    "math-q-0235c149cf9eec929141.beat.0": {
+      "text": "Two non-zero vectors are perpendicular if and only if their dot product is zero."
+    },
+    "math-q-0235c149cf9eec929141.beat.1": {
+      "text": "Multiplying component wise gives 2 times minus 4, plus p times minus 6, plus 1 times 26 equals zero."
+    },
+    "math-q-0235c149cf9eec929141.beat.2": {
+      "text": "Simplifying gives 18 minus 6 p equals zero, so p equals 3, Option A."
+    },
+    "math-q-0235c149cf9eec929141.beat.3": {
+      "text": "Exam check, plug p equals 3 back in: minus 8 minus 18 plus 26 equals zero, avoiding the minus 3 trap."
+    },
+    "math-q-3e36aecbeeae0354002c.prompt": {
+      "text": "Question five, twenty twenty three paper. The midpoint of segment AB has position vector 3 i cap plus 2 j cap minus 3 k cap, and A is 2 i cap plus 3 j cap minus 4 k cap. Find B. Three seconds."
+    },
+    "math-q-3e36aecbeeae0354002c.reveal": {
+      "text": "Answer: Option B, 4 i cap plus j cap minus 2 k cap."
+    },
+    "math-q-3e36aecbeeae0354002c.beat.0": {
+      "text": "Since the midpoint is half of a plus b, vector b equals 2 m minus a."
+    },
+    "math-q-3e36aecbeeae0354002c.beat.1": {
+      "text": "Doubling the midpoint gives 6 i cap plus 4 j cap minus 6 k cap."
+    },
+    "math-q-3e36aecbeeae0354002c.beat.2": {
+      "text": "Subtracting A gives 4 i cap plus j cap minus 2 k cap, Option B."
+    },
+    "math-q-3e36aecbeeae0354002c.beat.3": {
+      "text": "Exam trap, don't average A and M, always double the midpoint and check that A plus B over 2 returns M."
+    },
+    "math-q-d7372bb6652501d7ccbd.prompt": {
+      "text": "Question six, twenty twenty three paper. In triangle ABC, vector BA is 2 a and vector BC is 3 b. Find vector AC. Three seconds."
+    },
+    "math-q-d7372bb6652501d7ccbd.reveal": {
+      "text": "Answer: Option C, 3 b minus 2 a."
+    },
+    "math-q-d7372bb6652501d7ccbd.beat.0": {
+      "text": "By the triangle law, vector AC equals vector AB plus vector BC."
+    },
+    "math-q-d7372bb6652501d7ccbd.beat.1": {
+      "text": "Since vector BA is 2 a, reversing the direction gives AB equals minus 2 a."
+    },
+    "math-q-d7372bb6652501d7ccbd.beat.2": {
+      "text": "Substituting gives minus 2 a plus 3 b, which is 3 b minus 2 a, Option C."
+    },
+    "math-q-d7372bb6652501d7ccbd.beat.3": {
+      "text": "Exam trick, both given vectors share tail B, so AC is simply BC minus BA, 3 b minus 2 a."
+    },
+    "math-q-360b627671e3ed866b48.prompt": {
+      "text": "Question seven, twenty twenty three paper. If the angle between a and b is pi by 3 and magnitude of a cross b is 3 root 3, find a dot b. Three seconds."
+    },
+    "math-q-360b627671e3ed866b48.reveal": {
+      "text": "Answer: Option B, 3."
+    },
+    "math-q-360b627671e3ed866b48.beat.0": {
+      "text": "Magnitude of a cross b equals magnitude of a times magnitude of b times sin pi by 3."
+    },
+    "math-q-360b627671e3ed866b48.beat.1": {
+      "text": "Cancelling root 3 and multiplying by 2 gives magnitude of a times magnitude of b equals 6."
+    },
+    "math-q-360b627671e3ed866b48.beat.2": {
+      "text": "Then a dot b equals 6 times cos pi by 3, which is 6 times half equals 3, Option B."
+    },
+    "math-q-360b627671e3ed866b48.beat.3": {
+      "text": "Exam trick, magnitude of cross product over dot product is tan theta, so 3 root 3 divided by tan pi by 3 gives 3 immediately."
+    },
+    "math-q-8490eb9704519482f956.prompt": {
+      "text": "Question eight, twenty twenty three paper. Find the projection of 2 i cap plus 3 j cap on 3 i cap minus 2 j cap. Three seconds."
+    },
+    "math-q-8490eb9704519482f956.reveal": {
+      "text": "Answer: Option A, 0."
+    },
+    "math-q-8490eb9704519482f956.beat.0": {
+      "text": "Compute the dot product first: 2 times 3 plus 3 times minus 2 equals 6 minus 6 equals zero."
+    },
+    "math-q-8490eb9704519482f956.beat.1": {
+      "text": "Dividing zero by root 13 gives zero."
+    },
+    "math-q-8490eb9704519482f956.beat.2": {
+      "text": "Geometrically the two vectors are perpendicular, so the shadow length is zero, Option A."
+    },
+    "math-q-8490eb9704519482f956.beat.3": {
+      "text": "Exam trick, check the dot product first. Swapping components and flipping one sign always gives perpendicular vectors with zero projection."
+    },
+    "math-q-9faf0ba1b9ecacbb75c4.prompt": {
+      "text": "Question nine, twenty twenty three paper. Three consecutive vertices of parallelogram ABCD are A, B, and C. Find the position vector of D. Three seconds."
+    },
+    "math-q-9faf0ba1b9ecacbb75c4.reveal": {
+      "text": "Answer: Option C, 11 i cap plus 9 j cap minus 2 k cap."
+    },
+    "math-q-9faf0ba1b9ecacbb75c4.beat.0": {
+      "text": "In parallelogram ABCD, diagonals AC and BD bisect each other, so a plus c equals b plus d."
+    },
+    "math-q-9faf0ba1b9ecacbb75c4.beat.1": {
+      "text": "Therefore position vector of D equals A plus C minus B."
+    },
+    "math-q-9faf0ba1b9ecacbb75c4.beat.2": {
+      "text": "Adding A and C and subtracting B gives 11 i cap plus 9 j cap minus 2 k cap, Option C."
+    },
+    "math-q-9faf0ba1b9ecacbb75c4.beat.3": {
+      "text": "Exam trick, opposite corners always sum equally, A plus C equals B plus D, so verify 16, 6, minus 1 in two seconds."
+    },
+    "math-q-8b3bed29d59a0c31571f.prompt": {
+      "text": "Question ten, twenty twenty three paper, all three sets. Find the unit vector along P Q where P is 2, 1, minus 1 and Q is 4, 4, minus 7. Three seconds."
+    },
+    "math-q-8b3bed29d59a0c31571f.reveal": {
+      "text": "Answer: Option D, 2 by 7 i cap plus 3 by 7 j cap minus 6 by 7 k cap."
+    },
+    "math-q-8b3bed29d59a0c31571f.beat.0": {
+      "text": "Subtracting P from Q gives vector P Q equals 2 i cap plus 3 j cap minus 6 k cap."
+    },
+    "math-q-8b3bed29d59a0c31571f.beat.1": {
+      "text": "The magnitude is square root of 4 plus 9 plus 36, which is root 49 equals 7."
+    },
+    "math-q-8b3bed29d59a0c31571f.beat.2": {
+      "text": "Dividing by 7 gives 2 by 7 i cap plus 3 by 7 j cap minus 6 by 7 k cap, Option D."
+    },
+    "math-q-8b3bed29d59a0c31571f.beat.3": {
+      "text": "Exam trap, P Q means Q minus P, not P minus Q, so check the first sign 4 minus 2 equals plus 2 before selecting."
+    },
+    "math-q-95d4159e96e89c7f69e2.prompt": {
+      "text": "Question eleven, twenty twenty three paper. If the angle between vectors a and b is pi by 4 and magnitude of a cross b is 1, find a dot b. Three seconds."
+    },
+    "math-q-95d4159e96e89c7f69e2.reveal": {
+      "text": "Answer: Option B, 1."
+    },
+    "math-q-95d4159e96e89c7f69e2.beat.0": {
+      "text": "Using sin pi by 4 equals 1 over root 2, magnitude of a times magnitude of b equals root 2."
+    },
+    "math-q-95d4159e96e89c7f69e2.beat.1": {
+      "text": "Then a dot b is root 2 times cos pi by 4, which is root 2 times 1 over root 2 equals 1."
+    },
+    "math-q-95d4159e96e89c7f69e2.beat.2": {
+      "text": "Since pi by 4 is acute, the dot product is plus 1, Option B."
+    },
+    "math-q-95d4159e96e89c7f69e2.beat.3": {
+      "text": "Exam trick, at 45 degrees sin equals cos, so dot product equals magnitude of cross product immediately, 1."
+    },
+    "math-q-1a480bdf8e96567f25f2.prompt": {
+      "text": "Question twelve, twenty twenty three paper, all three sets. If a and b are non-zero vectors and the projection of a on b is zero, find the angle between them. Three seconds."
+    },
+    "math-q-1a480bdf8e96567f25f2.reveal": {
+      "text": "Answer: Option A, pi by 2."
+    },
+    "math-q-1a480bdf8e96567f25f2.beat.0": {
+      "text": "Projection of a on b equals magnitude of a times cos theta, and this is given as zero."
+    },
+    "math-q-1a480bdf8e96567f25f2.beat.1": {
+      "text": "Since vector a is non-zero, cos theta must be zero."
+    },
+    "math-q-1a480bdf8e96567f25f2.beat.2": {
+      "text": "In zero to pi, cos theta equals zero gives theta equals pi by 2, Option A."
+    },
+    "math-q-1a480bdf8e96567f25f2.beat.3": {
+      "text": "Exam concept, zero projection between non-zero vectors always means they are perpendicular, angle pi by 2."
+    },
+    "math-q-90d1ef394750685cb73e.prompt": {
+      "text": "Question thirteen, twenty twenty three paper. If a vector makes an angle pi by 4 with both positive x and y axes, find the angle it makes with the positive z axis. Three seconds."
+    },
+    "math-q-90d1ef394750685cb73e.reveal": {
+      "text": "Answer: Option C, pi by 2."
+    },
+    "math-q-90d1ef394750685cb73e.beat.0": {
+      "text": "The sum of squares of direction cosines equals 1."
+    },
+    "math-q-90d1ef394750685cb73e.beat.1": {
+      "text": "Plugging in pi by 4 gives half plus half plus cos squared gamma equals 1."
+    },
+    "math-q-90d1ef394750685cb73e.beat.2": {
+      "text": "So cos squared gamma is zero, which means gamma is pi by 2, Option C."
+    },
+    "math-q-90d1ef394750685cb73e.beat.3": {
+      "text": "Exam insight, 45 degrees with x and 45 degrees with y puts the vector in the xy plane, perpendicular to the z axis."
+    },
+    "math-q-58270bf1c11f83aae21f.prompt": {
+      "text": "Question fourteen, twenty twenty three paper, all three sets. In triangle ABC, AB is i cap plus j cap plus 2 k cap, and AC is 3 i cap minus j cap plus 4 k cap. D is the midpoint of BC. Find vector AD. Three seconds."
+    },
+    "math-q-58270bf1c11f83aae21f.reveal": {
+      "text": "Answer: Option D, 2 i cap plus 3 k cap."
+    },
+    "math-q-58270bf1c11f83aae21f.beat.0": {
+      "text": "Since D is the midpoint of BC, the median vector AD equals half of AB plus AC."
+    },
+    "math-q-58270bf1c11f83aae21f.beat.1": {
+      "text": "Adding AB and AC gives 4 i cap plus 6 k cap, with j cap cancelling out."
+    },
+    "math-q-58270bf1c11f83aae21f.beat.2": {
+      "text": "Dividing by 2 gives 2 i cap plus 3 k cap, Option D."
+    },
+    "math-q-58270bf1c11f83aae21f.beat.3": {
+      "text": "Exam trap, AB plus AC is twice AD, not AD itself, so always divide by 2 to avoid Option A."
+    },
+    "math-q-09bf395630ccdabee1a5.prompt": {
+      "text": "Question fifteen, twenty twenty three paper. If theta is the angle between two vectors a and b, then a dot b is greater than or equal to zero only when which inequality holds? Three seconds."
+    },
+    "math-q-09bf395630ccdabee1a5.reveal": {
+      "text": "Answer: Option B, 0 less than or equal to theta less than or equal to pi by 2."
+    },
+    "math-q-09bf395630ccdabee1a5.beat.0": {
+      "text": "Since magnitudes are non-negative, a dot b greater than or equal to zero depends on cos theta."
+    },
+    "math-q-09bf395630ccdabee1a5.beat.1": {
+      "text": "On the interval zero to pi, cos theta is greater than or equal to zero from zero to pi by 2 inclusive."
+    },
+    "math-q-09bf395630ccdabee1a5.beat.2": {
+      "text": "Because the inequality is greater than or equal to, both zero and pi by 2 are included, giving Option B."
+    },
+    "math-q-09bf395630ccdabee1a5.beat.3": {
+      "text": "Exam trap, this is a classic NCERT exercise question. Greater than or equal to includes both endpoints, so pick Option B."
+    },
+    "math-q-46f2a4d32ed3910dc8f2.prompt": {
+      "text": "Question sixteen, twenty twenty three paper, all three sets. Find a unit vector along 4 i cap minus 3 k cap. Three seconds."
+    },
+    "math-q-46f2a4d32ed3910dc8f2.reveal": {
+      "text": "Answer: Option B, 1 by 5 into 4 i cap minus 3 k cap."
+    },
+    "math-q-46f2a4d32ed3910dc8f2.beat.0": {
+      "text": "The magnitude of 4 i cap minus 3 k cap is square root of 16 plus 9, which is root 25 equals 5."
+    },
+    "math-q-46f2a4d32ed3910dc8f2.beat.1": {
+      "text": "Dividing the vector by 5 gives 1 by 5 times 4 i cap minus 3 k cap, Option B."
+    },
+    "math-q-46f2a4d32ed3910dc8f2.beat.2": {
+      "text": "Checking length gives square root of 16 plus 9 over 25, which equals 1."
+    },
+    "math-q-46f2a4d32ed3910dc8f2.beat.3": {
+      "text": "Exam trap, never add 4 plus 3 to get 7, always square components first, 3, 4, 5 triple gives 5."
+    },
+    "math-q-52e4ecfd9fbba593db0d.prompt": {
+      "text": "Question seventeen, twenty twenty three paper. Find the sine of the angle between 3 i cap plus j cap plus 2 k cap and i cap plus j cap plus 2 k cap. Three seconds."
+    },
+    "math-q-52e4ecfd9fbba593db0d.reveal": {
+      "text": "Answer: Option A, root 5 by 21."
+    },
+    "math-q-52e4ecfd9fbba593db0d.beat.0": {
+      "text": "First, a dot b is 8, magnitude of a is root 14, and magnitude of b is root 6, whose product is 2 root 21."
+    },
+    "math-q-52e4ecfd9fbba593db0d.beat.1": {
+      "text": "So cos theta equals 8 over 2 root 21, which simplifies to 4 over root 21."
+    },
+    "math-q-52e4ecfd9fbba593db0d.beat.2": {
+      "text": "Then sin theta is root of 1 minus 16 by 21, giving root 5 by 21, Option A."
+    },
+    "math-q-52e4ecfd9fbba593db0d.beat.3": {
+      "text": "Exam trap, Option D is cos theta and Option B misses the square root over 5, so always check what trig function is asked."
+    },
+    "math-q-04700a322ab88cb44d11.prompt": {
+      "text": "Question eighteen, twenty twenty three paper. If a dot i cap equals a dot i cap plus j cap equals a dot i cap plus j cap plus k cap equals 1, find vector a. Three seconds."
+    },
+    "math-q-04700a322ab88cb44d11.reveal": {
+      "text": "Answer: Option B, i cap."
+    },
+    "math-q-04700a322ab88cb44d11.beat.0": {
+      "text": "Let vector a be x i cap plus y j cap plus z k cap."
+    },
+    "math-q-04700a322ab88cb44d11.beat.1": {
+      "text": "From the first two dot products, x equals 1 and x plus y equals 1, so y is zero."
+    },
+    "math-q-04700a322ab88cb44d11.beat.2": {
+      "text": "From x plus y plus z equals 1, z is also zero, so vector a equals i cap, Option B."
+    },
+    "math-q-04700a322ab88cb44d11.beat.3": {
+      "text": "Exam trick, subtract consecutive dot products directly: a dot j is 1 minus 1 equals 0, and a dot k is 1 minus 1 equals 0, leaving only i cap."
+    },
+    "math-q-f2954ed03303a33fdcb4.prompt": {
+      "text": "Question nineteen, twenty twenty three paper. A unit vector a hat makes equal acute angles with the coordinate axes. Find its projection on 5 i cap plus 7 j cap minus k cap. Three seconds."
+    },
+    "math-q-f2954ed03303a33fdcb4.reveal": {
+      "text": "Answer: Option A, 11 by 15."
+    },
+    "math-q-f2954ed03303a33fdcb4.beat.0": {
+      "text": "Equal acute angles with the axes give a hat equals i cap plus j cap plus k cap divided by root 3."
+    },
+    "math-q-f2954ed03303a33fdcb4.beat.1": {
+      "text": "Then a hat dot b is 11 over root 3, and magnitude of b is root 75, which is 5 root 3."
+    },
+    "math-q-f2954ed03303a33fdcb4.beat.2": {
+      "text": "Dividing gives 11 over 5 times 3, which is 11 by 15, Option A."
+    },
+    "math-q-f2954ed03303a33fdcb4.beat.3": {
+      "text": "Exam trap, Option B forgets the 1 over root 3 in unit vector a hat. Remember root 3 times 5 root 3 equals 15."
+    },
+    "math-q-da6bb8f7ca47ee632c0a.prompt": {
+      "text": "Question twenty, twenty twenty three paper. Find the magnitude of the vector 6 i cap minus 2 j cap plus 3 k cap. Three seconds."
+    },
+    "math-q-da6bb8f7ca47ee632c0a.reveal": {
+      "text": "Answer: Option C, 7."
+    },
+    "math-q-da6bb8f7ca47ee632c0a.beat.0": {
+      "text": "The magnitude equals the square root of the sum of squares of its components."
+    },
+    "math-q-da6bb8f7ca47ee632c0a.beat.1": {
+      "text": "Substituting gives square root of 36 plus 4 plus 9."
+    },
+    "math-q-da6bb8f7ca47ee632c0a.beat.2": {
+      "text": "That simplifies to root 49 equals 7, Option C."
+    },
+    "math-q-da6bb8f7ca47ee632c0a.beat.3": {
+      "text": "Exam tip, 2, 3, 6 always gives magnitude 7, and 1, 4, 8 gives 9, great time savers in CBSE papers."
+    },
+    "math-q-6043a25be29e0b64ffff.prompt": {
+      "text": "Question twenty one, twenty twenty three paper. Two vectors a and b in component form are collinear if which condition holds? Three seconds."
+    },
+    "math-q-6043a25be29e0b64ffff.reveal": {
+      "text": "Answer: Option B, a 1 over b 1 equals a 2 over b 2 equals a 3 over b 3."
+    },
+    "math-q-6043a25be29e0b64ffff.beat.0": {
+      "text": "Two vectors are collinear if one is a scalar multiple lambda of the other."
+    },
+    "math-q-6043a25be29e0b64ffff.beat.1": {
+      "text": "Equating components gives a 1 equals lambda b 1, a 2 equals lambda b 2, and a 3 equals lambda b 3."
+    },
+    "math-q-6043a25be29e0b64ffff.beat.2": {
+      "text": "Thus the ratios are equal, Option B."
+    },
+    "math-q-6043a25be29e0b64ffff.beat.3": {
+      "text": "Exam map, Option A is perpendicular, Option C is equal vectors, and Option B is collinearity."
+    },
+    "math-q-8306e4882a00f55eb043.prompt": {
+      "text": "Question twenty two, twenty twenty four paper, all three sets. Theta is the angle between two unit vectors a hat and b hat such that sin theta equals 3 by 5. Find a hat dot b hat. Three seconds."
+    },
+    "math-q-8306e4882a00f55eb043.reveal": {
+      "text": "Answer: Option C, plus or minus 4 by 5."
+    },
+    "math-q-8306e4882a00f55eb043.beat.0": {
+      "text": "Since a hat and b hat are unit vectors, their dot product is simply cos theta."
+    },
+    "math-q-8306e4882a00f55eb043.beat.1": {
+      "text": "Using sin squared plus cos squared equals 1 gives cos squared theta equals 16 by 25."
+    },
+    "math-q-8306e4882a00f55eb043.beat.2": {
+      "text": "Taking square roots gives plus or minus 4 by 5, Option C."
+    },
+    "math-q-8306e4882a00f55eb043.beat.3": {
+      "text": "Exam insight, both acute and obtuse angles have positive sine, so cosine takes both plus and minus 4 by 5."
+    },
+    "math-q-1f3e1856a890d571861a.prompt": {
+      "text": "Question twenty three, twenty twenty four paper, all three sets. Find the vector with terminal point A 2, minus 3, 5 and initial point B 3, minus 4, 7. Three seconds."
+    },
+    "math-q-1f3e1856a890d571861a.reveal": {
+      "text": "Answer: Option D, minus i cap plus j cap minus 2 k cap."
+    },
+    "math-q-1f3e1856a890d571861a.beat.0": {
+      "text": "Read the order carefully: B is the initial point and A is the terminal point, so we need vector BA."
+    },
+    "math-q-1f3e1856a890d571861a.beat.1": {
+      "text": "Computing terminal minus initial gives 2 minus 3, minus 3 plus 4, and 5 minus 7."
+    },
+    "math-q-1f3e1856a890d571861a.beat.2": {
+      "text": "That simplifies to minus i cap plus j cap minus 2 k cap, Option D."
+    },
+    "math-q-1f3e1856a890d571861a.beat.3": {
+      "text": "Exam trap, CBSE flipped the sentence order by stating terminal point A first. Always subtract terminal minus initial."
+    },
+    "math-q-54c2f0ba08c11a6a7995.prompt": {
+      "text": "Question twenty four, twenty twenty four paper, all three sets. For any two vectors a and b, which inequality between a dot b and the product of magnitudes is always true? Three seconds."
+    },
+    "math-q-54c2f0ba08c11a6a7995.reveal": {
+      "text": "Answer: Option C, a dot b is less than or equal to magnitude of a times magnitude of b."
+    },
+    "math-q-54c2f0ba08c11a6a7995.beat.0": {
+      "text": "By definition, a dot b equals magnitude of a times magnitude of b times cos theta."
+    },
+    "math-q-54c2f0ba08c11a6a7995.beat.1": {
+      "text": "Because cos theta is always less than or equal to 1, a dot b can never exceed the product of magnitudes."
+    },
+    "math-q-54c2f0ba08c11a6a7995.beat.2": {
+      "text": "When theta is zero, equality holds, ruling out strict less than in Option D, so Option C is always true."
+    },
+    "math-q-54c2f0ba08c11a6a7995.beat.3": {
+      "text": "Exam concept, this is the Cauchy Schwarz inequality. Equality holds at zero angle, so less than or equal to is always true."
+    },
+    "math-q-296dae5cd8236ec7b8ae.prompt": {
+      "text": "Question twenty five, twenty twenty four paper, all three sets. Find the unit vector perpendicular to both i cap plus k cap and i cap minus k cap. Three seconds."
+    },
+    "math-q-296dae5cd8236ec7b8ae.reveal": {
+      "text": "Answer: Option B, j cap."
+    },
+    "math-q-296dae5cd8236ec7b8ae.beat.0": {
+      "text": "Taking the cross product of i plus k and i minus k gives 2 j cap."
+    },
+    "math-q-296dae5cd8236ec7b8ae.beat.1": {
+      "text": "Dividing 2 j cap by its magnitude 2 gives the unit vector j cap, Option B."
+    },
+    "math-q-296dae5cd8236ec7b8ae.beat.2": {
+      "text": "Both dot products with j cap are zero, and its length is 1."
+    },
+    "math-q-296dae5cd8236ec7b8ae.beat.3": {
+      "text": "Exam trick, neither vector has a j component, so both lie in the x z plane and any perpendicular unit vector must be plus or minus j cap."
+    },
+    "math-q-3ff19edbab45001363b3.prompt": {
+      "text": "Question twenty six, twenty twenty four paper, all three sets. If vector a is 2 i cap minus j cap plus k cap and b is i cap plus j cap minus k cap, how are a and b related? Three seconds."
+    },
+    "math-q-3ff19edbab45001363b3.reveal": {
+      "text": "Answer: Option C, perpendicular vectors."
+    },
+    "math-q-3ff19edbab45001363b3.beat.0": {
+      "text": "Computing the dot product gives 2 minus 1 minus 1, which equals zero."
+    },
+    "math-q-3ff19edbab45001363b3.beat.1": {
+      "text": "Their components are not proportional and neither has magnitude 1."
+    },
+    "math-q-3ff19edbab45001363b3.beat.2": {
+      "text": "Zero dot product confirms they are perpendicular vectors, Option C."
+    },
+    "math-q-3ff19edbab45001363b3.beat.3": {
+      "text": "Exam tip, always run the dot product check first when perpendicularity is one of the options."
+    },
+    "math-q-305742ab231ecf03c952.prompt": {
+      "text": "Question twenty seven, twenty twenty four paper, all three sets. Three vectors a, b, and c represent the sides of what kind of triangle? Three seconds."
+    },
+    "math-q-305742ab231ecf03c952.reveal": {
+      "text": "Answer: Option D, a right angled triangle."
+    },
+    "math-q-305742ab231ecf03c952.beat.0": {
+      "text": "First, a plus b plus c equals the zero vector, so they form a closed triangle."
+    },
+    "math-q-305742ab231ecf03c952.beat.1": {
+      "text": "The squared lengths are 6, 35, and 41."
+    },
+    "math-q-305742ab231ecf03c952.beat.2": {
+      "text": "Since 6 plus 35 equals 41, and a dot b is zero, it is a right angled triangle, Option D."
+    },
+    "math-q-305742ab231ecf03c952.beat.3": {
+      "text": "Exam trick, checking a dot b gives 2 plus 3 minus 5 equals zero in two seconds, proving the right angle immediately."
+    },
+    "math-q-f49f31becb55f1b16e80.prompt": {
+      "text": "Question twenty eight, twenty twenty four paper, all three sets. Magnitude of a is 1, magnitude of b is 2, and a dot b is root 3. Find the angle between 2 a and minus b. Three seconds."
+    },
+    "math-q-f49f31becb55f1b16e80.reveal": {
+      "text": "Answer: Option C, 5 pi by 6."
+    },
+    "math-q-f49f31becb55f1b16e80.beat.0": {
+      "text": "First, cos theta is root 3 by 2, so the angle between a and b is pi by 6."
+    },
+    "math-q-f49f31becb55f1b16e80.beat.1": {
+      "text": "For 2 a and minus b, the cosine picks up a minus sign, giving minus root 3 by 2."
+    },
+    "math-q-f49f31becb55f1b16e80.beat.2": {
+      "text": "So the obtuse angle in zero to pi is pi minus pi by 6, which is 5 pi by 6, Option C."
+    },
+    "math-q-f49f31becb55f1b16e80.beat.3": {
+      "text": "Exam trick, opposite scalar signs turn the angle into its supplement pi minus theta, so pi minus pi by 6 gives 5 pi by 6."
+    },
+    "math-q-d0e4e887e153c4ab8342.prompt": {
+      "text": "Question twenty nine, twenty twenty four paper, all three sets. If magnitude of vector a is a, find the sum of squares of magnitude of a cross i cap, a cross j cap, and a cross k cap. Three seconds."
+    },
+    "math-q-d0e4e887e153c4ab8342.reveal": {
+      "text": "Answer: Option B, 2 a squared."
+    },
+    "math-q-d0e4e887e153c4ab8342.beat.0": {
+      "text": "Writing vector a in components, the squared magnitude of a cross i cap is y squared plus z squared."
+    },
+    "math-q-d0e4e887e153c4ab8342.beat.1": {
+      "text": "Similarly, a cross j cap squared gives x squared plus z squared, and a cross k cap squared gives x squared plus y squared."
+    },
+    "math-q-d0e4e887e153c4ab8342.beat.2": {
+      "text": "Adding all three gives 2 times x squared plus y squared plus z squared, which equals 2 a squared, Option B."
+    },
+    "math-q-d0e4e887e153c4ab8342.beat.3": {
+      "text": "Exam trick, plug in a special vector like a times i cap: the first term is 0 and the other two give a squared each, totalling 2 a squared."
+    },
+    "math-q-c3f7b383e2488436556c.prompt": {
+      "text": "Question thirty, twenty twenty four paper. Which of the given vectors is perpendicular to the line r equals i cap plus j cap minus k cap plus lambda times 3 i cap minus j cap? Three seconds."
+    },
+    "math-q-c3f7b383e2488436556c.reveal": {
+      "text": "Answer: Option B, i cap plus 3 j cap plus 5 k cap."
+    },
+    "math-q-c3f7b383e2488436556c.beat.0": {
+      "text": "Ignore the position vector part and take the direction vector after lambda, which is 3 i cap minus j cap."
+    },
+    "math-q-c3f7b383e2488436556c.beat.1": {
+      "text": "Testing Option B gives 3 times 1 minus 1 times 3 plus 0 equals zero."
+    },
+    "math-q-c3f7b383e2488436556c.beat.2": {
+      "text": "Therefore i cap plus 3 j cap plus 5 k cap is perpendicular to the line, Option B."
+    },
+    "math-q-c3f7b383e2488436556c.beat.3": {
+      "text": "Exam trick, ignore the fixed point and only use the direction vector after lambda, 3 x minus y equals zero immediately picks Option B."
+    },
+    "math-q-0fe32c4e842e7f26058c.prompt": {
+      "text": "Question thirty one, twenty twenty four paper, all three sets. Position vectors of P and Q are p and q. R divides PQ in ratio 3 is to 1, and S is the midpoint of PR. Find the position vector of S. Three seconds."
+    },
+    "math-q-0fe32c4e842e7f26058c.reveal": {
+      "text": "Answer: Option D, 5 p plus 3 q whole divided by 8."
+    },
+    "math-q-0fe32c4e842e7f26058c.beat.0": {
+      "text": "Since R divides PQ in 3 is to 1, vector r equals p plus 3 q over 4."
+    },
+    "math-q-0fe32c4e842e7f26058c.beat.1": {
+      "text": "Now S is the midpoint of PR, so vector s equals p plus r divided by 2."
+    },
+    "math-q-0fe32c4e842e7f26058c.beat.2": {
+      "text": "Simplifying gives 5 p plus 3 q divided by 8, Option D."
+    },
+    "math-q-0fe32c4e842e7f26058c.beat.3": {
+      "text": "Exam trick, R is three fourths or 6 eighths along PQ, so its midpoint S is 3 eighths from P, giving 5 p plus 3 q over 8."
+    },
+    "math-q-38a6f88d7ee5e6462223.prompt": {
+      "text": "Question thirty two, twenty twenty five paper. Vector a is 3 i cap plus 2 j cap minus k cap and b is i cap minus j cap plus k cap. Which relation between a and b is correct? Three seconds."
+    },
+    "math-q-38a6f88d7ee5e6462223.reveal": {
+      "text": "Answer: Option B, vector a is perpendicular to vector b."
+    },
+    "math-q-38a6f88d7ee5e6462223.beat.0": {
+      "text": "Compute a dot b: 3 minus 2 minus 1 equals zero."
+    },
+    "math-q-38a6f88d7ee5e6462223.beat.1": {
+      "text": "Magnitude of a is root 14 and magnitude of b is root 3, ruling out Options C and D."
+    },
+    "math-q-38a6f88d7ee5e6462223.beat.2": {
+      "text": "Zero dot product confirms a is perpendicular to b, Option B."
+    },
+    "math-q-38a6f88d7ee5e6462223.beat.3": {
+      "text": "Exam tip, test the dot product first whenever perpendicularity is an option, it takes under three seconds."
+    },
+    "math-q-b59fe8d7d7a433490c45.prompt": {
+      "text": "Question thirty three, twenty twenty five paper. Vector alpha is i cap minus 4 j cap plus 9 k cap, and beta is 2 i cap minus 8 j cap plus lambda k cap are mutually parallel. Find lambda. Three seconds."
+    },
+    "math-q-b59fe8d7d7a433490c45.reveal": {
+      "text": "Answer: Option B, 18."
+    },
+    "math-q-b59fe8d7d7a433490c45.beat.0": {
+      "text": "For parallel vectors, ratios of corresponding components are equal: 1 by 2 equals minus 4 by minus 8 equals 9 by lambda."
+    },
+    "math-q-b59fe8d7d7a433490c45.beat.1": {
+      "text": "Cross multiplying gives lambda equals 2 times 9 equals 18."
+    },
+    "math-q-b59fe8d7d7a433490c45.beat.2": {
+      "text": "So beta equals 2 times alpha when lambda is 18, Option B."
+    },
+    "math-q-b59fe8d7d7a433490c45.beat.3": {
+      "text": "Exam trap, Option C minus 34 by 9 is the perpendicularity answer. Always check whether the question says parallel or perpendicular."
+    },
+    "math-q-53d36bfa1996e3efe134.prompt": {
+      "text": "Question thirty four, twenty twenty five paper. Find the unit vector perpendicular to i cap minus j cap and i cap plus j cap. Three seconds."
+    },
+    "math-q-53d36bfa1996e3efe134.reveal": {
+      "text": "Answer: Option A, k cap."
+    },
+    "math-q-53d36bfa1996e3efe134.beat.0": {
+      "text": "The cross product of i minus j and i plus j is 2 k cap."
+    },
+    "math-q-53d36bfa1996e3efe134.beat.1": {
+      "text": "Dividing 2 k cap by 2 gives the unit vector k cap, Option A."
+    },
+    "math-q-53d36bfa1996e3efe134.beat.2": {
+      "text": "Checking dot products confirms k cap is perpendicular to both and has unit length."
+    },
+    "math-q-53d36bfa1996e3efe134.beat.3": {
+      "text": "Exam trick, both vectors lie in the x y plane with no k component, so the perpendicular unit vector is k cap right away."
+    },
+    "math-q-689861eb02f28ac9574f.prompt": {
+      "text": "Question thirty five, twenty twenty five paper. If p and q are unit vectors, which value of p dot q is not possible? Three seconds."
+    },
+    "math-q-689861eb02f28ac9574f.reveal": {
+      "text": "Answer: Option D, root 3."
+    },
+    "math-q-689861eb02f28ac9574f.beat.0": {
+      "text": "For unit vectors, p dot q equals cos theta, which must lie between minus 1 and 1."
+    },
+    "math-q-689861eb02f28ac9574f.beat.1": {
+      "text": "Options A, B, and C all lie inside minus 1 to 1."
+    },
+    "math-q-689861eb02f28ac9574f.beat.2": {
+      "text": "However root 3 is about 1.732, which exceeds 1, so Option D is impossible."
+    },
+    "math-q-689861eb02f28ac9574f.beat.3": {
+      "text": "Exam check, any dot product of unit vectors with absolute value greater than 1 is impossible, so root 3 is out."
+    },
+    "math-q-21a981f68aeb6c349b57.prompt": {
+      "text": "Question thirty six, twenty twenty five paper. If vector PQ cross vector PR equals 4 i cap plus 8 j cap minus 8 k cap, find the area of triangle PQR. Three seconds."
+    },
+    "math-q-21a981f68aeb6c349b57.reveal": {
+      "text": "Answer: Option C, 6 square units."
+    },
+    "math-q-21a981f68aeb6c349b57.beat.0": {
+      "text": "Area of triangle PQR equals half the magnitude of PQ cross PR."
+    },
+    "math-q-21a981f68aeb6c349b57.beat.1": {
+      "text": "Taking out 4, the magnitude is 4 times root of 1 plus 4 plus 4, which is 4 times 3 equals 12."
+    },
+    "math-q-21a981f68aeb6c349b57.beat.2": {
+      "text": "Half of 12 equals 6 square units, Option C."
+    },
+    "math-q-21a981f68aeb6c349b57.beat.3": {
+      "text": "Exam trap, Option D 12 is the parallelogram area without the half factor. Always divide by 2 for a triangle."
+    },
+    "math-q-cf648baf918210f8097f.prompt": {
+      "text": "Question thirty seven, twenty twenty five paper. If the projection of alpha i cap plus j cap plus 4 k cap on 2 i cap plus 6 j cap plus 3 k cap is 4 units, find alpha. Three seconds."
+    },
+    "math-q-cf648baf918210f8097f.reveal": {
+      "text": "Answer: Option D, 5."
+    },
+    "math-q-cf648baf918210f8097f.beat.0": {
+      "text": "First, magnitude of b is root 49 equals 7, and a dot b is 2 alpha plus 6 plus 12, which is 2 alpha plus 18."
+    },
+    "math-q-cf648baf918210f8097f.beat.1": {
+      "text": "Setting 2 alpha plus 18 over 7 equal to 4 gives 2 alpha plus 18 equals 28."
+    },
+    "math-q-cf648baf918210f8097f.beat.2": {
+      "text": "So 2 alpha equals 10, giving alpha equals 5, Option D."
+    },
+    "math-q-cf648baf918210f8097f.beat.3": {
+      "text": "Exam tip, plug alpha equals 5 back in: 10 plus 6 plus 12 is 28, divided by 7 gives 4."
+    },
+    "math-q-feaf786206cdfad3ea18.prompt": {
+      "text": "Question thirty eight, twenty twenty five paper. Let p and q be unit vectors with angle alpha between them. For what value of alpha is p plus q also a unit vector? Three seconds."
+    },
+    "math-q-feaf786206cdfad3ea18.reveal": {
+      "text": "Answer: Option D, 2 pi by 3."
+    },
+    "math-q-feaf786206cdfad3ea18.beat.0": {
+      "text": "Squaring magnitude of p plus q equals 1 gives 1 plus 1 plus 2 cos alpha equals 1."
+    },
+    "math-q-feaf786206cdfad3ea18.beat.1": {
+      "text": "Solving gives cos alpha equals minus half."
+    },
+    "math-q-feaf786206cdfad3ea18.beat.2": {
+      "text": "In zero to pi, cos alpha equals minus half gives alpha equals 2 pi by 3, Option D."
+    },
+    "math-q-feaf786206cdfad3ea18.beat.3": {
+      "text": "Exam trick, two unit vectors add to a unit vector at 120 degrees, 2 pi by 3, and subtract to a unit vector at 60 degrees, pi by 3."
+    },
+    "math-q-ac2f23820f6f2230886d.prompt": {
+      "text": "Question thirty nine, twenty twenty five paper. What is the formula for the projection vector of vector a on vector b? Three seconds."
+    },
+    "math-q-ac2f23820f6f2230886d.reveal": {
+      "text": "Answer: Option A, a dot b divided by magnitude of b squared, times vector b."
+    },
+    "math-q-ac2f23820f6f2230886d.beat.0": {
+      "text": "The projection vector equals the scalar projection times the unit vector b hat."
+    },
+    "math-q-ac2f23820f6f2230886d.beat.1": {
+      "text": "Substituting b hat equals vector b over magnitude of b gives a dot b over magnitude of b squared, times vector b."
+    },
+    "math-q-ac2f23820f6f2230886d.beat.2": {
+      "text": "Option D divides by magnitude of a squared by mistake, so Option A is correct."
+    },
+    "math-q-ac2f23820f6f2230886d.beat.3": {
+      "text": "Exam trick, doubling vector b keeps the same line, so b must appear squared in the denominator to cancel the two factors of b on top."
+    },
+    "math-q-f2a6d917b73ae97481a2.prompt": {
+      "text": "Question forty, twenty twenty five paper. For what values of x is the angle between 2 x squared i cap plus 4 x j cap plus k cap and 7 i cap minus 2 j cap plus x k cap obtuse? Three seconds."
+    },
+    "math-q-f2a6d917b73ae97481a2.reveal": {
+      "text": "Answer: Option C, open interval 0 to half."
+    },
+    "math-q-f2a6d917b73ae97481a2.beat.0": {
+      "text": "An obtuse angle requires the dot product to be strictly less than zero."
+    },
+    "math-q-f2a6d917b73ae97481a2.beat.1": {
+      "text": "Computing a dot b gives 14 x squared minus 7 x, which factors into 7 x times 2 x minus 1, less than zero."
+    },
+    "math-q-f2a6d917b73ae97481a2.beat.2": {
+      "text": "Between the roots 0 and half, the product is negative, giving open interval 0 to half, Option C."
+    },
+    "math-q-f2a6d917b73ae97481a2.beat.3": {
+      "text": "Exam trap, at the endpoints 0 and half the angle is 90 degrees, not obtuse, so use the open interval in Option C."
+    },
+    "math-q-0ad3b2d3321924a96cb5.prompt": {
+      "text": "Question forty one, twenty twenty five paper. Point P lies on the segment joining 3, 6, minus 1 and 6, 2, minus 2. If the y coordinate of P is 4, find its z coordinate. Three seconds."
+    },
+    "math-q-0ad3b2d3321924a96cb5.reveal": {
+      "text": "Answer: Option A, minus 3 by 2."
+    },
+    "math-q-0ad3b2d3321924a96cb5.beat.0": {
+      "text": "Using the section formula on the y coordinate gives 4 equals 2 k plus 6 over k plus 1, so k equals 1."
+    },
+    "math-q-0ad3b2d3321924a96cb5.beat.1": {
+      "text": "Since k is 1, P is the midpoint, so z equals minus 1 plus minus 2 divided by 2, which is minus 3 by 2."
+    },
+    "math-q-0ad3b2d3321924a96cb5.beat.2": {
+      "text": "Both endpoints have negative z coordinates, confirming Option A minus 3 by 2."
+    },
+    "math-q-0ad3b2d3321924a96cb5.beat.3": {
+      "text": "Exam trick, 4 is halfway between 6 and 2, so P is the midpoint, and both z values are negative, ruling out B, C, and D instantly."
+    },
+    "math-q-d75478755ae17fa7aec7.prompt": {
+      "text": "Question forty two, twenty twenty five paper, all three sets. Sides AB and AC of triangle ABC are j cap plus k cap and 3 i cap minus j cap plus 4 k cap. Find the length of the median through A on BC. Three seconds."
+    },
+    "math-q-d75478755ae17fa7aec7.reveal": {
+      "text": "Answer: Option C, root 34 divided by 2 units."
+    },
+    "math-q-d75478755ae17fa7aec7.beat.0": {
+      "text": "The median vector AD equals half of AB plus AC."
+    },
+    "math-q-d75478755ae17fa7aec7.beat.1": {
+      "text": "Adding AB and AC gives 3 i cap plus 5 k cap, with the j components cancelling."
+    },
+    "math-q-d75478755ae17fa7aec7.beat.2": {
+      "text": "Half the magnitude of 3 i cap plus 5 k cap is root of 9 plus 25 over 2, giving root 34 by 2 units, Option C."
+    },
+    "math-q-d75478755ae17fa7aec7.beat.3": {
+      "text": "Exam tip, don't compute side lengths first, just add the two vectors, take the magnitude, and divide by 2."
+    },
+    "math-q-108155d424dd57c718c7.prompt": {
+      "text": "Question forty three, twenty twenty five paper, all three sets. Position vector a has tip 2, minus 3. If vector AB equals a and A is minus 4, 5, find the coordinates of B. Three seconds."
+    },
+    "math-q-108155d424dd57c718c7.reveal": {
+      "text": "Answer: Option C, minus 2 comma 2."
+    },
+    "math-q-108155d424dd57c718c7.beat.0": {
+      "text": "A position vector with tip 2, minus 3 is simply 2 i cap minus 3 j cap."
+    },
+    "math-q-108155d424dd57c718c7.beat.1": {
+      "text": "Since vector AB equals B minus A, B equals A plus vector a."
+    },
+    "math-q-108155d424dd57c718c7.beat.2": {
+      "text": "Adding minus 4 plus 2 gives minus 2, and 5 minus 3 gives 2, Option C."
+    },
+    "math-q-108155d424dd57c718c7.beat.3": {
+      "text": "Exam trap, to reach B from A along vector a, simply add A plus a: minus 4 plus 2 is minus 2, and 5 minus 3 is 2."
+    },
+    "math-q-4ffe598268930a3b3fb8.prompt": {
+      "text": "Question forty four, twenty twenty five paper, all three sets. Two parallel ropes lie along 3 i cap plus 15 j cap plus 6 k cap and 2 i cap plus 10 j cap plus lambda k cap. Find lambda. Three seconds."
+    },
+    "math-q-4ffe598268930a3b3fb8.reveal": {
+      "text": "Answer: Option D, 4."
+    },
+    "math-q-4ffe598268930a3b3fb8.beat.0": {
+      "text": "Since the ropes are parallel, ratios of components are equal: 3 by 2 equals 15 by 10 equals 6 by lambda."
+    },
+    "math-q-4ffe598268930a3b3fb8.beat.1": {
+      "text": "Cross multiplying 3 by 2 equals 6 by lambda gives 3 lambda equals 12, so lambda is 4."
+    },
+    "math-q-4ffe598268930a3b3fb8.beat.2": {
+      "text": "Both vectors are multiples of i cap plus 5 j cap plus 2 k cap, confirming Option D."
+    },
+    "math-q-4ffe598268930a3b3fb8.beat.3": {
+      "text": "Exam trick, divide the first vector by 3 to get 1, 5, 2, then double it to match 2, 10, lambda, giving 4 immediately."
+    },
+    "math-q-025cf7f54a8d597a6c7a.prompt": {
+      "text": "Question forty five, twenty twenty five paper, all three sets. If magnitude of a plus b equals magnitude of a minus b, what kind of vectors are a and b? Three seconds."
+    },
+    "math-q-025cf7f54a8d597a6c7a.reveal": {
+      "text": "Answer: Option A, orthogonal vectors."
+    },
+    "math-q-025cf7f54a8d597a6c7a.beat.0": {
+      "text": "Square both sides to convert magnitudes into dot products."
+    },
+    "math-q-025cf7f54a8d597a6c7a.beat.1": {
+      "text": "Expanding gives magnitude a squared plus magnitude b squared plus 2 a dot b on the left, and minus 2 a dot b on the right."
+    },
+    "math-q-025cf7f54a8d597a6c7a.beat.2": {
+      "text": "This simplifies to 4 a dot b equals zero, so a dot b is zero, meaning orthogonal vectors, Option A."
+    },
+    "math-q-025cf7f54a8d597a6c7a.beat.3": {
+      "text": "Exam geometry, a plus b and a minus b are the diagonals of a parallelogram. Equal diagonals mean a rectangle, so the vectors are orthogonal."
+    },
+    "math-q-0df343e6b6150b6193e5.prompt": {
+      "text": "Question forty six, twenty twenty six paper, all three sets. Find m if the points with position vectors minus i minus j plus 2 k, 2 i plus m j plus 5 k, and 3 i plus 11 j plus 6 k are collinear. Three seconds."
+    },
+    "math-q-0df343e6b6150b6193e5.reveal": {
+      "text": "Answer: Option A, 8."
+    },
+    "math-q-0df343e6b6150b6193e5.beat.0": {
+      "text": "Form vectors AB and AC: AB is 3, m plus 1, 3, and AC is 4, 12, 4."
+    },
+    "math-q-0df343e6b6150b6193e5.beat.1": {
+      "text": "Notice AC is 4 times 1, 3, 1, so AB must be 3 times 1, 3, 1."
+    },
+    "math-q-0df343e6b6150b6193e5.beat.2": {
+      "text": "Therefore m plus 1 equals 9, giving m equals 8, Option A."
+    },
+    "math-q-0df343e6b6150b6193e5.beat.3": {
+      "text": "Exam trick, take vector AC between the two known points first to get direction 1, 3, 1 immediately, then m plus 1 equals 9 gives 8."
+    },
+    "math-q-0177105337dc2bde1e1d.prompt": {
+      "text": "Question forty seven, twenty twenty six paper, all three sets. Find p if i cap plus 2 j cap plus 3 k cap is perpendicular to 2 i cap minus p j cap plus k cap. Three seconds."
+    },
+    "math-q-0177105337dc2bde1e1d.reveal": {
+      "text": "Answer: Option C, 5 by 2."
+    },
+    "math-q-0177105337dc2bde1e1d.beat.0": {
+      "text": "For perpendicular vectors, set their dot product to zero."
+    },
+    "math-q-0177105337dc2bde1e1d.beat.1": {
+      "text": "Multiplying components gives 2 minus 2 p plus 3 equals zero."
+    },
+    "math-q-0177105337dc2bde1e1d.beat.2": {
+      "text": "Thus 2 p equals 5, so p equals 5 by 2, Option C."
+    },
+    "math-q-0177105337dc2bde1e1d.beat.3": {
+      "text": "Exam trap, Option D minus 5 by 2 is a sign flip trap. Plugging 5 by 2 back gives 2 minus 5 plus 3 equals zero."
+    },
+    "math-q-110648e149ba62b86fb3.prompt": {
+      "text": "Question forty eight, twenty twenty six paper, all three sets. Find the vector of magnitude 3 making equal angles with the x and y axes and perpendicular to the z axis. Three seconds."
+    },
+    "math-q-110648e149ba62b86fb3.reveal": {
+      "text": "Answer: Option C, 3 root 2 by 2 i cap plus 3 root 2 by 2 j cap."
+    },
+    "math-q-110648e149ba62b86fb3.beat.0": {
+      "text": "Perpendicular to the z axis means no k component, and equal angles with x and y means i and j components are equal."
+    },
+    "math-q-110648e149ba62b86fb3.beat.1": {
+      "text": "From l squared plus l squared equals 1, both l and m equal 1 over root 2, or root 2 by 2."
+    },
+    "math-q-110648e149ba62b86fb3.beat.2": {
+      "text": "Multiplying by 3 gives 3 root 2 by 2 i cap plus 3 root 2 by 2 j cap, Option C."
+    },
+    "math-q-110648e149ba62b86fb3.beat.3": {
+      "text": "Exam trick, Option C is the only choice with equal i and j coefficients and zero k component, instant selection."
+    },
+    "math-q-d195d46e99b5b1972632.prompt": {
+      "text": "Question forty nine, twenty twenty six paper, all three sets. For any two vectors a and b, which of the four vector inequalities is always true? Three seconds."
+    },
+    "math-q-d195d46e99b5b1972632.reveal": {
+      "text": "Answer: Option A, a dot b is less than or equal to magnitude of a times magnitude of b."
+    },
+    "math-q-d195d46e99b5b1972632.beat.0": {
+      "text": "Option A is always true because cos theta is at most 1."
+    },
+    "math-q-d195d46e99b5b1972632.beat.1": {
+      "text": "Options B and D flip the true triangle and cross product inequalities."
+    },
+    "math-q-d195d46e99b5b1972632.beat.2": {
+      "text": "Option C fails immediately whenever b equals minus a."
+    },
+    "math-q-d195d46e99b5b1972632.beat.3": {
+      "text": "Exam check, in 2026 the true Cauchy Schwarz inequality moved to Option A while B and D reversed the standard upper bounds."
+    },
+    "math-q-fe5205b4b1e8ba54b3f7.prompt": {
+      "text": "Question fifty, twenty twenty six paper, all three sets. If 3 i cap minus 2 j cap plus 5 k cap cross 4 i cap plus p j cap plus q k cap equals zero vector, find p and q. Three seconds."
+    },
+    "math-q-fe5205b4b1e8ba54b3f7.reveal": {
+      "text": "Answer: Option B, p equals minus 8 by 3, q equals 20 by 3."
+    },
+    "math-q-fe5205b4b1e8ba54b3f7.beat.0": {
+      "text": "A zero cross product between non-zero vectors means they are parallel, so their components are proportional."
+    },
+    "math-q-fe5205b4b1e8ba54b3f7.beat.1": {
+      "text": "Equate ratios: 3 by 4 equals minus 2 by p equals 5 by q."
+    },
+    "math-q-fe5205b4b1e8ba54b3f7.beat.2": {
+      "text": "Solving gives p equals minus 8 by 3 and q equals 20 by 3, Option B."
+    },
+    "math-q-fe5205b4b1e8ba54b3f7.beat.3": {
+      "text": "Exam trick, skip the 3 by 3 determinant and just multiply 3, minus 2, 5 by 4 by 3 to get minus 8 by 3 and 20 by 3."
+    },
+    "math-q-1c62624dc8caf2d5a0c8.prompt": {
+      "text": "Question fifty one, twenty twenty six paper, all three sets. Three points A 0, 1, 1, B 2, 0, minus 1, and C 1, 0, 3 form triangle ABC. Find its area. Three seconds."
+    },
+    "math-q-1c62624dc8caf2d5a0c8.reveal": {
+      "text": "Answer: Option A, root 53 by 2 square units."
+    },
+    "math-q-1c62624dc8caf2d5a0c8.beat.0": {
+      "text": "Subtract A from B and C to get AB equals 2, minus 1, minus 2, and AC equals 1, minus 1, 2."
+    },
+    "math-q-1c62624dc8caf2d5a0c8.beat.1": {
+      "text": "The cross product determinant evaluates to minus 4 i cap minus 6 j cap minus k cap."
+    },
+    "math-q-1c62624dc8caf2d5a0c8.beat.2": {
+      "text": "Its magnitude is root of 16 plus 36 plus 1 equals root 53, so the triangle area is root 53 by 2, Option A."
+    },
+    "math-q-1c62624dc8caf2d5a0c8.beat.3": {
+      "text": "Exam trap, watch both the half factor and the sign in the j component of the determinant, which distinguishes root 53 from root 11."
+    },
+    "math-q-95084ea5c9ceffd095e3.prompt": {
+      "text": "Question fifty two, twenty twenty six paper, all three sets. Vectors a and b represent the two strips of a Red Cross sign outside a clinic. Find the value of lambda. Three seconds."
+    },
+    "math-q-95084ea5c9ceffd095e3.reveal": {
+      "text": "Answer: Option C, 2 by 5."
+    },
+    "math-q-95084ea5c9ceffd095e3.beat.0": {
+      "text": "The two strips of a Red Cross sign are perpendicular, so their dot product is zero."
+    },
+    "math-q-95084ea5c9ceffd095e3.beat.1": {
+      "text": "Computing the dot product gives 6 minus 8 plus 5 lambda equals zero."
+    },
+    "math-q-95084ea5c9ceffd095e3.beat.2": {
+      "text": "So 5 lambda equals 2, which gives lambda equals 2 by 5, Option C."
+    },
+    "math-q-95084ea5c9ceffd095e3.beat.3": {
+      "text": "Exam trap, Option B 5 by 2 is the reciprocal trap. Divide by 5 to get 2 by 5."
+    },
+    "math-q-7369f66cb0ea3e445bab.prompt": {
+      "text": "Question fifty three, twenty twenty six paper, all three sets. Position vector p of point 24 comma n has magnitude 25. Find n. Three seconds."
+    },
+    "math-q-7369f66cb0ea3e445bab.reveal": {
+      "text": "Answer: Option D, plus or minus 7."
+    },
+    "math-q-7369f66cb0ea3e445bab.beat.0": {
+      "text": "The magnitude of 24 i cap plus n j cap is root of 24 squared plus n squared, which equals 25."
+    },
+    "math-q-7369f66cb0ea3e445bab.beat.1": {
+      "text": "Squaring gives n squared equals 25 squared minus 24 squared, which by difference of squares is 1 times 49 equals 49."
+    },
+    "math-q-7369f66cb0ea3e445bab.beat.2": {
+      "text": "Taking the square root gives n equals plus or minus 7, Option D."
+    },
+    "math-q-7369f66cb0ea3e445bab.beat.3": {
+      "text": "Exam trick, 7, 24, 25 is a classic Pythagorean triple, and 25 plus 24 equals 49 immediately gives plus or minus 7."
+    },
+    "sec_ar.narration": {
+      "text": "Section B: seven Assertion Reason board MCQs, covering fifteen paper occurrences across scalar versus vector products, orthogonality, projections, and Lagrange's identity. Verify both statements and the explanation link."
+    },
+    "math-q-4728f8e2fa7b46c6e7f1.prompt": {
+      "text": "Assertion Reason one, twenty twenty four paper. Assertion: b dot c times vector a is a scalar quantity. Reason: Dot product of two vectors is a scalar quantity. Three seconds."
+    },
+    "math-q-4728f8e2fa7b46c6e7f1.reveal": {
+      "text": "Answer: Option D, Assertion is false, but Reason is true."
+    },
+    "math-q-4728f8e2fa7b46c6e7f1.beat.0": {
+      "text": "First, b dot c is a scalar number k, and multiplying scalar k by vector a gives a vector, so Assertion A is false."
+    },
+    "math-q-4728f8e2fa7b46c6e7f1.beat.1": {
+      "text": "Reason R states that the dot product of two vectors is a scalar quantity, which is true."
+    },
+    "math-q-4728f8e2fa7b46c6e7f1.beat.2": {
+      "text": "Since Assertion is false and Reason is true, the answer is Option D."
+    },
+    "math-q-4728f8e2fa7b46c6e7f1.beat.3": {
+      "text": "Exam check, track the final outer object: b dot c is scalar, so multiplying it by vector a produces a vector."
+    },
+    "math-q-5d65b4f2abe3105108d6.prompt": {
+      "text": "Assertion Reason two, twenty twenty four paper, two sets. Assertion: For non-zero vectors a and b, a dot b equals b dot a. Reason: a cross b equals b cross a. Three seconds."
+    },
+    "math-q-5d65b4f2abe3105108d6.reveal": {
+      "text": "Answer: Option C, Assertion is true, but Reason is false."
+    },
+    "math-q-5d65b4f2abe3105108d6.beat.0": {
+      "text": "Dot product equals magnitude a times magnitude b times cos theta, so it is commutative, making Assertion A true."
+    },
+    "math-q-5d65b4f2abe3105108d6.beat.1": {
+      "text": "Cross product is anti-commutative, a cross b equals minus b cross a, so Reason R is false."
+    },
+    "math-q-5d65b4f2abe3105108d6.beat.2": {
+      "text": "Since Assertion is true and Reason is false, the answer is Option C."
+    },
+    "math-q-5d65b4f2abe3105108d6.beat.3": {
+      "text": "Exam rule, dot product commutes while cross product flips sign upon swapping order."
+    },
+    "math-q-4f6e26172de178d32327.prompt": {
+      "text": "Assertion Reason three, twenty twenty four paper. Assertion: For any non-zero unit vector a, a dot minus a equals minus a dot a equals minus 1. Reason: The angle between a and minus a is pi by 2. Three seconds."
+    },
+    "math-q-4f6e26172de178d32327.reveal": {
+      "text": "Answer: Option C, Assertion is true, but Reason is false."
+    },
+    "math-q-4f6e26172de178d32327.beat.0": {
+      "text": "For a unit vector a, a dot minus a equals minus magnitude a squared equals minus 1, so Assertion A is true."
+    },
+    "math-q-4f6e26172de178d32327.beat.1": {
+      "text": "The angle between opposite vectors a and minus a is pi, 180 degrees, not pi by 2, so Reason R is false."
+    },
+    "math-q-4f6e26172de178d32327.beat.2": {
+      "text": "Therefore Assertion is true and Reason is false, Option C."
+    },
+    "math-q-4f6e26172de178d32327.beat.3": {
+      "text": "Exam check, opposite vectors make angle pi where cosine is minus 1, whereas pi by 2 would give zero."
+    },
+    "math-q-07916982ce848ce4d8ef.prompt": {
+      "text": "Assertion Reason four, twenty twenty four paper, two sets. Assertion: Projection of a on b is the same as projection of b on a. Reason: Angle between a and b is numerically the same as angle between b and a. Three seconds."
+    },
+    "math-q-07916982ce848ce4d8ef.reveal": {
+      "text": "Answer: Option D, Assertion is false, but Reason is true."
+    },
+    "math-q-07916982ce848ce4d8ef.beat.0": {
+      "text": "Projection of a on b divides by magnitude of b, while projection of b on a divides by magnitude of a, so Assertion A is false in general."
+    },
+    "math-q-07916982ce848ce4d8ef.beat.1": {
+      "text": "Numerically, the angle between a and b is identical to the angle between b and a, so Reason R is true."
+    },
+    "math-q-07916982ce848ce4d8ef.beat.2": {
+      "text": "Since Assertion is false and Reason is true, the answer is Option D."
+    },
+    "math-q-07916982ce848ce4d8ef.beat.3": {
+      "text": "Exam example, projection of i cap on 2 i cap is 1, while projection of 2 i cap on i cap is 2, proving Assertion A is false."
+    },
+    "math-q-0beb96eeaf7353a6b204.prompt": {
+      "text": "Assertion Reason five, twenty twenty four paper, all three sets. Assertion: The given three vectors a, b, and c represent the sides of a right angled triangle. Reason: Three non-zero non-collinear vectors form a triangle if their resultant is zero or sum of two equals the third. Three seconds."
+    },
+    "math-q-0beb96eeaf7353a6b204.reveal": {
+      "text": "Answer: Option B, both Assertion and Reason are true, but Reason is not the correct explanation."
+    },
+    "math-q-0beb96eeaf7353a6b204.beat.0": {
+      "text": "First, a plus c equals b, and Reason R correctly states the triangle law condition, so R is true."
+    },
+    "math-q-0beb96eeaf7353a6b204.beat.1": {
+      "text": "Next, a dot c equals 24 minus 8 minus 16 equals zero, so a and c are perpendicular, making Assertion A true."
+    },
+    "math-q-0beb96eeaf7353a6b204.beat.2": {
+      "text": "However, Reason R only explains how vectors form a triangle, not why it has a right angle, so Option B."
+    },
+    "math-q-0beb96eeaf7353a6b204.beat.3": {
+      "text": "Exam key, since Reason R omits Pythagoras and dot product zero, it cannot explain why the triangle is right angled, giving Option B."
+    },
+    "math-q-14d6a6544a31e7b2a2a9.prompt": {
+      "text": "Assertion Reason six, twenty twenty six paper, all three sets. Assertion: Magnitude of a cross b squared plus a dot b squared equals magnitude a squared times magnitude b squared. Reason: Magnitude of a cross b equals a dot b times tan theta, theta not equal to pi by 2. Three seconds."
+    },
+    "math-q-14d6a6544a31e7b2a2a9.reveal": {
+      "text": "Answer: Option B, both Assertion and Reason are true, but Reason is not the correct explanation."
+    },
+    "math-q-14d6a6544a31e7b2a2a9.beat.0": {
+      "text": "By factoring magnitude a squared b squared times sin squared plus cos squared equals 1, Assertion A is true."
+    },
+    "math-q-14d6a6544a31e7b2a2a9.beat.1": {
+      "text": "For Reason R, cos theta times tan theta simplifies to sin theta, which is non-negative on zero to pi, so R is also true."
+    },
+    "math-q-14d6a6544a31e7b2a2a9.beat.2": {
+      "text": "However Reason R is undefined at pi by 2 and does not prove Lagrange's identity, so Option B."
+    },
+    "math-q-14d6a6544a31e7b2a2a9.beat.3": {
+      "text": "Exam subtlety, even for obtuse angles two minus signs from cos and tan cancel, so Reason R is true, making Option B exact."
+    },
+    "math-q-27e220714566f719883d.prompt": {
+      "text": "Assertion Reason seven, twenty twenty six paper, all three sets. Assertion: Vectors a and minus 2 a, where a is non-zero, are collinear vectors. Reason: a dot minus 2 a equals zero. Three seconds."
+    },
+    "math-q-27e220714566f719883d.reveal": {
+      "text": "Answer: Option C, Assertion is true, but Reason is false."
+    },
+    "math-q-27e220714566f719883d.beat.0": {
+      "text": "Since minus 2 a is a scalar multiple of a, the two vectors are collinear, so Assertion A is true."
+    },
+    "math-q-27e220714566f719883d.beat.1": {
+      "text": "Meanwhile, a dot minus 2 a equals minus 2 magnitude a squared, which is non-zero since a is non-zero, so Reason R is false."
+    },
+    "math-q-27e220714566f719883d.beat.2": {
+      "text": "Since Assertion is true and Reason is false, the answer is Option C."
+    },
+    "math-q-27e220714566f719883d.beat.3": {
+      "text": "Exam rule, collinear vectors have zero cross product, not zero dot product. Here dot product is minus 2 a squared, Option C."
+    },
+    "outro": {
+      "text": "That wraps up all sixty unique one mark board questions from Chapter Ten, Vector Algebra, covering all one hundred and twenty three paper occurrences from twenty twenty three to twenty twenty six. Keep four quick rules sharp: subtract terminal minus initial carefully, check dot equals zero for perpendicularity, divide by magnitude squared for projection vectors, and include half when computing triangle area. See you in Part Two for the subjective board questions."
+    }
+  }
+}

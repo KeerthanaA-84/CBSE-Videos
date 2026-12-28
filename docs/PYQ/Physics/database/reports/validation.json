@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "source_pdfs_opened": 0,
+  "questions_checked": 2289,
+  "paper_shards_checked": 78,
+  "unique_images_checked": 6116,
+  "targeted_answer_checks": 3,
+  "checks": [
+    "JSON parsing",
+    "unique IDs",
+    "complete question/answer content",
+    "source year/full-set/question pairing",
+    "contiguous question numbering",
+    "printed exam-pattern marks totals",
+    "all extraction boundaries present",
+    "marks and MCQ categories",
+    "every filter index pointer and count",
+    "every image hash, dimensions and decoding",
+    "source-page/crop references",
+    "all paper shard hashes",
+    "targeted answer sanity samples"
+  ],
+  "review_warnings": {
+    "text_and_formula_transcription_not_manually_verified": 2289,
+    "chapter_classification_not_manually_verified": 2289,
+    "ocr_used_check_local_source_images": 2237,
+    "mcq_key_option_requires_image_review": 484,
+    "marking_scheme_concession_or_printing_error": 64,
+    "chapter_unclassified": 87
+  },
+  "errors": []
+}

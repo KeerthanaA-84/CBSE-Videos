@@ -1,0 +1,1020 @@
+{
+  "schema_version": "2.0.0",
+  "subject": "Physics",
+  "subject_code": "042",
+  "mode": "textbook",
+  "chapter_id": "book_mindmap",
+  "chapter_number": 0,
+  "chapter_title": "Class 12 Physics: The Big Picture",
+  "subtitle": "CBSE Class XII Physics • Cinematic 14-Chapter Mind Map & Fundamentals Journey",
+  "merged_filename": "Class12_Physics_Mindmap_en.mp4",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "theme": {
+    "preset": "blackboard"
+  },
+  "intro": {
+    "clip_id": "intro",
+    "narration_key": "intro",
+    "badge": "THE LAST BENCH • CBSE CLASS XII PHYSICS",
+    "chapter_tag": "14 CHAPTERS • 3 WORLDS • 1 CONTINUOUS STORY",
+    "title": "Physics Big Picture",
+    "tagline": "From Electric Fields & Light Waves to Quantum Atoms, Nuclei & Microchips"
+  },
+  "items": [
+    {
+      "id": "physics_big_picture",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "BIG PICTURE",
+      "topic_tag": "WHAT CLASS 12 PHYSICS TEACHES",
+      "summary_badge": "3 WORLDS • 14 CHAPTERS",
+      "diagram": {
+        "kind": "mindmap_journey",
+        "title": "CLASS 12 PHYSICS • MASTER MIND MAP",
+        "initial_camera": {
+          "focus": "all",
+          "zoom": 1.0
+        },
+        "nodes": [
+          {
+            "id": "hub",
+            "kind": "hub",
+            "x": 0.5,
+            "y": 0.085,
+            "w": 0.62,
+            "h": 0.1,
+            "accent": "teal",
+            "title": "CLASS 12 PHYSICS",
+            "subtitle": "Fields & Electromagnetism • Optics & Waves • Quantum & Electronics"
+          },
+          {
+            "id": "p_em_bg",
+            "kind": "pillar_bg",
+            "x": 0.175,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "teal"
+          },
+          {
+            "id": "p_opt_bg",
+            "kind": "pillar_bg",
+            "x": 0.5,
+            "y": 0.565,
+            "w": 0.29,
+            "h": 0.78,
+            "accent": "gold"
+          },
+          {
+            "id": "p_mod_bg",
+            "kind": "pillar_bg",
+            "x": 0.825,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "emerald"
+          },
+          {
+            "id": "p_em",
+            "kind": "pillar",
+            "pillar": "p_em_bg",
+            "x": 0.175,
+            "y": 0.23,
+            "w": 0.27,
+            "h": 0.088,
+            "accent": "teal",
+            "icon": "bolt",
+            "title": "1. ELECTROMAGNETISM",
+            "subtitle": "Charges, currents & EM waves"
+          },
+          {
+            "id": "p_opt",
+            "kind": "pillar",
+            "pillar": "p_opt_bg",
+            "x": 0.5,
+            "y": 0.23,
+            "w": 0.26,
+            "h": 0.088,
+            "accent": "gold",
+            "icon": "ring",
+            "title": "2. OPTICS",
+            "subtitle": "Light as rays & waves"
+          },
+          {
+            "id": "p_mod",
+            "kind": "pillar",
+            "pillar": "p_mod_bg",
+            "x": 0.825,
+            "y": 0.23,
+            "w": 0.27,
+            "h": 0.088,
+            "accent": "emerald",
+            "icon": "atom",
+            "title": "3. MODERN & CHIPS",
+            "subtitle": "Photons, atoms & semiconductors"
+          },
+          {
+            "id": "p1",
+            "kind": "unit",
+            "pillar": "p_em_bg",
+            "x": 0.175,
+            "y": 0.365,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 1–2",
+            "title": "Charges, Fields & Capacitors",
+            "prereq": "Vectors & work-energy",
+            "real_life": "Lightning & touchscreens"
+          },
+          {
+            "id": "p3",
+            "kind": "unit",
+            "pillar": "p_em_bg",
+            "x": 0.175,
+            "y": 0.525,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 3",
+            "title": "Current Electricity",
+            "prereq": "Potential V & Ohm's law",
+            "real_life": "Circuits & batteries"
+          },
+          {
+            "id": "p4",
+            "kind": "unit",
+            "pillar": "p_em_bg",
+            "x": 0.175,
+            "y": 0.685,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 4–5",
+            "title": "Magnetism & Matter",
+            "prereq": "Cross product & current",
+            "real_life": "Motors & MRI magnets"
+          },
+          {
+            "id": "p6",
+            "kind": "unit",
+            "pillar": "p_em_bg",
+            "x": 0.175,
+            "y": 0.845,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 6–8",
+            "title": "EMI, AC & EM Waves",
+            "prereq": "Flux, trig & phasors",
+            "real_life": "Wind grid & 5G/Wi-Fi"
+          },
+          {
+            "id": "p9",
+            "kind": "unit",
+            "pillar": "p_opt_bg",
+            "x": 0.5,
+            "y": 0.45,
+            "w": 0.26,
+            "h": 0.175,
+            "accent": "gold",
+            "badge": "CH 9",
+            "title": "Ray Optics & Instruments",
+            "prereq": "Geometry & Snell's law",
+            "real_life": "Cameras, telescopes & fiber"
+          },
+          {
+            "id": "p10",
+            "kind": "unit",
+            "pillar": "p_opt_bg",
+            "x": 0.5,
+            "y": 0.71,
+            "w": 0.26,
+            "h": 0.175,
+            "accent": "gold",
+            "badge": "CH 10",
+            "title": "Wave Optics",
+            "prereq": "EM waves & superposition",
+            "real_life": "Rainbows & polarized glass"
+          },
+          {
+            "id": "p11",
+            "kind": "unit",
+            "pillar": "p_mod_bg",
+            "x": 0.825,
+            "y": 0.365,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 11",
+            "title": "Dual Nature (Photons)",
+            "prereq": "Energy & wave frequency",
+            "real_life": "Solar panels & sensors"
+          },
+          {
+            "id": "p12",
+            "kind": "unit",
+            "pillar": "p_mod_bg",
+            "x": 0.825,
+            "y": 0.525,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 12",
+            "title": "Atoms & Spectra",
+            "prereq": "Ch 1–2 + de Broglie waves",
+            "real_life": "Neon signs & star spectra"
+          },
+          {
+            "id": "p13",
+            "kind": "unit",
+            "pillar": "p_mod_bg",
+            "x": 0.825,
+            "y": 0.685,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 13",
+            "title": "Nuclei & Binding Energy",
+            "prereq": "E = mc² & decay",
+            "real_life": "Nuclear power & Sun"
+          },
+          {
+            "id": "p14",
+            "kind": "unit",
+            "pillar": "p_mod_bg",
+            "x": 0.825,
+            "y": 0.845,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "coral",
+            "badge": "CH 14",
+            "title": "Semiconductors",
+            "prereq": "Energy bands & Ch 3",
+            "real_life": "Microchips, LEDs & phones"
+          }
+        ],
+        "edges": [
+          {
+            "from": "hub",
+            "to": "p_em",
+            "accent": "teal"
+          },
+          {
+            "from": "hub",
+            "to": "p_opt",
+            "accent": "gold"
+          },
+          {
+            "from": "hub",
+            "to": "p_mod",
+            "accent": "emerald"
+          },
+          {
+            "from": "p1",
+            "to": "p3",
+            "accent": "teal"
+          },
+          {
+            "from": "p3",
+            "to": "p4",
+            "accent": "teal"
+          },
+          {
+            "from": "p4",
+            "to": "p6",
+            "accent": "teal"
+          },
+          {
+            "from": "p9",
+            "to": "p10",
+            "accent": "gold"
+          },
+          {
+            "from": "p11",
+            "to": "p12",
+            "accent": "emerald"
+          },
+          {
+            "from": "p12",
+            "to": "p13",
+            "accent": "emerald"
+          },
+          {
+            "from": "p13",
+            "to": "p14",
+            "accent": "coral"
+          },
+          {
+            "from": "p6",
+            "to": "p9",
+            "style": "bridge",
+            "accent": "gold",
+            "label": "Light = EM Wave"
+          },
+          {
+            "from": "p10",
+            "to": "p11",
+            "style": "bridge",
+            "accent": "emerald",
+            "label": "Wave → Particle"
+          },
+          {
+            "from": "p3",
+            "to": "p14",
+            "style": "bridge",
+            "accent": "coral",
+            "label": "Circuits → Diodes"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "physics_big_picture.beat.0",
+          "tag": "THE CORE IDEA",
+          "accent": "teal",
+          "camera": {
+            "focus": "all",
+            "zoom": 1.0
+          },
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Electromagnetism (Ch 1–8)  →  Optics (Ch 9–10)  →  Quantum, Nuclei & Chips (Ch 11–14)"
+            }
+          ],
+          "sub": "Class 12 Physics tells one epic story: how electric charges create light waves, quantum atoms, and modern electronics."
+        },
+        {
+          "narration_key": "physics_big_picture.beat.1",
+          "tag": "WORLD 1 • CHARGES TO WAVES",
+          "accent": "teal",
+          "camera": {
+            "focus": "p_em_bg",
+            "x": 0.19,
+            "y": 0.56,
+            "zoom": 1.44
+          },
+          "highlight_nodes": [
+            "p_em",
+            "p1",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Static Charge (Ch 1–2)  →  Moving Current (Ch 3)  →  Magnetism (Ch 4–5)  →  EM Waves (Ch 6–8)"
+            }
+          ],
+          "sub": "Notice the sequence: rest charges make E-fields, steady currents make B-fields, and accelerating charges radiate light!"
+        }
+      ]
+    },
+    {
+      "id": "physics_world1_em",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "WORLD 1 • CH 1–8",
+      "topic_tag": "ELECTRICITY, MAGNETISM & ELECTROMAGNETIC WAVES",
+      "summary_badge": "CHARGE → CURRENT → WAVES",
+      "diagram": {
+        "kind": "cinema_stage",
+        "preset": "electro_fields",
+        "title": "CH 1 & CH 2: ELECTROSTATICS, POTENTIAL & CAPACITANCE",
+        "equation": "F = k q₁q₂ / r²   •   C = Q / V   •   U = ½ CV²",
+        "prereq": "Vector Addition • Work & Potential Energy • Gauss Flux",
+        "real_life": "Lightning Storms • Capacitive Touchscreens • Capacitors",
+        "real_life_images": [
+          {
+            "src": "assets/rl_lightning.jpg",
+            "label": "Lightning (Electric Breakdown)"
+          },
+          {
+            "src": "assets/rl_touchscreen_cap.jpg",
+            "label": "Capacitive Touchscreens"
+          },
+          {
+            "src": "assets/rl_capacitor_board.jpg",
+            "label": "Energy Storage Capacitors"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "physics_world1_em.beat.0",
+          "tag": "CH 1–2 • ELECTROSTATICS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Charges at Rest  ⇒  Electric Field E  &  Potential V  &  Energy in Capacitors"
+            }
+          ],
+          "sub": "Start with charges at rest: fields push charges, potential measures energy per charge, and capacitors store that energy."
+        },
+        {
+          "narration_key": "physics_world1_em.beat.1",
+          "tag": "CH 3–5 • CURRENT & MAGNETISM",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "V = IR (Ch 3)   ⇒   F⃗ = q(v⃗ × B⃗) (Ch 4–5)"
+            }
+          ],
+          "sub": "Let charges flow and you get Current (Ch 3); moving charges automatically create Magnetic Fields (Ch 4–5)!",
+          "diagram": {
+            "kind": "cinema_stage",
+            "preset": "circuits_mag",
+            "title": "CH 3 TO CH 5: CURRENT ELECTRICITY & MAGNETISM",
+            "equation": "Kirchhoff Loops  •  Biot-Savart & Ampere Law",
+            "prereq": "Potential Difference • Cross Product (Right-Hand Rule)",
+            "real_life": "Home Circuits • Electric Motors • Hospital MRI Magnets",
+            "real_life_images": [
+              {
+                "src": "assets/rl_circuit_board.jpg",
+                "label": "Electric Circuits & Current"
+              },
+              {
+                "src": "assets/rl_electric_motor.jpg",
+                "label": "Copper Coils & Motors"
+              },
+              {
+                "src": "assets/rl_mri_magnet.jpg",
+                "label": "MRI Superconducting Magnets"
+              }
+            ]
+          }
+        },
+        {
+          "narration_key": "physics_world1_em.beat.2",
+          "tag": "CH 6–8 • EMI, AC & EM WAVES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "ε = −dΦ_B / dt (Ch 6)   →   AC Phasors (Ch 7)   →   E ⊥ B Light Waves (Ch 8)"
+            }
+          ],
+          "sub": "Change a magnetic field to induce voltage (EMI & AC), and E + B lock together as self-sustaining Electromagnetic Waves!",
+          "diagram": {
+            "kind": "cinema_stage",
+            "preset": "emi_waves",
+            "title": "CH 6 TO CH 8: ELECTROMAGNETIC INDUCTION, AC & EM WAVES",
+            "equation": "c = 1 / √(μ₀ε₀) = 3 × 10⁸ m/s",
+            "prereq": "Magnetic Flux • Trigonometry & Phasors • Calculus Derivatives",
+            "real_life": "Wind Turbines • Transformers • 5G, Wi-Fi & X-Rays",
+            "real_life_images": [
+              {
+                "src": "assets/rl_wind_solar.jpg",
+                "label": "Wind Turbine AC Generators"
+              },
+              {
+                "src": "assets/rl_transformer_grid.jpg",
+                "label": "AC Power Transformers"
+              },
+              {
+                "src": "assets/rl_5g_tower.jpg",
+                "label": "5G & Wireless EM Waves"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "physics_world2_optics",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "WORLD 2 • CH 9–10",
+      "topic_tag": "RAY OPTICS & WAVE OPTICS",
+      "summary_badge": "GEOMETRY → INTERFERENCE",
+      "diagram": {
+        "kind": "cinema_stage",
+        "preset": "optics_rays",
+        "title": "CH 9: RAY OPTICS & OPTICAL INSTRUMENTS",
+        "equation": "1/f = 1/v − 1/u   •   n₁ sin i = n₂ sin r",
+        "prereq": "Geometry & Snell's Law • EM Waves (Ch 8)",
+        "real_life": "Camera Lenses • Optical Fiber Internet • Telescopes",
+        "real_life_images": [
+          {
+            "src": "assets/rl_camera_optics.jpg",
+            "label": "Camera Lens Optics"
+          },
+          {
+            "src": "assets/rl_fiber_optics.jpg",
+            "label": "Optical Fiber Internet"
+          },
+          {
+            "src": "assets/rl_telescope_optics.jpg",
+            "label": "Astronomical Telescopes"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "physics_world2_optics.beat.0",
+          "tag": "CH 9 • RAY OPTICS",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Straight Rays  ⇒  Mirrors, Lenses, Total Internal Reflection & Telescopes"
+            }
+          ],
+          "sub": "Chapter 8 proves light is an EM wave. When objects are large, Ch 9 treats light as straight rays to design lenses and fiber optics."
+        },
+        {
+          "narration_key": "physics_world2_optics.beat.1",
+          "tag": "CH 10 • WAVE OPTICS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Tiny Slits  ⇒  Interference Fringes + Diffraction + Polarization"
+            }
+          ],
+          "sub": "Shrink to tiny slits and light reveals its wave nature — interfering into bright bands and polarizing glare.",
+          "diagram": {
+            "kind": "cinema_stage",
+            "preset": "optics_rays",
+            "title": "CH 10: WAVE OPTICS — INTERFERENCE, DIFFRACTION & POLARIZATION",
+            "equation": "Fringe Width β = λD / d   •   Malus' Law: I = I₀ cos²θ",
+            "prereq": "EM Waves (Ch 8) • Phase Superposition • Trigonometry",
+            "real_life": "Rainbows & Soap Films • Anti-Glare Polarized Glasses",
+            "real_life_images": [
+              {
+                "src": "assets/rl_rainbow_wave.jpg",
+                "label": "Dispersion & Wave Optics"
+              },
+              {
+                "src": "assets/rl_polarized_glasses.jpg",
+                "label": "Polarized Sunglasses"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "physics_world3_modern",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "WORLD 3 • CH 11–14",
+      "topic_tag": "QUANTUM PHOTONS, ATOMS, NUCLEI & SEMICONDUCTORS",
+      "summary_badge": "PHOTONS → ATOMS → MICROCHIPS",
+      "diagram": {
+        "kind": "cinema_stage",
+        "preset": "quantum_nuclei",
+        "title": "CH 11 TO CH 13: DUAL NATURE, BOHR ATOMS & NUCLEAR ENERGY",
+        "equation": "E = hν   •   λ = h/p   •   ΔE = Δm·c²",
+        "prereq": "Energy Conservation • Electrostatics (Ch 1) • Wave Frequency",
+        "real_life": "Solar Panels • Neon Spectra • Nuclear Power & Sunlight",
+        "real_life_images": [
+          {
+            "src": "assets/rl_wind_solar.jpg",
+            "label": "Solar Cells (Photoelectric)"
+          },
+          {
+            "src": "assets/rl_neon_spectra.jpg",
+            "label": "Neon Atomic Spectra"
+          },
+          {
+            "src": "assets/rl_nuclear_plant.jpg",
+            "label": "Nuclear Binding Energy"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "physics_world3_modern.beat.0",
+          "tag": "CH 11–13 • QUANTUM & NUCLEI",
+          "accent": "emerald",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Light Packets (Ch 11)  →  Quantized Atoms (Ch 12)  →  Nuclear E = mc² (Ch 13)"
+            }
+          ],
+          "sub": "Light also behaves as photon particles! That unlocks quantized electron orbits in atoms and colossal binding energy inside nuclei."
+        },
+        {
+          "narration_key": "physics_world3_modern.beat.1",
+          "tag": "CH 14 • SEMICONDUCTORS",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "p-type + n-type  ⇒  p–n Junction Diode  →  Rectifiers, LEDs & Microchips"
+            }
+          ],
+          "sub": "Finally, quantum energy bands meet Ch 3 circuits in Semiconductors — powering every LED, charger, and smartphone!",
+          "diagram": {
+            "kind": "cinema_stage",
+            "preset": "semiconductors",
+            "title": "CH 14: SEMICONDUCTOR ELECTRONICS — THE DIGITAL WORLD",
+            "equation": "Doping (p & n) → p–n Junction → AC to DC Rectifier",
+            "prereq": "Current Circuits (Ch 3) • Atomic Energy Levels (Ch 12)",
+            "real_life": "Smartphone Microchips • LED Bulbs • Power Electronics",
+            "real_life_images": [
+              {
+                "src": "assets/rl_microchip.jpg",
+                "label": "Silicon Microchips"
+              },
+              {
+                "src": "assets/rl_led_lights.jpg",
+                "label": "Semiconductor LEDs"
+              },
+              {
+                "src": "assets/rl_smartphone_chip.jpg",
+                "label": "Smartphones & Electronics"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "physics_master_journey",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "STUDY BLUEPRINT",
+      "topic_tag": "CONTINUOUS CAMERA JOURNEY • ALL 14 CHAPTERS",
+      "summary_badge": "14 CHAPTERS • 1 STORY",
+      "diagram": {
+        "kind": "mindmap_journey",
+        "title": "CLASS 12 PHYSICS • STUDY SEQUENCE & CONNECTIONS",
+        "initial_camera": {
+          "focus": "all",
+          "zoom": 1.0
+        },
+        "nodes": [
+          {
+            "id": "hub",
+            "kind": "hub",
+            "x": 0.5,
+            "y": 0.085,
+            "w": 0.62,
+            "h": 0.1,
+            "accent": "teal",
+            "title": "CLASS 12 PHYSICS",
+            "subtitle": "Fields & Electromagnetism • Optics & Waves • Quantum & Electronics"
+          },
+          {
+            "id": "p_em_bg",
+            "kind": "pillar_bg",
+            "x": 0.175,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "teal"
+          },
+          {
+            "id": "p_opt_bg",
+            "kind": "pillar_bg",
+            "x": 0.5,
+            "y": 0.565,
+            "w": 0.29,
+            "h": 0.78,
+            "accent": "gold"
+          },
+          {
+            "id": "p_mod_bg",
+            "kind": "pillar_bg",
+            "x": 0.825,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "emerald"
+          },
+          {
+            "id": "p_em",
+            "kind": "pillar",
+            "pillar": "p_em_bg",
+            "x": 0.175,
+            "y": 0.23,
+            "w": 0.27,
+            "h": 0.088,
+            "accent": "teal",
+            "icon": "bolt",
+            "title": "1. ELECTROMAGNETISM",
+            "subtitle": "Charges, currents & EM waves"
+          },
+          {
+            "id": "p_opt",
+            "kind": "pillar",
+            "pillar": "p_opt_bg",
+            "x": 0.5,
+            "y": 0.23,
+            "w": 0.26,
+            "h": 0.088,
+            "accent": "gold",
+            "icon": "ring",
+            "title": "2. OPTICS",
+            "subtitle": "Light as rays & waves"
+          },
+          {
+            "id": "p_mod",
+            "kind": "pillar",
+            "pillar": "p_mod_bg",
+            "x": 0.825,
+            "y": 0.23,
+            "w": 0.27,
+            "h": 0.088,
+            "accent": "emerald",
+            "icon": "atom",
+            "title": "3. MODERN & CHIPS",
+            "subtitle": "Photons, atoms & semiconductors"
+          },
+          {
+            "id": "p1",
+            "kind": "unit",
+            "pillar": "p_em_bg",
+            "x": 0.175,
+            "y": 0.365,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 1–2",
+            "title": "Charges, Fields & Capacitors",
+            "prereq": "Vectors & work-energy",
+            "real_life": "Lightning & touchscreens"
+          },
+          {
+            "id": "p3",
+            "kind": "unit",
+            "pillar": "p_em_bg",
+            "x": 0.175,
+            "y": 0.525,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 3",
+            "title": "Current Electricity",
+            "prereq": "Potential V & Ohm's law",
+            "real_life": "Circuits & batteries"
+          },
+          {
+            "id": "p4",
+            "kind": "unit",
+            "pillar": "p_em_bg",
+            "x": 0.175,
+            "y": 0.685,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 4–5",
+            "title": "Magnetism & Matter",
+            "prereq": "Cross product & current",
+            "real_life": "Motors & MRI magnets"
+          },
+          {
+            "id": "p6",
+            "kind": "unit",
+            "pillar": "p_em_bg",
+            "x": 0.175,
+            "y": 0.845,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 6–8",
+            "title": "EMI, AC & EM Waves",
+            "prereq": "Flux, trig & phasors",
+            "real_life": "Wind grid & 5G/Wi-Fi"
+          },
+          {
+            "id": "p9",
+            "kind": "unit",
+            "pillar": "p_opt_bg",
+            "x": 0.5,
+            "y": 0.45,
+            "w": 0.26,
+            "h": 0.175,
+            "accent": "gold",
+            "badge": "CH 9",
+            "title": "Ray Optics & Instruments",
+            "prereq": "Geometry & Snell's law",
+            "real_life": "Cameras, telescopes & fiber"
+          },
+          {
+            "id": "p10",
+            "kind": "unit",
+            "pillar": "p_opt_bg",
+            "x": 0.5,
+            "y": 0.71,
+            "w": 0.26,
+            "h": 0.175,
+            "accent": "gold",
+            "badge": "CH 10",
+            "title": "Wave Optics",
+            "prereq": "EM waves & superposition",
+            "real_life": "Rainbows & polarized glass"
+          },
+          {
+            "id": "p11",
+            "kind": "unit",
+            "pillar": "p_mod_bg",
+            "x": 0.825,
+            "y": 0.365,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 11",
+            "title": "Dual Nature (Photons)",
+            "prereq": "Energy & wave frequency",
+            "real_life": "Solar panels & sensors"
+          },
+          {
+            "id": "p12",
+            "kind": "unit",
+            "pillar": "p_mod_bg",
+            "x": 0.825,
+            "y": 0.525,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 12",
+            "title": "Atoms & Spectra",
+            "prereq": "Ch 1–2 + de Broglie waves",
+            "real_life": "Neon signs & star spectra"
+          },
+          {
+            "id": "p13",
+            "kind": "unit",
+            "pillar": "p_mod_bg",
+            "x": 0.825,
+            "y": 0.685,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 13",
+            "title": "Nuclei & Binding Energy",
+            "prereq": "E = mc² & decay",
+            "real_life": "Nuclear power & Sun"
+          },
+          {
+            "id": "p14",
+            "kind": "unit",
+            "pillar": "p_mod_bg",
+            "x": 0.825,
+            "y": 0.845,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "coral",
+            "badge": "CH 14",
+            "title": "Semiconductors",
+            "prereq": "Energy bands & Ch 3",
+            "real_life": "Microchips, LEDs & phones"
+          }
+        ],
+        "edges": [
+          {
+            "from": "p1",
+            "to": "p3",
+            "accent": "teal"
+          },
+          {
+            "from": "p3",
+            "to": "p4",
+            "accent": "teal"
+          },
+          {
+            "from": "p4",
+            "to": "p6",
+            "accent": "teal"
+          },
+          {
+            "from": "p9",
+            "to": "p10",
+            "accent": "gold"
+          },
+          {
+            "from": "p11",
+            "to": "p12",
+            "accent": "emerald"
+          },
+          {
+            "from": "p12",
+            "to": "p13",
+            "accent": "emerald"
+          },
+          {
+            "from": "p13",
+            "to": "p14",
+            "accent": "coral"
+          },
+          {
+            "from": "p6",
+            "to": "p9",
+            "style": "bridge",
+            "accent": "gold",
+            "label": "Light = EM Wave"
+          },
+          {
+            "from": "p10",
+            "to": "p11",
+            "style": "bridge",
+            "accent": "emerald",
+            "label": "Wave → Particle"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "physics_master_journey.beat.0",
+          "tag": "PHASE 1 • FIELDS",
+          "accent": "teal",
+          "camera": {
+            "focus": "p_em_bg",
+            "x": 0.19,
+            "y": 0.56,
+            "zoom": 1.48
+          },
+          "highlight_nodes": [
+            "p_em",
+            "p1",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Part 1 Story:  Static Charges  →  Currents  →  Magnetism  →  Induction & Light"
+            }
+          ],
+          "sub": "Master vectors, flux, and right-hand rules in Chapters 1–4 and Chapters 5–8 become effortless!"
+        },
+        {
+          "narration_key": "physics_master_journey.beat.1",
+          "tag": "PHASE 2 • OPTICS",
+          "accent": "gold",
+          "camera": {
+            "focus": "p_opt_bg",
+            "x": 0.5,
+            "y": 0.58,
+            "zoom": 1.5
+          },
+          "highlight_nodes": [
+            "p_opt",
+            "p9",
+            "p10"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Optics Bridge:  Ray Geometry (Ch 9)  +  Wave Interference (Ch 10)"
+            }
+          ],
+          "sub": "Draw clean ray diagrams first, then switch to phase difference for interference and diffraction."
+        },
+        {
+          "narration_key": "physics_master_journey.beat.2",
+          "tag": "PHASE 3 • MODERN & ALL",
+          "accent": "emerald",
+          "camera": {
+            "focus": "all",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1.0
+          },
+          "highlight_nodes": [
+            "p_mod",
+            "p11",
+            "p12",
+            "p13",
+            "p14"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Zooming Out:  Photons (Ch 11)  →  Atoms & Nuclei (Ch 12–13)  →  Semiconductors (Ch 14)"
+            }
+          ],
+          "sub": "All 14 chapters unite into one continuous picture — from lightning bolts to the microchip in your hand."
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "clip_id": "outro",
+    "narration_key": "outro",
+    "badge": "THE LAST BENCH • YOUR CLASS 12 PHYSICS ROADMAP",
+    "title": "You Now See All 14 Chapters!",
+    "summary": [
+      "1. Electromagnetism (Ch 1–8): Static Charges → Currents → Magnetic Fields → EM Waves",
+      "2. Optics (Ch 9–10): Ray Lenses & Fiber Optics + Wave Interference & Polarization",
+      "3. Quantum & Nuclei (Ch 11–13): Photons, Bohr Atoms & Nuclear Binding Energy",
+      "4. Semiconductors (Ch 14): Diodes, Rectifiers & Modern Electronics"
+    ]
+  }
+}

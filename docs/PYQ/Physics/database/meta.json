@@ -1,0 +1,908 @@
+{
+  "schema_version": "1.1.0",
+  "subject": "Physics",
+  "subject_code": "042",
+  "board": "CBSE",
+  "grade": 12,
+  "language": "en",
+  "generated_at": "2026-12-23T16:08:01.173074+00:00",
+  "portable": true,
+  "source_pdfs_required_for_consumption": false,
+  "entry_points": {
+    "chapters": "chapters.json",
+    "sources": "sources.json",
+    "source_verification": "source-verification.json",
+    "sanity_checks": "reports/sanity-checks.json",
+    "extraction": "reports/extraction.json",
+    "validation": "reports/validation.json"
+  },
+  "counts": {
+    "papers": 78,
+    "questions": 2289,
+    "mcq_questions": 1038,
+    "unclassified_questions": 87,
+    "questions_by_year": {
+      "2022": 180,
+      "2023": 525,
+      "2024": 495,
+      "2025": 594,
+      "2026": 495
+    },
+    "review_flags": {
+      "text_and_formula_transcription_not_manually_verified": 2289,
+      "chapter_classification_not_manually_verified": 2289,
+      "ocr_used_check_local_source_images": 2237,
+      "mcq_key_option_requires_image_review": 484,
+      "marking_scheme_concession_or_printing_error": 64,
+      "chapter_unclassified": 87
+    }
+  },
+  "papers": [
+    {
+      "paper_id": "2022-55-1-1",
+      "year": 2022,
+      "paper_code": "55/1/1",
+      "file": "papers/2022/55-1-1.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "6d62684b8d54bb371d420c77bbfbb73565157cbb0af479383cd23bad7070b9b0"
+    },
+    {
+      "paper_id": "2022-55-1-2",
+      "year": 2022,
+      "paper_code": "55/1/2",
+      "file": "papers/2022/55-1-2.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "a1b309f2a1dd85a683f26e1e4846873fcc434f3bde97dfad4fcd4970c4fddae0"
+    },
+    {
+      "paper_id": "2022-55-1-3",
+      "year": 2022,
+      "paper_code": "55/1/3",
+      "file": "papers/2022/55-1-3.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "c62f5a4fbb16320683ede7c64b3712797e83e958fafc03321ec52ddbfeb2a963"
+    },
+    {
+      "paper_id": "2022-55-2-1",
+      "year": 2022,
+      "paper_code": "55/2/1",
+      "file": "papers/2022/55-2-1.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "ba69091caf9fbebe44dd9536a5dea0acaf44f246442fd974462cf9dfbc5f030b"
+    },
+    {
+      "paper_id": "2022-55-2-2",
+      "year": 2022,
+      "paper_code": "55/2/2",
+      "file": "papers/2022/55-2-2.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "30816fc097df1abf48b5a92d344193658290171eaae25a81425ee923309545c5"
+    },
+    {
+      "paper_id": "2022-55-2-3",
+      "year": 2022,
+      "paper_code": "55/2/3",
+      "file": "papers/2022/55-2-3.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "6311bea31d19e5cbcd20d062a1a9b4aa76ed3feae3d5930f3eff5afb600a3dca"
+    },
+    {
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "paper_code": "55/3/1",
+      "file": "papers/2022/55-3-1.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "155aae32f5eb75000d74a5a8e65236ce4701edb540aeb9efc8d6a52935867767"
+    },
+    {
+      "paper_id": "2022-55-3-2",
+      "year": 2022,
+      "paper_code": "55/3/2",
+      "file": "papers/2022/55-3-2.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "e3a2835050900ad3fa0c83e9cbbf6039bd742264af0ad3210e430aff212c3d4c"
+    },
+    {
+      "paper_id": "2022-55-3-3",
+      "year": 2022,
+      "paper_code": "55/3/3",
+      "file": "papers/2022/55-3-3.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "3676ead346244b22f8845acc87d214504ccb76c420c81beb31c258b8e357bbb0"
+    },
+    {
+      "paper_id": "2022-55-4-1",
+      "year": 2022,
+      "paper_code": "55/4/1",
+      "file": "papers/2022/55-4-1.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "409d3e163d7101231f5463a05fcf699b527c3baa69d77977b288e7dab2dd4a8c"
+    },
+    {
+      "paper_id": "2022-55-4-2",
+      "year": 2022,
+      "paper_code": "55/4/2",
+      "file": "papers/2022/55-4-2.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "d521ac4f7428bf216ca94fe175299f53ccbfe65baa0e6c57b357d60d1c48a557"
+    },
+    {
+      "paper_id": "2022-55-4-3",
+      "year": 2022,
+      "paper_code": "55/4/3",
+      "file": "papers/2022/55-4-3.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "aa1d076d737edab6a277806d856736983afdf64fb12e53f6c212b3d7347717b4"
+    },
+    {
+      "paper_id": "2022-55-5-1",
+      "year": 2022,
+      "paper_code": "55/5/1",
+      "file": "papers/2022/55-5-1.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "02228bfe7998c701c79c7babc3a2816ecf2af669f66735d64db88db356b8babb"
+    },
+    {
+      "paper_id": "2022-55-5-2",
+      "year": 2022,
+      "paper_code": "55/5/2",
+      "file": "papers/2022/55-5-2.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "04c403c5d7e428868ba2f84df60c4e848dbe36400d5379be049a3c2689304c30"
+    },
+    {
+      "paper_id": "2022-55-5-3",
+      "year": 2022,
+      "paper_code": "55/5/3",
+      "file": "papers/2022/55-5-3.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "sha256": "6c115832d482fed9e1447623743851020a4491ef60a1fb2656ee50e7f660ded7"
+    },
+    {
+      "paper_id": "2023-55-1-1",
+      "year": 2023,
+      "paper_code": "55/1/1",
+      "file": "papers/2023/55-1-1.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "8db697e01cdaea62822789a34469b534c94b399faec8fe43bbb4ac83ea762e3e"
+    },
+    {
+      "paper_id": "2023-55-1-2",
+      "year": 2023,
+      "paper_code": "55/1/2",
+      "file": "papers/2023/55-1-2.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "0ff1bf5cb7f0925642a595153a596c502a53010ca5e21b01c149087fd9e927b9"
+    },
+    {
+      "paper_id": "2023-55-1-3",
+      "year": 2023,
+      "paper_code": "55/1/3",
+      "file": "papers/2023/55-1-3.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "0bc2219c1a24ef17aaaa165a99fb44aed9be9e4c45db4b5c2b61489e55af4812"
+    },
+    {
+      "paper_id": "2023-55-2-1",
+      "year": 2023,
+      "paper_code": "55/2/1",
+      "file": "papers/2023/55-2-1.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "f91bfc854d4c46c24c81590e3e42edb2c8f891f1aa1a7932d6ca492fc1b70ab6"
+    },
+    {
+      "paper_id": "2023-55-2-2",
+      "year": 2023,
+      "paper_code": "55/2/2",
+      "file": "papers/2023/55-2-2.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "df7f7ac151c746cb2646fddf693b2a278cd1c4db5f28693b940cdacd246b3b82"
+    },
+    {
+      "paper_id": "2023-55-2-3",
+      "year": 2023,
+      "paper_code": "55/2/3",
+      "file": "papers/2023/55-2-3.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "93a302b7c2b5df2363e9d3ff739e7327d4982e3f362c86d9e63be00730157521"
+    },
+    {
+      "paper_id": "2023-55-3-1",
+      "year": 2023,
+      "paper_code": "55/3/1",
+      "file": "papers/2023/55-3-1.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "fefce1425d18dd082cad9fd58e057d893942aebf55e08d634d3f834b4cd3cdb4"
+    },
+    {
+      "paper_id": "2023-55-3-2",
+      "year": 2023,
+      "paper_code": "55/3/2",
+      "file": "papers/2023/55-3-2.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "514db9a639c51e7875227547636b32068cddcd821c10455b192914f3109c4b15"
+    },
+    {
+      "paper_id": "2023-55-3-3",
+      "year": 2023,
+      "paper_code": "55/3/3",
+      "file": "papers/2023/55-3-3.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "948d77a9b2338bc926f5f53ad3d874d9ef8e77168a8a50b2e02cab6db40e1154"
+    },
+    {
+      "paper_id": "2023-55-4-1",
+      "year": 2023,
+      "paper_code": "55/4/1",
+      "file": "papers/2023/55-4-1.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "514216a9bf2040e723cd203d7d4c3a069277dbdfe7a68d63ae80aff8fbac81ec"
+    },
+    {
+      "paper_id": "2023-55-4-2",
+      "year": 2023,
+      "paper_code": "55/4/2",
+      "file": "papers/2023/55-4-2.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "c677fbf3c24afbdaca857b91077697fde0be4054766f24817b96048a9d7ec4fe"
+    },
+    {
+      "paper_id": "2023-55-4-3",
+      "year": 2023,
+      "paper_code": "55/4/3",
+      "file": "papers/2023/55-4-3.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "d9913a791834d698fd659543f8a18622d1f884c367c8a77f3fac0a58077aa8e4"
+    },
+    {
+      "paper_id": "2023-55-5-1",
+      "year": 2023,
+      "paper_code": "55/5/1",
+      "file": "papers/2023/55-5-1.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "fc13c631bd0f8e8edbb3ffc181defe819c2eec4d5a3bbc09470887a8b28bf80f"
+    },
+    {
+      "paper_id": "2023-55-5-2",
+      "year": 2023,
+      "paper_code": "55/5/2",
+      "file": "papers/2023/55-5-2.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "42f887d8c9299ef8a1751a1de48aa77ed7f35a4da13771e446318afe0e67fd08"
+    },
+    {
+      "paper_id": "2023-55-5-3",
+      "year": 2023,
+      "paper_code": "55/5/3",
+      "file": "papers/2023/55-5-3.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "sha256": "0c03a712a07a55935a5afd3386209400c29d444d829892561def613ea57b8452"
+    },
+    {
+      "paper_id": "2024-55-1-1",
+      "year": 2024,
+      "paper_code": "55/1/1",
+      "file": "papers/2024/55-1-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "aeeacfff7df1d2f90a331bb4d326a4d1abe37c393ee339fc5bc51484fcbf7706"
+    },
+    {
+      "paper_id": "2024-55-1-2",
+      "year": 2024,
+      "paper_code": "55/1/2",
+      "file": "papers/2024/55-1-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "fdea6ea97045fae0b7f8d56e567310153d61e8a3ad6389dbc1b8b3d1b7f5c21e"
+    },
+    {
+      "paper_id": "2024-55-1-3",
+      "year": 2024,
+      "paper_code": "55/1/3",
+      "file": "papers/2024/55-1-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "0f3d113f61d2b5273ff6a024e7260af7622b315db45c8897d7c7f752d5014a14"
+    },
+    {
+      "paper_id": "2024-55-2-1",
+      "year": 2024,
+      "paper_code": "55/2/1",
+      "file": "papers/2024/55-2-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "eee02027fbe634b042b5a8e66978a42325aa14ba2acfb036cabef034c0a21cf5"
+    },
+    {
+      "paper_id": "2024-55-2-2",
+      "year": 2024,
+      "paper_code": "55/2/2",
+      "file": "papers/2024/55-2-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "8eba91692c1ddecb6513553fd2117227cbdcbf3d3a93448da9fac0876e8f2d58"
+    },
+    {
+      "paper_id": "2024-55-2-3",
+      "year": 2024,
+      "paper_code": "55/2/3",
+      "file": "papers/2024/55-2-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "e5026d22f85368524c81ea0b6b9b7ed521e643ec556196aed618a92354660bb1"
+    },
+    {
+      "paper_id": "2024-55-3-1",
+      "year": 2024,
+      "paper_code": "55/3/1",
+      "file": "papers/2024/55-3-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "d6a2ad73591c10d46936a4b19cafeccac7a6de9efcda5ff769471b583ec3c19c"
+    },
+    {
+      "paper_id": "2024-55-3-2",
+      "year": 2024,
+      "paper_code": "55/3/2",
+      "file": "papers/2024/55-3-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "ecc6bcf8b460bf4282f5c858c5bc35870921e67a5c904934932a0b5a4b09b531"
+    },
+    {
+      "paper_id": "2024-55-3-3",
+      "year": 2024,
+      "paper_code": "55/3/3",
+      "file": "papers/2024/55-3-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "45095a1769d4bf19918da4cd2269043fac09a3bf47df8a96df5e085f47c9f9ce"
+    },
+    {
+      "paper_id": "2024-55-4-1",
+      "year": 2024,
+      "paper_code": "55/4/1",
+      "file": "papers/2024/55-4-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "da762e089f961ee4643fe366d5cbb5ba7b07f2c94b1caa4a8a09d6633d7e8e40"
+    },
+    {
+      "paper_id": "2024-55-4-2",
+      "year": 2024,
+      "paper_code": "55/4/2",
+      "file": "papers/2024/55-4-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "507b96d38d9c3de07132958faf3285a4484a4366ab1d48e168be52c0ce9de996"
+    },
+    {
+      "paper_id": "2024-55-4-3",
+      "year": 2024,
+      "paper_code": "55/4/3",
+      "file": "papers/2024/55-4-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "062b8f0006c7f5718843357f4a5b202ea40a46c301f0f7cb204ba9bc3e4494d6"
+    },
+    {
+      "paper_id": "2024-55-5-1",
+      "year": 2024,
+      "paper_code": "55/5/1",
+      "file": "papers/2024/55-5-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "4e6d07531465ad0b25235a47ea2189936287f6cd9b599576a35ac51b8c59fd08"
+    },
+    {
+      "paper_id": "2024-55-5-2",
+      "year": 2024,
+      "paper_code": "55/5/2",
+      "file": "papers/2024/55-5-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "fdd66c4291d8c2d6ba9bca3778efe55fa4e09f62c73143f3cebd127f55ca32dc"
+    },
+    {
+      "paper_id": "2024-55-5-3",
+      "year": 2024,
+      "paper_code": "55/5/3",
+      "file": "papers/2024/55-5-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "d6ecfea1135d44aae81f13b2c71b600f89f26a22025be21e5cf9d64c85abdc09"
+    },
+    {
+      "paper_id": "2025-55-1-1",
+      "year": 2025,
+      "paper_code": "55/1/1",
+      "file": "papers/2025/55-1-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "41a3ab1f77fcc2021134febea4d69f7b1dcca97f47c261d43f0b4b30b12f7c95"
+    },
+    {
+      "paper_id": "2025-55-1-2",
+      "year": 2025,
+      "paper_code": "55/1/2",
+      "file": "papers/2025/55-1-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "c5ba51589c40e0c168065fdf1bcb3ce9db472ef15b409ee323e49d64a84b0f12"
+    },
+    {
+      "paper_id": "2025-55-1-3",
+      "year": 2025,
+      "paper_code": "55/1/3",
+      "file": "papers/2025/55-1-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "a38ee8f3b02287ce785db186b15cbd9eb65a42d563d5d7996fe748b57b33d32c"
+    },
+    {
+      "paper_id": "2025-55-2-1",
+      "year": 2025,
+      "paper_code": "55/2/1",
+      "file": "papers/2025/55-2-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "5b7f98cd8e8bdcdd947b13582957af5b536698c80d7eae4f875f8f0ff6a5176f"
+    },
+    {
+      "paper_id": "2025-55-2-2",
+      "year": 2025,
+      "paper_code": "55/2/2",
+      "file": "papers/2025/55-2-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "3b9adcdb6e020223dfd95e8b1bc1b8b1ea7fb05700a05cc3d9d0e0067be071d5"
+    },
+    {
+      "paper_id": "2025-55-2-3",
+      "year": 2025,
+      "paper_code": "55/2/3",
+      "file": "papers/2025/55-2-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "de97959fc6e9ebb9f95897dd5a4d1a6b0ae44a6a8e8f7d6dd14957c13c445f27"
+    },
+    {
+      "paper_id": "2025-55-4-1",
+      "year": 2025,
+      "paper_code": "55/4/1",
+      "file": "papers/2025/55-4-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "4c940d07cfa62b10bbc184d1685d014e2623a14c020fd3dcbb88a43eb0b7fcb6"
+    },
+    {
+      "paper_id": "2025-55-4-2",
+      "year": 2025,
+      "paper_code": "55/4/2",
+      "file": "papers/2025/55-4-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "346805425a1dcd1a3c982c3f6c1bf280fca477d4bf058ff1d1adba695eabfb78"
+    },
+    {
+      "paper_id": "2025-55-4-3",
+      "year": 2025,
+      "paper_code": "55/4/3",
+      "file": "papers/2025/55-4-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "b0d9840dc3f1babd2a10c912d5d84638ba7a4ab444db3a32c6e5b4602e93318d"
+    },
+    {
+      "paper_id": "2025-55-5-1",
+      "year": 2025,
+      "paper_code": "55/5/1",
+      "file": "papers/2025/55-5-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "535fb2ee4c2b8e15b2b364a97637ec234279d7452480b43c8d543fdf386f72aa"
+    },
+    {
+      "paper_id": "2025-55-5-2",
+      "year": 2025,
+      "paper_code": "55/5/2",
+      "file": "papers/2025/55-5-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "70e72940fff272507c74938f77fa76b334b146f73f942528299aac2cd1ac9705"
+    },
+    {
+      "paper_id": "2025-55-5-3",
+      "year": 2025,
+      "paper_code": "55/5/3",
+      "file": "papers/2025/55-5-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "9ee42930cb19fcdf34a849590d658a0d4fab787239b3e1f530a70b9edb32e765"
+    },
+    {
+      "paper_id": "2025-55-6-1",
+      "year": 2025,
+      "paper_code": "55/6/1",
+      "file": "papers/2025/55-6-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "d4387f53ca2633fd4aea686d3d917e26c797ca9fbb859fd49ca492a52b68aa16"
+    },
+    {
+      "paper_id": "2025-55-6-2",
+      "year": 2025,
+      "paper_code": "55/6/2",
+      "file": "papers/2025/55-6-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "8178b3fba606d8539e86a4c78d818f29a51b8f58a4efd8628cf8ed23c6f8ae25"
+    },
+    {
+      "paper_id": "2025-55-6-3",
+      "year": 2025,
+      "paper_code": "55/6/3",
+      "file": "papers/2025/55-6-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "61cbc3d5f7615c10abc623ef96d50e4510732bfd45e8bb66b50ec4fff4637f21"
+    },
+    {
+      "paper_id": "2025-55-7-1",
+      "year": 2025,
+      "paper_code": "55/7/1",
+      "file": "papers/2025/55-7-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "32af46f6079a7571d8729061be0dff684e3119e813673f049f36fbff78a81207"
+    },
+    {
+      "paper_id": "2025-55-7-2",
+      "year": 2025,
+      "paper_code": "55/7/2",
+      "file": "papers/2025/55-7-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "ebd153e1ae3dc712f7a8d7bec111580698060c855822da419a476aece5e5308c"
+    },
+    {
+      "paper_id": "2025-55-7-3",
+      "year": 2025,
+      "paper_code": "55/7/3",
+      "file": "papers/2025/55-7-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "2f0a5ca1c22e480159cb2c8c9a42a380d0b31829dcdcec4c21eeaa40876d0ba0"
+    },
+    {
+      "paper_id": "2026-55-1-1",
+      "year": 2026,
+      "paper_code": "55/1/1",
+      "file": "papers/2026/55-1-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "9e3aab45079bcdb3b6fc53d908bbc3f5ad8b0cc6056b441ba3748192744452c8"
+    },
+    {
+      "paper_id": "2026-55-1-2",
+      "year": 2026,
+      "paper_code": "55/1/2",
+      "file": "papers/2026/55-1-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "e7f11478c2d6c4b95437a33abe3ff2c44010f8e5ac8f1cf36ab369673f1c982e"
+    },
+    {
+      "paper_id": "2026-55-1-3",
+      "year": 2026,
+      "paper_code": "55/1/3",
+      "file": "papers/2026/55-1-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "0452d61d2c985a678de94b7419445510b9a3b7bddbd6ef7bd9302aa4a7d85229"
+    },
+    {
+      "paper_id": "2026-55-2-1",
+      "year": 2026,
+      "paper_code": "55/2/1",
+      "file": "papers/2026/55-2-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "d00866f9737bcb6764fa9e8051c5a37d1bc4bf4d1d5457da32ab7337898bb815"
+    },
+    {
+      "paper_id": "2026-55-2-2",
+      "year": 2026,
+      "paper_code": "55/2/2",
+      "file": "papers/2026/55-2-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "821e180655beeb87ea1380c63a8f57fae89337b74eb58e9650a2fd38c55febeb"
+    },
+    {
+      "paper_id": "2026-55-2-3",
+      "year": 2026,
+      "paper_code": "55/2/3",
+      "file": "papers/2026/55-2-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "f86e20afa2a314f86ac642f57b0c265d7b95018d0d789fe7209dad4235afe8ea"
+    },
+    {
+      "paper_id": "2026-55-3-1",
+      "year": 2026,
+      "paper_code": "55/3/1",
+      "file": "papers/2026/55-3-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "a3cfd6f519e764cf9c02dfa46ca094265974a562a4c46b6bec8c68dcdd99230c"
+    },
+    {
+      "paper_id": "2026-55-3-2",
+      "year": 2026,
+      "paper_code": "55/3/2",
+      "file": "papers/2026/55-3-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "d8962594bc77d6cccefef4e1ecfbe3211abaa3cc11ffc3cb84e176df260f44b6"
+    },
+    {
+      "paper_id": "2026-55-3-3",
+      "year": 2026,
+      "paper_code": "55/3/3",
+      "file": "papers/2026/55-3-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "ba12763841f69501adeab469cfd4314205b203f87518768251efe9f29c7dbd35"
+    },
+    {
+      "paper_id": "2026-55-4-1",
+      "year": 2026,
+      "paper_code": "55/4/1",
+      "file": "papers/2026/55-4-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "7b16b4c8a36ff1ba4d1d7fec6dfd611dd42d243bcda8114c4e6c91c1d2a125da"
+    },
+    {
+      "paper_id": "2026-55-4-2",
+      "year": 2026,
+      "paper_code": "55/4/2",
+      "file": "papers/2026/55-4-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "b5cd860af3cbc17fa4ef6fd094c7a77bea60b259943428d57fbb0177df1b526e"
+    },
+    {
+      "paper_id": "2026-55-4-3",
+      "year": 2026,
+      "paper_code": "55/4/3",
+      "file": "papers/2026/55-4-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "0d0d1f136e082a3bb1c81a7817ef480590f2d9a134a4a62a99c973f47ca3ebf8"
+    },
+    {
+      "paper_id": "2026-55-5-1",
+      "year": 2026,
+      "paper_code": "55/5/1",
+      "file": "papers/2026/55-5-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "da59e2f4bb75f11eabcaaa9c1dfc385a842ac47cc01c125a5793e2c5966a5435"
+    },
+    {
+      "paper_id": "2026-55-5-2",
+      "year": 2026,
+      "paper_code": "55/5/2",
+      "file": "papers/2026/55-5-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "dd0fa2902621c6989095e6104f9230ea0e1c9b3e6f7c5bb01efb96cb4bb27767"
+    },
+    {
+      "paper_id": "2026-55-5-3",
+      "year": 2026,
+      "paper_code": "55/5/3",
+      "file": "papers/2026/55-5-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "sha256": "eeaef9c9d1812535dc4297bd7021b873f8f7a570eb4e411236ea0c031d42ce02"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "index_file": "indexes/chapters/ch01.json",
+      "question_count": 194
+    },
+    {
+      "id": "ch02",
+      "index_file": "indexes/chapters/ch02.json",
+      "question_count": 136
+    },
+    {
+      "id": "ch03",
+      "index_file": "indexes/chapters/ch03.json",
+      "question_count": 327
+    },
+    {
+      "id": "ch04",
+      "index_file": "indexes/chapters/ch04.json",
+      "question_count": 309
+    },
+    {
+      "id": "ch05",
+      "index_file": "indexes/chapters/ch05.json",
+      "question_count": 65
+    },
+    {
+      "id": "ch06",
+      "index_file": "indexes/chapters/ch06.json",
+      "question_count": 123
+    },
+    {
+      "id": "ch07",
+      "index_file": "indexes/chapters/ch07.json",
+      "question_count": 102
+    },
+    {
+      "id": "ch08",
+      "index_file": "indexes/chapters/ch08.json",
+      "question_count": 129
+    },
+    {
+      "id": "ch09",
+      "index_file": "indexes/chapters/ch09.json",
+      "question_count": 270
+    },
+    {
+      "id": "ch10",
+      "index_file": "indexes/chapters/ch10.json",
+      "question_count": 195
+    },
+    {
+      "id": "ch11",
+      "index_file": "indexes/chapters/ch11.json",
+      "question_count": 220
+    },
+    {
+      "id": "ch12",
+      "index_file": "indexes/chapters/ch12.json",
+      "question_count": 154
+    },
+    {
+      "id": "ch13",
+      "index_file": "indexes/chapters/ch13.json",
+      "question_count": 167
+    },
+    {
+      "id": "ch14",
+      "index_file": "indexes/chapters/ch14.json",
+      "question_count": 259
+    },
+    {
+      "id": "unclassified",
+      "index_file": "indexes/chapters/unclassified.json",
+      "question_count": 87
+    }
+  ],
+  "years": [
+    {
+      "year": 2022,
+      "index_file": "indexes/years/2022.json",
+      "question_count": 180
+    },
+    {
+      "year": 2023,
+      "index_file": "indexes/years/2023.json",
+      "question_count": 525
+    },
+    {
+      "year": 2024,
+      "index_file": "indexes/years/2024.json",
+      "question_count": 495
+    },
+    {
+      "year": 2025,
+      "index_file": "indexes/years/2025.json",
+      "question_count": 594
+    },
+    {
+      "year": 2026,
+      "index_file": "indexes/years/2026.json",
+      "question_count": 495
+    }
+  ],
+  "marks": [
+    {
+      "marks": 1,
+      "index_file": "indexes/marks/1.json",
+      "question_count": 1038
+    },
+    {
+      "marks": 2,
+      "index_file": "indexes/marks/2.json",
+      "question_count": 390
+    },
+    {
+      "marks": 3,
+      "index_file": "indexes/marks/3.json",
+      "question_count": 531
+    },
+    {
+      "marks": 4,
+      "index_file": "indexes/marks/4.json",
+      "question_count": 126
+    },
+    {
+      "marks": 5,
+      "index_file": "indexes/marks/5.json",
+      "question_count": 204
+    }
+  ],
+  "question_types": [
+    {
+      "question_type": "case_based",
+      "index_file": "indexes/question-types/case_based.json",
+      "question_count": 141
+    },
+    {
+      "question_type": "long_answer",
+      "index_file": "indexes/question-types/long_answer.json",
+      "question_count": 189
+    },
+    {
+      "question_type": "mcq",
+      "index_file": "indexes/question-types/mcq.json",
+      "question_count": 1038
+    },
+    {
+      "question_type": "short_answer",
+      "index_file": "indexes/question-types/short_answer.json",
+      "question_count": 531
+    },
+    {
+      "question_type": "very_short_answer",
+      "index_file": "indexes/question-types/very_short_answer.json",
+      "question_count": 390
+    }
+  ],
+  "content_policy": {
+    "questions_and_answers": "Stored in JSON text and local lossless image crops.",
+    "answer_steps": "Original marking-key value points; not reconstructed teaching solutions.",
+    "review": "OCR, equations, chapter tags and answer correctness require review before publication.",
+    "scope": "English regular subject papers, not Applied Mathematics or separate visually-impaired papers."
+  }
+}

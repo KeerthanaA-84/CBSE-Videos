@@ -1,0 +1,3124 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "2022-56-5-3",
+  "year": 2022,
+  "paper_code": "56/5/3",
+  "maximum_marks": 35,
+  "expected_question_count": 12,
+  "source_ids": [
+    "2022-56-5-3-questions",
+    "2022-56-5-3-answers"
+  ],
+  "sanity_issues": [],
+  "questions": [
+    {
+      "id": "chem-2022-56-5-3-q01",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 1,
+      "section": "A",
+      "marks": 2,
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch08",
+        "chapter_ids": [
+          "ch08"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "ch08",
+            "score": 6,
+            "matches": [
+              {
+                "term": "wolff",
+                "in": "question"
+              },
+              {
+                "term": "cannizzaro",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "1. Explain the following reactions : 1x2=2\n(a) Wolff Kishner reduction\n(b) Cannizzaro reaction",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 3,
+            "bbox_pdf_points": [
+              18,
+              280.0,
+              575.32,
+              358.65
+            ],
+            "extraction": "ocr",
+            "text": "1. Explain the following reactions : 1x2=2\n(a) Wolff Kishner reduction\n(b) Cannizzaro reaction",
+            "image": {
+              "path": "assets/90/908d80f36e2760fc9877418a93cda7ccebf843f4ea4f75547c06bf9934f2e3fc.webp",
+              "sha256": "908d80f36e2760fc9877418a93cda7ccebf843f4ea4f75547c06bf9934f2e3fc",
+              "width": 1115,
+              "height": 158,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "1. CH3 CH;\ncH; a“ 9 0 + NH NH, ———> Cc =NNE;\nCH; a\n1\nCH; +N; KOH\nCH3—CH3—\nethylene slycol\nA\nconc. KOH   1\n \n(b) 2HCHO CH OH HCOO K\n3\n(or any other suitable equation)\n(If equation is not given and only explanation or statement is given, give ½\nmark / Award full marks for the equation with appropriate conditions).",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 3,
+            "bbox_pdf_points": [
+              18,
+              179.07,
+              575.32,
+              370.46
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "1. CH3 CH;\ncH; a“ 9 0 + NH NH, ———> Cc =NNE;\nCH; a\n1\nCH; +N; KOH\nCH3—CH3—\nethylene slycol\nA\nconc. KOH   1\n \n(b) 2HCHO CH OH HCOO K\n3\n(or any other suitable equation)\n(If equation is not given and only explanation or statement is given, give ½\nmark / Award full marks for the equation with appropriate conditions).",
+            "image": {
+              "path": "assets/0b/0bb9fe582b6010cbc6c4610d1d1f10d512d757d083b67ea8a9850fb781a9ca19.webp",
+              "sha256": "0bb9fe582b6010cbc6c4610d1d1f10d512d757d083b67ea8a9850fb781a9ca19",
+              "width": 1115,
+              "height": 383,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "CH3 CH;",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "cH; a“ 9 0 + NH NH, ———> Cc =NNE;",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "CH; a",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "CH; +N; KOH",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "CH3—CH3—",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "ethylene slycol",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "A",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "conc. KOH  ",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": " ",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "(b) 2HCHO CH OH HCOO K",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "(or any other suitable equation)",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "(If equation is not given and only explanation or statement is given, give ½",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "mark / Award full marks for the equation with appropriate conditions).",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": true,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              223.11,
+              526.32,
+              235.11
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              284.46,
+              526.32,
+              296.46
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images",
+          "marking_scheme_concession_or_printing_error"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q02",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 2,
+      "section": "A",
+      "marks": 2,
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch08",
+        "chapter_ids": [
+          "ch08"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "ch08",
+            "score": 12,
+            "matches": [
+              {
+                "term": "cooh",
+                "in": "question"
+              },
+              {
+                "term": "ch3cooh",
+                "in": "question"
+              },
+              {
+                "term": "ch3cho",
+                "in": "question"
+              },
+              {
+                "term": "acid strength",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch01",
+            "score": 3,
+            "matches": [
+              {
+                "term": "boiling point",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch07",
+            "score": 3,
+            "matches": [
+              {
+                "term": "ch3ch2oh",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "2. Arrange the following in the increasing order of the property mentioned : 1x2=2\n(a) CH3COOH, CICH,COOH, FCH2COOH (Acid strength)\n(b) CH3CHO, CH3CH2OH, CH3CH2CH; (Boiling Points)",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 3,
+            "bbox_pdf_points": [
+              18,
+              350.65,
+              575.32,
+              433.23
+            ],
+            "extraction": "ocr",
+            "text": "2. Arrange the following in the increasing order of the property mentioned : 1x2=2\n(a) CH3COOH, CICH,COOH, FCH2COOH (Acid strength)\n(b) CH3CHO, CH3CH2OH, CH3CH2CH; (Boiling Points)",
+            "image": {
+              "path": "assets/44/443bf1fafd4d47fb562f1fdf4d41c0dddeea8e34b894e205b50272c12a082e25.webp",
+              "sha256": "443bf1fafd4d47fb562f1fdf4d41c0dddeea8e34b894e205b50272c12a082e25",
+              "width": 1115,
+              "height": 166,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "2. (a) CH COOH  ClCH COOH  FCH COOH 1\n3 2 2\n(b) CH CH CH  CH CHO  CH CH OH\n1\n3 2 3 3 3 2",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 3,
+            "bbox_pdf_points": [
+              18,
+              362.46,
+              575.32,
+              417.87
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "2. (a) CH COOH  ClCH COOH  FCH COOH 1\n3 2 2\n(b) CH CH CH  CH CHO  CH CH OH\n1\n3 2 3 3 3 2",
+            "image": {
+              "path": "assets/4b/4b4cdb84ab42421c921bfbfdc624f4c18e1bd13b6351a9aca3e1d2bfda4411af.webp",
+              "sha256": "4b4cdb84ab42421c921bfbfdc624f4c18e1bd13b6351a9aca3e1d2bfda4411af",
+              "width": 1115,
+              "height": 112,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "(a) CH COOH  ClCH COOH  FCH COOH",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "3 2 2",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "(b) CH CH CH  CH CHO  CH CH OH",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "3 2 3 3 3 2",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              370.86,
+              526.32,
+              382.86
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              398.46,
+              526.32,
+              410.46
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q03",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 3,
+      "section": "A",
+      "marks": 2,
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch03",
+        "chapter_ids": [
+          "ch03"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "ch03",
+            "score": 24,
+            "matches": [
+              {
+                "term": "rate equation",
+                "in": "question"
+              },
+              {
+                "term": "order of reaction",
+                "in": "question"
+              },
+              {
+                "term": "rate constant",
+                "in": "question"
+              },
+              {
+                "term": "second order",
+                "in": "question"
+              },
+              {
+                "term": "order reaction",
+                "in": "question"
+              },
+              {
+                "term": "zero order",
+                "in": "question"
+              },
+              {
+                "term": "rate of formation",
+                "in": "question"
+              },
+              {
+                "term": "kinetic",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "3. Answer the following questions (Do any two) : 1x2=2\n(a) Identify the order of reaction from the following unit for its rate constant :\nLmol's”\n(b) The conversion of molecules A to B follow second order kinetics. If\nconcentration of A is increased to three times, how will it affect the rate of\nformation of B?\n(c) Write the expression of integrated rate equation for zero order reaction.\n3 Sae [P.T.0.\nSECTION B",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 3,
+            "bbox_pdf_points": [
+              18,
+              425.23,
+              575.32,
+              808.24
+            ],
+            "extraction": "ocr",
+            "text": "3. Answer the following questions (Do any two) : 1x2=2\n(a) Identify the order of reaction from the following unit for its rate constant :\nLmol's”\n(b) The conversion of molecules A to B follow second order kinetics. If\nconcentration of A is increased to three times, how will it affect the rate of\nformation of B?\n(c) Write the expression of integrated rate equation for zero order reaction.\n3 Sae [P.T.0.",
+            "image": {
+              "path": "assets/3b/3b2a1e55b9cb5ab318617b155e07b69629e72337328178be1390610f3262d6da.webp",
+              "sha256": "3b2a1e55b9cb5ab318617b155e07b69629e72337328178be1390610f3262d6da",
+              "width": 1115,
+              "height": 767,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 5,
+            "bbox_pdf_points": [
+              18,
+              10,
+              575.32,
+              96.65
+            ],
+            "extraction": "ocr",
+            "text": "SECTION B",
+            "image": {
+              "path": "assets/31/31c853b4d0cf6af065bd70b59f9d9714628796cf467eb08365eb00478e3162ee.webp",
+              "sha256": "31c853b4d0cf6af065bd70b59f9d9714628796cf467eb08365eb00478e3162ee",
+              "width": 1115,
+              "height": 174,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "3. (a) Second order\n(b) Nine or 9 times\n(c)\na Ro bo -[2 1]\n1 x 2\n(Any two)\nf\nSECTION—B",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 3,
+            "bbox_pdf_points": [
+              18,
+              409.87,
+              575.32,
+              524.33
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "3. (a) Second order\n(b) Nine or 9 times\n(c)\na Ro bo -[2 1]\n1 x 2\n(Any two)\nf\nSECTION—B",
+            "image": {
+              "path": "assets/60/60f485428420448ad934a5f7f2e37e8fcb1530348ad2b91f750f890a4a7d7ef6.webp",
+              "sha256": "60f485428420448ad934a5f7f2e37e8fcb1530348ad2b91f750f890a4a7d7ef6",
+              "width": 1115,
+              "height": 230,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "(a) Second order",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "(b) Nine or 9 times",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "(c)",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "a Ro bo -[2 1]",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "(Any two)",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "f",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "SECTION—B",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1 x 2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              508.32,
+              462.56,
+              535.32,
+              474.56
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q04",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 4,
+      "section": "B",
+      "marks": 3,
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch09",
+        "chapter_ids": [
+          "ch09"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "ch09",
+            "score": 15,
+            "matches": [
+              {
+                "term": "hinsberg",
+                "in": "question"
+              },
+              {
+                "term": "methylamine",
+                "in": "question"
+              },
+              {
+                "term": "basic strength",
+                "in": "question"
+              },
+              {
+                "term": "amine",
+                "in": "question"
+              },
+              {
+                "term": "aniline",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch01",
+            "score": 3,
+            "matches": [
+              {
+                "term": "boiling point",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch02",
+            "score": 1,
+            "matches": [
+              {
+                "term": "charge",
+                "in": "answer"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "4. (a) Account for the following : 1x3=3\n(i) pky of aniline is more than that of methylamine.\n(ii) — Aniline does not undergo Friedel-Crafts reaction.\n(iii) Primary amines have higher boiling points than tertiary amines.\nOR\n(b) (i) Arrange the following compounds in the increasing order of their basic\nstrength in aqueous solution : 1x3=3\nCH3 NHp, (CH3)3 N, (CH3)2NH\n(ii) | What is Hinsberg’s reagent ?\n(iii) | What is the role of pyridine in the acylation reaction of amines?",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 5,
+            "bbox_pdf_points": [
+              18,
+              88.65,
+              575.32,
+              280.48
+            ],
+            "extraction": "ocr",
+            "text": "4. (a) Account for the following : 1x3=3\n(i) pky of aniline is more than that of methylamine.\n(ii) — Aniline does not undergo Friedel-Crafts reaction.\n(iii) Primary amines have higher boiling points than tertiary amines.\nOR\n(b) (i) Arrange the following compounds in the increasing order of their basic\nstrength in aqueous solution : 1x3=3\nCH3 NHp, (CH3)3 N, (CH3)2NH\n(ii) | What is Hinsberg’s reagent ?\n(iii) | What is the role of pyridine in the acylation reaction of amines?",
+            "image": {
+              "path": "assets/2c/2c18944ae10cfd1494d565dc16d195ed6c7a51eca07cdb24334d066adad831d2.webp",
+              "sha256": "2c18944ae10cfd1494d565dc16d195ed6c7a51eca07cdb24334d066adad831d2",
+              "width": 1115,
+              "height": 384,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "4. (a) (i) lone pair of electrons are delocalised over benzene ring due to\nresonance, electron density decreases and hence less available for\nprotonation / Due to electron withdrawing nature of the aryl group in 1\naniline while electron donating nature of methyl group in methyl amine\n/Aniline is a weaker base than methylamine.\n(ii) Aniline is a Lewis base and it reacts with AlCl to form a salt / N\n3\nof aniline acquires positive charge with AlCl3 and hence is a\ndeactivating group. 1\n(iii) Presence of intermolecular hydrogen bonding in primary amines\nwhich is absent in tertiary amines.\n1\nOR\n(CH ) N  CH NH  (CH ) NH\n1\n(b)     (i) 3 3 3 2 3 2\n(ii) C H SO Cl/ Benzenesulphonyl chloride 1\n6 5 2\n(iii) Pyridine is used to remove HCl from the reaction mixture. 1",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 3,
+            "bbox_pdf_points": [
+              18,
+              516.33,
+              575.32,
+              774.95
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "4. (a) (i) lone pair of electrons are delocalised over benzene ring due to\nresonance, electron density decreases and hence less available for\nprotonation / Due to electron withdrawing nature of the aryl group in 1\naniline while electron donating nature of methyl group in methyl amine\n/Aniline is a weaker base than methylamine.\n(ii) Aniline is a Lewis base and it reacts with AlCl to form a salt / N\n3\nof aniline acquires positive charge with AlCl3 and hence is a\ndeactivating group. 1\n(iii) Presence of intermolecular hydrogen bonding in primary amines\nwhich is absent in tertiary amines.\n1\nOR\n(CH ) N  CH NH  (CH ) NH\n1\n(b)     (i) 3 3 3 2 3 2",
+            "image": {
+              "path": "assets/0b/0bb5d977f8629a8b67abb8ae851fe4446eedee0244cada9e9dc3701f30cceb7a.webp",
+              "sha256": "0bb5d977f8629a8b67abb8ae851fe4446eedee0244cada9e9dc3701f30cceb7a",
+              "width": 1115,
+              "height": 518,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 4,
+            "bbox_pdf_points": [
+              18,
+              10,
+              575.32,
+              82.68
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "(ii) C H SO Cl/ Benzenesulphonyl chloride 1\n6 5 2\n(iii) Pyridine is used to remove HCl from the reaction mixture. 1",
+            "image": {
+              "path": "assets/fb/fb0ca89fe9d67c8a255d9c2390f739d904af114113fdceac135823fa1d81ea3a.webp",
+              "sha256": "fb0ca89fe9d67c8a255d9c2390f739d904af114113fdceac135823fa1d81ea3a",
+              "width": 1115,
+              "height": 146,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "(a) (i) lone pair of electrons are delocalised over benzene ring due to",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "resonance, electron density decreases and hence less available for",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "protonation / Due to electron withdrawing nature of the aryl group in",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "aniline while electron donating nature of methyl group in methyl amine",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "/Aniline is a weaker base than methylamine.",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "(ii) Aniline is a Lewis base and it reacts with AlCl to form a salt / N",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "of aniline acquires positive charge with AlCl3 and hence is a",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "deactivating group.",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "(iii) Presence of intermolecular hydrogen bonding in primary amines",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "which is absent in tertiary amines.",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "OR",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "(CH ) N  CH NH  (CH ) NH",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "(b)     (i) 3 3 3 2 3 2",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "(ii) C H SO Cl/ Benzenesulphonyl chloride",
+            "source_segment": 1
+          },
+          {
+            "order": 16,
+            "text": "6 5 2",
+            "source_segment": 1
+          },
+          {
+            "order": 17,
+            "text": "(iii) Pyridine is used to remove HCl from the reaction mixture.",
+            "source_segment": 1
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              555.44,
+              526.32,
+              567.44
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              634.55,
+              526.32,
+              646.55
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              678.23,
+              526.32,
+              690.23
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              726.23,
+              526.32,
+              738.23
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              517.32,
+              41.77,
+              526.32,
+              53.77
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              517.32,
+              63.49,
+              526.32,
+              75.49
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q05",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 5,
+      "section": "B",
+      "marks": 3,
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch05",
+        "chapter_ids": [
+          "ch05"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "ch05",
+            "score": 15,
+            "matches": [
+              {
+                "term": "[cr",
+                "in": "question"
+              },
+              {
+                "term": "complex",
+                "in": "question"
+              },
+              {
+                "term": "crystal field",
+                "in": "question"
+              },
+              {
+                "term": "ambident",
+                "in": "question"
+              },
+              {
+                "term": "ligand",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch04",
+            "score": 3,
+            "matches": [
+              {
+                "term": "electronic configuration",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "5. (a) Write the IUPAC name of the following complex : 1x3=3\nK3[Cr(C204)s]\n(b) On the basis of crystal field theory, write the electronic configuration of d° ion\nif Ao <P.\n(c) What are ambidentate ligands ?",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 5,
+            "bbox_pdf_points": [
+              18,
+              272.48,
+              575.32,
+              375.34
+            ],
+            "extraction": "ocr",
+            "text": "5. (a) Write the IUPAC name of the following complex : 1x3=3\nK3[Cr(C204)s]\n(b) On the basis of crystal field theory, write the electronic configuration of d° ion\nif Ao <P.\n(c) What are ambidentate ligands ?",
+            "image": {
+              "path": "assets/f4/f417b65e285bdf882d0a0c800b6d8a41207b873f0fa8df01529c2dfa4f096ae6.webp",
+              "sha256": "f417b65e285bdf882d0a0c800b6d8a41207b873f0fa8df01529c2dfa4f096ae6",
+              "width": 1115,
+              "height": 207,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "5. (a) Potassium trioxalatochromate (III) 1\n(b) 3 2\nt e\n2g g 1\n(c) A ligand which contains two different donor atoms but only one of\nthem forms a coordinate bond at a time with central metal atom or ion /\nLigand which can ligate through two different atoms. 1",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 4,
+            "bbox_pdf_points": [
+              18,
+              74.68,
+              575.32,
+              182.63
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "5. (a) Potassium trioxalatochromate (III) 1\n(b) 3 2\nt e\n2g g 1\n(c) A ligand which contains two different donor atoms but only one of\nthem forms a coordinate bond at a time with central metal atom or ion /\nLigand which can ligate through two different atoms. 1",
+            "image": {
+              "path": "assets/9a/9ac3ccb99363cf27a8304b1afc316a8f717ea0010744d62e6547918fd370eebe.webp",
+              "sha256": "9ac3ccb99363cf27a8304b1afc316a8f717ea0010744d62e6547918fd370eebe",
+              "width": 1115,
+              "height": 217,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "(a) Potassium trioxalatochromate (III)",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "(b) 3 2",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "t e",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "2g g",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "(c) A ligand which contains two different donor atoms but only one of",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "them forms a coordinate bond at a time with central metal atom or ion /",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "Ligand which can ligate through two different atoms.",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              86.07,
+              526.32,
+              98.07
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              111.75,
+              526.32,
+              123.75
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              161.31,
+              526.32,
+              173.31
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q06",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 6,
+      "section": "B",
+      "marks": 3,
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch04",
+        "chapter_ids": [
+          "ch04"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "ch04",
+            "score": 20,
+            "matches": [
+              {
+                "term": "oxidation state",
+                "in": "question"
+              },
+              {
+                "term": "lanthan",
+                "in": "question"
+              },
+              {
+                "term": "transition",
+                "in": "answer"
+              },
+              {
+                "term": "lanthanoid",
+                "in": "question"
+              },
+              {
+                "term": "oxidation states",
+                "in": "question"
+              },
+              {
+                "term": "3d series",
+                "in": "question"
+              },
+              {
+                "term": "atomic number",
+                "in": "answer"
+              },
+              {
+                "term": "contraction",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "6. (a) Write any two consequences of Lanthanoid Contraction. 2+1=3\n(b) Name the element of 3d series which exhibits the largest number of oxidation\nstates. Give reason.",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 5,
+            "bbox_pdf_points": [
+              18,
+              367.34,
+              575.32,
+              426.69
+            ],
+            "extraction": "ocr",
+            "text": "6. (a) Write any two consequences of Lanthanoid Contraction. 2+1=3\n(b) Name the element of 3d series which exhibits the largest number of oxidation\nstates. Give reason.",
+            "image": {
+              "path": "assets/cf/cf66d14a232db2fe4a7d0767931783d516b585513eb614bd70d8b8e5308c3cd2.webp",
+              "sha256": "cf66d14a232db2fe4a7d0767931783d516b585513eb614bd70d8b8e5308c3cd2",
+              "width": 1115,
+              "height": 120,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "6. (a) (i) Similarity in the size of the atoms of the elements belonging to same\ngroup of 2nd / 4d and 3rd/ 5d transition series / the second and the\nthird d-series exhibit similar atomic / ionic radii.\n(ii) Difficulty in separation of Lanthanoids in pure state.\n(iii)  Similar physical and chemical properties. 1 x2\n(iv)  Basic character of the lanthanide hydroxides M(OH)3 decreases with\nincrease in atomic number.\n(Any two consequences)\n(b) Mn, it has maximum number of unpaired electrons / It has maximum\nnumber of electrons that will participate in bonding.\n½ + ½",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 4,
+            "bbox_pdf_points": [
+              18,
+              174.63,
+              575.32,
+              336.87
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "6. (a) (i) Similarity in the size of the atoms of the elements belonging to same\ngroup of 2nd / 4d and 3rd/ 5d transition series / the second and the\nthird d-series exhibit similar atomic / ionic radii.\n(ii) Difficulty in separation of Lanthanoids in pure state.\n(iii)  Similar physical and chemical properties. 1 x2\n(iv)  Basic character of the lanthanide hydroxides M(OH)3 decreases with\nincrease in atomic number.\n(Any two consequences)\n(b) Mn, it has maximum number of unpaired electrons / It has maximum\nnumber of electrons that will participate in bonding.\n½ + ½",
+            "image": {
+              "path": "assets/16/169ff9fa415fd9b92a43b792b451add3526817eb262f90f44bec71041c6008d1.webp",
+              "sha256": "169ff9fa415fd9b92a43b792b451add3526817eb262f90f44bec71041c6008d1",
+              "width": 1115,
+              "height": 325,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "(a) (i) Similarity in the size of the atoms of the elements belonging to same",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "group of 2nd / 4d and 3rd/ 5d transition series / the second and the",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "third d-series exhibit similar atomic / ionic radii.",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "(ii) Difficulty in separation of Lanthanoids in pure state.",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "(iii)  Similar physical and chemical properties.",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "(iv)  Basic character of the lanthanide hydroxides M(OH)3 decreases with",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "increase in atomic number.",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "(Any two consequences)",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "(b) Mn, it has maximum number of unpaired electrons / It has maximum",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "number of electrons that will participate in bonding.",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1 x2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              509.76,
+              250.71,
+              536.76,
+              262.71
+            ]
+          },
+          {
+            "raw_text": "½ + ½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              504.96,
+              322.02,
+              538.68,
+              334.02
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q07",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 7,
+      "section": "B",
+      "marks": 3,
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch03",
+        "chapter_ids": [
+          "ch03"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "ch03",
+            "score": 7,
+            "matches": [
+              {
+                "term": "first order",
+                "in": "answer"
+              },
+              {
+                "term": "order of the reaction",
+                "in": "question"
+              },
+              {
+                "term": "half life",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "7. Observe the graph shown in figure and answer the following questions : 1x3=3\nee\npe\nrs\n&\n0 Time —>\n(a) What is the order of the reaction ?\n(b) What is the slope of the curve?\n(c) Write the relationship between k and ¢,/2 (half life period).\n5 BEE [P.T.0.",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 5,
+            "bbox_pdf_points": [
+              18,
+              418.69,
+              575.32,
+              808.24
+            ],
+            "extraction": "ocr",
+            "text": "7. Observe the graph shown in figure and answer the following questions : 1x3=3\nee\npe\nrs\n&\n0 Time —>\n(a) What is the order of the reaction ?\n(b) What is the slope of the curve?\n(c) Write the relationship between k and ¢,/2 (half life period).\n5 BEE [P.T.0.",
+            "image": {
+              "path": "assets/82/825022e6dcfa1799acab82278fc229770e7654054e0b30acfd1c3273b3804f67.webp",
+              "sha256": "825022e6dcfa1799acab82278fc229770e7654054e0b30acfd1c3273b3804f67",
+              "width": 1115,
+              "height": 780,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "7.  (a) First order 1\n(b)   Slope =  k/2.303 1\n(c)\n2693\n1\nAya",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 4,
+            "bbox_pdf_points": [
+              18,
+              328.87,
+              575.32,
+              420.04
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "7.  (a) First order 1\n(b)   Slope =  k/2.303 1\n(c)\n2693\n1\nAya",
+            "image": {
+              "path": "assets/1e/1ee4afae029bbb7943761e1bc06317d7e7255b05f4006e31161ca8fa4b4a3e76.webp",
+              "sha256": "1ee4afae029bbb7943761e1bc06317d7e7255b05f4006e31161ca8fa4b4a3e76",
+              "width": 1115,
+              "height": 184,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "First order",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "2693",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "Aya",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              340.26,
+              526.32,
+              352.26
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              356.22,
+              526.32,
+              368.22
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              387.9,
+              526.32,
+              399.9
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q08",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 8,
+      "section": "B",
+      "marks": 3,
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch04",
+        "chapter_ids": [
+          "ch04"
+        ],
+        "method": "keyword_rules",
+        "confidence": "low",
+        "evidence": [
+          {
+            "chapter_id": "ch04",
+            "score": 5,
+            "matches": [
+              {
+                "term": "oxidation state",
+                "in": "answer"
+              },
+              {
+                "term": "transition",
+                "in": "question"
+              },
+              {
+                "term": "3d5",
+                "in": "answer"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch05",
+            "score": 2,
+            "matches": [
+              {
+                "term": "complex",
+                "in": "answer"
+              },
+              {
+                "term": "complexes",
+                "in": "answer"
+              }
+            ]
+          },
+          {
+            "chapter_id": "legacy-surface-chemistry",
+            "score": 1,
+            "matches": [
+              {
+                "term": "adsorption",
+                "in": "answer"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "8. Give reasons for the following statements : 1x3=3\n(a) Transition elements and their compounds act as good catalysts.\n(b) E°® (mn2*(Mn) value is highly negative as compared to other elements.\n(c) Cr°* is a strong reducing agent.",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 7,
+            "bbox_pdf_points": [
+              18,
+              66.41,
+              575.32,
+              153.89
+            ],
+            "extraction": "ocr",
+            "text": "8. Give reasons for the following statements : 1x3=3\n(a) Transition elements and their compounds act as good catalysts.\n(b) E°® (mn2*(Mn) value is highly negative as compared to other elements.\n(c) Cr°* is a strong reducing agent.",
+            "image": {
+              "path": "assets/26/262b0b6d3131b5f6892e267517ff9a52d81510dfbe774c028f6a51cced97993d.webp",
+              "sha256": "262b0b6d3131b5f6892e267517ff9a52d81510dfbe774c028f6a51cced97993d",
+              "width": 1115,
+              "height": 176,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "8.  (a) Variable or multiple oxidation state / ability to form complexes / they\n1\nprovide large surface area for adsorption (utilises (n-1) d and ns electrons\nfor bonding).\n(b) 3d5 or half-filled stable configuration in Mn2+. 1\n(c) because it changes to more stable +3 oxidation state having t2g 3\nconfiguration. 1",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 4,
+            "bbox_pdf_points": [
+              18,
+              412.04,
+              575.32,
+              522.89
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "8.  (a) Variable or multiple oxidation state / ability to form complexes / they\n1\nprovide large surface area for adsorption (utilises (n-1) d and ns electrons\nfor bonding).\n(b) 3d5 or half-filled stable configuration in Mn2+. 1\n(c) because it changes to more stable +3 oxidation state having t2g 3\nconfiguration. 1",
+            "image": {
+              "path": "assets/5f/5fe190231dcc068e4053fc03349e0486185feba5818f3822ec732ad378c8afe6.webp",
+              "sha256": "5fe190231dcc068e4053fc03349e0486185feba5818f3822ec732ad378c8afe6",
+              "width": 1115,
+              "height": 222,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "8.  (a) Variable or multiple oxidation state / ability to form complexes / they",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "provide large surface area for adsorption (utilises (n-1) d and ns electrons",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "for bonding).",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "(b) 3d5 or half-filled stable configuration in Mn2+.",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "(c) because it changes to more stable +3 oxidation state having t2g 3",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "configuration.",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              426.54,
+              526.32,
+              438.54
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              466.04,
+              526.32,
+              478.04
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              505.64,
+              526.32,
+              517.64
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q09",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 9,
+      "section": "B",
+      "marks": 3,
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "legacy-surface-chemistry",
+        "chapter_ids": [
+          "legacy-surface-chemistry"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "legacy-surface-chemistry",
+            "score": 17,
+            "matches": [
+              {
+                "term": "schulz",
+                "in": "question"
+              },
+              {
+                "term": "electrophoresis",
+                "in": "question"
+              },
+              {
+                "term": "coagulat",
+                "in": "question"
+              },
+              {
+                "term": "colloid",
+                "in": "answer"
+              },
+              {
+                "term": "hardy",
+                "in": "question"
+              },
+              {
+                "term": "schulze",
+                "in": "question"
+              },
+              {
+                "term": "multimolecular",
+                "in": "answer"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch02",
+            "score": 1,
+            "matches": [
+              {
+                "term": "charge",
+                "in": "answer"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "9. (a) (i) Define coagulation. 1x3=3\n(11) State Hardy-Schulze rule.\n(iii) What is Electrophoresis?\nOR\n(b) Write three differences between Physisorption and Chemisorption. 1x3=3",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 7,
+            "bbox_pdf_points": [
+              18,
+              145.89,
+              575.32,
+              238.61
+            ],
+            "extraction": "ocr",
+            "text": "9. (a) (i) Define coagulation. 1x3=3\n(11) State Hardy-Schulze rule.\n(iii) What is Electrophoresis?\nOR\n(b) Write three differences between Physisorption and Chemisorption. 1x3=3",
+            "image": {
+              "path": "assets/ee/ee90ee7f44f56c01d98404ecd4f5f15b8f07786eeacb75e0afcd12d85ee3050b.webp",
+              "sha256": "ee90ee7f44f56c01d98404ecd4f5f15b8f07786eeacb75e0afcd12d85ee3050b",
+              "width": 1115,
+              "height": 187,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "(a)  (i) Coagulation: The settling of colloidal particles / conversion of colloidal\n9. 1\nsol into precipitate.\n(ii) Hardy-Schulze rule: Greater the valence of the flocculating ion added,\ngreater is its power to cause precipitation / Greater the charge of oppositely\n1\ncharged ion added, greater is its power to cause precipitation.\n(iii) Electrophoresis: The movement of colloidal particles under an applied\n1\nelectric potential.\n9. OR\n(b)\nPhysisorption Chemisorption\n1. Arise from weak van der Waals forces Strong chemical bonds\n2. Reversible Irreversible\n3. Multimolecular layers Unimolecular layer\n(or any other correct 1×3\na difference)",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 4,
+            "bbox_pdf_points": [
+              18,
+              514.89,
+              575.32,
+              633.19
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "(a)  (i) Coagulation: The settling of colloidal particles / conversion of colloidal\n9. 1\nsol into precipitate.\n(ii) Hardy-Schulze rule: Greater the valence of the flocculating ion added,\ngreater is its power to cause precipitation / Greater the charge of oppositely\n1\ncharged ion added, greater is its power to cause precipitation.\n(iii) Electrophoresis: The movement of colloidal particles under an applied\n1\nelectric potential.",
+            "image": {
+              "path": "assets/6d/6d5faecb2acc78b43eccd4172bec8f73164532df98bb2d04318a06f2375ddf19.webp",
+              "sha256": "6d5faecb2acc78b43eccd4172bec8f73164532df98bb2d04318a06f2375ddf19",
+              "width": 1115,
+              "height": 238,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 4,
+            "bbox_pdf_points": [
+              18,
+              625.19,
+              575.32,
+              774.95
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "9. OR\n(b)\nPhysisorption Chemisorption\n1. Arise from weak van der Waals forces Strong chemical bonds\n2. Reversible Irreversible\n3. Multimolecular layers Unimolecular layer\n(or any other correct 1×3",
+            "image": {
+              "path": "assets/09/09a63e06364b00daa265d7551ae1cac94632beb784372fc462723e65c703616e.webp",
+              "sha256": "09a63e06364b00daa265d7551ae1cac94632beb784372fc462723e65c703616e",
+              "width": 1115,
+              "height": 300,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 5,
+            "bbox_pdf_points": [
+              18,
+              10,
+              575.32,
+              53.73
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "a difference)",
+            "image": {
+              "path": "assets/b9/b965637b7cb514db8cbee5a9dc3dc142ea3aa694884e1276a8dfffbc8f5c9624.webp",
+              "sha256": "b965637b7cb514db8cbee5a9dc3dc142ea3aa694884e1276a8dfffbc8f5c9624",
+              "width": 1115,
+              "height": 88,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "(a)  (i) Coagulation: The settling of colloidal particles / conversion of colloidal",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "sol into precipitate.",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "(ii) Hardy-Schulze rule: Greater the valence of the flocculating ion added,",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "greater is its power to cause precipitation / Greater the charge of oppositely",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "charged ion added, greater is its power to cause precipitation.",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "(iii) Electrophoresis: The movement of colloidal particles under an applied",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "electric potential.",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "OR",
+            "source_segment": 1
+          },
+          {
+            "order": 9,
+            "text": "(b)",
+            "source_segment": 1
+          },
+          {
+            "order": 10,
+            "text": "Physisorption Chemisorption",
+            "source_segment": 1
+          },
+          {
+            "order": 11,
+            "text": "1. Arise from weak van der Waals forces Strong chemical bonds",
+            "source_segment": 1
+          },
+          {
+            "order": 12,
+            "text": "2. Reversible Irreversible",
+            "source_segment": 1
+          },
+          {
+            "order": 13,
+            "text": "3. Multimolecular layers Unimolecular layer",
+            "source_segment": 1
+          },
+          {
+            "order": 14,
+            "text": "(or any other correct",
+            "source_segment": 1
+          },
+          {
+            "order": 15,
+            "text": "a difference)",
+            "source_segment": 2
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              530.24,
+              526.32,
+              542.24
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              579.68,
+              526.32,
+              591.68
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              613.31,
+              526.32,
+              625.31
+            ]
+          },
+          {
+            "raw_text": "1×3",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              510.96,
+              744.82,
+              532.68,
+              756.82
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q10",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 10,
+      "section": "B",
+      "marks": 3,
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch09",
+        "chapter_ids": [
+          "ch09"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "ch09",
+            "score": 7,
+            "matches": [
+              {
+                "term": "c6h5nh2",
+                "in": "answer"
+              },
+              {
+                "term": "nh2",
+                "in": "answer"
+              },
+              {
+                "term": "nitrobenzene",
+                "in": "answer"
+              },
+              {
+                "term": "aniline",
+                "in": "answer"
+              },
+              {
+                "term": "carbylamine",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch07",
+            "score": 3,
+            "matches": [
+              {
+                "term": "alcohol",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch08",
+            "score": 2,
+            "matches": [
+              {
+                "term": "cooh",
+                "in": "answer"
+              },
+              {
+                "term": "benzoic",
+                "in": "answer"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch01",
+            "score": 1,
+            "matches": [
+              {
+                "term": "benzoic acid",
+                "in": "answer"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "10. (a) An aromatic compound ‘A’ (C7H¢O2) on reaction with aqueous ammonia and 3\nheating forms compound ‘B’. ‘B’ on heating with Br. and alcoholic potash\nforms a compound ‘C’ of molecular formula CoH7N. Write the reactions\ninvolved and identify ‘A’, ‘B’, ‘C’.\nOR\n(b) A compound ‘A’ on reduction with iron scrap and hydrochloric acid gives 3\ncompound ‘B’ with molecular formula CsH7N. Compound ‘B’ on reaction with\nCHCl; and alcoholic KOH produces an obnoxious smell of carbylamine due to\nthe formation of ‘C’. Identify ‘A’, ‘B’ and ‘C’ and write the chemical reactions\ninvolved.",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 7,
+            "bbox_pdf_points": [
+              18,
+              230.61,
+              575.32,
+              415.24
+            ],
+            "extraction": "ocr",
+            "text": "10. (a) An aromatic compound ‘A’ (C7H¢O2) on reaction with aqueous ammonia and 3\nheating forms compound ‘B’. ‘B’ on heating with Br. and alcoholic potash\nforms a compound ‘C’ of molecular formula CoH7N. Write the reactions\ninvolved and identify ‘A’, ‘B’, ‘C’.\nOR\n(b) A compound ‘A’ on reduction with iron scrap and hydrochloric acid gives 3\ncompound ‘B’ with molecular formula CsH7N. Compound ‘B’ on reaction with\nCHCl; and alcoholic KOH produces an obnoxious smell of carbylamine due to\nthe formation of ‘C’. Identify ‘A’, ‘B’ and ‘C’ and write the chemical reactions\ninvolved.",
+            "image": {
+              "path": "assets/0f/0f881a1c3f4e743e0fcf704cf8be77b518118e71bcb65bb8bc3efad5ade4eb7a.webp",
+              "sha256": "0f881a1c3f4e743e0fcf704cf8be77b518118e71bcb65bb8bc3efad5ade4eb7a",
+              "width": 1115,
+              "height": 370,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "10.  (a) A= C6H5COOH / Benzoic acid , B = C6H5CONH2 / Benzamide,\n1 + ½\nC =  C6H5NH2 / Aniline / Benzenamine + ½\nCesH;COOH NH; A\n———+ C,H;CONH;>\nBr3/ale. KOH\nCsH;CONH, ———» CeHsNH2 ½  +\n½\n(b)\n10.\nNO» NH» NC 1+ ½\nA= C) !Nitrobenzene, B= oe c=a\n+ ½\nNOx NH»\nCy Fe/Hcl oy\nNH» NC ½ +\noi CHCl;\n½\n>\nKOH (alc.)",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 5,
+            "bbox_pdf_points": [
+              18,
+              45.73,
+              575.32,
+              207.85
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "10.  (a) A= C6H5COOH / Benzoic acid , B = C6H5CONH2 / Benzamide,\n1 + ½\nC =  C6H5NH2 / Aniline / Benzenamine + ½\nCesH;COOH NH; A\n———+ C,H;CONH;>\nBr3/ale. KOH\nCsH;CONH, ———» CeHsNH2 ½  +\n½",
+            "image": {
+              "path": "assets/e3/e38b0afabdd53d48b210a205f79ea55ef2c87e79b0dfb8e20ca5bebd65dfdccb.webp",
+              "sha256": "e38b0afabdd53d48b210a205f79ea55ef2c87e79b0dfb8e20ca5bebd65dfdccb",
+              "width": 1115,
+              "height": 325,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 5,
+            "bbox_pdf_points": [
+              18,
+              199.85,
+              575.32,
+              423.02
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "(b)\n10.\nNO» NH» NC 1+ ½\nA= C) !Nitrobenzene, B= oe c=a\n+ ½\nNOx NH»\nCy Fe/Hcl oy\nNH» NC ½ +\noi CHCl;\n½\n>\nKOH (alc.)",
+            "image": {
+              "path": "assets/c5/c579bff9242720661d0ac382a634378da711baa7facebf7a2f077658046f47f3.webp",
+              "sha256": "c579bff9242720661d0ac382a634378da711baa7facebf7a2f077658046f47f3",
+              "width": 1115,
+              "height": 448,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "10.  (a) A= C6H5COOH / Benzoic acid , B = C6H5CONH2 / Benzamide,",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "C =  C6H5NH2 / Aniline / Benzenamine",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "CesH;COOH NH; A",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "———+ C,H;CONH;>",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "Br3/ale. KOH",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "CsH;CONH, ———» CeHsNH2",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "(b)",
+            "source_segment": 1
+          },
+          {
+            "order": 8,
+            "text": "NO» NH» NC",
+            "source_segment": 1
+          },
+          {
+            "order": 9,
+            "text": "A= C) !Nitrobenzene, B= oe c=a",
+            "source_segment": 1
+          },
+          {
+            "order": 10,
+            "text": "NOx NH»",
+            "source_segment": 1
+          },
+          {
+            "order": 11,
+            "text": "Cy Fe/Hcl oy",
+            "source_segment": 1
+          },
+          {
+            "order": 12,
+            "text": "NH» NC",
+            "source_segment": 1
+          },
+          {
+            "order": 13,
+            "text": "oi CHCl;",
+            "source_segment": 1
+          },
+          {
+            "order": 14,
+            "text": ">",
+            "source_segment": 1
+          },
+          {
+            "order": 15,
+            "text": "KOH (alc.)",
+            "source_segment": 1
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1 + ½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              504.72,
+              65.77,
+              535.44,
+              77.77
+            ]
+          },
+          {
+            "raw_text": "+ ½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              504.72,
+              79.59,
+              529.44,
+              91.59
+            ]
+          },
+          {
+            "raw_text": "½  +",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              509.4,
+              176.19,
+              534.12,
+              188.19
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              515.76,
+              190.11,
+              530.76,
+              202.11
+            ]
+          },
+          {
+            "raw_text": "1+ ½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              507.96,
+              224.19,
+              535.68,
+              236.19
+            ]
+          },
+          {
+            "raw_text": "+ ½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              510.96,
+              240.15,
+              532.68,
+              252.15
+            ]
+          },
+          {
+            "raw_text": "½ +",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              510.96,
+              351.18,
+              532.68,
+              363.18
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              515.76,
+              385.02,
+              527.76,
+              397.02
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q11",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 11,
+      "section": "B",
+      "marks": 3,
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch08",
+        "chapter_ids": [
+          "ch08",
+          "ch07"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "ch08",
+            "score": 13,
+            "matches": [
+              {
+                "term": "benzaldehyde",
+                "in": "question"
+              },
+              {
+                "term": "cooh",
+                "in": "answer"
+              },
+              {
+                "term": "acetaldehyde",
+                "in": "question"
+              },
+              {
+                "term": "benzoic",
+                "in": "question"
+              },
+              {
+                "term": "but-2-enal",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch07",
+            "score": 6,
+            "matches": [
+              {
+                "term": "propan-1-ol",
+                "in": "question"
+              },
+              {
+                "term": "phenol",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch01",
+            "score": 3,
+            "matches": [
+              {
+                "term": "benzoic acid",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch04",
+            "score": 2,
+            "matches": [
+              {
+                "term": "kmno4",
+                "in": "answer"
+              },
+              {
+                "term": "kmno",
+                "in": "answer"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch06",
+            "score": 1,
+            "matches": [
+              {
+                "term": "bromobenzene",
+                "in": "answer"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "11. (a) Complete the following : 1x3=3\n(@) ; cHyen ALHGBY2 ag BNO og LL 1. AIHG-B H,N-OH\n2. H,O H*\n(i1) Write IUPAC name of the following compound:\nS)CHO\nBr\n(iii) Write chemical test to distinguish between the following compounds :\nPhenol and Benzoic acid\nOR\n(b) Convert the following : 1x3=3\n(i) Benzoic acid to Benzaldehyde\n(11) Propan-1-ol to 2-Bromopropanoic acid\n(iii) Acetaldehyde to But-2-enal\nSECTION C",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 7,
+            "bbox_pdf_points": [
+              18,
+              407.24,
+              575.32,
+              718.93
+            ],
+            "extraction": "ocr",
+            "text": "11. (a) Complete the following : 1x3=3\n(@) ; cHyen ALHGBY2 ag BNO og LL 1. AIHG-B H,N-OH\n2. H,O H*\n(i1) Write IUPAC name of the following compound:\nS)CHO\nBr\n(iii) Write chemical test to distinguish between the following compounds :\nPhenol and Benzoic acid\nOR\n(b) Convert the following : 1x3=3\n(i) Benzoic acid to Benzaldehyde\n(11) Propan-1-ol to 2-Bromopropanoic acid\n(iii) Acetaldehyde to But-2-enal",
+            "image": {
+              "path": "assets/09/09c50c7d011e9514da9cd1d191f6ef3ce44ea3f680c1a77ce87a39db90c7c4dc.webp",
+              "sha256": "09c50c7d011e9514da9cd1d191f6ef3ce44ea3f680c1a77ce87a39db90c7c4dc",
+              "width": 1115,
+              "height": 624,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 9,
+            "bbox_pdf_points": [
+              18,
+              10,
+              575.32,
+              101.88
+            ],
+            "extraction": "ocr",
+            "text": "SECTION C",
+            "image": {
+              "path": "assets/45/45844b73f71a59d16ad44c52416911274919175628888322127b7c55a07bb497.webp",
+              "sha256": "45844b73f71a59d16ad44c52416911274919175628888322127b7c55a07bb497",
+              "width": 1115,
+              "height": 184,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "11. A=CHsCHO, CHy~\n½+½\n(a) (i) &= C=W—OH\nH-\n1\n(ii) 3-Bromobenzaldehyde / 3-Bromobenzene carbaldehyde\n(iii) Benzoic acid gives brisk effervescence liberating carbon dioxide on\nreaction with sodium hydrogen carbonate while phenol does not react.\n1\n/ In terms of chemical reaction mentioning brisk effervescence.\n(Or any other suitable test)\n11. OR\n(b)      (i)\nCOOH cocl CHO\nOSM OO H\n1\nPd—BaSO,\n(ii)\n1\nCH CH CH OH ——_ a > CH CH COOH\n3 2 2 3 2\n1.  Alk. KMnO4\n+ (i)  Br /Red P\n2.  H O 2\n3\n(ii) H O\n2\nCH —CH—COOH\n3\n|\n1\nBr\n(iii)\nO OH e)\nCH j—C—H ———_+CH;—_CH— ll =NaOH | I\nCH ,—C—_H\n1\nCHz—CH =cH cy < Heat |;\n(Or any other suitable method of conversion)",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 5,
+            "bbox_pdf_points": [
+              18,
+              415.02,
+              575.32,
+              562.36
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "11. A=CHsCHO, CHy~\n½+½\n(a) (i) &= C=W—OH\nH-\n1\n(ii) 3-Bromobenzaldehyde / 3-Bromobenzene carbaldehyde\n(iii) Benzoic acid gives brisk effervescence liberating carbon dioxide on\nreaction with sodium hydrogen carbonate while phenol does not react.\n1\n/ In terms of chemical reaction mentioning brisk effervescence.\n(Or any other suitable test)",
+            "image": {
+              "path": "assets/c7/c781ab8a82a1bda706ff36c8f9f27be3612ff7640e1dd2ce53bb3287b7b73d7d.webp",
+              "sha256": "c781ab8a82a1bda706ff36c8f9f27be3612ff7640e1dd2ce53bb3287b7b73d7d",
+              "width": 1115,
+              "height": 295,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 5,
+            "bbox_pdf_points": [
+              18,
+              554.36,
+              575.32,
+              774.95
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "11. OR\n(b)      (i)\nCOOH cocl CHO\nOSM OO H\n1\nPd—BaSO,\n(ii)\n1",
+            "image": {
+              "path": "assets/af/afcba12c4def796e02fbce27337f55c141483e1ead415cdd056608d2008d1e82.webp",
+              "sha256": "afcba12c4def796e02fbce27337f55c141483e1ead415cdd056608d2008d1e82",
+              "width": 1115,
+              "height": 442,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 6,
+            "bbox_pdf_points": [
+              18,
+              10,
+              575.32,
+              288.5
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "CH CH CH OH ——_ a > CH CH COOH\n3 2 2 3 2\n1.  Alk. KMnO4\n+ (i)  Br /Red P\n2.  H O 2\n3\n(ii) H O\n2\nCH —CH—COOH\n3\n|\n1\nBr\n(iii)\nO OH e)\nCH j—C—H ———_+CH;—_CH— ll =NaOH | I\nCH ,—C—_H\n1\nCHz—CH =cH cy < Heat |;\n(Or any other suitable method of conversion)",
+            "image": {
+              "path": "assets/a1/a10ac00f792e74684425a8482c4d7186ea7665c11d2aef790c9c97ba79431229.webp",
+              "sha256": "a10ac00f792e74684425a8482c4d7186ea7665c11d2aef790c9c97ba79431229",
+              "width": 1115,
+              "height": 557,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "A=CHsCHO, CHy~",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "(a) (i) &= C=W—OH",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "H-",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "(ii) 3-Bromobenzaldehyde / 3-Bromobenzene carbaldehyde",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "(iii) Benzoic acid gives brisk effervescence liberating carbon dioxide on",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "reaction with sodium hydrogen carbonate while phenol does not react.",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "/ In terms of chemical reaction mentioning brisk effervescence.",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "(Or any other suitable test)",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "OR",
+            "source_segment": 1
+          },
+          {
+            "order": 10,
+            "text": "(b)      (i)",
+            "source_segment": 1
+          },
+          {
+            "order": 11,
+            "text": "COOH cocl CHO",
+            "source_segment": 1
+          },
+          {
+            "order": 12,
+            "text": "OSM OO H",
+            "source_segment": 1
+          },
+          {
+            "order": 13,
+            "text": "Pd—BaSO,",
+            "source_segment": 1
+          },
+          {
+            "order": 14,
+            "text": "(ii)",
+            "source_segment": 1
+          },
+          {
+            "order": 15,
+            "text": "CH CH CH OH ——_ a > CH CH COOH",
+            "source_segment": 2
+          },
+          {
+            "order": 16,
+            "text": "3 2 2 3 2",
+            "source_segment": 2
+          },
+          {
+            "order": 17,
+            "text": "1.  Alk. KMnO4",
+            "source_segment": 2
+          },
+          {
+            "order": 18,
+            "text": "+ (i)  Br /Red P",
+            "source_segment": 2
+          },
+          {
+            "order": 19,
+            "text": "2.  H O 2",
+            "source_segment": 2
+          },
+          {
+            "order": 20,
+            "text": "3",
+            "source_segment": 2
+          },
+          {
+            "order": 21,
+            "text": "(ii) H O",
+            "source_segment": 2
+          },
+          {
+            "order": 22,
+            "text": "2",
+            "source_segment": 2
+          },
+          {
+            "order": 23,
+            "text": "CH —CH—COOH",
+            "source_segment": 2
+          },
+          {
+            "order": 24,
+            "text": "3",
+            "source_segment": 2
+          },
+          {
+            "order": 25,
+            "text": "|",
+            "source_segment": 2
+          },
+          {
+            "order": 26,
+            "text": "Br",
+            "source_segment": 2
+          },
+          {
+            "order": 27,
+            "text": "(iii)",
+            "source_segment": 2
+          },
+          {
+            "order": 28,
+            "text": "O OH e)",
+            "source_segment": 2
+          },
+          {
+            "order": 29,
+            "text": "CH j—C—H ———_+CH;—_CH— ll =NaOH | I",
+            "source_segment": 2
+          },
+          {
+            "order": 30,
+            "text": "CH ,—C—_H",
+            "source_segment": 2
+          },
+          {
+            "order": 31,
+            "text": "1",
+            "source_segment": 2
+          },
+          {
+            "order": 32,
+            "text": "CHz—CH =cH cy < Heat |;",
+            "source_segment": 2
+          },
+          {
+            "order": 33,
+            "text": "(Or any other suitable method of conversion)",
+            "source_segment": 2
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "½+½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              507.96,
+              435.32,
+              535.68,
+              447.32
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              467.12,
+              526.32,
+              479.12
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              514.64,
+              526.32,
+              526.64
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              517.32,
+              610.43,
+              526.32,
+              622.43
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              517.32,
+              737.38,
+              526.32,
+              749.38
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 2,
+            "bbox_pdf_points": [
+              517.32,
+              122.55,
+              526.32,
+              134.55
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "chem-2022-56-5-3-q12",
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "question_number": 12,
+      "section": "C",
+      "marks": 5,
+      "question_type": "case_based",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "mark_category": "5_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "chapter": {
+        "primary": "ch02",
+        "chapter_ids": [
+          "ch02"
+        ],
+        "method": "keyword_rules",
+        "confidence": "medium",
+        "evidence": [
+          {
+            "chapter_id": "ch02",
+            "score": 34,
+            "matches": [
+              {
+                "term": "salt bridge",
+                "in": "question"
+              },
+              {
+                "term": "conductance",
+                "in": "question"
+              },
+              {
+                "term": "galvanic",
+                "in": "question"
+              },
+              {
+                "term": "electrochemical",
+                "in": "question"
+              },
+              {
+                "term": "cell potential",
+                "in": "question"
+              },
+              {
+                "term": "electrical",
+                "in": "answer"
+              },
+              {
+                "term": "conductiv",
+                "in": "question"
+              },
+              {
+                "term": "electroly",
+                "in": "question"
+              },
+              {
+                "term": "faraday",
+                "in": "question"
+              },
+              {
+                "term": "electrode",
+                "in": "question"
+              },
+              {
+                "term": "charge",
+                "in": "question"
+              },
+              {
+                "term": "spontaneous reaction",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "language": "en",
+      "question": {
+        "text": "12. Read the passage given below and answer the questions that follow : 1+1+1+2=5\nOxidation-reduction reactions are commonly known as redox reactions. They\ninvolve transfer of electrons from one species to another. In a spontaneous reaction,\nenergy is released which can be used to do useful work. The reaction is split into\ntwo half reactions. Two different containers are used and a wire is used to drive the\nelectrons from one side to the other and a Voltaic/Galvanic cell is created. It is an\nelectrochemical cell that uses spontaneous redox reactions to generate electricity. A\nsalt bridge also connects to the half cells. The reading of the voltmeter gives the cell\nvoltage or cell potential or electromotive force. If E®., is positive the reaction is\nspontaneous and if it is negative the reaction is non-spontaneous and is referred to\nas electrolytic cell. Electrolysis refers to the decomposition of a substance by an\nelectric current. One mole of electric charge when passed through a cell will\ndischarge half a mole of a divalent metal ion such as Cu’\". This was first formulated\nby Faraday in the form of laws of electrolysis.\nThe conductance of material is the property of materials due to which a material\nallows the flow of ions through itself and thus conducts electricity. Conductivity is\nrepresented by k and it depends upon nature and concentration of electrolyte,\ntemperature etc. A more common term molar conductivity of a solution at a given\nconcentration is conductance of the volume of solution containing one mole of\nelectrolyte kept between two electrodes with the unit area of cross-section and\ndistance of unit length. Limiting molar conductivity of weak electrolytes cannot be\nobtained graphically.\nZinc Silver\nPlate ; Plate\nSalt bridge\nantag?\nI Il\n(a) Is silver plate the anode or cathode? 1\n(b) What will happen if the salt bridge is removed? 1\n(c) When does electrochemical cell behaves like an electrolytic cell? 1\n(d) (i) What will happen to the concentration of Zn*” and Ag* when Ea = 0. 1x2=2\n(ii) Why does conductivity of a solution decreases with dilution?\nOR\n(d) The molar conductivity of a 1.5 M solution of an electrolyte is found to be 2\n138.9 S cm’ mol”. Calculate the conductivity of this solution.\n11 ane",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 9,
+            "bbox_pdf_points": [
+              18,
+              93.88,
+              575.32,
+              723.51
+            ],
+            "extraction": "ocr",
+            "text": "12. Read the passage given below and answer the questions that follow : 1+1+1+2=5\nOxidation-reduction reactions are commonly known as redox reactions. They\ninvolve transfer of electrons from one species to another. In a spontaneous reaction,\nenergy is released which can be used to do useful work. The reaction is split into\ntwo half reactions. Two different containers are used and a wire is used to drive the\nelectrons from one side to the other and a Voltaic/Galvanic cell is created. It is an\nelectrochemical cell that uses spontaneous redox reactions to generate electricity. A\nsalt bridge also connects to the half cells. The reading of the voltmeter gives the cell\nvoltage or cell potential or electromotive force. If E®., is positive the reaction is\nspontaneous and if it is negative the reaction is non-spontaneous and is referred to\nas electrolytic cell. Electrolysis refers to the decomposition of a substance by an\nelectric current. One mole of electric charge when passed through a cell will\ndischarge half a mole of a divalent metal ion such as Cu’\". This was first formulated\nby Faraday in the form of laws of electrolysis.\nThe conductance of material is the property of materials due to which a material\nallows the flow of ions through itself and thus conducts electricity. Conductivity is\nrepresented by k and it depends upon nature and concentration of electrolyte,\ntemperature etc. A more common term molar conductivity of a solution at a given\nconcentration is conductance of the volume of solution containing one mole of\nelectrolyte kept between two electrodes with the unit area of cross-section and\ndistance of unit length. Limiting molar conductivity of weak electrolytes cannot be\nobtained graphically.\nZinc Silver\nPlate ; Plate\nSalt bridge\nantag?\nI Il",
+            "image": {
+              "path": "assets/54/540a9c1887cc0b99486c3eb11d1c85734853696fa76f6c611340fbeababe0c8c.webp",
+              "sha256": "540a9c1887cc0b99486c3eb11d1c85734853696fa76f6c611340fbeababe0c8c",
+              "width": 1115,
+              "height": 1261,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-56-5-3-questions",
+            "page": 11,
+            "bbox_pdf_points": [
+              18,
+              10,
+              575.32,
+              808.24
+            ],
+            "extraction": "ocr",
+            "text": "(a) Is silver plate the anode or cathode? 1\n(b) What will happen if the salt bridge is removed? 1\n(c) When does electrochemical cell behaves like an electrolytic cell? 1\n(d) (i) What will happen to the concentration of Zn*” and Ag* when Ea = 0. 1x2=2\n(ii) Why does conductivity of a solution decreases with dilution?\nOR\n(d) The molar conductivity of a 1.5 M solution of an electrolyte is found to be 2\n138.9 S cm’ mol”. Calculate the conductivity of this solution.\n11 ane",
+            "image": {
+              "path": "assets/3e/3e8c62f0f24cb98e5c47c782e81b8b0a499d779058ff8e3f71774306d82076d1.webp",
+              "sha256": "3e8c62f0f24cb98e5c47c782e81b8b0a499d779058ff8e3f71774306d82076d1",
+              "width": 1115,
+              "height": 1597,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null
+      },
+      "answer": {
+        "text": "12. (a) Ag acts as cathode 1\n(b) Cell will stop working /No current flows / Ecell become zero / Electrical 1\nneutrality gets disturbed.\nE E\n(c) external > cell / Eext > Eint. 1\nZn  and Agions will not change / Cell attains 2\n(d) (i)  Concentration of 1\nequilibrium.\n(ii) Because the number of ions per unit volume decreases. 1\nOR\nA, K x1000\nI =—_— ½\nM\nK _ Am xi\n1000\nx _ 1389 S cm? mol7! x15 mol L7!\n½\n1000 cm°L7!\n= 0·208 S cm–1                            (Deduct ½ mark for incorrect unit) 1\n* * *",
+        "segments": [
+          {
+            "source_id": "2022-56-5-3-answers",
+            "page": 6,
+            "bbox_pdf_points": [
+              18,
+              280.5,
+              575.32,
+              774.95
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "12. (a) Ag acts as cathode 1\n(b) Cell will stop working /No current flows / Ecell become zero / Electrical 1\nneutrality gets disturbed.\nE E\n(c) external > cell / Eext > Eint. 1\nZn  and Agions will not change / Cell attains 2\n(d) (i)  Concentration of 1\nequilibrium.\n(ii) Because the number of ions per unit volume decreases. 1\nOR\nA, K x1000\nI =—_— ½\nM\nK _ Am xi\n1000\nx _ 1389 S cm? mol7! x15 mol L7!\n½\n1000 cm°L7!\n= 0·208 S cm–1                            (Deduct ½ mark for incorrect unit) 1\n* * *",
+            "image": {
+              "path": "assets/dc/dc43a3088f08ce89ca2f82327fad48635e1680979b5c17ef983daca29f7d93e9.webp",
+              "sha256": "dc43a3088f08ce89ca2f82327fad48635e1680979b5c17ef983daca29f7d93e9",
+              "width": 1115,
+              "height": 989,
+              "kind": "source_crop_including_all_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "(a) Ag acts as cathode",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "(b) Cell will stop working /No current flows / Ecell become zero / Electrical",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "neutrality gets disturbed.",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "E E",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "(c) external > cell / Eext > Eint.",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "Zn  and Agions will not change / Cell attains 2",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "(d) (i)  Concentration of",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "equilibrium.",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "(ii) Because the number of ions per unit volume decreases.",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "OR",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "A, K x1000",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "I =—_—",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "M",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "K _ Am xi",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "1000",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "x _ 1389 S cm? mol7! x15 mol L7!",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "1000 cm°L7!",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "= 0·208 S cm–1                            (Deduct ½ mark for incorrect unit)",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "* * *",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "source_value_point_lines_in_reading_order_not_new_solutions",
+        "correct_option": null,
+        "has_marking_concession": false,
+        "correct_options": [],
+        "option_acceptance": null,
+        "mark_allocations": [
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              289.38,
+              526.32,
+              301.38
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              311.34,
+              526.32,
+              323.34
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              355.02,
+              526.32,
+              367.02
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              376.98,
+              526.32,
+              388.98
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              414.66,
+              526.32,
+              426.66
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              515.76,
+              468.32,
+              527.76,
+              480.32
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              515.76,
+              549.8,
+              527.76,
+              561.8
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              517.32,
+              583.4,
+              526.32,
+              595.4
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "same_year_and_paper_code_and_question_number"
+      }
+    }
+  ]
+}

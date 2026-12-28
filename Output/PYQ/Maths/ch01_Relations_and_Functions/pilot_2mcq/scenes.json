@@ -1,0 +1,263 @@
+{
+  "schema_version": "2.0.0",
+  "subject": "Mathematics",
+  "subject_code": "041",
+  "mode": "pyq",
+  "chapter_id": "ch01",
+  "chapter_number": 1,
+  "chapter_title": "Relations and Functions",
+  "subtitle": "CBSE Class XII Mathematics • PYQ Video Pilot (2 MCQs)",
+  "source_chapter_file": "../../../../../docs/PYQ/Maths/database/cleaned/chapters/ch01.json",
+  "merged_filename": "ch01_Relations_and_Functions_MCQ_TrackA_Pilot.mp4",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "theme": {
+    "preset": "blackboard"
+  },
+  "intro": {
+    "clip_id": "intro",
+    "narration_key": "intro",
+    "badge": "CBSE CLASS XII  •  MATHEMATICS",
+    "chapter_tag": "CHAPTER 01",
+    "title": "Relations & Functions",
+    "tagline": "2 High-Yield Board MCQs  •  Visual Proof & Exam Tricks"
+  },
+  "questions": [
+    {
+      "id": "math-ch01-linear-domain-mcq",
+      "kind": "mcq",
+      "number_label": "MCQ 01 / 02",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-1-q01",
+          "year": 2024,
+          "paper_code": "65/1/1",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-ch01-linear-domain-mcq.prompt",
+        "math_line": "f : [0, ∞) → ℝ,   f(x) = 4x + 3",
+        "highlight_token": "[0, ∞)",
+        "question_line": "Which description of f is correct?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "One-one, but not onto"
+        },
+        {
+          "label": "B",
+          "text": "Onto, but not one-one"
+        },
+        {
+          "label": "C",
+          "text": "Both one-one and onto"
+        },
+        {
+          "label": "D",
+          "text": "Neither one-one nor onto"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-ch01-linear-domain-mcq.reveal",
+        "headline": "Option A — One-one, but not onto",
+        "subline": "Every input gives a unique output, yet outputs below 3 are never reached."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-ch01-linear-domain-mcq.beat.0",
+          "tag": "STEP 1  •  CHECK ONE-ONE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(a) = f(b)  ⇒  4a + 3 = 4b + 3  ⇒  a = b"
+            }
+          ],
+          "sub": "Strict linear slope → every horizontal line hits the ray once ✓",
+          "diagram_phase": "one_one"
+        },
+        {
+          "narration_key": "math-ch01-linear-domain-mcq.beat.1",
+          "tag": "STEP 2  •  CHECK RANGE VS CODOMAIN",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ≥ 0  ⇒  4x + 3 ≥ 3  ⇒  Range = [3, ∞) ≠ ℝ"
+            }
+          ],
+          "sub": "Everything in (−∞, 3) is completely missed by the function!",
+          "diagram_phase": "range_gap"
+        },
+        {
+          "narration_key": "math-ch01-linear-domain-mcq.beat.2",
+          "tag": "STEP 3  •  INSTANT COUNTEREXAMPLE",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Try  "
+            },
+            {
+              "kind": "math",
+              "text": "y = 0  ⇒  x = "
+            },
+            {
+              "kind": "frac",
+              "num": "−3",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": " ∉ [0, ∞)"
+            }
+          ],
+          "sub": "No valid input produces 0 → Not Onto ✕",
+          "diagram_phase": "counterexample"
+        },
+        {
+          "narration_key": "math-ch01-linear-domain-mcq.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Linear ≠ always onto! Check Domain → Range vs Codomain first."
+            }
+          ],
+          "sub": "Same formula f(x) = 4x + 3 would be bijective on ℝ → ℝ, but not on [0, ∞) → ℝ.",
+          "diagram_phase": "trick"
+        }
+      ],
+      "diagram": {
+        "kind": "linear_ray_graph",
+        "title": "Visual Proof: y = 4x + 3 on [0, ∞)"
+      }
+    },
+    {
+      "id": "math-ch01-singleton-classes-mcq",
+      "kind": "mcq",
+      "number_label": "MCQ 02 / 02",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-2-q13",
+          "year": 2024,
+          "paper_code": "65/1/2",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-ch01-singleton-classes-mcq.prompt",
+        "math_line": "A = {0, 1, 2, …, 10},   R = {(x, y) : x = y}",
+        "highlight_token": "0, 1, 2, …, 10",
+        "question_line": "How many equivalence classes does R have?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "11"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-ch01-singleton-classes-mcq.reveal",
+        "headline": "Option D — 11 Equivalence Classes",
+        "subline": "Equality isolates every element into its own singleton class—and zero counts!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-ch01-singleton-classes-mcq.beat.0",
+          "tag": "STEP 1  •  EQUALITY ISOLATES EVERY ELEMENT",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "[a] = { x ∈ A : x = a } = {a}"
+            }
+          ],
+          "sub": "No two distinct elements can ever share a class (2 ≠ 5 ✕)",
+          "diagram_phase": "self_loops"
+        },
+        {
+          "narration_key": "math-ch01-singleton-classes-mcq.beat.1",
+          "tag": "STEP 2  •  SINGLETON CLASSES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "{0}, {1}, {2}, …, {10}"
+            }
+          ],
+          "sub": "Every element in A forms its own separate singleton equivalence class.",
+          "diagram_phase": "bubbles"
+        },
+        {
+          "narration_key": "math-ch01-singleton-classes-mcq.beat.2",
+          "tag": "STEP 3  •  INCLUSIVE COUNT FORMULA",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Count = 10 − 0 + 1 = 11"
+            }
+          ],
+          "sub": "Both endpoints 0 and 10 are included → 11 total classes ✓",
+          "diagram_phase": "count_highlight"
+        },
+        {
+          "narration_key": "math-ch01-singleton-classes-mcq.beat.3",
+          "tag": "⚡ EXAM TRAP",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Don't pick 10! Inclusive integers from a to b always have (b − a + 1) items."
+            }
+          ],
+          "sub": "Identity relation on a set of n elements ALWAYS produces exactly n classes.",
+          "diagram_phase": "trap"
+        }
+      ],
+      "diagram": {
+        "kind": "singleton_classes",
+        "title": "Visual Proof: 11 Isolated Singleton Classes"
+      }
+    }
+  ],
+  "outro": {
+    "clip_id": "outro",
+    "narration_key": "outro",
+    "badge": "TRACK A  •  VIDEO PROTOTYPE COMPLETE",
+    "title": "2 / 2 Board MCQs Mastered",
+    "summary": [
+      "MCQ 01: Check Domain → Range vs Codomain (2024 • 65/1/1 • Q1)",
+      "MCQ 02: Identity relation gives n singleton classes; include 0! (2024 • 65/1/2 • Q13)"
+    ]
+  }
+}

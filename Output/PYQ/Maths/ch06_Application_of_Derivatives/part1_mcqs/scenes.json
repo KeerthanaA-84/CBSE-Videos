@@ -1,0 +1,4390 @@
+{
+  "schema_version": "2.0.0",
+  "subject": "Mathematics",
+  "subject_code": "041",
+  "mode": "pyq",
+  "chapter_id": "ch06",
+  "chapter_number": 6,
+  "chapter_title": "Application of Derivatives",
+  "subtitle": "CBSE Class XII Mathematics • Part 1: All 1-Mark MCQs & Assertion-Reason (2023–2026)",
+  "source_chapter_file": "../../../../../docs/PYQ/Maths/database/cleaned/chapters/ch06.json",
+  "merged_filename": "ch06_part1_mcqs.mp4",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "theme": {
+    "preset": "blackboard"
+  },
+  "intro": {
+    "clip_id": "intro",
+    "narration_key": "intro",
+    "badge": "CBSE CLASS XII  •  MATHEMATICS (041)",
+    "chapter_tag": "CHAPTER 06  •  PART 1 (1-MARK PYQs)",
+    "title": "Application of Derivatives",
+    "tagline": "All 31 Board MCQs & Assertion-Reason (64 Paper Occurrences • 2023–2026)"
+  },
+  "items": [
+    {
+      "kind": "section",
+      "id": "sec_mcq_single",
+      "narration_key": "sec_mcq_single.narration",
+      "badge": "PART 1A  •  1-MARK MCQs",
+      "title": "Section A: Single-Correct MCQs",
+      "subtitle": "30 Board Questions (61 Paper Occurrences)  •  Rate of Change, Monotonicity & Extrema"
+    },
+    {
+      "id": "math-q-5c2279e03c2c93702c99",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 01 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-3-1-q05",
+          "year": 2024,
+          "paper_code": "65/3/1",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-5c2279e03c2c93702c99.prompt",
+        "math_line": "Square side x:  dx/dt = −1.5 cm/s,   P = 4x",
+        "highlight_token": "dx/dt = −1.5 cm/s",
+        "question_line": "If the sides of a square are decreasing at the rate of 1.5 cm/s, the rate of decrease of its perimeter is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "1.5 cm/s"
+        },
+        {
+          "label": "B",
+          "text": "6 cm/s"
+        },
+        {
+          "label": "C",
+          "text": "3 cm/s"
+        },
+        {
+          "label": "D",
+          "text": "2.25 cm/s"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-5c2279e03c2c93702c99.reveal",
+        "headline": "Option B — 6 cm/s",
+        "subline": "Since P = 4x, dP/dt = 4(dx/dt) = −6 cm/s, so perimeter decreases at 6 cm/s."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-5c2279e03c2c93702c99.beat.0",
+          "tag": "STEP 1  •  WRITE PERIMETER RELATION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "P = 4x,   dx/dt = −1.5 cm/s"
+            }
+          ],
+          "sub": "Negative sign denotes that side length x is decreasing with time t."
+        },
+        {
+          "narration_key": "math-q-5c2279e03c2c93702c99.beat.1",
+          "tag": "STEP 2  •  DIFFERENTIATE W.R.T. TIME t",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "dP",
+              "den": "dt"
+            },
+            {
+              "kind": "math",
+              "text": " = 4 · "
+            },
+            {
+              "kind": "frac",
+              "num": "dx",
+              "den": "dt"
+            }
+          ],
+          "sub": "Perimeter is linear in x, so its rate is 4 times the side rate."
+        },
+        {
+          "narration_key": "math-q-5c2279e03c2c93702c99.beat.2",
+          "tag": "STEP 3  •  SUBSTITUTE & CONCLUDE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "|dP/dt| = 4 × 1.5 = 6 cm/s  ⇒  Option B"
+            }
+          ],
+          "sub": "Perimeter decreases at 6 cm/s."
+        },
+        {
+          "narration_key": "math-q-5c2279e03c2c93702c99.beat.3",
+          "tag": "⚡ EXAM TRICK  •  LINEAR SCALING ×4",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Perimeter has 4 equal sides: rate = 4 × 1.5 = 6 (never square 1.5 to 2.25!)."
+            }
+          ],
+          "sub": "Watch Option D (2.25), the trap for squaring the side rate.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Shrinking Square Perimeter Rate",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><rect x='95' y='35' width='130' height='130' fill='rgba(56,189,248,0.12)' stroke='#38bdf8' stroke-width='3'/><rect x='115' y='55' width='90' height='90' fill='none' stroke='#fbbf24' stroke-width='2' stroke-dasharray='5,4'/><text x='160' y='25' text-anchor='middle' fill='#38bdf8' font-size='14' font-weight='bold'>x (dx/dt = −1.5 cm/s)</text><text x='245' y='105' fill='#f87171' font-size='13' font-weight='bold'>← shrinks</text><text x='180' y='195' text-anchor='middle' fill='#34d399' font-size='14' font-weight='bold'>P = 4x  ⇒  dP/dt = −6 cm/s</text></svg>",
+        "caption": "4 sides each shrink at 1.5 cm/s → P shrinks at 6 cm/s"
+      }
+    },
+    {
+      "id": "math-q-8de4d4d8995f99d94f62",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 02 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-7-3-q10",
+          "year": 2025,
+          "paper_code": "65/7/3",
+          "question_number": 10,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-8de4d4d8995f99d94f62.prompt",
+        "math_line": "Cube edge a = 2 cm,   da/dt = 5 cm/s,   S = 6a²",
+        "highlight_token": "da/dt = 5 cm/s",
+        "question_line": "Edge of a variable cube increases at the rate of 5 cm/s. The rate at which the surface area of the cube increases when the edge is 2 cm long is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "24 cm²/s"
+        },
+        {
+          "label": "B",
+          "text": "120 cm²/s"
+        },
+        {
+          "label": "C",
+          "text": "12 cm²/s"
+        },
+        {
+          "label": "D",
+          "text": "5 cm²/s"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-8de4d4d8995f99d94f62.reveal",
+        "headline": "Option B — 120 cm²/s",
+        "subline": "S = 6a² ⇒ dS/dt = 12a(da/dt) = 12(2)(5) = 120 cm²/s."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-8de4d4d8995f99d94f62.beat.0",
+          "tag": "STEP 1  •  TOTAL SURFACE AREA OF CUBE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "S = 6a²,   a = 2 cm,   da/dt = 5 cm/s"
+            }
+          ],
+          "sub": "A cube has 6 congruent square faces of area a² each."
+        },
+        {
+          "narration_key": "math-q-8de4d4d8995f99d94f62.beat.1",
+          "tag": "STEP 2  •  APPLY CHAIN RULE W.R.T. t",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "dS",
+              "den": "dt"
+            },
+            {
+              "kind": "math",
+              "text": " = 12a · "
+            },
+            {
+              "kind": "frac",
+              "num": "da",
+              "den": "dt"
+            }
+          ],
+          "sub": "Derivative of 6a² w.r.t. t is 12a(da/dt)."
+        },
+        {
+          "narration_key": "math-q-8de4d4d8995f99d94f62.beat.2",
+          "tag": "STEP 3  •  PLUG IN a = 2 AND da/dt = 5",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "dS/dt = 12(2)(5) = 120 cm²/s  ⇒  Option B"
+            }
+          ],
+          "sub": "Matches official CBSE key B."
+        },
+        {
+          "narration_key": "math-q-8de4d4d8995f99d94f62.beat.3",
+          "tag": "⚡ EXAM TRAP  •  DON'T FORGET ALL 6 FACES!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "One face grows at 2a(da/dt) = 20 cm²/s; all 6 faces give 6 × 20 = 120!"
+            }
+          ],
+          "sub": "Also avoid Option A (24), which comes from plugging 6a² = 24 without da/dt.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Expanding Cube: S = 6a²",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><polygon points='110,70 190,70 190,150 110,150' fill='rgba(56,189,248,0.18)' stroke='#38bdf8' stroke-width='2.5'/><polygon points='140,45 220,45 190,70 110,70' fill='rgba(56,189,248,0.28)' stroke='#38bdf8' stroke-width='2.5'/><polygon points='190,70 220,45 220,125 190,150' fill='rgba(56,189,248,0.12)' stroke='#38bdf8' stroke-width='2.5'/><text x='150' y='172' text-anchor='middle' fill='#fbbf24' font-size='13' font-weight='bold'>a = 2 cm, da/dt = 5 cm/s</text><text x='180' y='200' text-anchor='middle' fill='#34d399' font-size='14' font-weight='bold'>dS/dt = 12a(da/dt) = 120 cm²/s</text></svg>",
+        "caption": "6 faces × 20 cm²/s per face = 120 cm²/s"
+      }
+    },
+    {
+      "id": "math-q-11eaf92a8eb23263379f",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 03 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-3-3-q11",
+          "year": 2024,
+          "paper_code": "65/3/3",
+          "question_number": 11,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-11eaf92a8eb23263379f.prompt",
+        "math_line": "Sphere:  S = 4πr²,   find dS/dr at r = 4 cm",
+        "highlight_token": "w.r.t. radius r",
+        "question_line": "The rate of change of surface area of a sphere with respect to its radius 'r', when r = 4 cm, is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "64π cm²/cm"
+        },
+        {
+          "label": "B",
+          "text": "48π cm²/cm"
+        },
+        {
+          "label": "C",
+          "text": "32π cm²/cm"
+        },
+        {
+          "label": "D",
+          "text": "16π cm²/cm"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-11eaf92a8eb23263379f.reveal",
+        "headline": "Option C — 32π cm²/cm",
+        "subline": "dS/dr = d/dr(4πr²) = 8πr. At r = 4, dS/dr = 8π(4) = 32π cm²/cm."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-11eaf92a8eb23263379f.beat.0",
+          "tag": "STEP 1  •  SURFACE AREA FORMULA",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "S = 4πr²"
+            }
+          ],
+          "sub": "Surface area of a sphere of radius r."
+        },
+        {
+          "narration_key": "math-q-11eaf92a8eb23263379f.beat.1",
+          "tag": "STEP 2  •  DIFFERENTIATE W.R.T. r DIRECTLY",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "dS",
+              "den": "dr"
+            },
+            {
+              "kind": "math",
+              "text": " = 8πr"
+            }
+          ],
+          "sub": "Notice rate is w.r.t. radius r, not time t."
+        },
+        {
+          "narration_key": "math-q-11eaf92a8eb23263379f.beat.2",
+          "tag": "STEP 3  •  EVALUATE AT r = 4 cm",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "dS/dr |_(r=4) = 8π(4) = 32π cm²/cm  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches official CBSE key C."
+        },
+        {
+          "narration_key": "math-q-11eaf92a8eb23263379f.beat.3",
+          "tag": "⚡ EXAM TRAP  •  DON'T PICK S = 64π!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Option A (64π) is S(4) = 4π(4)²; ALWAYS differentiate to 8πr first!"
+            }
+          ],
+          "sub": "Check units too: cm²/cm confirms differentiation w.r.t. r.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Sphere Surface Area Rate",
+        "cards": [
+          {
+            "heading": "FORMULA",
+            "formula": "S = 4πr²",
+            "note": "Sphere surface area",
+            "accent": "teal"
+          },
+          {
+            "heading": "RATE W.R.T. r",
+            "formula": "dS/dr = 8πr = 32π",
+            "note": "At r = 4 cm → Option C ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "TRAP CHECK",
+            "formula": "S(4) = 64π ≠ dS/dr",
+            "note": "Option A is undifferentiated S!",
+            "accent": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-598f77cff4ed87461740",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 04 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-3-3-q13",
+          "year": 2026,
+          "paper_code": "65/3/3",
+          "question_number": 13,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-3-2-q02",
+          "year": 2026,
+          "paper_code": "65/3/2",
+          "question_number": 2,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-3-1-q09",
+          "year": 2026,
+          "paper_code": "65/3/1",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-598f77cff4ed87461740.prompt",
+        "math_line": "Sphere:  find dV/dD when r = 5 cm (D = 2r)",
+        "highlight_token": "w.r.t. diameter",
+        "question_line": "The rate of change of volume of a sphere with respect to its diameter, when its radius is 5 cm, is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "400π cm³/cm"
+        },
+        {
+          "label": "B",
+          "text": "100π cm³/cm"
+        },
+        {
+          "label": "C",
+          "text": "50π cm³/cm"
+        },
+        {
+          "label": "D",
+          "text": "25π cm³/cm"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-598f77cff4ed87461740.reveal",
+        "headline": "Option C — 50π cm³/cm",
+        "subline": "V = (π/6)D³ ⇒ dV/dD = (π/2)D² = 2πr² = 2π(25) = 50π cm³/cm."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-598f77cff4ed87461740.beat.0",
+          "tag": "STEP 1  •  WRITE VOLUME IN TERMS OF DIAMETER D",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "r = D/2  ⇒  V = "
+            },
+            {
+              "kind": "frac",
+              "num": "4",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": "π(D/2)³ = "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": "D³"
+            }
+          ],
+          "sub": "Cube the 1/2 to get factor 4/(3×8) = 1/6."
+        },
+        {
+          "narration_key": "math-q-598f77cff4ed87461740.beat.1",
+          "tag": "STEP 2  •  DIFFERENTIATE V W.R.T. D",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "dV",
+              "den": "dD"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "3πD²",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "πD²",
+              "den": "2"
+            }
+          ],
+          "sub": "Rate of change of volume w.r.t. diameter D."
+        },
+        {
+          "narration_key": "math-q-598f77cff4ed87461740.beat.2",
+          "tag": "STEP 3  •  PLUG IN D = 2r = 10 cm",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "dV/dD = "
+            },
+            {
+              "kind": "frac",
+              "num": "π(10)²",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " = 50π cm³/cm  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches official CBSE key C across all three 65/3 sets."
+        },
+        {
+          "narration_key": "math-q-598f77cff4ed87461740.beat.3",
+          "tag": "⚡ EXAM TRICK  •  CHAIN RULE RATIO dV/dD = (dV/dr)/2",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Since dV/dr = 4πr² = 100π and dD/dr = 2, dV/dD = 100π/2 = 50π!"
+            }
+          ],
+          "sub": "Option B (100π) is dV/dr — divide by 2 for w.r.t. diameter!",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Rate w.r.t. Radius vs Diameter",
+        "cards": [
+          {
+            "heading": "W.R.T. RADIUS r",
+            "formula": "dV/dr = 4πr² = 100π",
+            "note": "Trap: Option B!",
+            "accent": "coral"
+          },
+          {
+            "heading": "CHAIN LINK (D = 2r)",
+            "formula": "dV/dD = (dV/dr) · (dr/dD) = ½(4πr²)",
+            "note": "Factor of 1/2 from dr/dD = 1/2",
+            "accent": "teal"
+          },
+          {
+            "heading": "AT r = 5 cm",
+            "formula": "2π(5)² = 50π cm³/cm",
+            "note": "Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-d753f402a94c5a81bd84",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 05 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-7-1-q10",
+          "year": 2025,
+          "paper_code": "65/7/1",
+          "question_number": 10,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-d753f402a94c5a81bd84.prompt",
+        "math_line": "Diameter D = (5/2)(3x + 1),   find dV/dx at x = 1",
+        "highlight_token": "x = 1",
+        "question_line": "A spherical ball has a variable diameter (5/2)(3x + 1). The rate of change of its volume w.r.t. x, when x = 1, is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "225π"
+        },
+        {
+          "label": "B",
+          "text": "300π"
+        },
+        {
+          "label": "C",
+          "text": "375π"
+        },
+        {
+          "label": "D",
+          "text": "125π"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-d753f402a94c5a81bd84.reveal",
+        "headline": "Option C — 375π",
+        "subline": "At x = 1, r = 5 and dr/dx = 15/4, so dV/dx = 4πr²(dr/dx) = 100π(15/4) = 375π."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-d753f402a94c5a81bd84.beat.0",
+          "tag": "STEP 1  •  HALVE DIAMETER TO GET RADIUS r",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "r = "
+            },
+            {
+              "kind": "frac",
+              "num": "D",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "5",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": "(3x + 1)"
+            }
+          ],
+          "sub": "Diameter is twice the radius, so divide (5/2) by 2 to get 5/4."
+        },
+        {
+          "narration_key": "math-q-d753f402a94c5a81bd84.beat.1",
+          "tag": "STEP 2  •  EXPRESS VOLUME IN TERMS OF x",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "V = "
+            },
+            {
+              "kind": "frac",
+              "num": "4",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": "π · "
+            },
+            {
+              "kind": "frac",
+              "num": "125",
+              "den": "64"
+            },
+            {
+              "kind": "math",
+              "text": "(3x + 1)³ = "
+            },
+            {
+              "kind": "frac",
+              "num": "125π",
+              "den": "48"
+            },
+            {
+              "kind": "math",
+              "text": "(3x + 1)³"
+            }
+          ],
+          "sub": "4/64 simplifies to 1/16, times 1/3 gives 1/48."
+        },
+        {
+          "narration_key": "math-q-d753f402a94c5a81bd84.beat.2",
+          "tag": "STEP 3  •  CHAIN RULE & PLUG IN x = 1",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "dV",
+              "den": "dx"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "375π",
+              "den": "16"
+            },
+            {
+              "kind": "math",
+              "text": "(3x + 1)² |_(x=1) = "
+            },
+            {
+              "kind": "frac",
+              "num": "375π",
+              "den": "16"
+            },
+            {
+              "kind": "math",
+              "text": "(16) = 375π"
+            }
+          ],
+          "sub": "Both 16s cancel cleanly, giving Option C."
+        },
+        {
+          "narration_key": "math-q-d753f402a94c5a81bd84.beat.3",
+          "tag": "⚡ EXAM TRICK  •  USE 4πr²(dr/dx) WITHOUT EXPANDING!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "At x = 1: r = 5, dr/dx = 15/4  ⇒  4π(25)(15/4) = 375π!"
+            }
+          ],
+          "sub": "The 4 cancels 1/4 in one mental step — zero fraction cubing needed.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Fast Chain-Rule Shortcut",
+        "cards": [
+          {
+            "heading": "RADIUS AT x = 1",
+            "formula": "r = (5/4)(3(1)+1) = 5",
+            "note": "Halve the diameter first!",
+            "accent": "teal"
+          },
+          {
+            "heading": "RATE dr/dx",
+            "formula": "dr/dx = (5/4)(3) = 15/4",
+            "note": "Constant rate w.r.t. x",
+            "accent": "gold"
+          },
+          {
+            "heading": "dV/dx = 4πr² · dr/dx",
+            "formula": "4π(25) · (15/4) = 375π",
+            "note": "Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-b17bd956c02eea4e62b9",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 06 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-1-q06",
+          "year": 2026,
+          "paper_code": "65/4/1",
+          "question_number": 6,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-b17bd956c02eea4e62b9.prompt",
+        "math_line": "Sphere:  dV/dt = dr/dt,   find surface area S = 4πr²",
+        "highlight_token": "dV/dt = dr/dt",
+        "question_line": "The surface area of a sphere when its volume changes at the same rate as its radius is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "4π sq. units"
+        },
+        {
+          "label": "B",
+          "text": "1 sq. unit"
+        },
+        {
+          "label": "C",
+          "text": "4 sq. units"
+        },
+        {
+          "label": "D",
+          "text": "π sq. units"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-b17bd956c02eea4e62b9.reveal",
+        "headline": "Option B — 1 sq. unit",
+        "subline": "dV/dt = 4πr²(dr/dt) = dr/dt ⇒ 4πr² = 1, so surface area S = 1 sq. unit."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-b17bd956c02eea4e62b9.beat.0",
+          "tag": "STEP 1  •  DIFFERENTIATE SPHERE VOLUME",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "V = "
+            },
+            {
+              "kind": "frac",
+              "num": "4",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": "πr³  ⇒  "
+            },
+            {
+              "kind": "frac",
+              "num": "dV",
+              "den": "dt"
+            },
+            {
+              "kind": "math",
+              "text": " = 4πr² · "
+            },
+            {
+              "kind": "frac",
+              "num": "dr",
+              "den": "dt"
+            }
+          ],
+          "sub": "Notice 4πr² is already the surface area S."
+        },
+        {
+          "narration_key": "math-q-b17bd956c02eea4e62b9.beat.1",
+          "tag": "STEP 2  •  APPLY GIVEN RATE CONDITION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "dV",
+              "den": "dt"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "dr",
+              "den": "dt"
+            },
+            {
+              "kind": "math",
+              "text": "  (with dr/dt ≠ 0)"
+            }
+          ],
+          "sub": "Volume and radius change at the same rate."
+        },
+        {
+          "narration_key": "math-q-b17bd956c02eea4e62b9.beat.2",
+          "tag": "STEP 3  •  CANCEL dr/dt TO GET S",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "S = 4πr² = 1 sq. unit  ⇒  Option B"
+            }
+          ],
+          "sub": "Matches official CBSE key B."
+        },
+        {
+          "narration_key": "math-q-b17bd956c02eea4e62b9.beat.3",
+          "tag": "⚡ EXAM TRICK  •  dV/dr = S DIRECTLY!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "dV/dt = dr/dt means dV/dr = 1, and for a sphere dV/dr IS the surface area S = 1!"
+            }
+          ],
+          "sub": "Don't waste time solving r = 1/(2√π) only to plug it back into 4πr².",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Sphere Identity: dV/dr = S",
+        "cards": [
+          {
+            "heading": "VOLUME RATE",
+            "formula": "dV/dt = S · (dr/dt)",
+            "note": "Because dV/dr = 4πr² = S",
+            "accent": "teal"
+          },
+          {
+            "heading": "GIVEN CONDITION",
+            "formula": "dV/dt = dr/dt ⇒ dV/dr = 1",
+            "note": "Cancel nonzero dr/dt",
+            "accent": "gold"
+          },
+          {
+            "heading": "SURFACE AREA",
+            "formula": "S = 1 sq. unit",
+            "note": "Option B ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-e83709b91b5994e45b82",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 07 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-1-q11",
+          "year": 2025,
+          "paper_code": "65/2/1",
+          "question_number": 11,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-e83709b91b5994e45b82.prompt",
+        "math_line": "Cylinder r = 10 cm,   dV/dt = 100π cm³/s",
+        "highlight_token": "dV/dt = 100π cm³/s",
+        "question_line": "A cylindrical tank of radius 10 cm is being filled with sugar at the rate of 100π cm³/s. The rate, at which the height of the sugar inside the tank is increasing, is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "0.1 cm/s"
+        },
+        {
+          "label": "B",
+          "text": "0.5 cm/s"
+        },
+        {
+          "label": "C",
+          "text": "1 cm/s"
+        },
+        {
+          "label": "D",
+          "text": "1.1 cm/s"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-e83709b91b5994e45b82.reveal",
+        "headline": "Option C — 1 cm/s",
+        "subline": "V = π(10)²h = 100πh ⇒ dV/dt = 100π(dh/dt) = 100π ⇒ dh/dt = 1 cm/s."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-e83709b91b5994e45b82.beat.0",
+          "tag": "STEP 1  •  CYLINDER VOLUME WITH CONSTANT RADIUS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "V = πr²h = π(10)²h = 100πh"
+            }
+          ],
+          "sub": "Tank walls are vertical, so r = 10 cm stays constant."
+        },
+        {
+          "narration_key": "math-q-e83709b91b5994e45b82.beat.1",
+          "tag": "STEP 2  •  DIFFERENTIATE W.R.T. TIME t",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "dV",
+              "den": "dt"
+            },
+            {
+              "kind": "math",
+              "text": " = 100π · "
+            },
+            {
+              "kind": "frac",
+              "num": "dh",
+              "den": "dt"
+            }
+          ],
+          "sub": "Only height h changes with time."
+        },
+        {
+          "narration_key": "math-q-e83709b91b5994e45b82.beat.2",
+          "tag": "STEP 3  •  SOLVE FOR dh/dt",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "100π = 100π · (dh/dt)  ⇒  dh/dt = 1 cm/s  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches official CBSE key C."
+        },
+        {
+          "narration_key": "math-q-e83709b91b5994e45b82.beat.3",
+          "tag": "⚡ EXAM TRICK  •  dh/dt = (dV/dt) / BASE AREA",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Base area = π(10)² = 100π, so dh/dt = 100π / 100π = 1 cm/s instantly!"
+            }
+          ],
+          "sub": "Works for any uniform vertical prism or cylinder.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Cylindrical Tank: r = 10 cm",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><ellipse cx='180' cy='45' rx='75' ry='18' fill='none' stroke='#38bdf8' stroke-width='2.5'/><line x1='105' y1='45' x2='105' y2='165' stroke='#38bdf8' stroke-width='2.5'/><line x1='255' y1='45' x2='255' y2='165' stroke='#38bdf8' stroke-width='2.5'/><ellipse cx='180' cy='165' rx='75' ry='18' fill='rgba(251,191,36,0.22)' stroke='#38bdf8' stroke-width='2.5'/><ellipse cx='180' cy='105' rx='75' ry='18' fill='rgba(251,191,36,0.3)' stroke='#fbbf24' stroke-width='2'/><line x1='180' y1='45' x2='255' y2='45' stroke='#94a3b8' stroke-dasharray='4,3'/><text x='218' y='38' text-anchor='middle' fill='#94a3b8' font-size='12'>r = 10 cm</text><text x='180' y='138' text-anchor='middle' fill='#fbbf24' font-size='13' font-weight='bold'>dV/dt = 100π</text><text x='180' y='204' text-anchor='middle' fill='#34d399' font-size='14' font-weight='bold'>dh/dt = 100π / (π·10²) = 1 cm/s</text></svg>",
+        "caption": "Base area = 100π cm² → height rises at 1 cm/s"
+      }
+    },
+    {
+      "id": "math-q-3df46d78a2196c86d5fe",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 08 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-3-q06",
+          "year": 2026,
+          "paper_code": "65/4/3",
+          "question_number": 6,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-3df46d78a2196c86d5fe.prompt",
+        "math_line": "Cylinder r = 10 m,   dV/dt = 314 m³/h",
+        "highlight_token": "dV/dt = 314 m³/h",
+        "question_line": "A cylindrical tank is being filled with sand at a rate of 314 m³/h. If the radius of the tank is 10 m, then the height of sand in the tank increases at the rate of:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "1.1 m/h"
+        },
+        {
+          "label": "B",
+          "text": "1 m/h"
+        },
+        {
+          "label": "C",
+          "text": "π m/h"
+        },
+        {
+          "label": "D",
+          "text": "π/2 m/h"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-3df46d78a2196c86d5fe.reveal",
+        "headline": "Option B — 1 m/h",
+        "subline": "100π ≈ 314 m², so dh/dt = (dV/dt)/(πr²) = 314 / 314 = 1 m/h."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-3df46d78a2196c86d5fe.beat.0",
+          "tag": "STEP 1  •  CYLINDER VOLUME FORMULA",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "V = πr²h = π(10)²h = 100πh"
+            }
+          ],
+          "sub": "Radius is fixed at r = 10 m."
+        },
+        {
+          "narration_key": "math-q-3df46d78a2196c86d5fe.beat.1",
+          "tag": "STEP 2  •  DIFFERENTIATE W.R.T. TIME t",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "dV",
+              "den": "dt"
+            },
+            {
+              "kind": "math",
+              "text": " = 100π · "
+            },
+            {
+              "kind": "frac",
+              "num": "dh",
+              "den": "dt"
+            },
+            {
+              "kind": "math",
+              "text": " = 314"
+            }
+          ],
+          "sub": "Substitute the given filling rate 314 m³/h."
+        },
+        {
+          "narration_key": "math-q-3df46d78a2196c86d5fe.beat.2",
+          "tag": "STEP 3  •  USE π ≈ 3.14",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "100π ≈ 314  ⇒  dh/dt = "
+            },
+            {
+              "kind": "frac",
+              "num": "314",
+              "den": "314"
+            },
+            {
+              "kind": "math",
+              "text": " = 1 m/h  ⇒  Option B"
+            }
+          ],
+          "sub": "Matches official CBSE key B."
+        },
+        {
+          "narration_key": "math-q-3df46d78a2196c86d5fe.beat.3",
+          "tag": "⚡ EXAM TRICK  •  SPOT 314 = 100π!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "314 is CBSE's classic code for 100π (π = 3.14) — divide directly!"
+            }
+          ],
+          "sub": "Notice this is the exact 2026 twin of the 2025 sugar-tank MCQ.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Sand Tank Rate (π ≈ 3.14)",
+        "cards": [
+          {
+            "heading": "BASE AREA",
+            "formula": "πr² = 100π ≈ 314 m²",
+            "note": "r = 10 m is constant",
+            "accent": "teal"
+          },
+          {
+            "heading": "FILL RATE",
+            "formula": "dV/dt = 314 m³/h",
+            "note": "Equals 100π!",
+            "accent": "gold"
+          },
+          {
+            "heading": "HEIGHT RATE",
+            "formula": "dh/dt = 314 / 314 = 1 m/h",
+            "note": "Option B ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-444e9c6ff53ef2824fc4",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 09 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-5-2-q04",
+          "year": 2024,
+          "paper_code": "65/5/2",
+          "question_number": 4,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-3-q06",
+          "year": 2024,
+          "paper_code": "65/5/3",
+          "question_number": 6,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-1-q10",
+          "year": 2024,
+          "paper_code": "65/5/1",
+          "question_number": 10,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-444e9c6ff53ef2824fc4.prompt",
+        "math_line": "y = 7x − x³,   dx/dt = 2 units/sec,   x = 5",
+        "highlight_token": "rate of slope",
+        "question_line": "Given a curve y = 7x − x³ and x increases at the rate of 2 units per second. The rate at which the slope of the curve is changing, when x = 5 is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "−60 units/sec"
+        },
+        {
+          "label": "B",
+          "text": "60 units/sec"
+        },
+        {
+          "label": "C",
+          "text": "−70 units/sec"
+        },
+        {
+          "label": "D",
+          "text": "−140 units/sec"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-444e9c6ff53ef2824fc4.reveal",
+        "headline": "Option A — −60 units/sec",
+        "subline": "Slope m = dy/dx = 7 − 3x² ⇒ dm/dt = −6x(dx/dt) = −6(5)(2) = −60 units/sec."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-444e9c6ff53ef2824fc4.beat.0",
+          "tag": "STEP 1  •  FIND SLOPE m = dy/dx",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "m = "
+            },
+            {
+              "kind": "frac",
+              "num": "dy",
+              "den": "dx"
+            },
+            {
+              "kind": "math",
+              "text": " = 7 − 3x²"
+            }
+          ],
+          "sub": "Slope of the tangent to y = 7x − x³ at any x."
+        },
+        {
+          "narration_key": "math-q-444e9c6ff53ef2824fc4.beat.1",
+          "tag": "STEP 2  •  DIFFERENTIATE SLOPE m W.R.T. t",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "dm",
+              "den": "dt"
+            },
+            {
+              "kind": "math",
+              "text": " = −6x · "
+            },
+            {
+              "kind": "frac",
+              "num": "dx",
+              "den": "dt"
+            }
+          ],
+          "sub": "Apply chain rule to m(x)."
+        },
+        {
+          "narration_key": "math-q-444e9c6ff53ef2824fc4.beat.2",
+          "tag": "STEP 3  •  PLUG IN x = 5 AND dx/dt = 2",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "dm/dt = −6(5)(2) = −60 units/sec  ⇒  Option A"
+            }
+          ],
+          "sub": "Matches official CBSE key A across all three 65/5 sets."
+        },
+        {
+          "narration_key": "math-q-444e9c6ff53ef2824fc4.beat.3",
+          "tag": "⚡ EXAM TRAP  •  READ 'SLOPE', NOT y!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "dy/dt at x = 5 is (7 − 75)(2) = −136; rate of SLOPE needs d/dt(dy/dx)!"
+            }
+          ],
+          "sub": "Also watch sign: −60 (Option A), not +60 (Option B).",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Two-Step Rate of Slope",
+        "cards": [
+          {
+            "heading": "1. SLOPE m",
+            "formula": "m = dy/dx = 7 − 3x²",
+            "note": "First derivative gives slope",
+            "accent": "teal"
+          },
+          {
+            "heading": "2. RATE OF SLOPE",
+            "formula": "dm/dt = −6x · (dx/dt)",
+            "note": "Second derivative × dx/dt",
+            "accent": "gold"
+          },
+          {
+            "heading": "AT x = 5, dx/dt = 2",
+            "formula": "−6(5)(2) = −60 units/sec",
+            "note": "Option A ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-0751fdc4ea0333ed5e65",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 10 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-2-q06",
+          "year": 2026,
+          "paper_code": "65/4/2",
+          "question_number": 6,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-0751fdc4ea0333ed5e65.prompt",
+        "math_line": "S = 72t + 3t² − t³,   comes to rest ⇒ v = dS/dt = 0",
+        "highlight_token": "come to rest",
+        "question_line": "If the distance travelled by a particle in t seconds is given by S = 72t + 3t² − t³, then time taken by the particle to come to rest is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "4 seconds"
+        },
+        {
+          "label": "B",
+          "text": "6 seconds"
+        },
+        {
+          "label": "C",
+          "text": "3 seconds"
+        },
+        {
+          "label": "D",
+          "text": "0 seconds"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-0751fdc4ea0333ed5e65.reveal",
+        "headline": "Option B — 6 seconds",
+        "subline": "v = dS/dt = 72 + 6t − 3t² = 0 ⇒ t² − 2t − 24 = 0 ⇒ (t − 6)(t + 4) = 0 ⇒ t = 6 s."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-0751fdc4ea0333ed5e65.beat.0",
+          "tag": "STEP 1  •  COMPUTE VELOCITY v = dS/dt",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "v = "
+            },
+            {
+              "kind": "frac",
+              "num": "dS",
+              "den": "dt"
+            },
+            {
+              "kind": "math",
+              "text": " = 72 + 6t − 3t²"
+            }
+          ],
+          "sub": "Instantaneous velocity is the derivative of distance w.r.t. t."
+        },
+        {
+          "narration_key": "math-q-0751fdc4ea0333ed5e65.beat.1",
+          "tag": "STEP 2  •  SET v = 0 FOR REST",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−3(t² − 2t − 24) = 0  ⇒  t² − 2t − 24 = 0"
+            }
+          ],
+          "sub": "Divide both sides by −3."
+        },
+        {
+          "narration_key": "math-q-0751fdc4ea0333ed5e65.beat.2",
+          "tag": "STEP 3  •  FACTOR & PICK t ≥ 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(t − 6)(t + 4) = 0  ⇒  t = 6 seconds (t ≥ 0)  ⇒  Option B"
+            }
+          ],
+          "sub": "Reject t = −4 since elapsed time is non-negative."
+        },
+        {
+          "narration_key": "math-q-0751fdc4ea0333ed5e65.beat.3",
+          "tag": "⚡ EXAM TRICK  •  'REST' ALWAYS MEANS v = 0",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Plug options into 72 + 6t − 3t²: at t = 6, 72 + 36 − 108 = 0 ✓!"
+            }
+          ],
+          "sub": "Fast option check confirms t = 6 in seconds.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Kinematics via Derivative",
+        "cards": [
+          {
+            "heading": "VELOCITY v(t)",
+            "formula": "v = dS/dt = 72 + 6t − 3t²",
+            "note": "Differentiate S(t)",
+            "accent": "teal"
+          },
+          {
+            "heading": "REST CONDITION",
+            "formula": "v = 0 ⇒ (t − 6)(t + 4) = 0",
+            "note": "Reject t = −4 < 0",
+            "accent": "gold"
+          },
+          {
+            "heading": "TIME TO REST",
+            "formula": "t = 6 seconds",
+            "note": "Option B ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-46872cbf02cce6d1d682",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 11 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-1-q04",
+          "year": 2024,
+          "paper_code": "65/1/1",
+          "question_number": 4,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-3-q10",
+          "year": 2024,
+          "paper_code": "65/1/3",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-2-q16",
+          "year": 2024,
+          "paper_code": "65/1/2",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-46872cbf02cce6d1d682.prompt",
+        "math_line": "f continuous on [a, b], differentiable on (a, b)",
+        "highlight_token": "strictly increasing",
+        "question_line": "Let f(x) be a continuous function on [a, b] and differentiable on (a, b). Then, this function f(x) is strictly increasing in (a, b) if:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "f'(x) < 0, ∀ x ∈ (a, b)"
+        },
+        {
+          "label": "B",
+          "text": "f'(x) > 0, ∀ x ∈ (a, b)"
+        },
+        {
+          "label": "C",
+          "text": "f'(x) = 0, ∀ x ∈ (a, b)"
+        },
+        {
+          "label": "D",
+          "text": "f(x) > 0, ∀ x ∈ (a, b)"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-46872cbf02cce6d1d682.reveal",
+        "headline": "Option B — f'(x) > 0, ∀ x ∈ (a, b)",
+        "subline": "By NCERT Theorem 2 (Mean Value Theorem), f'(x) > 0 on (a, b) implies f is strictly increasing."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-46872cbf02cce6d1d682.beat.0",
+          "tag": "STEP 1  •  APPLY MEAN VALUE THEOREM",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x₁ < x₂ ⇒ f(x₂) − f(x₁) = f'(c)(x₂ − x₁),  c ∈ (x₁, x₂)"
+            }
+          ],
+          "sub": "Holds for every x₁ < x₂ in (a, b) since f is continuous and differentiable."
+        },
+        {
+          "narration_key": "math-q-46872cbf02cce6d1d682.beat.1",
+          "tag": "STEP 2  •  CHECK SIGN WHEN f'(c) > 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(c) > 0 & (x₂ − x₁) > 0  ⇒  f(x₂) > f(x₁)"
+            }
+          ],
+          "sub": "Strictly increasing on (a, b) by definition."
+        },
+        {
+          "narration_key": "math-q-46872cbf02cce6d1d682.beat.2",
+          "tag": "STEP 3  •  RULE OUT DISTRACTORS",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(A) strictly decreasing,  (C) constant,  (D) only f(x) > 0  ⇒  Option B"
+            }
+          ],
+          "sub": "Matches official CBSE key B across all three 65/1 sets."
+        },
+        {
+          "narration_key": "math-q-46872cbf02cce6d1d682.beat.3",
+          "tag": "⚡ EXAM TRAP  •  SPOT THE PRIME ON f'(x)!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Option B has f'(x) > 0 (slope); Option D is f(x) > 0 (height) — read carefully!"
+            }
+          ],
+          "sub": "e.g., f(x) = e⁻ˣ has f(x) > 0 everywhere yet is strictly decreasing.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "NCERT Monotonicity Theorem",
+        "cards": [
+          {
+            "heading": "STRICTLY INCREASING",
+            "formula": "f'(x) > 0  ∀ x ∈ (a, b)",
+            "note": "Option B ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "STRICTLY DECREASING",
+            "formula": "f'(x) < 0  ∀ x ∈ (a, b)",
+            "note": "Option A (opposite)",
+            "accent": "coral"
+          },
+          {
+            "heading": "CONSTANT vs POSITIVE",
+            "formula": "f'(x) = 0 (const) | f(x) > 0 (sign)",
+            "note": "Options C & D fail",
+            "accent": "teal"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-369e209a2aad6d5f7470",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 12 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-5-3-q09",
+          "year": 2023,
+          "paper_code": "65/5/3",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-369e209a2aad6d5f7470.prompt",
+        "math_line": "f(x) = x³ + 3x",
+        "highlight_token": "x³ + 3x",
+        "question_line": "The function f(x) = x³ + 3x is increasing in interval:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "(−∞, 0)"
+        },
+        {
+          "label": "B",
+          "text": "(0, ∞)"
+        },
+        {
+          "label": "C",
+          "text": "ℝ"
+        },
+        {
+          "label": "D",
+          "text": "(0, 1)"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-369e209a2aad6d5f7470.reveal",
+        "headline": "Option C — ℝ",
+        "subline": "f'(x) = 3x² + 3 ≥ 3 > 0 for all x ∈ ℝ, so f is increasing on all of ℝ."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-369e209a2aad6d5f7470.beat.0",
+          "tag": "STEP 1  •  COMPUTE DERIVATIVE f'(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 3x² + 3"
+            }
+          ],
+          "sub": "Differentiate term by term."
+        },
+        {
+          "narration_key": "math-q-369e209a2aad6d5f7470.beat.1",
+          "tag": "STEP 2  •  CHECK SIGN FOR ALL REAL x",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x² ≥ 0  ⇒  3x² + 3 ≥ 3 > 0  ∀ x ∈ ℝ"
+            }
+          ],
+          "sub": "Derivative never drops below 3 anywhere on ℝ."
+        },
+        {
+          "narration_key": "math-q-369e209a2aad6d5f7470.beat.2",
+          "tag": "STEP 3  •  CONCLUDE LARGEST INTERVAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) > 0 on ℝ  ⇒  Interval = ℝ  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches official CBSE key C."
+        },
+        {
+          "narration_key": "math-q-369e209a2aad6d5f7470.beat.3",
+          "tag": "⚡ EXAM TRICK  •  EVEN POWER + POSITIVE CONSTANT",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "3x² + 3 has no real roots and stays strictly positive everywhere ⇒ ℝ!"
+            }
+          ],
+          "sub": "Sum of two strictly increasing functions (x³ and 3x) is always increasing on ℝ.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Sign of f'(x) = 3x² + 3",
+        "cards": [
+          {
+            "heading": "DERIVATIVE",
+            "formula": "f'(x) = 3(x² + 1)",
+            "note": "Always ≥ 3 > 0",
+            "accent": "teal"
+          },
+          {
+            "heading": "CRITICAL POINTS",
+            "formula": "3x² + 3 = 0 ⇒ No real roots",
+            "note": "Sign never flips on (−∞, ∞)",
+            "accent": "gold"
+          },
+          {
+            "heading": "INTERVAL",
+            "formula": "Increasing on all of ℝ",
+            "note": "Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-17d1c5b8194741dbac69",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 13 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-2-2-q17",
+          "year": 2024,
+          "paper_code": "65/2/2",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-1-q05",
+          "year": 2024,
+          "paper_code": "65/2/1",
+          "question_number": 5,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-3-q11",
+          "year": 2024,
+          "paper_code": "65/2/3",
+          "question_number": 11,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-17d1c5b8194741dbac69.prompt",
+        "math_line": "f(x) = x³ − 3x² + 12x − 18",
+        "highlight_token": "x³ − 3x² + 12x − 18",
+        "question_line": "The function f(x) = x³ − 3x² + 12x − 18 is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "strictly decreasing on ℝ"
+        },
+        {
+          "label": "B",
+          "text": "strictly increasing on ℝ"
+        },
+        {
+          "label": "C",
+          "text": "neither strictly increasing nor strictly decreasing on ℝ"
+        },
+        {
+          "label": "D",
+          "text": "strictly decreasing on (−∞, 0)"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-17d1c5b8194741dbac69.reveal",
+        "headline": "Option B — strictly increasing on ℝ",
+        "subline": "f'(x) = 3x² − 6x + 12 = 3(x − 1)² + 9 ≥ 9 > 0 for all x ∈ ℝ."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-17d1c5b8194741dbac69.beat.0",
+          "tag": "STEP 1  •  DIFFERENTIATE f(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 3x² − 6x + 12"
+            }
+          ],
+          "sub": "Quadratic derivative with positive leading coefficient 3."
+        },
+        {
+          "narration_key": "math-q-17d1c5b8194741dbac69.beat.1",
+          "tag": "STEP 2  •  COMPLETE THE SQUARE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 3(x² − 2x + 4) = 3[(x − 1)² + 3] = 3(x − 1)² + 9"
+            }
+          ],
+          "sub": "Rewrite as a square plus a positive constant."
+        },
+        {
+          "narration_key": "math-q-17d1c5b8194741dbac69.beat.2",
+          "tag": "STEP 3  •  CONCLUDE STRICTLY INCREASING ON ℝ",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) ≥ 9 > 0  ∀ x ∈ ℝ  ⇒  Option B"
+            }
+          ],
+          "sub": "Matches official CBSE key B across all three 65/2 sets."
+        },
+        {
+          "narration_key": "math-q-17d1c5b8194741dbac69.beat.3",
+          "tag": "⚡ EXAM TRICK  •  DISCRIMINANT CHECK Δ < 0",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "For 3(x² − 2x + 4), Δ = (−2)² − 4(1)(4) = −12 < 0 and a > 0 ⇒ ALWAYS > 0!"
+            }
+          ],
+          "sub": "Instant discriminant test proves f'(x) > 0 on ℝ without completing the square.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Discriminant & Square Check",
+        "cards": [
+          {
+            "heading": "DERIVATIVE",
+            "formula": "f'(x) = 3(x² − 2x + 4)",
+            "note": "Leading coeff = 3 > 0",
+            "accent": "teal"
+          },
+          {
+            "heading": "COMPLETE SQUARE",
+            "formula": "3(x − 1)² + 9 ≥ 9 > 0",
+            "note": "Or Δ = 4 − 16 = −12 < 0",
+            "accent": "gold"
+          },
+          {
+            "heading": "CONCLUSION",
+            "formula": "Strictly increasing on ℝ",
+            "note": "Option B ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-8b2e87d3d061d87efd38",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 14 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-2-q10",
+          "year": 2025,
+          "paper_code": "65/2/2",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-3-q07",
+          "year": 2025,
+          "paper_code": "65/2/3",
+          "question_number": 7,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-1-q02",
+          "year": 2025,
+          "paper_code": "65/2/1",
+          "question_number": 2,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-8b2e87d3d061d87efd38.prompt",
+        "math_line": "f(x) = x² − 4x + 6",
+        "highlight_token": "increasing",
+        "question_line": "The function f(x) = x² − 4x + 6 is increasing in the interval:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "(0, 2)"
+        },
+        {
+          "label": "B",
+          "text": "(−∞, 2]"
+        },
+        {
+          "label": "C",
+          "text": "[1, 2]"
+        },
+        {
+          "label": "D",
+          "text": "[2, ∞)"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-8b2e87d3d061d87efd38.reveal",
+        "headline": "Option D — [2, ∞)",
+        "subline": "f'(x) = 2x − 4 ≥ 0 ⇔ x ≥ 2, so f(x) is increasing on [2, ∞)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-8b2e87d3d061d87efd38.beat.0",
+          "tag": "STEP 1  •  FIND DERIVATIVE f'(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 2x − 4 = 2(x − 2)"
+            }
+          ],
+          "sub": "Critical point is x = 2."
+        },
+        {
+          "narration_key": "math-q-8b2e87d3d061d87efd38.beat.1",
+          "tag": "STEP 2  •  SOLVE f'(x) ≥ 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "2(x − 2) ≥ 0  ⇔  x ≥ 2"
+            }
+          ],
+          "sub": "For x ≤ 2, f'(x) ≤ 0 (decreasing)."
+        },
+        {
+          "narration_key": "math-q-8b2e87d3d061d87efd38.beat.2",
+          "tag": "STEP 3  •  WRITE INTERVAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ∈ [2, ∞)  ⇒  Option D"
+            }
+          ],
+          "sub": "Matches official CBSE key D across all three 65/2 sets."
+        },
+        {
+          "narration_key": "math-q-8b2e87d3d061d87efd38.beat.3",
+          "tag": "⚡ EXAM TRICK  •  VERTEX OF PARABOLA x = −b/(2a)",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Upward parabola with vertex x = 4/2 = 2 always increases on [2, ∞)!"
+            }
+          ],
+          "sub": "Decreases on (−∞, 2] and increases on [2, ∞).",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "f(x) = x² − 4x + 6 Increases on [2, ∞)",
+        "x_range": [
+          -1,
+          5
+        ],
+        "y_range": [
+          0,
+          11
+        ],
+        "x_ticks": [
+          0,
+          2,
+          4
+        ],
+        "y_ticks": [
+          2,
+          6,
+          10
+        ],
+        "domain": [
+          2,
+          5
+        ],
+        "domain_label": "Increasing on [2, ∞)",
+        "curve": {
+          "expr": "quad",
+          "a": 1,
+          "b": -4,
+          "c": 6,
+          "x_start": -0.5,
+          "x_end": 4.5,
+          "label": "y = x² − 4x + 6",
+          "label_pos": [
+            2.3,
+            9.2
+          ]
+        },
+        "points": [
+          {
+            "x": 2,
+            "y": 2,
+            "label": "Vertex (2, 2)",
+            "color": "gold"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "x < 2: f'(x) < 0 ↓",
+            "color": "coral"
+          },
+          {
+            "text": "x ≥ 2: f'(x) ≥ 0 ↑",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-189a7927ef1cb1ee4f4a",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 15 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-5-2-q08",
+          "year": 2023,
+          "paper_code": "65/5/2",
+          "question_number": 8,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-5-1-q09",
+          "year": 2023,
+          "paper_code": "65/5/1",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-189a7927ef1cb1ee4f4a.prompt",
+        "math_line": "f(x) = 2x³ + 9x² + 12x − 1",
+        "highlight_token": "decreasing",
+        "question_line": "The interval in which the function f(x) = 2x³ + 9x² + 12x − 1 is decreasing, is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "(−1, ∞)"
+        },
+        {
+          "label": "B",
+          "text": "(−2, −1)"
+        },
+        {
+          "label": "C",
+          "text": "(−∞, −2)"
+        },
+        {
+          "label": "D",
+          "text": "[−1, 1]"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-189a7927ef1cb1ee4f4a.reveal",
+        "headline": "Option B — (−2, −1)",
+        "subline": "f'(x) = 6(x + 1)(x + 2) < 0 strictly between the roots x = −2 and x = −1."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-189a7927ef1cb1ee4f4a.beat.0",
+          "tag": "STEP 1  •  COMPUTE DERIVATIVE f'(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 6x² + 18x + 12"
+            }
+          ],
+          "sub": "Differentiate the cubic polynomial."
+        },
+        {
+          "narration_key": "math-q-189a7927ef1cb1ee4f4a.beat.1",
+          "tag": "STEP 2  •  FACTOR f'(x) COMPLETELY",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 6(x² + 3x + 2) = 6(x + 1)(x + 2)"
+            }
+          ],
+          "sub": "Critical points are x = −2 and x = −1."
+        },
+        {
+          "narration_key": "math-q-189a7927ef1cb1ee4f4a.beat.2",
+          "tag": "STEP 3  •  SIGN CHART FOR f'(x) < 0",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ∈ (−2, −1)  ⇒  f'(x) < 0  ⇒  Option B"
+            }
+          ],
+          "sub": "Outside (−2, −1), f'(x) > 0 (increasing)."
+        },
+        {
+          "narration_key": "math-q-189a7927ef1cb1ee4f4a.beat.3",
+          "tag": "⚡ EXAM TRICK  •  WAVY CURVE (+  −  +)",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Upward quadratic 6(x+2)(x+1) is negative ONLY between its roots (−2, −1)!"
+            }
+          ],
+          "sub": "At x = −1.5, 6(−0.5)(+0.5) = −1.5 < 0.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Sign Chart of f'(x) = 6(x + 2)(x + 1)",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='30' y1='115' x2='330' y2='115' stroke='#94a3b8' stroke-width='2.5'/><circle cx='130' cy='115' r='6' fill='#fbbf24'/><circle cx='230' cy='115' r='6' fill='#fbbf24'/><rect x='130' y='72' width='100' height='36' rx='6' fill='rgba(248,113,113,0.22)' stroke='#f87171' stroke-width='1.5'/><text x='80' y='95' text-anchor='middle' fill='#34d399' font-size='15' font-weight='bold'>+ (↑)</text><text x='180' y='95' text-anchor='middle' fill='#f87171' font-size='15' font-weight='bold'>− (↓)</text><text x='280' y='95' text-anchor='middle' fill='#34d399' font-size='15' font-weight='bold'>+ (↑)</text><text x='130' y='142' text-anchor='middle' fill='#fbbf24' font-size='14' font-weight='bold'>−2</text><text x='230' y='142' text-anchor='middle' fill='#fbbf24' font-size='14' font-weight='bold'>−1</text><text x='180' y='185' text-anchor='middle' fill='#f87171' font-size='14' font-weight='bold'>Decreasing on (−2, −1) → Option B</text></svg>",
+        "caption": "Sign pattern (+, −, +) around x = −2 and x = −1"
+      }
+    },
+    {
+      "id": "math-q-693c59c42d614e72fc36",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 16 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-1-q13",
+          "year": 2025,
+          "paper_code": "65/4/1",
+          "question_number": 13,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-2-q11",
+          "year": 2025,
+          "paper_code": "65/4/2",
+          "question_number": 11,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-3-q18",
+          "year": 2025,
+          "paper_code": "65/4/3",
+          "question_number": 18,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-693c59c42d614e72fc36.prompt",
+        "math_line": "f(x) = 2x + cos x",
+        "highlight_token": "2x + cos x",
+        "question_line": "If f(x) = 2x + cos x, then f(x):"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "has a maxima at x = π"
+        },
+        {
+          "label": "B",
+          "text": "has a minima at x = π"
+        },
+        {
+          "label": "C",
+          "text": "is an increasing function"
+        },
+        {
+          "label": "D",
+          "text": "is a decreasing function"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-693c59c42d614e72fc36.reveal",
+        "headline": "Option C — is an increasing function",
+        "subline": "f'(x) = 2 − sin x ∈ [1, 3], strictly positive for all x ∈ ℝ."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-693c59c42d614e72fc36.beat.0",
+          "tag": "STEP 1  •  COMPUTE DERIVATIVE f'(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 2 − sin x"
+            }
+          ],
+          "sub": "Derivative of cos x is −sin x."
+        },
+        {
+          "narration_key": "math-q-693c59c42d614e72fc36.beat.1",
+          "tag": "STEP 2  •  BOUND f'(x) USING |sin x| ≤ 1",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 ≤ sin x ≤ 1  ⇒  1 ≤ 2 − sin x ≤ 3"
+            }
+          ],
+          "sub": "f'(x) ≥ 1 for every real number x."
+        },
+        {
+          "narration_key": "math-q-693c59c42d614e72fc36.beat.2",
+          "tag": "STEP 3  •  NO CRITICAL POINTS & ALWAYS INCREASING",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) > 0 ∀ x ∈ ℝ  ⇒  Option C"
+            }
+          ],
+          "sub": "Since f'(x) ≠ 0 anywhere, there is no maxima or minima."
+        },
+        {
+          "narration_key": "math-q-693c59c42d614e72fc36.beat.3",
+          "tag": "⚡ EXAM TRICK  •  LINEAR SLOPE > 1 BEATS SIN/COS",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "2x + cos x has derivative 2 − sin x ≥ 1 > 0: strictly increasing, zero extrema!"
+            }
+          ],
+          "sub": "Matches official CBSE key C across all three 65/4 sets.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Bounding f'(x) = 2 − sin x",
+        "cards": [
+          {
+            "heading": "BOUND OF sin x",
+            "formula": "−1 ≤ sin x ≤ 1",
+            "note": "Always in [−1, 1]",
+            "accent": "teal"
+          },
+          {
+            "heading": "BOUND OF f'(x)",
+            "formula": "1 ≤ 2 − sin x ≤ 3",
+            "note": "Strictly positive & never 0!",
+            "accent": "gold"
+          },
+          {
+            "heading": "CONCLUSION",
+            "formula": "Increasing on ℝ (no extrema)",
+            "note": "Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-175e54d921ba0ce0c1c9",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 17 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-7-1-q11",
+          "year": 2025,
+          "paper_code": "65/7/1",
+          "question_number": 11,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-7-3-q12",
+          "year": 2025,
+          "paper_code": "65/7/3",
+          "question_number": 12,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-7-2-q09",
+          "year": 2025,
+          "paper_code": "65/7/2",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-175e54d921ba0ce0c1c9.prompt",
+        "math_line": "f : ℝ → ℝ,   f(x) = 2x − sin x",
+        "highlight_token": "2x − sin x",
+        "question_line": "If f : ℝ → ℝ is defined as f(x) = 2x − sin x, then f is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "a decreasing function"
+        },
+        {
+          "label": "B",
+          "text": "an increasing function"
+        },
+        {
+          "label": "C",
+          "text": "maximum at x = π/2"
+        },
+        {
+          "label": "D",
+          "text": "maximum at x = 0"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-175e54d921ba0ce0c1c9.reveal",
+        "headline": "Option B — an increasing function",
+        "subline": "f'(x) = 2 − cos x ∈ [1, 3], strictly positive for every x ∈ ℝ."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-175e54d921ba0ce0c1c9.beat.0",
+          "tag": "STEP 1  •  COMPUTE DERIVATIVE f'(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 2 − cos x"
+            }
+          ],
+          "sub": "Differentiate 2x − sin x w.r.t. x."
+        },
+        {
+          "narration_key": "math-q-175e54d921ba0ce0c1c9.beat.1",
+          "tag": "STEP 2  •  BOUND f'(x) USING |cos x| ≤ 1",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 ≤ cos x ≤ 1  ⇒  1 ≤ 2 − cos x ≤ 3"
+            }
+          ],
+          "sub": "f'(x) ≥ 1 everywhere on ℝ."
+        },
+        {
+          "narration_key": "math-q-175e54d921ba0ce0c1c9.beat.2",
+          "tag": "STEP 3  •  CONCLUDE INCREASING",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) > 0 ∀ x ∈ ℝ  ⇒  Option B"
+            }
+          ],
+          "sub": "Matches official CBSE key B across all three 65/7 sets."
+        },
+        {
+          "narration_key": "math-q-175e54d921ba0ce0c1c9.beat.3",
+          "tag": "⚡ EXAM TRICK  •  COMPARE 2x + cos x & 2x − sin x",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Both 2 − sin x and 2 − cos x stay in [1, 3] ⇒ strictly increasing, no maxima!"
+            }
+          ],
+          "sub": "Options C and D are impossible because f'(x) is never 0.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Bounding f'(x) = 2 − cos x",
+        "cards": [
+          {
+            "heading": "BOUND OF cos x",
+            "formula": "−1 ≤ cos x ≤ 1",
+            "note": "Max of cos x is 1",
+            "accent": "teal"
+          },
+          {
+            "heading": "MINIMUM OF f'(x)",
+            "formula": "min f'(x) = 2 − 1 = 1 > 0",
+            "note": "Never 0, never negative",
+            "accent": "gold"
+          },
+          {
+            "heading": "CONCLUSION",
+            "formula": "Increasing function on ℝ",
+            "note": "Option B ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-3559971dd686b8347eda",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 18 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-4-3-q13",
+          "year": 2024,
+          "paper_code": "65/4/3",
+          "question_number": 13,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-4-2-q18",
+          "year": 2024,
+          "paper_code": "65/4/2",
+          "question_number": 18,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-4-1-q18",
+          "year": 2024,
+          "paper_code": "65/4/1",
+          "question_number": 18,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-3559971dd686b8347eda.prompt",
+        "math_line": "f(x) = kx − sin x   strictly increasing on ℝ",
+        "highlight_token": "strictly increasing",
+        "question_line": "The function f(x) = kx − sin x is strictly increasing for:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "k > 1"
+        },
+        {
+          "label": "B",
+          "text": "k < 1"
+        },
+        {
+          "label": "C",
+          "text": "k > −1"
+        },
+        {
+          "label": "D",
+          "text": "k < −1"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-3559971dd686b8347eda.reveal",
+        "headline": "Option A — k > 1",
+        "subline": "f'(x) = k − cos x > 0 for all x ∈ ℝ requires k > max(cos x) = 1."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-3559971dd686b8347eda.beat.0",
+          "tag": "STEP 1  •  DIFFERENTIATE f(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = k − cos x"
+            }
+          ],
+          "sub": "Rate of change of kx − sin x."
+        },
+        {
+          "narration_key": "math-q-3559971dd686b8347eda.beat.1",
+          "tag": "STEP 2  •  REQUIRE f'(x) > 0 ∀ x ∈ ℝ",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "k − cos x > 0  ⇔  k > cos x   ∀ x ∈ ℝ"
+            }
+          ],
+          "sub": "Must hold even where cos x attains its peak."
+        },
+        {
+          "narration_key": "math-q-3559971dd686b8347eda.beat.2",
+          "tag": "STEP 3  •  USE max(cos x) = 1",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "max(cos x) = 1  ⇒  k > 1  ⇒  Option A"
+            }
+          ],
+          "sub": "Matches official CBSE key A across all three 65/4 sets."
+        },
+        {
+          "narration_key": "math-q-3559971dd686b8347eda.beat.3",
+          "tag": "⚡ EXAM TRICK  •  BEAT THE PEAK VALUE 1",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "At x = 0, cos 0 = 1, so f'(0) = k − 1 > 0 immediately forces k > 1!"
+            }
+          ],
+          "sub": "Testing x = 0 rules out k > −1 (Option C) and k < 1 (Option B).",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Worst-Case Check at x = 0",
+        "cards": [
+          {
+            "heading": "DERIVATIVE",
+            "formula": "f'(x) = k − cos x",
+            "note": "Need f'(x) > 0 everywhere",
+            "accent": "teal"
+          },
+          {
+            "heading": "PEAK OF cos x",
+            "formula": "At x = 0: cos 0 = 1 ⇒ f'(0) = k − 1",
+            "note": "Smallest value of f'(x)",
+            "accent": "gold"
+          },
+          {
+            "heading": "CONDITION",
+            "formula": "k − 1 > 0 ⇒ k > 1",
+            "note": "Option A ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-f686e093989e62042940",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 19 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-1-1-q16",
+          "year": 2023,
+          "paper_code": "65/1/1",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-1-2-q12",
+          "year": 2023,
+          "paper_code": "65/1/2",
+          "question_number": 12,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-1-3-q07",
+          "year": 2023,
+          "paper_code": "65/1/3",
+          "question_number": 7,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-f686e093989e62042940.prompt",
+        "math_line": "f(x) = a(x − cos x)   strictly decreasing in ℝ",
+        "highlight_token": "strictly decreasing",
+        "question_line": "If f(x) = a(x − cos x) is strictly decreasing in ℝ, then 'a' belongs to:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "{0}"
+        },
+        {
+          "label": "B",
+          "text": "(0, ∞)"
+        },
+        {
+          "label": "C",
+          "text": "(−∞, 0)"
+        },
+        {
+          "label": "D",
+          "text": "(−∞, ∞)"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-f686e093989e62042940.reveal",
+        "headline": "Option C — (−∞, 0)",
+        "subline": "f'(x) = a(1 + sin x) with 1 + sin x ≥ 0 (zero only at isolated points) ⇒ a < 0, i.e. (−∞, 0)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-f686e093989e62042940.beat.0",
+          "tag": "STEP 1  •  DIFFERENTIATE f(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = a(1 + sin x)"
+            }
+          ],
+          "sub": "Derivative of −cos x is +sin x."
+        },
+        {
+          "narration_key": "math-q-f686e093989e62042940.beat.1",
+          "tag": "STEP 2  •  CHECK SIGN OF (1 + sin x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 ≤ sin x ≤ 1  ⇒  0 ≤ 1 + sin x ≤ 2"
+            }
+          ],
+          "sub": "Equals 0 only at isolated points x = 3π/2 + 2nπ, never on an interval."
+        },
+        {
+          "narration_key": "math-q-f686e093989e62042940.beat.2",
+          "tag": "STEP 3  •  REQUIRE STRICTLY DECREASING",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "a = 0 ⇒ f ≡ 0 (constant);  a < 0 ⇒ f strictly decreasing  ⇒  Option C"
+            }
+          ],
+          "sub": "Thus a ∈ (−∞, 0), matching official CBSE key C."
+        },
+        {
+          "narration_key": "math-q-f686e093989e62042940.beat.3",
+          "tag": "⚡ EXAM TRAP  •  EXCLUDE a = 0!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "g(x) = x − cos x is strictly increasing, so a·g(x) is strictly decreasing iff a < 0!"
+            }
+          ],
+          "sub": "a = 0 collapses f(x) to a flat constant, so 0 is strictly excluded.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Sign of a(1 + sin x)",
+        "cards": [
+          {
+            "heading": "FACTOR (1 + sin x)",
+            "formula": "1 + sin x ≥ 0  (0 only at isolated pts)",
+            "note": "x − cos x is strictly increasing!",
+            "accent": "teal"
+          },
+          {
+            "heading": "TEST a = 0",
+            "formula": "f(x) = 0  (constant ✕)",
+            "note": "Not strictly decreasing",
+            "accent": "coral"
+          },
+          {
+            "heading": "FOR f'(x) ≤ 0 (strictly ↓)",
+            "formula": "a < 0  ⇒  a ∈ (−∞, 0)",
+            "note": "Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-4453a5334abda05d982a",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 20 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-3-q09",
+          "year": 2025,
+          "paper_code": "65/4/3",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-2-q02",
+          "year": 2025,
+          "paper_code": "65/4/2",
+          "question_number": 2,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-1-q05",
+          "year": 2025,
+          "paper_code": "65/4/1",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4453a5334abda05d982a.prompt",
+        "math_line": "f(x) = sin x − cos x − λx + C   decreases ∀ x ∈ ℝ",
+        "highlight_token": "λ",
+        "question_line": "The values of λ so that f(x) = sin x − cos x − λx + C decreases for all real values of x are:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "1 < λ < √2"
+        },
+        {
+          "label": "B",
+          "text": "λ ≥ 1"
+        },
+        {
+          "label": "C",
+          "text": "λ ≥ √2"
+        },
+        {
+          "label": "D",
+          "text": "λ < 1"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4453a5334abda05d982a.reveal",
+        "headline": "Option C — λ ≥ √2",
+        "subline": "f'(x) = cos x + sin x − λ ≤ 0 for all x ∈ ℝ ⇔ λ ≥ max(cos x + sin x) = √2."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4453a5334abda05d982a.beat.0",
+          "tag": "STEP 1  •  COMPUTE DERIVATIVE f'(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = cos x + sin x − λ"
+            }
+          ],
+          "sub": "Constant C vanishes upon differentiation."
+        },
+        {
+          "narration_key": "math-q-4453a5334abda05d982a.beat.1",
+          "tag": "STEP 2  •  DECREASING CONDITION f'(x) ≤ 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cos x + sin x − λ ≤ 0  ⇔  λ ≥ cos x + sin x  ∀ x ∈ ℝ"
+            }
+          ],
+          "sub": "λ must be at least as large as the maximum of cos x + sin x."
+        },
+        {
+          "narration_key": "math-q-4453a5334abda05d982a.beat.2",
+          "tag": "STEP 3  •  FIND MAX OF (cos x + sin x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "max(cos x + sin x) = √(1² + 1²) = √2  ⇒  λ ≥ √2  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches official CBSE key C across all three 65/4 sets."
+        },
+        {
+          "narration_key": "math-q-4453a5334abda05d982a.beat.3",
+          "tag": "⚡ EXAM TRAP  •  TEST x = π/4 TO BEAT OPTION B!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "At x = π/4, cos x + sin x = √2 ≈ 1.414, so λ = 1 fails (f' > 0)!"
+            }
+          ],
+          "sub": "Remember a cos x + b sin x has max √(a² + b²), here √2.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Max Value of cos x + sin x",
+        "cards": [
+          {
+            "heading": "DERIVATIVE",
+            "formula": "f'(x) = √2 sin(x + π/4) − λ",
+            "note": "Need f'(x) ≤ 0 ∀ x",
+            "accent": "teal"
+          },
+          {
+            "heading": "PEAK AT x = π/4",
+            "formula": "cos(π/4) + sin(π/4) = √2",
+            "note": "Option B (λ ≥ 1) fails here!",
+            "accent": "coral"
+          },
+          {
+            "heading": "RESULT",
+            "formula": "λ ≥ √2",
+            "note": "Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-15068162248ba7677e1f",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 21 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-3-2-q11",
+          "year": 2024,
+          "paper_code": "65/3/2",
+          "question_number": 11,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-15068162248ba7677e1f.prompt",
+        "math_line": "Critical point c:  f'(c) = 0",
+        "highlight_token": "point of inflexion",
+        "question_line": "The point of inflexion of a function f(x) is the point where:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "f'(x) = 0 and f'(x) changes its sign from positive to negative from left to right of that point."
+        },
+        {
+          "label": "B",
+          "text": "f'(x) = 0 and f'(x) changes its sign from negative to positive from left to right of that point."
+        },
+        {
+          "label": "C",
+          "text": "f'(x) = 0 and f'(x) does not change its sign from left to right of that point."
+        },
+        {
+          "label": "D",
+          "text": "f'(x) ≠ 0."
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-15068162248ba7677e1f.reveal",
+        "headline": "Option C — f'(x) = 0 and f'(x) does not change sign",
+        "subline": "In the First Derivative Test, no sign change across a critical point indicates a point of inflexion."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-15068162248ba7677e1f.beat.0",
+          "tag": "STEP 1  •  CHECK OPTION A (+ TO −)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f': + → −  ⇒  Local Maximum (Option A ✕)"
+            }
+          ],
+          "sub": "Curve goes up then down, forming a peak."
+        },
+        {
+          "narration_key": "math-q-15068162248ba7677e1f.beat.1",
+          "tag": "STEP 2  •  CHECK OPTION B (− TO +)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f': − → +  ⇒  Local Minimum (Option B ✕)"
+            }
+          ],
+          "sub": "Curve goes down then up, forming a valley."
+        },
+        {
+          "narration_key": "math-q-15068162248ba7677e1f.beat.2",
+          "tag": "STEP 3  •  NO SIGN CHANGE AT f'(x) = 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(c) = 0 & sign unchanged  ⇒  Point of Inflexion  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches official CBSE key C (NCERT First Derivative Test)."
+        },
+        {
+          "narration_key": "math-q-15068162248ba7677e1f.beat.3",
+          "tag": "⚡ EXAM TRICK  •  REMEMBER y = x³ AT x = 0!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "For y = x³, f'(x) = 3x² is 0 at x = 0 and (+)/(+) on both sides → inflexion!"
+            }
+          ],
+          "sub": "A horizontal tangent terrace that keeps rising (or keeps falling).",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "y = x³: Inflexion at (0, 0)",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='110' x2='325' y2='110' stroke='#64748b' stroke-width='1.5'/><line x1='180' y1='20' x2='180' y2='200' stroke='#64748b' stroke-width='1.5'/><path d='M 80 188 Q 140 120 180 110 Q 220 100 280 32' fill='none' stroke='#38bdf8' stroke-width='3'/><circle cx='180' cy='110' r='5.5' fill='#fbbf24'/><text x='115' y='88' fill='#34d399' font-size='13' font-weight='bold'>f'(x) &gt; 0</text><text x='215' y='138' fill='#34d399' font-size='13' font-weight='bold'>f'(x) &gt; 0</text><text x='180' y='208' text-anchor='middle' fill='#fbbf24' font-size='13' font-weight='bold'>f'(0) = 0, no sign change → Option C</text></svg>",
+        "caption": "f'(x) keeps the same sign on both sides of x = 0"
+      }
+    },
+    {
+      "id": "math-q-3212062990bedb9ec171",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 22 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-6-3-q09",
+          "year": 2025,
+          "paper_code": "65/6/3",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-3212062990bedb9ec171.prompt",
+        "math_line": "f(x) = xˣ   (x > 0)",
+        "highlight_token": "critical point",
+        "question_line": "f(x) = xˣ has a critical point at:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "x = e"
+        },
+        {
+          "label": "B",
+          "text": "x = e⁻¹"
+        },
+        {
+          "label": "C",
+          "text": "x = 0"
+        },
+        {
+          "label": "D",
+          "text": "x = 1"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-3212062990bedb9ec171.reveal",
+        "headline": "Option B — x = e⁻¹",
+        "subline": "f'(x) = xˣ(1 + log x) = 0 ⇒ log x = −1 ⇒ x = e⁻¹."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-3212062990bedb9ec171.beat.0",
+          "tag": "STEP 1  •  TAKE NATURAL LOGARITHM",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y = xˣ  ⇒  log y = x log x"
+            }
+          ],
+          "sub": "Use logarithmic differentiation for variable base & exponent."
+        },
+        {
+          "narration_key": "math-q-3212062990bedb9ec171.beat.1",
+          "tag": "STEP 2  •  DIFFERENTIATE W.R.T. x",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = xˣ(1 + log x)"
+            }
+          ],
+          "sub": "Product rule on x·log x gives 1 + log x."
+        },
+        {
+          "narration_key": "math-q-3212062990bedb9ec171.beat.2",
+          "tag": "STEP 3  •  SOLVE f'(x) = 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "1 + log x = 0  ⇒  log x = −1  ⇒  x = e⁻¹  ⇒  Option B"
+            }
+          ],
+          "sub": "Since xˣ > 0 for all x > 0, only 1 + log x can vanish."
+        },
+        {
+          "narration_key": "math-q-3212062990bedb9ec171.beat.3",
+          "tag": "⚡ EXAM TRICK  •  MEMORIZE xˣ CRITICAL POINT = 1/e",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "d/dx(xˣ) = xˣ(1 + ln x): minimum occurs at x = e⁻¹ = 1/e!"
+            }
+          ],
+          "sub": "Matches official CBSE key B.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Critical Point of y = xˣ",
+        "cards": [
+          {
+            "heading": "DERIVATIVE",
+            "formula": "f'(x) = xˣ(1 + log x)",
+            "note": "Via log y = x log x",
+            "accent": "teal"
+          },
+          {
+            "heading": "SET f'(x) = 0",
+            "formula": "log x = −1 ⇒ x = e⁻¹",
+            "note": "xˣ ≠ 0 for x > 0",
+            "accent": "gold"
+          },
+          {
+            "heading": "ANSWER",
+            "formula": "x = e⁻¹  (local minimum)",
+            "note": "Option B ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-62056b0921350aadc55c",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 23 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-5-1-q10",
+          "year": 2025,
+          "paper_code": "65/5/1",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-2-q09",
+          "year": 2025,
+          "paper_code": "65/5/2",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-3-q13",
+          "year": 2025,
+          "paper_code": "65/5/3",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-62056b0921350aadc55c.prompt",
+        "math_line": "y = −x³ + 3x² + 8x − 20",
+        "highlight_token": "slope is maximum",
+        "question_line": "The slope of the curve y = −x³ + 3x² + 8x − 20 is maximum at:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "(1, −10)"
+        },
+        {
+          "label": "B",
+          "text": "(1, 10)"
+        },
+        {
+          "label": "C",
+          "text": "(10, 1)"
+        },
+        {
+          "label": "D",
+          "text": "(−10, 1)"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-62056b0921350aadc55c.reveal",
+        "headline": "Option A — (1, −10)",
+        "subline": "Slope m = −3x² + 6x + 8 is maximized at x = 1; y(1) = −1 + 3 + 8 − 20 = −10."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-62056b0921350aadc55c.beat.0",
+          "tag": "STEP 1  •  WRITE SLOPE FUNCTION m(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "m(x) = "
+            },
+            {
+              "kind": "frac",
+              "num": "dy",
+              "den": "dx"
+            },
+            {
+              "kind": "math",
+              "text": " = −3x² + 6x + 8"
+            }
+          ],
+          "sub": "We must maximize m(x), not y(x)."
+        },
+        {
+          "narration_key": "math-q-62056b0921350aadc55c.beat.1",
+          "tag": "STEP 2  •  MAXIMIZE m(x) VIA m'(x) = 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "m'(x) = −6x + 6 = 0  ⇒  x = 1,   m''(1) = −6 < 0 (Max)"
+            }
+          ],
+          "sub": "Second derivative of m is −6 < 0, confirming maximum slope at x = 1."
+        },
+        {
+          "narration_key": "math-q-62056b0921350aadc55c.beat.2",
+          "tag": "STEP 3  •  FIND POINT (1, y(1)) ON CURVE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y(1) = −1 + 3 + 8 − 20 = −10  ⇒  (1, −10)  ⇒  Option A"
+            }
+          ],
+          "sub": "Matches official CBSE key A across all three 65/5 sets."
+        },
+        {
+          "narration_key": "math-q-62056b0921350aadc55c.beat.3",
+          "tag": "⚡ EXAM TRAP  •  CHECK SIGN OF y(1) CAREFULLY!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "−1 + 3 + 8 − 20 = 10 − 20 = −10 (Option A), NOT +10 (Option B)!"
+            }
+          ],
+          "sub": "Option B (1, 10) is the classic sign-flip distractor.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Maximizing Slope m = dy/dx",
+        "cards": [
+          {
+            "heading": "SLOPE m(x)",
+            "formula": "m = −3x² + 6x + 8",
+            "note": "Downward parabola in x",
+            "accent": "teal"
+          },
+          {
+            "heading": "MAX SLOPE AT",
+            "formula": "m'(x) = −6x + 6 = 0 ⇒ x = 1",
+            "note": "m'' = −6 < 0 (Max)",
+            "accent": "gold"
+          },
+          {
+            "heading": "POINT ON CURVE",
+            "formula": "y(1) = −10 ⇒ (1, −10)",
+            "note": "Option A ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-ea1b1c472805fc9d7bab",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 24 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-5-1-q09",
+          "year": 2024,
+          "paper_code": "65/5/1",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-2-q03",
+          "year": 2024,
+          "paper_code": "65/5/2",
+          "question_number": 3,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-3-q18",
+          "year": 2024,
+          "paper_code": "65/5/3",
+          "question_number": 18,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-ea1b1c472805fc9d7bab.prompt",
+        "math_line": "f(x) = x/2 + 2/x",
+        "highlight_token": "local minima",
+        "question_line": "The function f(x) = x/2 + 2/x has a local minima at x equal to:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "0"
+        },
+        {
+          "label": "D",
+          "text": "−2"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-ea1b1c472805fc9d7bab.reveal",
+        "headline": "Option A — x = 2",
+        "subline": "f'(x) = 1/2 − 2/x² = 0 ⇒ x = ±2; f''(2) = 4/8 = 1/2 > 0 confirms local minima at x = 2."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-ea1b1c472805fc9d7bab.beat.0",
+          "tag": "STEP 1  •  FIND FIRST DERIVATIVE f'(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = "
+            },
+            {
+              "kind": "frac",
+              "num": "1",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " − "
+            },
+            {
+              "kind": "frac",
+              "num": "2",
+              "den": "x²"
+            }
+          ],
+          "sub": "Note that x = 0 is outside the domain."
+        },
+        {
+          "narration_key": "math-q-ea1b1c472805fc9d7bab.beat.1",
+          "tag": "STEP 2  •  SOLVE f'(x) = 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x² = 4  ⇒  x = 2  or  x = −2"
+            }
+          ],
+          "sub": "Two critical points: +2 and −2."
+        },
+        {
+          "narration_key": "math-q-ea1b1c472805fc9d7bab.beat.2",
+          "tag": "STEP 3  •  SECOND DERIVATIVE TEST",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f''(x) = "
+            },
+            {
+              "kind": "frac",
+              "num": "4",
+              "den": "x³"
+            },
+            {
+              "kind": "math",
+              "text": "  ⇒  f''(2) = "
+            },
+            {
+              "kind": "frac",
+              "num": "1",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " > 0 (Local Min)  ⇒  Option A"
+            }
+          ],
+          "sub": "At x = −2, f''(−2) = −1/2 < 0 gives local maxima."
+        },
+        {
+          "narration_key": "math-q-ea1b1c472805fc9d7bab.beat.3",
+          "tag": "⚡ EXAM TRICK  •  AM ≥ GM FOR x > 0",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Equality in x/2 + 2/x ≥ 2 holds when x/2 = 2/x ⇒ x = 2 (local min)!"
+            }
+          ],
+          "sub": "Matches official CBSE key A across all three 65/5 sets.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Second Derivative Test on x/2 + 2/x",
+        "cards": [
+          {
+            "heading": "CRITICAL POINTS",
+            "formula": "f'(x) = ½ − 2/x² = 0 ⇒ x = ±2",
+            "note": "x = 0 undefined",
+            "accent": "teal"
+          },
+          {
+            "heading": "AT x = −2",
+            "formula": "f''(−2) = −½ < 0",
+            "note": "Local maxima (Option D ✕)",
+            "accent": "coral"
+          },
+          {
+            "heading": "AT x = +2",
+            "formula": "f''(2) = +½ > 0",
+            "note": "Local minima → Option A ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-955fa3e1599b7f0b3fe7",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 25 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-1-q08",
+          "year": 2026,
+          "paper_code": "65/2/1",
+          "question_number": 8,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-2-3-q13",
+          "year": 2026,
+          "paper_code": "65/2/3",
+          "question_number": 13,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-2-2-q02",
+          "year": 2026,
+          "paper_code": "65/2/2",
+          "question_number": 2,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-955fa3e1599b7f0b3fe7.prompt",
+        "math_line": "f(x) = x + 1/x   (x ≠ 0)",
+        "highlight_token": "x + 1/x",
+        "question_line": "For f(x) = x + 1/x (x ≠ 0):"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "local maximum value is 2"
+        },
+        {
+          "label": "B",
+          "text": "local minimum value is −2"
+        },
+        {
+          "label": "C",
+          "text": "local maximum value is −2"
+        },
+        {
+          "label": "D",
+          "text": "local minimum value < local maximum value"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-955fa3e1599b7f0b3fe7.reveal",
+        "headline": "Option C — local maximum value is −2",
+        "subline": "At x = −1, f''(−1) = −2 < 0 ⇒ local max value f(−1) = −2; at x = 1, local min value f(1) = +2!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-955fa3e1599b7f0b3fe7.beat.0",
+          "tag": "STEP 1  •  FIND CRITICAL POINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 1 − "
+            },
+            {
+              "kind": "frac",
+              "num": "1",
+              "den": "x²"
+            },
+            {
+              "kind": "math",
+              "text": " = 0  ⇒  x = 1,  −1"
+            }
+          ],
+          "sub": "Critical points are x = 1 and x = −1."
+        },
+        {
+          "narration_key": "math-q-955fa3e1599b7f0b3fe7.beat.1",
+          "tag": "STEP 2  •  TEST x = +1 (LOCAL MIN)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f''(x) = "
+            },
+            {
+              "kind": "frac",
+              "num": "2",
+              "den": "x³"
+            },
+            {
+              "kind": "math",
+              "text": "  ⇒  f''(1) = +2 > 0  ⇒  Local min = f(1) = 2"
+            }
+          ],
+          "sub": "So local minimum value is +2 (Option B is false)."
+        },
+        {
+          "narration_key": "math-q-955fa3e1599b7f0b3fe7.beat.2",
+          "tag": "STEP 3  •  TEST x = −1 (LOCAL MAX)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f''(−1) = −2 < 0  ⇒  Local max = f(−1) = −2  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches official CBSE key C across all three 65/2 sets."
+        },
+        {
+          "narration_key": "math-q-955fa3e1599b7f0b3fe7.beat.3",
+          "tag": "⚡ EXAM TRAP  •  LOCAL MIN (2) > LOCAL MAX (−2)!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "For x + 1/x, the two branches are separated at x = 0, so local min (2) > local max (−2)!"
+            }
+          ],
+          "sub": "That makes Option D false too — a classic NCERT paradox.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Two Branches of y = x + 1/x",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='30' y1='110' x2='330' y2='110' stroke='#64748b' stroke-width='1.5'/><line x1='180' y1='15' x2='180' y2='200' stroke='#64748b' stroke-dasharray='4,4' stroke-width='1.5'/><path d='M 45 190 Q 125 142 140 142 Q 160 142 170 198' fill='none' stroke='#f87171' stroke-width='3'/><path d='M 190 22 Q 200 78 220 78 Q 235 78 315 30' fill='none' stroke='#34d399' stroke-width='3'/><circle cx='140' cy='142' r='5' fill='#fbbf24'/><circle cx='220' cy='78' r='5' fill='#38bdf8'/><text x='118' y='132' text-anchor='end' fill='#fbbf24' font-size='12' font-weight='bold'>Max (−1, −2)</text><text x='232' y='96' fill='#38bdf8' font-size='12' font-weight='bold'>Min (1, 2)</text><text x='180' y='212' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>Local max = −2 &lt; Local min = 2 → Option C</text></svg>",
+        "caption": "Local maximum (−2) lies below local minimum (+2)"
+      }
+    },
+    {
+      "id": "math-q-79348bf0aee1725e70de",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 26 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-3-q11",
+          "year": 2026,
+          "paper_code": "65/1/3",
+          "question_number": 11,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-79348bf0aee1725e70de.prompt",
+        "math_line": "f(x) = e⁻ˣ   on [0, 3]",
+        "highlight_token": "least value",
+        "question_line": "The least value of f(x) = e⁻ˣ in [0, 3] is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "e⁻³"
+        },
+        {
+          "label": "B",
+          "text": "−1"
+        },
+        {
+          "label": "C",
+          "text": "1"
+        },
+        {
+          "label": "D",
+          "text": "−e³"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-79348bf0aee1725e70de.reveal",
+        "headline": "Option A — e⁻³",
+        "subline": "f'(x) = −e⁻ˣ < 0, so f is strictly decreasing on [0, 3]; least value is f(3) = e⁻³."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-79348bf0aee1725e70de.beat.0",
+          "tag": "STEP 1  •  COMPUTE DERIVATIVE f'(x)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = −e⁻ˣ"
+            }
+          ],
+          "sub": "Apply chain rule to e⁻ˣ."
+        },
+        {
+          "narration_key": "math-q-79348bf0aee1725e70de.beat.1",
+          "tag": "STEP 2  •  CHECK MONOTONICITY ON [0, 3]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "e⁻ˣ > 0  ⇒  f'(x) = −e⁻ˣ < 0  (Strictly decreasing)"
+            }
+          ],
+          "sub": "No critical points; f(x) steadily drops from x = 0 to x = 3."
+        },
+        {
+          "narration_key": "math-q-79348bf0aee1725e70de.beat.2",
+          "tag": "STEP 3  •  EVALUATE RIGHT ENDPOINT x = 3",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(0) = 1,   f(3) = e⁻³   ⇒   Least = e⁻³  ⇒  Option A"
+            }
+          ],
+          "sub": "Matches official CBSE key A."
+        },
+        {
+          "narration_key": "math-q-79348bf0aee1725e70de.beat.3",
+          "tag": "⚡ EXAM TRICK  •  EXPONENTIAL IS ALWAYS POSITIVE!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "e⁻ˣ > 0 always rules out B (−1) and D (−e³); decreasing picks f(3) = e⁻³!"
+            }
+          ],
+          "sub": "Option C (1) is the maximum value at x = 0.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Decay Curve f(x) = e⁻ˣ on [0, 3]",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='55' y1='175' x2='315' y2='175' stroke='#64748b' stroke-width='1.5'/><line x1='80' y1='25' x2='80' y2='190' stroke='#64748b' stroke-width='1.5'/><path d='M 80 45 Q 150 135 275 166' fill='none' stroke='#38bdf8' stroke-width='3'/><circle cx='80' cy='45' r='5' fill='#fbbf24'/><circle cx='275' cy='166' r='5.5' fill='#34d399'/><line x1='275' y1='166' x2='275' y2='175' stroke='#34d399' stroke-dasharray='3,3'/><text x='92' y='45' fill='#fbbf24' font-size='13' font-weight='bold'>(0, 1) Max</text><text x='275' y='152' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>(3, e⁻³) Least ✓</text><text x='275' y='193' text-anchor='middle' fill='#94a3b8' font-size='12'>x = 3</text></svg>",
+        "caption": "Strictly decreasing from f(0) = 1 down to f(3) = e⁻³"
+      }
+    },
+    {
+      "id": "math-q-22403f092047c961ed8b",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 27 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-2-q18",
+          "year": 2026,
+          "paper_code": "65/1/2",
+          "question_number": 18,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-22403f092047c961ed8b.prompt",
+        "math_line": "f(x) = x² + 1   on [−5, 2]",
+        "highlight_token": "absolute maximum",
+        "question_line": "The absolute maximum value of f(x) = x² + 1 in [−5, 2] is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "26"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "5"
+        },
+        {
+          "label": "D",
+          "text": "2"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-22403f092047c961ed8b.reveal",
+        "headline": "Option A — 26",
+        "subline": "Evaluating at {−5, 0, 2}: f(0) = 1, f(2) = 5, f(−5) = 26 ⇒ absolute maximum is 26."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-22403f092047c961ed8b.beat.0",
+          "tag": "STEP 1  •  FIND CRITICAL POINTS IN [−5, 2]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 2x = 0  ⇒  x = 0 ∈ [−5, 2]"
+            }
+          ],
+          "sub": "Candidate points are endpoints −5, 2 and critical point 0."
+        },
+        {
+          "narration_key": "math-q-22403f092047c961ed8b.beat.1",
+          "tag": "STEP 2  •  EVALUATE f AT {−5, 0, 2}",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(0) = 1,   f(2) = 5,   f(−5) = (−5)² + 1 = 26"
+            }
+          ],
+          "sub": "Notice −5 is farthest from the vertex x = 0."
+        },
+        {
+          "narration_key": "math-q-22403f092047c961ed8b.beat.2",
+          "tag": "STEP 3  •  PICK LARGEST VALUE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "max{26, 1, 5} = 26  ⇒  Option A"
+            }
+          ],
+          "sub": "Matches official CBSE key A."
+        },
+        {
+          "narration_key": "math-q-22403f092047c961ed8b.beat.3",
+          "tag": "⚡ EXAM TRAP  •  TEST BOTH ENDPOINTS!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Students plugging only x = 2 get 5 (Option C); (−5)² + 1 = 26 wins!"
+            }
+          ],
+          "sub": "For x² + 1, maximum is at the endpoint with largest |x|.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "f(x) = x² + 1 on [−5, 2]",
+        "x_range": [
+          -6,
+          3
+        ],
+        "y_range": [
+          0,
+          28
+        ],
+        "x_ticks": [
+          -5,
+          0,
+          2
+        ],
+        "y_ticks": [
+          0,
+          10,
+          20,
+          26
+        ],
+        "domain": [
+          -5,
+          2
+        ],
+        "domain_label": "Closed Interval [−5, 2]",
+        "curve": {
+          "expr": "quad",
+          "a": 1,
+          "b": 0,
+          "c": 1,
+          "x_start": -5,
+          "x_end": 2,
+          "label": "y = x² + 1",
+          "label_pos": [
+            -3.5,
+            18
+          ]
+        },
+        "points": [
+          {
+            "x": -5,
+            "y": 26,
+            "label": "Max (−5, 26) ✓",
+            "color": "gold"
+          },
+          {
+            "x": 0,
+            "y": 1,
+            "label": "Min (0, 1)",
+            "color": "teal"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "label": "(2, 5)",
+            "color": "coral"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "f(−5) = 26 (Max) ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-10fe4ad57f158aedbe4f",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 28 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-5-2-q07",
+          "year": 2026,
+          "paper_code": "65/5/2",
+          "question_number": 7,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-1-q09",
+          "year": 2026,
+          "paper_code": "65/5/1",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-3-q18",
+          "year": 2026,
+          "paper_code": "65/5/3",
+          "question_number": 18,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-10fe4ad57f158aedbe4f.prompt",
+        "math_line": "f(x) = (x − 2)² + 5   on [−3, 2]",
+        "highlight_token": "absolute minimum",
+        "question_line": "Absolute minimum value of f(x) = (x − 2)² + 5 in the interval [−3, 2] is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "−3"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "5"
+        },
+        {
+          "label": "D",
+          "text": "30"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-10fe4ad57f158aedbe4f.reveal",
+        "headline": "Option C — 5",
+        "subline": "(x − 2)² ≥ 0 with equality at x = 2 ∈ [−3, 2], so absolute minimum value is 0 + 5 = 5."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-10fe4ad57f158aedbe4f.beat.0",
+          "tag": "STEP 1  •  SPOT VERTEX IN [−3, 2]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 2(x − 2) = 0  ⇒  x = 2 ∈ [−3, 2]"
+            }
+          ],
+          "sub": "Right endpoint x = 2 is itself the vertex."
+        },
+        {
+          "narration_key": "math-q-10fe4ad57f158aedbe4f.beat.1",
+          "tag": "STEP 2  •  USE NON-NEGATIVITY OF A SQUARE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(x − 2)² ≥ 0  ⇒  f(x) = (x − 2)² + 5 ≥ 5"
+            }
+          ],
+          "sub": "Lower bound 5 is attained at x = 2."
+        },
+        {
+          "narration_key": "math-q-10fe4ad57f158aedbe4f.beat.2",
+          "tag": "STEP 3  •  COMPARE ENDPOINTS {−3, 2}",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(−3) = 30,   f(2) = 5  ⇒  Min = 5  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches official CBSE key C across all three 65/5 sets."
+        },
+        {
+          "narration_key": "math-q-10fe4ad57f158aedbe4f.beat.3",
+          "tag": "⚡ EXAM TRAP  •  VALUE 5, NOT x = 2!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Option B (2) is the POINT of minimum; the VALUE is f(2) = 5 (Option C)!"
+            }
+          ],
+          "sub": "And Option D (30) is the absolute maximum value at x = −3.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "f(x) = (x − 2)² + 5 on [−3, 2]",
+        "x_range": [
+          -4,
+          3
+        ],
+        "y_range": [
+          0,
+          34
+        ],
+        "x_ticks": [
+          -3,
+          0,
+          2
+        ],
+        "y_ticks": [
+          5,
+          15,
+          30
+        ],
+        "domain": [
+          -3,
+          2
+        ],
+        "domain_label": "Closed Interval [−3, 2]",
+        "curve": {
+          "expr": "quad",
+          "a": 1,
+          "b": -4,
+          "c": 9,
+          "x_start": -3,
+          "x_end": 2,
+          "label": "y = (x − 2)² + 5",
+          "label_pos": [
+            -1.5,
+            22
+          ]
+        },
+        "points": [
+          {
+            "x": 2,
+            "y": 5,
+            "label": "Min (2, 5) ✓",
+            "color": "gold"
+          },
+          {
+            "x": -3,
+            "y": 30,
+            "label": "Max (−3, 30)",
+            "color": "coral"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Min value = 5 ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-4d291376036be032a45c",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 29 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-1-2-q14",
+          "year": 2025,
+          "paper_code": "65/1/2",
+          "question_number": 14,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-1-q08",
+          "year": 2025,
+          "paper_code": "65/1/1",
+          "question_number": 8,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-3-q12",
+          "year": 2025,
+          "paper_code": "65/1/3",
+          "question_number": 12,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4d291376036be032a45c.prompt",
+        "math_line": "f(x) = x³ − 3x + 2   in [0, 2]",
+        "highlight_token": "absolute maximum",
+        "question_line": "The absolute maximum value of function f(x) = x³ − 3x + 2 in [0, 2] is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4d291376036be032a45c.reveal",
+        "headline": "Option C — 4",
+        "subline": "f'(x) = 3x² − 3 = 0 ⇒ x = 1 ∈ [0, 2]; f(0) = 2, f(1) = 0, f(2) = 4 ⇒ max is 4."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4d291376036be032a45c.beat.0",
+          "tag": "STEP 1  •  FIND CRITICAL POINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 3x² − 3 = 3(x − 1)(x + 1) = 0  ⇒  x = ±1"
+            }
+          ],
+          "sub": "Factor the derivative."
+        },
+        {
+          "narration_key": "math-q-4d291376036be032a45c.beat.1",
+          "tag": "STEP 2  •  FILTER TO [0, 2]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x = −1 ∉ [0, 2] (reject),   candidates = {0, 1, 2}"
+            }
+          ],
+          "sub": "Keep only critical points inside the closed interval [0, 2]."
+        },
+        {
+          "narration_key": "math-q-4d291376036be032a45c.beat.2",
+          "tag": "STEP 3  •  EVALUATE {0, 1, 2}",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(0) = 2,   f(1) = 0,   f(2) = 8 − 6 + 2 = 4  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches official CBSE key C across all three 65/1 sets."
+        },
+        {
+          "narration_key": "math-q-4d291376036be032a45c.beat.3",
+          "tag": "⚡ EXAM TRICK  •  CRITICAL POINT CAN BE A MIN!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "x = 1 gives f(1) = 0 (minimum); the absolute max 4 occurs at endpoint x = 2!"
+            }
+          ],
+          "sub": "Never assume the critical point inside [a, b] is the maximum.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Closed-Interval Extrema on [0, 2]",
+        "cards": [
+          {
+            "heading": "LEFT ENDPOINT x = 0",
+            "formula": "f(0) = 0 − 0 + 2 = 2",
+            "note": "Middle value",
+            "accent": "teal"
+          },
+          {
+            "heading": "CRITICAL POINT x = 1",
+            "formula": "f(1) = 1 − 3 + 2 = 0",
+            "note": "Absolute minimum (Option A ✕)",
+            "accent": "coral"
+          },
+          {
+            "heading": "RIGHT ENDPOINT x = 2",
+            "formula": "f(2) = 8 − 6 + 2 = 4",
+            "note": "Absolute maximum → Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-3bfb373d1b651d00745f",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 30 / 30",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-1-q07",
+          "year": 2026,
+          "paper_code": "65/1/1",
+          "question_number": 7,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-3bfb373d1b651d00745f.prompt",
+        "math_line": "f(x) = x³ − 12x,   x ∈ [0, 3]",
+        "highlight_token": "least value",
+        "question_line": "The least value of f(x) = x³ − 12x, x ∈ [0, 3] is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "−16"
+        },
+        {
+          "label": "B",
+          "text": "−9"
+        },
+        {
+          "label": "C",
+          "text": "0"
+        },
+        {
+          "label": "D",
+          "text": "16"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-3bfb373d1b651d00745f.reveal",
+        "headline": "Option A — −16",
+        "subline": "f'(x) = 3x² − 12 = 0 ⇒ x = 2 ∈ [0, 3]; f(0) = 0, f(2) = −16, f(3) = −9 ⇒ least = −16."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-3bfb373d1b651d00745f.beat.0",
+          "tag": "STEP 1  •  FIND CRITICAL POINTS IN [0, 3]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 3x² − 12 = 0  ⇒  x² = 4  ⇒  x = 2 ∈ [0, 3]"
+            }
+          ],
+          "sub": "Reject x = −2 since −2 ∉ [0, 3]."
+        },
+        {
+          "narration_key": "math-q-3bfb373d1b651d00745f.beat.1",
+          "tag": "STEP 2  •  LIST CANDIDATE POINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Candidates:  x = 0,   x = 2,   x = 3"
+            }
+          ],
+          "sub": "Check both endpoints and the interior critical point."
+        },
+        {
+          "narration_key": "math-q-3bfb373d1b651d00745f.beat.2",
+          "tag": "STEP 3  •  EVALUATE & COMPARE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(0) = 0,   f(2) = 8 − 24 = −16,   f(3) = 27 − 36 = −9  ⇒  Option A"
+            }
+          ],
+          "sub": "Matches official CBSE key A."
+        },
+        {
+          "narration_key": "math-q-3bfb373d1b651d00745f.beat.3",
+          "tag": "⚡ EXAM TRICK  •  COMPARE −16 vs −9 CAREFULLY",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "−16 is more negative than −9, and x = −2 gives +16 (outside [0, 3])!"
+            }
+          ],
+          "sub": "Option D (+16) is the trap from plugging x = −2.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Closed-Interval Minimum on [0, 3]",
+        "cards": [
+          {
+            "heading": "AT x = 0",
+            "formula": "f(0) = 0",
+            "note": "Maximum on [0, 3]",
+            "accent": "teal"
+          },
+          {
+            "heading": "AT x = 2 (CRITICAL)",
+            "formula": "f(2) = 8 − 24 = −16",
+            "note": "Least value → Option A ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "AT x = 3",
+            "formula": "f(3) = 27 − 36 = −9",
+            "note": "Trap: −9 > −16 (Option B ✕)",
+            "accent": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "id": "sec_ar",
+      "narration_key": "sec_ar.narration",
+      "badge": "PART 1B  •  ASSERTION – REASON",
+      "title": "Section B: Assertion–Reason MCQs",
+      "subtitle": "1 Board Question (3 Paper Occurrences)  •  Principal Value Range & Maximum Value"
+    },
+    {
+      "id": "math-q-dbb4d657ab40784440b8",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 01 / 01",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-2-2-q20",
+          "year": 2023,
+          "paper_code": "65/2/2",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-2-1-q19",
+          "year": 2023,
+          "paper_code": "65/2/1",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-2-3-q19",
+          "year": 2023,
+          "paper_code": "65/2/3",
+          "question_number": 19,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-dbb4d657ab40784440b8.prompt",
+        "short_math_line": "Max of (cos⁻¹ x)² = π²;   Range of cos⁻¹ x = [−π/2, π/2]?",
+        "assertion": "Maximum value of (cos⁻¹ x)² is π².",
+        "reason": "Range of the principal value branch of cos⁻¹ x is [−π/2, π/2]."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-dbb4d657ab40784440b8.reveal",
+        "headline": "Option C — Assertion (A) True, Reason (R) False",
+        "subline": "Principal range of cos⁻¹ x is [0, π] (not [−π/2, π/2]!), so max of (cos⁻¹ x)² is π² at x = −1."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-dbb4d657ab40784440b8.beat.0",
+          "tag": "STEP 1  •  TEST REASON (R) FIRST",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Range(cos⁻¹ x) = [0, π] ≠ [−π/2, π/2]  ⇒  Reason (R) FALSE ✕"
+            }
+          ],
+          "sub": "[−π/2, π/2] is the principal range of sin⁻¹ x, not cos⁻¹ x!"
+        },
+        {
+          "narration_key": "math-q-dbb4d657ab40784440b8.beat.1",
+          "tag": "STEP 2  •  TEST ASSERTION (A) ON [0, π]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "0 ≤ cos⁻¹ x ≤ π  ⇒  0 ≤ (cos⁻¹ x)² ≤ π²"
+            }
+          ],
+          "sub": "Squaring on [0, π] keeps the maximum at π²."
+        },
+        {
+          "narration_key": "math-q-dbb4d657ab40784440b8.beat.2",
+          "tag": "STEP 3  •  VERIFY ATTAINMENT AT x = −1",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cos⁻¹(−1) = π  ⇒  max (cos⁻¹ x)² = π²  ⇒  (A) TRUE ✓  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches official CBSE key C across all three 65/2 sets."
+        },
+        {
+          "narration_key": "math-q-dbb4d657ab40784440b8.beat.3",
+          "tag": "⚡ EXAM TRICK  •  FALSE REASON = INSTANT OPTION C!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Once you spot (R) has sin⁻¹'s range instead of [0, π], ONLY Option C has R false!"
+            }
+          ],
+          "sub": "Remember: cos⁻¹ x ∈ [0, π], sin⁻¹ x ∈ [−π/2, π/2].",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Assertion vs Reason Audit",
+        "cards": [
+          {
+            "heading": "REASON (R) — FALSE ✕",
+            "formula": "Range(cos⁻¹ x) = [0, π] ≠ [−π/2, π/2]",
+            "note": "[−π/2, π/2] is for sin⁻¹ x",
+            "accent": "coral"
+          },
+          {
+            "heading": "ASSERTION (A) — TRUE ✓",
+            "formula": "cos⁻¹(−1) = π ⇒ max(cos⁻¹ x)² = π²",
+            "note": "Attained at x = −1",
+            "accent": "teal"
+          },
+          {
+            "heading": "VERDICT",
+            "formula": "(A) True, (R) False",
+            "note": "Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    }
+  ],
+  "outro": {
+    "clip_id": "outro",
+    "narration_key": "outro",
+    "badge": "CHAPTER 06  •  PART 1 COMPLETE",
+    "title": "Application of Derivatives — 1-Mark PYQs Mastered!",
+    "summary": [
+      "Rate of change: dS/dr = 8πr, dV/dD = 2πr², dm/dt = (dm/dx)(dx/dt), rest ⇒ dS/dt = 0",
+      "Monotonicity: f'(x) > 0 strictly increasing; bound trig terms (|sin x|, |cos x| ≤ 1; |cos x + sin x| ≤ √2)",
+      "Critical points & tests: inflexion ⇒ f'(c) = 0 with no sign change; xˣ crit at e⁻¹; x + 1/x local max < min",
+      "Closed-interval extrema & A-R: check both endpoints + interior criticals; Range(cos⁻¹ x) = [0, π]"
+    ]
+  }
+}

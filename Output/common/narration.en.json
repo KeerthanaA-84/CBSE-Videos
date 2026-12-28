@@ -1,0 +1,29 @@
+{
+  "language": "en",
+  "locale": "en-US",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, encouraging channel sign-off for The Last Bench.",
+    "pacing": "Upbeat and clear (+8% rate) with a gentle 1.6s hold at the end as the logo zooms out and vanishes.",
+    "punctuation_rules": "Plain ASCII commas and periods only."
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "NCERT": "N C E R T"
+  },
+  "segments": {
+    "outro": {
+      "text": "Thank you for watching! If you enjoyed the content, please like, share, and subscribe to my channel, The Last Bench. Keep learning, keep growing, and I'll see you in the next video!",
+      "pause_after_s": 1.6
+    }
+  }
+}

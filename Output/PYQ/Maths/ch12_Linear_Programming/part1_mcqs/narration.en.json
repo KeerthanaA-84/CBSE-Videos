@@ -1,0 +1,688 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Read every question verbatim clearly; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E', 'N C E R T', 'L P P').",
+      "Read inequalities, coordinates, and objective functions naturally in spoken form ('greater than or equal to', 'less than or equal to', '2 comma 72').",
+      "Cue the student to scan options during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; never use Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', 'Z', 'x', 'y') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T",
+    "LPP": "L P P"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench. Class Twelve Maths, Chapter Twelve: Linear Programming. In Part One, we solve all thirty three unique board M C Qs from twenty twenty three to twenty twenty six, covering ninety nine paper occurrences, with one misclassified Integrals question held back. Let's master every corner point, constraint graph, and Assertion Reason trick.",
+      "voice_note": "Upbeat, confident opener."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: twenty eight single correct board MCQs covering eighty four paper occurrences across corner point evaluation, constraint graphs, half planes, and objective function properties. Lock your option during each three second timer."
+    },
+    "math-q-deab264bc8f46e3639cd.prompt": {
+      "text": "Question one, twenty twenty three paper, all three sets. The corner points of the feasible region in the graphical representation of a linear programming problem are 2 comma 72, 15 comma 20, and 40 comma 15. If z equals 18x plus 9y be the objective function, then. Three seconds."
+    },
+    "math-q-deab264bc8f46e3639cd.reveal": {
+      "text": "Answer: Option C, z is maximum at 40 comma 15, minimum at 15 comma 20."
+    },
+    "math-q-deab264bc8f46e3639cd.beat.0": {
+      "text": "First, plug 2 comma 72 into z equals 18x plus 9y, giving 36 plus 648 equals 684."
+    },
+    "math-q-deab264bc8f46e3639cd.beat.1": {
+      "text": "Second, plug 15 comma 20, giving 270 plus 180 equals 450."
+    },
+    "math-q-deab264bc8f46e3639cd.beat.2": {
+      "text": "Third, plug 40 comma 15, giving 720 plus 135 equals 855."
+    },
+    "math-q-deab264bc8f46e3639cd.beat.3": {
+      "text": "Comparing 450, 684, and 855, z is maximum at 40 comma 15 and minimum at 15 comma 20, which is Option C."
+    },
+    "math-q-deab264bc8f46e3639cd.beat.4": {
+      "text": "Exam trick, factor out 9 to get 9 times 2x plus y. Comparing 2x plus y gives 76, 50, and 95 in your head in two seconds."
+    },
+    "math-q-48a887c5ab4de2887c04.prompt": {
+      "text": "Question two, twenty twenty three paper, all three sets. The number of corner points of the feasible region determined by the constraints x minus y greater than or equal to 0, 2y less than or equal to x plus 2, x greater than or equal to 0, y greater than or equal to 0 is. Three seconds."
+    },
+    "math-q-48a887c5ab4de2887c04.reveal": {
+      "text": "Answer: Option A, 2."
+    },
+    "math-q-48a887c5ab4de2887c04.beat.0": {
+      "text": "First, rewrite the constraints in the first quadrant as y less than or equal to x, and y less than or equal to x plus 2 by 2."
+    },
+    "math-q-48a887c5ab4de2887c04.beat.1": {
+      "text": "Second, solve the two boundary lines x minus y equals 0 and 2y equals x plus 2 simultaneously, giving x equals 2, y equals 2."
+    },
+    "math-q-48a887c5ab4de2887c04.beat.2": {
+      "text": "Third, check intersections with the axes. On x equals 0, y less than or equal to 0 and y greater than or equal to 0 gives only the origin 0 comma 0. Meanwhile 2y equals x plus 2 hits the x axis at minus 2 comma 0, which is outside x greater than or equal to 0."
+    },
+    "math-q-48a887c5ab4de2887c04.beat.3": {
+      "text": "Therefore, the unbounded feasible region has only two corner points, 0 comma 0 and 2 comma 2, giving Option A."
+    },
+    "math-q-48a887c5ab4de2887c04.beat.4": {
+      "text": "Exam trap, never count 0 comma 1 blindly, because 0 minus 1 is negative and fails x minus y greater than or equal to 0."
+    },
+    "math-q-0fbbf894998d27445715.prompt": {
+      "text": "Question three, twenty twenty three paper, all three sets. The corner points of the feasible region of a linear programming problem are 0 comma 4, 8 comma 0, and 20 by 3 comma 4 by 3. If Z equals 30x plus 24y is the objective function, then maximum value of Z minus minimum value of Z is equal to. Three seconds."
+    },
+    "math-q-0fbbf894998d27445715.reveal": {
+      "text": "Official C B S E Concession: one bonus mark awarded to every student who attempted this question, because the exact answer 144 is not in the options."
+    },
+    "math-q-0fbbf894998d27445715.beat.0": {
+      "text": "First, evaluate Z equals 30x plus 24y at 0 comma 4, which gives 0 plus 96 equals 96."
+    },
+    "math-q-0fbbf894998d27445715.beat.1": {
+      "text": "Second, at 8 comma 0, Z equals 240 plus 0 equals 240."
+    },
+    "math-q-0fbbf894998d27445715.beat.2": {
+      "text": "Third, at 20 by 3 comma 4 by 3, 30 times 20 by 3 is 200, plus 24 times 4 by 3 is 32, giving 232."
+    },
+    "math-q-0fbbf894998d27445715.beat.3": {
+      "text": "So maximum Z is 240 and minimum Z is 96, whose difference is 240 minus 96 equals 144, which is missing from options 40, 96, 120, and 136."
+    },
+    "math-q-0fbbf894998d27445715.beat.4": {
+      "text": "Official C B S E marking scheme note: Give 1 mark to those who have attempted as the correct option is not given. Always attempt and show your calculation even if an option looks missing."
+    },
+    "math-q-1a301fc870aab850e4c1.prompt": {
+      "text": "Question four, twenty twenty three paper, all three sets. The objective function Z equals a x plus b y of an L P P has maximum value 42 at 4 comma 6 and minimum value 19 at 3 comma 2. Which of the following is true? Three seconds."
+    },
+    "math-q-1a301fc870aab850e4c1.reveal": {
+      "text": "Answer: Option C, a equals 3, b equals 5."
+    },
+    "math-q-1a301fc870aab850e4c1.beat.0": {
+      "text": "First, substituting 4 comma 6 and Z equals 42 gives 4a plus 6b equals 42, or 2a plus 3b equals 21."
+    },
+    "math-q-1a301fc870aab850e4c1.beat.1": {
+      "text": "Second, substituting 3 comma 2 and Z equals 19 gives 3a plus 2b equals 19."
+    },
+    "math-q-1a301fc870aab850e4c1.beat.2": {
+      "text": "Third, multiply the second equation by 3 and subtract twice the first equation to eliminate b: 9a minus 4a equals 57 minus 42, so 5a equals 15, giving a equals 3."
+    },
+    "math-q-1a301fc870aab850e4c1.beat.3": {
+      "text": "Fourth, substituting a equals 3 into 3a plus 2b equals 19 gives 9 plus 2b equals 19, so b equals 5, Option C."
+    },
+    "math-q-1a301fc870aab850e4c1.beat.4": {
+      "text": "Exam trick, plug options directly into 3a plus 2b equals 19. Only Option C gives 9 plus 10 equals 19 and 12 plus 30 equals 42."
+    },
+    "math-q-4b091455c4925c270486.prompt": {
+      "text": "Question five, twenty twenty three paper, all three sets. The feasible region of a linear programming problem is shown in the figure below. Which of the following are the possible constraints? Option A, x plus 2y greater than or equal to 4, x plus y less than or equal to 3, x greater than or equal to 0, y greater than or equal to 0. Option B, x plus 2y less than or equal to 4, x plus y less than or equal to 3, x greater than or equal to 0, y greater than or equal to 0. Option C, x plus 2y greater than or equal to 4, x plus y greater than or equal to 3, x greater than or equal to 0, y greater than or equal to 0. Option D, x plus 2y greater than or equal to 4, x plus y greater than or equal to 3, x less than or equal to 0, y less than or equal to 0. Three seconds."
+    },
+    "math-q-4b091455c4925c270486.reveal": {
+      "text": "Answer: Option C, x plus 2y greater than or equal to 4, x plus y greater than or equal to 3, x greater than or equal to 0, y greater than or equal to 0."
+    },
+    "math-q-4b091455c4925c270486.beat.0": {
+      "text": "First, the shaded region lies completely in the first quadrant, so x greater than or equal to 0 and y greater than or equal to 0, ruling out Option D."
+    },
+    "math-q-4b091455c4925c270486.beat.1": {
+      "text": "Second, the origin 0 comma 0 is outside the shaded side of x plus 2y equals 4, and 0 plus 0 is less than 4, so the shaded side satisfies x plus 2y greater than or equal to 4."
+    },
+    "math-q-4b091455c4925c270486.beat.2": {
+      "text": "Third, the origin is also outside the shaded side of x plus y equals 3, which rises above 0 comma 3, so it satisfies x plus y greater than or equal to 3."
+    },
+    "math-q-4b091455c4925c270486.beat.3": {
+      "text": "Combining all four constraints gives Option C."
+    },
+    "math-q-4b091455c4925c270486.beat.4": {
+      "text": "Exam trick, pick an easy point inside the shading like 2 comma 2. It gives 6 greater than or equal to 4 and 4 greater than or equal to 3, locking both greater than or equal signs immediately."
+    },
+    "math-q-938ef451e61d043fc441.prompt": {
+      "text": "Question six, twenty twenty three paper, all three sets. The number of feasible solutions of the linear programming problem given as Maximize z equals 15x plus 30y subject to constraints 3x plus y less than or equal to 12, x plus 2y less than or equal to 10, x greater than or equal to 0, y greater than or equal to 0 is. Three seconds."
+    },
+    "math-q-938ef451e61d043fc441.reveal": {
+      "text": "Answer: Option D, infinite."
+    },
+    "math-q-938ef451e61d043fc441.beat.0": {
+      "text": "First, check if the feasible region is non empty. At 0 comma 0, 0 is less than or equal to 12 and 0 is less than or equal to 10, so the origin is inside."
+    },
+    "math-q-938ef451e61d043fc441.beat.1": {
+      "text": "Second, in the first quadrant, the constraints form a full two dimensional quadrilateral with vertices 0 comma 0, 4 comma 0, 14 by 5 comma 18 by 5, and 0 comma 5."
+    },
+    "math-q-938ef451e61d043fc441.beat.2": {
+      "text": "Third, every real point x comma y inside or on this quadrilateral satisfies all constraints, so there are infinitely many feasible solutions, Option D."
+    },
+    "math-q-938ef451e61d043fc441.beat.3": {
+      "text": "Exam trap, do not confuse feasible solutions with corner points or optimal solutions. Any non empty polygon in real coordinates contains infinitely many feasible points."
+    },
+    "math-q-2e3d6e7b7e6af463e80c.prompt": {
+      "text": "Question seven, twenty twenty three paper, all three sets. The solution set of the inequation 3x plus 5y less than 7 is. Option A, whole x y plane except the points lying on the line 3x plus 5y equals 7. Option B, whole x y plane along with the points lying on the line 3x plus 5y equals 7. Option C, open half plane containing the origin except the points of line 3x plus 5y equals 7. Option D, open half plane not containing the origin. Three seconds."
+    },
+    "math-q-2e3d6e7b7e6af463e80c.reveal": {
+      "text": "Answer: Option C, open half plane containing the origin except the points of line 3x plus 5y equals 7."
+    },
+    "math-q-2e3d6e7b7e6af463e80c.beat.0": {
+      "text": "First, because the inequality is strictly less than, points on the boundary line 3x plus 5y equals 7 are excluded, giving an open half plane."
+    },
+    "math-q-2e3d6e7b7e6af463e80c.beat.1": {
+      "text": "Second, substitute the origin 0 comma 0: 3 times 0 plus 5 times 0 equals 0, which is less than 7, so the region contains the origin."
+    },
+    "math-q-2e3d6e7b7e6af463e80c.beat.2": {
+      "text": "Third, a linear inequality never gives the whole plane, ruling out Options A and B, and it does contain the origin, ruling out Option D, leaving Option C."
+    },
+    "math-q-2e3d6e7b7e6af463e80c.beat.3": {
+      "text": "Exam tip, always check two things for half planes: strict versus non strict for open versus closed, and plug 0 comma 0 to see which side is shaded."
+    },
+    "math-q-132234fd25d58b3287f2.prompt": {
+      "text": "Question eight, twenty twenty three paper, all three sets. Which of the following points satisfies both the inequations 2x plus y less than or equal to 10 and x plus 2y greater than or equal to 8? Option A, minus 2 comma 4. Option B, 3 comma 2. Option C, minus 5 comma 6. Option D, 4 comma 2. Three seconds."
+    },
+    "math-q-132234fd25d58b3287f2.reveal": {
+      "text": "Answer: Option D, 4 comma 2."
+    },
+    "math-q-132234fd25d58b3287f2.beat.0": {
+      "text": "First, test minus 2 comma 4 in x plus 2y greater than or equal to 8: minus 2 plus 8 equals 6, which fails."
+    },
+    "math-q-132234fd25d58b3287f2.beat.1": {
+      "text": "Second, test 3 comma 2 and minus 5 comma 6: 3 plus 4 equals 7, and minus 5 plus 12 equals 7, both less than 8."
+    },
+    "math-q-132234fd25d58b3287f2.beat.2": {
+      "text": "Third, test 4 comma 2: 2 times 4 plus 2 equals 10, which is less than or equal to 10, and 4 plus 2 times 2 equals 8, which is greater than or equal to 8. Both hold, Option D."
+    },
+    "math-q-132234fd25d58b3287f2.beat.3": {
+      "text": "Exam trick, notice that 4 comma 2 is actually the exact intersection of 2x plus y equals 10 and x plus 2y equals 8, and non strict signs include the boundary."
+    },
+    "math-q-6c29ee11179bd9da0cfc.prompt": {
+      "text": "Question nine, twenty twenty four paper, all three sets. A linear programming problem deals with the optimization of a or an: Option A, logarithmic function. Option B, linear function. Option C, quadratic function. Option D, exponential function. Three seconds."
+    },
+    "math-q-6c29ee11179bd9da0cfc.reveal": {
+      "text": "Answer: Option B, linear function."
+    },
+    "math-q-6c29ee11179bd9da0cfc.beat.0": {
+      "text": "First, in any linear programming problem, the objective function Z equals a x plus b y is strictly a first degree linear function."
+    },
+    "math-q-6c29ee11179bd9da0cfc.beat.1": {
+      "text": "Second, all constraints are also linear inequalities in the decision variables."
+    },
+    "math-q-6c29ee11179bd9da0cfc.beat.2": {
+      "text": "Third, logarithmic, quadratic, and exponential functions are nonlinear, leaving Option B, linear function."
+    },
+    "math-q-6c29ee11179bd9da0cfc.beat.3": {
+      "text": "Exam tip, Linear Programming literally means optimizing a linear function over a system of linear constraints."
+    },
+    "math-q-28859e67be9853244c78.prompt": {
+      "text": "Question ten, twenty twenty four paper, all three sets. The number of corner points of the feasible region determined by constraints x greater than or equal to 0, y greater than or equal to 0, x plus y greater than or equal to 4 is. Three seconds."
+    },
+    "math-q-28859e67be9853244c78.reveal": {
+      "text": "Answer: Option C, 2."
+    },
+    "math-q-28859e67be9853244c78.beat.0": {
+      "text": "First, the line x plus y equals 4 meets the coordinate axes at 4 comma 0 and 0 comma 4."
+    },
+    "math-q-28859e67be9853244c78.beat.1": {
+      "text": "Second, testing the origin 0 comma 0 gives 0 plus 0 less than 4, so the region x plus y greater than or equal to 4 is shaded away from the origin."
+    },
+    "math-q-28859e67be9853244c78.beat.2": {
+      "text": "Third, because 0 comma 0 is excluded, the unbounded feasible region has exactly two corner points, 4 comma 0 and 0 comma 4, Option C."
+    },
+    "math-q-28859e67be9853244c78.beat.3": {
+      "text": "Exam trap, always check the direction of the inequality. Less than or equal gives three corners with the origin, whereas greater than or equal excludes the origin and leaves two."
+    },
+    "math-q-707f8f53d5d60f0e8d9f.prompt": {
+      "text": "Question eleven, twenty twenty four paper, all three sets. The common region determined by all the constraints of a linear programming problem is called: Option A, an unbounded region. Option B, an optimal region. Option C, a bounded region. Option D, a feasible region. Three seconds."
+    },
+    "math-q-707f8f53d5d60f0e8d9f.reveal": {
+      "text": "Answer: Option D, a feasible region."
+    },
+    "math-q-707f8f53d5d60f0e8d9f.beat.0": {
+      "text": "First, by definition, the common region determined by all the constraints of an L P P, including non negativity, is called the feasible region."
+    },
+    "math-q-707f8f53d5d60f0e8d9f.beat.1": {
+      "text": "Second, bounded and unbounded only describe whether that feasible region can be enclosed in a circle, not its general name."
+    },
+    "math-q-707f8f53d5d60f0e8d9f.beat.2": {
+      "text": "Third, optimal refers to the solution or value, not the region itself, so the answer is Option D, a feasible region."
+    },
+    "math-q-707f8f53d5d60f0e8d9f.beat.3": {
+      "text": "Exam tip, lock in the three definitions: restrictions are constraints, the common region is the feasible region, and Z is the objective function."
+    },
+    "math-q-e00b38847ee0189f503a.prompt": {
+      "text": "Question twelve, twenty twenty four paper, all three sets. Of the following, which group of constraints represents the feasible region given below? Option A, x plus 2y less than or equal to 76, 2x plus y greater than or equal to 104, x, y greater than or equal to 0. Option B, x plus 2y less than or equal to 76, 2x plus y less than or equal to 104, x, y greater than or equal to 0. Option C, x plus 2y greater than or equal to 76, 2x plus y less than or equal to 104, x, y greater than or equal to 0. Option D, x plus 2y greater than or equal to 76, 2x plus y greater than or equal to 104, x, y greater than or equal to 0. Three seconds."
+    },
+    "math-q-e00b38847ee0189f503a.reveal": {
+      "text": "Answer: Option C, x plus 2y greater than or equal to 76, 2x plus y less than or equal to 104, x, y greater than or equal to 0."
+    },
+    "math-q-e00b38847ee0189f503a.beat.0": {
+      "text": "First, check the y intercepts: x plus 2y equals 76 meets the y axis at 0 comma 38, while 2x plus y equals 104 meets it at 0 comma 104."
+    },
+    "math-q-e00b38847ee0189f503a.beat.1": {
+      "text": "Second, the shaded triangle lies above x plus 2y equals 76, away from the origin, so x plus 2y is greater than or equal to 76."
+    },
+    "math-q-e00b38847ee0189f503a.beat.2": {
+      "text": "Third, the shaded triangle lies below 2x plus y equals 104, toward the origin, so 2x plus y is less than or equal to 104."
+    },
+    "math-q-e00b38847ee0189f503a.beat.3": {
+      "text": "Fourth, combining with x, y greater than or equal to 0 gives Option C."
+    },
+    "math-q-e00b38847ee0189f503a.beat.4": {
+      "text": "Exam trick, test 0 comma 50 on the shaded y axis segment between 38 and 104: 2 times 50 is 100, greater than or equal to 76, and 50 is less than or equal to 104."
+    },
+    "math-q-bbd21737b1cbc581c831.prompt": {
+      "text": "Question thirteen, twenty twenty four paper, all three sets. The restrictions imposed on decision variables involved in an objective function of a linear programming problem are called: Option A, feasible solutions. Option B, constraints. Option C, optimal solutions. Option D, infeasible solutions. Three seconds."
+    },
+    "math-q-bbd21737b1cbc581c831.reveal": {
+      "text": "Answer: Option B, constraints."
+    },
+    "math-q-bbd21737b1cbc581c831.beat.0": {
+      "text": "First, in linear programming, the linear inequalities that limit or restrict the decision variables x and y are called constraints."
+    },
+    "math-q-bbd21737b1cbc581c831.beat.1": {
+      "text": "Second, feasible solutions, optimal solutions, and infeasible solutions describe candidate points rather than the restricting conditions themselves."
+    },
+    "math-q-bbd21737b1cbc581c831.beat.2": {
+      "text": "Third, this matches the standard NCERT definition directly, giving Option B, constraints."
+    },
+    "math-q-bbd21737b1cbc581c831.beat.3": {
+      "text": "Exam tip, remember the keyword match: restrictions on decision variables always equals constraints."
+    },
+    "math-q-4456b51b950ed42057f7.prompt": {
+      "text": "Question fourteen, twenty twenty four paper, all three sets. The maximum value of Z equals 4x plus y for a L P P whose feasible region is given below is: Option A, 50. Option B, 110. Option C, 120. Option D, 170. Three seconds."
+    },
+    "math-q-4456b51b950ed42057f7.reveal": {
+      "text": "Answer: Option C, 120."
+    },
+    "math-q-4456b51b950ed42057f7.beat.0": {
+      "text": "First, read the four corner points of the shaded region O A B C: 0 comma 0, A 0 comma 50, B 20 comma 30, and C 30 comma 0."
+    },
+    "math-q-4456b51b950ed42057f7.beat.1": {
+      "text": "Second, at 0 comma 0, Z is 0, and at A 0 comma 50, Z equals 4 times 0 plus 50 equals 50."
+    },
+    "math-q-4456b51b950ed42057f7.beat.2": {
+      "text": "Third, at B 20 comma 30, Z equals 80 plus 30 equals 110, and at C 30 comma 0, Z equals 120 plus 0 equals 120."
+    },
+    "math-q-4456b51b950ed42057f7.beat.3": {
+      "text": "Fourth, the maximum value of Z is 120 at C 30 comma 0, giving Option C."
+    },
+    "math-q-4456b51b950ed42057f7.beat.4": {
+      "text": "Exam trap, ignore axis ticks like 50 comma 0 and 0 comma 90 that lie outside the shaded region. Only test vertices actually touching the shaded region."
+    },
+    "math-q-2eb92bd27e4902f922d5.prompt": {
+      "text": "Question fifteen, twenty twenty five paper, all three sets. If the feasible region of a linear programming problem with objective function Z equals a x plus b y, is bounded, then which of the following is correct? Option A, It will only have a maximum value. Option B, It will only have a minimum value. Option C, It will have both maximum and minimum values. Option D, It will have neither maximum nor minimum value. Three seconds."
+    },
+    "math-q-2eb92bd27e4902f922d5.reveal": {
+      "text": "Answer: Option C, It will have both maximum and minimum values."
+    },
+    "math-q-2eb92bd27e4902f922d5.beat.0": {
+      "text": "First, recall Theorem 2 of linear programming: a continuous linear objective function Z equals a x plus b y over a closed bounded feasible region must attain extreme values."
+    },
+    "math-q-2eb92bd27e4902f922d5.beat.1": {
+      "text": "Second, therefore, a bounded feasible region always guarantees both a maximum value and a minimum value at its corner points."
+    },
+    "math-q-2eb92bd27e4902f922d5.beat.2": {
+      "text": "Third, this eliminates Options A, B, and D, leaving Option C."
+    },
+    "math-q-2eb92bd27e4902f922d5.beat.3": {
+      "text": "Exam tip, remember the contrast: bounded always has both maximum and minimum, whereas unbounded may or may not have them."
+    },
+    "math-q-3c9f356020e8c351f8de.prompt": {
+      "text": "Question sixteen, twenty twenty five paper, all three sets. The corner points of the feasible region in graphical representation of a L P P are 2 comma 72, 15 comma 20, and 40 comma 15. If Z equals 18x plus 9y be the objective function, then. Three seconds."
+    },
+    "math-q-3c9f356020e8c351f8de.reveal": {
+      "text": "Answer: Option C, Z is maximum at 40 comma 15, minimum at 15 comma 20."
+    },
+    "math-q-3c9f356020e8c351f8de.beat.0": {
+      "text": "First, evaluate Z at 2 comma 72: 18 times 2 plus 9 times 72 equals 36 plus 648 equals 684."
+    },
+    "math-q-3c9f356020e8c351f8de.beat.1": {
+      "text": "Second, at 15 comma 20: 18 times 15 plus 9 times 20 equals 270 plus 180 equals 450."
+    },
+    "math-q-3c9f356020e8c351f8de.beat.2": {
+      "text": "Third, at 40 comma 15: 18 times 40 plus 9 times 15 equals 720 plus 135 equals 855."
+    },
+    "math-q-3c9f356020e8c351f8de.beat.3": {
+      "text": "Fourth, Z is maximum at 40 comma 15 and minimum at 15 comma 20, Option C."
+    },
+    "math-q-3c9f356020e8c351f8de.beat.4": {
+      "text": "Exam tip, notice that this is an exact repeat from twenty twenty three 65 slash 1. Practicing past board PYQs pays off directly."
+    },
+    "math-q-7332e77c457485755caf.prompt": {
+      "text": "Question seventeen, twenty twenty five paper, all three sets. A factory produces two products X and Y. The profit earned by selling X and Y is represented by the objective function Z equals 5x plus 7y, where x and y are the number of units of X and Y respectively sold. Which of the following statement is correct? Option A, The objective function maximizes the difference of the profit earned from products X and Y. Option B, The objective function measures the total production of products X and Y. Option C, The objective function maximizes the combined profit earned from selling X and Y. Option D, The objective function ensures the company produces more of product X than product Y. Three seconds."
+    },
+    "math-q-7332e77c457485755caf.reveal": {
+      "text": "Answer: Option C, The objective function maximizes the combined profit earned from selling X and Y."
+    },
+    "math-q-7332e77c457485755caf.beat.0": {
+      "text": "First, 5x represents the profit earned from selling x units of product X, and 7y represents the profit from selling y units of product Y."
+    },
+    "math-q-7332e77c457485755caf.beat.1": {
+      "text": "Second, adding them together as Z equals 5x plus 7y gives the total combined profit, not the difference as in Option A."
+    },
+    "math-q-7332e77c457485755caf.beat.2": {
+      "text": "Third, Z measures profit rather than total unit count x plus y, and imposes no constraint like x greater than y, ruling out Options B and D."
+    },
+    "math-q-7332e77c457485755caf.beat.3": {
+      "text": "Exam tip, always check the meaning of the coefficients in an L P P word problem: profit per unit times units sold equals total combined profit, Option C."
+    },
+    "math-q-333c8280f5e1cae23c12.prompt": {
+      "text": "Question eighteen, twenty twenty five paper, all three sets. The corner points of the feasible region of a Linear Programming Problem are 0 comma 2, 3 comma 0, 6 comma 0, 6 comma 8, and 0 comma 5. If Z equals a x plus b y, with a, b greater than 0, be the objective function, and maximum value of Z is obtained at 0 comma 2 and 3 comma 0, then the relation between a and b is. Three seconds."
+    },
+    "math-q-333c8280f5e1cae23c12.reveal": {
+      "text": "Answer: Option D, 3a equals 2b."
+    },
+    "math-q-333c8280f5e1cae23c12.beat.0": {
+      "text": "First, evaluate Z equals a x plus b y at 0 comma 2, giving Z equals 2b."
+    },
+    "math-q-333c8280f5e1cae23c12.beat.1": {
+      "text": "Second, evaluate Z at 3 comma 0, giving Z equals 3a."
+    },
+    "math-q-333c8280f5e1cae23c12.beat.2": {
+      "text": "Third, because the same optimal value is obtained at both 0 comma 2 and 3 comma 0, equate them: 2b equals 3a, so 3a equals 2b, Option D."
+    },
+    "math-q-333c8280f5e1cae23c12.beat.3": {
+      "text": "Exam note, strictly for positive a and b, 6 comma 8 gives a larger value so the board meant minimum here, yet equating Z at the two named corners gives 3a equals 2b, matching the official C B S E key D."
+    },
+    "math-q-76cc4ac7988d9042568b.prompt": {
+      "text": "Question nineteen, twenty twenty five paper, all three sets. For a Linear Programming Problem, the given objective function Z equals 3x plus 2y is subject to constraints x plus 2y less than or equal to 10, 3x plus y less than or equal to 15, x, y greater than or equal to 0. The correct feasible region is: Option A, A B C. Option B, A O E C. Option C, C E D. Option D, Open unbounded region B C D. Three seconds."
+    },
+    "math-q-76cc4ac7988d9042568b.reveal": {
+      "text": "Answer: Option B, A O E C."
+    },
+    "math-q-76cc4ac7988d9042568b.beat.0": {
+      "text": "First, test the origin 0 comma 0 in x plus 2y less than or equal to 10: 0 is less than or equal to 10, so the feasible region lies below line A D."
+    },
+    "math-q-76cc4ac7988d9042568b.beat.1": {
+      "text": "Second, test 0 comma 0 in 3x plus y less than or equal to 15: 0 is less than or equal to 15, so it also lies below line B E."
+    },
+    "math-q-76cc4ac7988d9042568b.beat.2": {
+      "text": "Third, intersecting both origin side half planes in the first quadrant gives the bounded quadrilateral A O E C, Option B."
+    },
+    "math-q-76cc4ac7988d9042568b.beat.3": {
+      "text": "Exam trick, whenever all constraints are less than or equal to positive constants, the feasible region must contain the origin O, and only A O E C includes O."
+    },
+    "math-q-709d69d5642e0af072fb.prompt": {
+      "text": "Question twenty, twenty twenty five paper, all three sets. For a Linear Programming Problem, the given objective function is Z equals x plus 2y. The feasible region P Q R S determined by the set of constraints is shown as a shaded region in the graph, with P 3 by 13 comma 24 by 13, Q 3 by 2 comma 15 by 4, R 7 by 2 comma 3 by 4, and S 18 by 7 comma 2 by 7. Which of the following statements is correct? Option A, Z is minimum at S 18 by 7 comma 2 by 7. Option B, Z is maximum at R 7 by 2 comma 3 by 4. Option C, Value of Z at P is greater than Value of Z at Q. Option D, Value of Z at Q is less than Value of Z at R. Three seconds."
+    },
+    "math-q-709d69d5642e0af072fb.reveal": {
+      "text": "Answer: Option A, Z is minimum at S 18 by 7 comma 2 by 7."
+    },
+    "math-q-709d69d5642e0af072fb.beat.0": {
+      "text": "First, evaluate Z equals x plus 2y at P and Q: at P, 3 by 13 plus 48 by 13 gives 51 by 13, just under 4. At Q, 3 by 2 plus 15 by 2 gives 18 by 2 equals 9."
+    },
+    "math-q-709d69d5642e0af072fb.beat.1": {
+      "text": "Second, at R, 7 by 2 plus 3 by 2 gives 10 by 2 equals 5. At S, 18 by 7 plus 4 by 7 gives 22 by 7, just over 3."
+    },
+    "math-q-709d69d5642e0af072fb.beat.2": {
+      "text": "Third, ordering them gives Z at S equals 22 by 7 as the minimum, and Z at Q equals 9 as the maximum."
+    },
+    "math-q-709d69d5642e0af072fb.beat.3": {
+      "text": "Fourth, this falsifies B, C, and D, leaving Option A as the only true statement."
+    },
+    "math-q-709d69d5642e0af072fb.beat.4": {
+      "text": "Exam trick, compare 22 by 7 equals 3 and 1 seventh with 51 by 13 equals 3 and 12 thirteenths using mixed numbers, no decimals needed."
+    },
+    "math-q-17be92e0f8b71b94da75.prompt": {
+      "text": "Question twenty one, twenty twenty five paper, all three sets. In a Linear Programming Problem, the objective function Z equals 2x plus 5y is to be maximised under the following constraints: x plus y less than or equal to 4, 3x plus 3y greater than or equal to 18, x, y greater than or equal to 0. Study the graph and select the correct option. The solution of the given L P P: Option A, lies in the shaded unbounded region. Option B, lies in triangle A O B. Option C, does not exist. Option D, lies in the combined region of triangle A O B and unbounded shaded region. Three seconds."
+    },
+    "math-q-17be92e0f8b71b94da75.reveal": {
+      "text": "Answer: Option C, does not exist."
+    },
+    "math-q-17be92e0f8b71b94da75.beat.0": {
+      "text": "First, divide the second constraint 3x plus 3y greater than or equal to 18 by 3, which gives x plus y greater than or equal to 6."
+    },
+    "math-q-17be92e0f8b71b94da75.beat.1": {
+      "text": "Second, compare this with the first constraint x plus y less than or equal to 4. No point can have x plus y both at most 4 and at least 6 at the same time."
+    },
+    "math-q-17be92e0f8b71b94da75.beat.2": {
+      "text": "Third, as the graph confirms, triangle A O B and the upper unbounded region are completely disjoint, so the feasible region is empty and no solution exists, Option C."
+    },
+    "math-q-17be92e0f8b71b94da75.beat.3": {
+      "text": "Exam tip, whenever two constraint lines are parallel, check whether their shaded sides overlap or face away from each other. Facing away means empty feasible region and no solution."
+    },
+    "math-q-0537a0f259f173bdb477.prompt": {
+      "text": "Question twenty two, twenty twenty six paper, all three sets. The degree of an objective function of a linear programming problem is: Option A, 0. Option B, 1. Option C, 2. Option D, Any natural number. Three seconds."
+    },
+    "math-q-0537a0f259f173bdb477.reveal": {
+      "text": "Answer: Option B, 1."
+    },
+    "math-q-0537a0f259f173bdb477.beat.0": {
+      "text": "First, write the general objective function of a linear programming problem as Z equals a x plus b y."
+    },
+    "math-q-0537a0f259f173bdb477.beat.1": {
+      "text": "Second, the highest exponent of the decision variables x and y is 1, with no squared or cross product terms."
+    },
+    "math-q-0537a0f259f173bdb477.beat.2": {
+      "text": "Third, therefore the degree of an objective function in an L P P is always 1, Option B."
+    },
+    "math-q-0537a0f259f173bdb477.beat.3": {
+      "text": "Exam tip, linear always means degree 1. Degree 0 is a constant and degree 2 is quadratic."
+    },
+    "math-q-4d84766d12096deb4b86.prompt": {
+      "text": "Question twenty three, twenty twenty six paper, all three sets. The feasible region of a linear programming problem with objective function Z equals 5x plus 7y is shown below, with vertices 0 comma 0, 0 comma 2, 3 comma 4, and 7 comma 0. The maximum value of Z minus minimum value of Z is: Option A, 8. Option B, 29. Option C, 35. Option D, 43. Three seconds."
+    },
+    "math-q-4d84766d12096deb4b86.reveal": {
+      "text": "Answer: Option D, 43."
+    },
+    "math-q-4d84766d12096deb4b86.beat.0": {
+      "text": "First, list all four corner points of the shaded polygon: 0 comma 0, 0 comma 2, 3 comma 4, and 7 comma 0."
+    },
+    "math-q-4d84766d12096deb4b86.beat.1": {
+      "text": "Second, evaluate Z equals 5x plus 7y at the axes: Z at 0 comma 0 is 0, at 0 comma 2 is 14, and at 7 comma 0 is 35."
+    },
+    "math-q-4d84766d12096deb4b86.beat.2": {
+      "text": "Third, at 3 comma 4, Z equals 15 plus 28 equals 43, which is the maximum."
+    },
+    "math-q-4d84766d12096deb4b86.beat.3": {
+      "text": "Fourth, maximum Z minus minimum Z is 43 minus 0 equals 43, Option D."
+    },
+    "math-q-4d84766d12096deb4b86.beat.4": {
+      "text": "Exam trap, Option B 29 is the trap if you forget 0 comma 0 and subtract 14 instead of 0. Always check whether the origin is a vertex."
+    },
+    "math-q-169eff7b1d84117c8488.prompt": {
+      "text": "Question twenty four, twenty twenty six paper, all three sets. For the feasible region shown below, the non trivial constraints of the linear programming problem are: Option A, x plus y less than or equal to 5, x plus 3y less than or equal to 9. Option B, x plus y less than or equal to 5, x plus 3y greater than or equal to 9. Option C, x plus y greater than or equal to 5, x plus 3y less than or equal to 9. Option D, x plus y greater than or equal to 5, 3x plus y less than or equal to 9. Three seconds."
+    },
+    "math-q-169eff7b1d84117c8488.reveal": {
+      "text": "Answer: Option C, x plus y greater than or equal to 5, x plus 3y less than or equal to 9."
+    },
+    "math-q-169eff7b1d84117c8488.beat.0": {
+      "text": "First, write the equations from the axis intercepts. The line through 5 comma 0 and 0 comma 5 is x plus y equals 5. The line through 9 comma 0 and 0 comma 3 is x by 9 plus y by 3 equals 1, which is x plus 3y equals 9, ruling out Option D."
+    },
+    "math-q-169eff7b1d84117c8488.beat.1": {
+      "text": "Second, the shaded triangle sits on the segment from 5 to 9 along the x axis, away from the origin relative to x plus y equals 5, so x plus y is greater than or equal to 5."
+    },
+    "math-q-169eff7b1d84117c8488.beat.2": {
+      "text": "Third, it lies on the origin side below x plus 3y equals 9, so x plus 3y is less than or equal to 9."
+    },
+    "math-q-169eff7b1d84117c8488.beat.3": {
+      "text": "Fourth, combining both gives Option C."
+    },
+    "math-q-169eff7b1d84117c8488.beat.4": {
+      "text": "Exam trick, test 6 comma 0 right inside the shaded base between 5 and 9. 6 is greater than or equal to 5 and less than or equal to 9, confirming Option C."
+    },
+    "math-q-46af1a93887c75a7d115.prompt": {
+      "text": "Question twenty five, twenty twenty six paper, all three sets. In a linear programming problem, the linear function which has to be maximized or minimized is called: Option A, a feasible function. Option B, an objective function. Option C, an optimal function. Option D, a constraint. Three seconds."
+    },
+    "math-q-46af1a93887c75a7d115.reveal": {
+      "text": "Answer: Option B, an objective function."
+    },
+    "math-q-46af1a93887c75a7d115.beat.0": {
+      "text": "First, in any linear programming problem, the linear function Z equals a x plus b y that we want to maximize or minimize represents our goal or objective."
+    },
+    "math-q-46af1a93887c75a7d115.beat.1": {
+      "text": "Second, by NCERT definition, it is called the objective function, Option B."
+    },
+    "math-q-46af1a93887c75a7d115.beat.2": {
+      "text": "Third, constraints are the restricting inequalities, while feasible and optimal describe regions or solutions, not the function itself."
+    },
+    "math-q-46af1a93887c75a7d115.beat.3": {
+      "text": "Exam tip, link objective to the goal of maximizing profit or minimizing cost."
+    },
+    "math-q-504ce4d167c3263cfbaf.prompt": {
+      "text": "Question twenty six, twenty twenty six paper, all three sets. In the graph, the feasible region representing the Linear Programming Problem for maximising objective function Z equals p x plus q y, with p, q greater than 0, is shaded, with A 0 comma 5, B 3 comma 4, C 5 comma 0, and O 0 comma 0. If all points on segment A B give max Z, then which of the following is true? Option A, p equals 2q. Option B, p equals 3q. Option C, q equals 3p. Option D, q equals 2p. Three seconds."
+    },
+    "math-q-504ce4d167c3263cfbaf.reveal": {
+      "text": "Answer: Option C, q equals 3p."
+    },
+    "math-q-504ce4d167c3263cfbaf.beat.0": {
+      "text": "First, read the endpoints of segment A B from the graph: A is 0 comma 5 and B is 3 comma 4."
+    },
+    "math-q-504ce4d167c3263cfbaf.beat.1": {
+      "text": "Second, substitute both into Z equals p x plus q y: Z at A equals 5q, and Z at B equals 3p plus 4q."
+    },
+    "math-q-504ce4d167c3263cfbaf.beat.2": {
+      "text": "Third, because all points on segment A B give the maximum Z, equate Z at A and Z at B: 5q equals 3p plus 4q, giving q equals 3p, Option C."
+    },
+    "math-q-504ce4d167c3263cfbaf.beat.3": {
+      "text": "Exam trick, you can also match slopes: segment A B has slope minus 1 by 3, while p x plus q y equals constant has slope minus p by q, giving q equals 3p immediately."
+    },
+    "math-q-59633f65b674767de797.prompt": {
+      "text": "Question twenty seven, twenty twenty six paper, all three sets. The region represented by the system of inequations 3x plus y greater than or equal to 3, 2x minus y greater than or equal to minus 5, x, y greater than or equal to 0 is: Option A, unbounded in 1st quadrant. Option B, bounded in 1st quadrant. Option C, unbounded in 2nd quadrant. Option D, bounded in 2nd quadrant. Three seconds."
+    },
+    "math-q-59633f65b674767de797.reveal": {
+      "text": "Answer: Option A, unbounded in 1st quadrant."
+    },
+    "math-q-59633f65b674767de797.beat.0": {
+      "text": "First, x and y greater than or equal to 0 immediately restricts the entire feasible region to the first quadrant, eliminating Options C and D."
+    },
+    "math-q-59633f65b674767de797.beat.1": {
+      "text": "Second, test large points on the positive x axis like 1000 comma 0: 3000 is greater than or equal to 3, and 2000 is greater than or equal to minus 5, both true."
+    },
+    "math-q-59633f65b674767de797.beat.2": {
+      "text": "Third, geometrically the region lies above 3x plus y equals 3 and below y equals 2x plus 5, extending indefinitely to infinity."
+    },
+    "math-q-59633f65b674767de797.beat.3": {
+      "text": "Exam trick, plugging a huge test point like 1000 comma 0 checks unboundedness in two seconds without even sketching the lines, giving Option A."
+    },
+    "math-q-fe349f562f45a9e394c0.prompt": {
+      "text": "Question twenty eight, twenty twenty six paper, all three sets. The corner points of the feasible region determined by the system of linear constraints are 0 comma 0, 0 comma 40, 20 comma 40, 60 comma 20, and 60 comma 0. If the objective function of an L P P is Z equals 4x plus 3y, then the maximum value is: Option A, 200. Option B, 300. Option C, 240. Option D, 120. Three seconds."
+    },
+    "math-q-fe349f562f45a9e394c0.reveal": {
+      "text": "Answer: Option B, 300."
+    },
+    "math-q-fe349f562f45a9e394c0.beat.0": {
+      "text": "First, evaluate Z equals 4x plus 3y on the axis corners: 0 at 0 comma 0, 120 at 0 comma 40, and 240 at 60 comma 0."
+    },
+    "math-q-fe349f562f45a9e394c0.beat.1": {
+      "text": "Second, at 20 comma 40, Z equals 80 plus 120 equals 200."
+    },
+    "math-q-fe349f562f45a9e394c0.beat.2": {
+      "text": "Third, at 60 comma 20, Z equals 240 plus 60 equals 300."
+    },
+    "math-q-fe349f562f45a9e394c0.beat.3": {
+      "text": "Fourth, 300 is the highest value across all five corner points, giving Option B."
+    },
+    "math-q-fe349f562f45a9e394c0.beat.4": {
+      "text": "Exam trap, all four options correspond to different corner points, so evaluate all non zero corners carefully. Also 60 comma 20 immediately beats 60 comma 0 since both x and y have positive weights."
+    },
+    "sec_mcq_ar.narration": {
+      "text": "Section B: five Assertion Reason board MCQs covering fifteen paper occurrences, testing the Corner Point Theorem, empty feasible regions, and infinitely many optimal solutions."
+    },
+    "math-q-27ffcec9796e95400aac.prompt": {
+      "text": "Assertion Reason Question one, twenty twenty four paper, all three sets. Assertion A: The corner points of the bounded feasible region of a L P P are shown below, with P 60 comma 0, Q 120 comma 0, R 60 comma 30, and S 40 comma 20. The maximum value of Z equals x plus 2y occurs at infinite points. Reason R: The optimal solution of a L P P having bounded feasible region must occur at corner points. Three seconds."
+    },
+    "math-q-27ffcec9796e95400aac.reveal": {
+      "text": "Answer: Option B, Both Assertion A and Reason R are true, but Reason R is not the correct explanation of Assertion A."
+    },
+    "math-q-27ffcec9796e95400aac.beat.0": {
+      "text": "First, evaluate Z equals x plus 2y at the four shaded vertices: 60 at P, 80 at S, 120 at Q 120 comma 0, and 120 at R 60 comma 30."
+    },
+    "math-q-27ffcec9796e95400aac.beat.1": {
+      "text": "Second, because both Q and R give the same maximum 120, every point along the line segment Q R gives 120, so Assertion A is true."
+    },
+    "math-q-27ffcec9796e95400aac.beat.2": {
+      "text": "Third, Reason R states the Corner Point Theorem for a bounded feasible region, which is also true, yet it does not explain why a tie between two corners produces infinitely many optimal points."
+    },
+    "math-q-27ffcec9796e95400aac.beat.3": {
+      "text": "Exam trap, never pick Option A just because both statements look right. Check if R actually explains the infinite points claim. Here it doesn't, giving Option B."
+    },
+    "math-q-04f83f5222e94aef645a.prompt": {
+      "text": "Assertion Reason Question two, twenty twenty five paper, all three sets. Assertion A: Every point of the feasible region of a Linear Programming Problem is an optimal solution. Reason R: The optimal solution for a Linear Programming Problem exists only at one or more corner points of the feasible region. Three seconds."
+    },
+    "math-q-04f83f5222e94aef645a.reveal": {
+      "text": "Answer: Option D, Assertion A is false, but Reason R is true."
+    },
+    "math-q-04f83f5222e94aef645a.beat.0": {
+      "text": "First, every point of the feasible region is a feasible solution, not an optimal solution, because only the points giving the maximum or minimum Z are optimal. So Assertion A is false."
+    },
+    "math-q-04f83f5222e94aef645a.beat.1": {
+      "text": "Second, Reason R states the Corner Point Theorem from NCERT, which C B S E treats as true."
+    },
+    "math-q-04f83f5222e94aef645a.beat.2": {
+      "text": "Third, Assertion A false and Reason R true corresponds to Option D."
+    },
+    "math-q-04f83f5222e94aef645a.beat.3": {
+      "text": "Exam tip, whenever you see every point is optimal, mark it false immediately. Only corner points or a tie segment can be optimal."
+    },
+    "math-q-bcc27bf2d5ac23556597.prompt": {
+      "text": "Assertion Reason Question three, twenty twenty five paper, all three sets. Assertion A: In a Linear Programming Problem, if the feasible region is empty, then the Linear Programming Problem has no solution. Reason R: A feasible region is defined as the region that satisfies all the constraints. Three seconds."
+    },
+    "math-q-bcc27bf2d5ac23556597.reveal": {
+      "text": "Answer: Option B, Both Assertion A and Reason R are true, but Reason R is not the correct explanation of Assertion A."
+    },
+    "math-q-bcc27bf2d5ac23556597.beat.0": {
+      "text": "First, if the feasible region is empty, no point satisfies all constraints simultaneously, so the L P P has no solution. Assertion A is true."
+    },
+    "math-q-bcc27bf2d5ac23556597.beat.1": {
+      "text": "Second, Reason R gives the exact definition of a feasible region as the region satisfying all constraints, so Reason R is also true."
+    },
+    "math-q-bcc27bf2d5ac23556597.beat.2": {
+      "text": "Third, per the official C B S E marking scheme, Reason R merely defines feasible region rather than explaining why an empty set prevents optimization, giving Option B."
+    },
+    "math-q-bcc27bf2d5ac23556597.beat.3": {
+      "text": "Exam tip, watch out for pure textbook definitions in Reason R. When they don't explicitly connect the premise to the conclusion, C B S E awards Option B."
+    },
+    "math-q-0ee37f86bccc4dadb921.prompt": {
+      "text": "Assertion Reason Question four, twenty twenty five paper, all three sets. Assertion A: The shaded portion of the graph represents the feasible region for the given Linear Programming Problem, with corner points A 0 comma 8, B 2 comma 4, and C 10 comma 0. Minimize Z equals 50x plus 70y subject to constraints 2x plus y greater than or equal to 8, x plus 2y greater than or equal to 10, x, y greater than or equal to 0. Z equals 50x plus 70y has a minimum value equals 380 at B 2 comma 4. Reason R: The region representing 50x plus 70y less than 380 does not have any point common with the feasible region. Three seconds."
+    },
+    "math-q-0ee37f86bccc4dadb921.reveal": {
+      "text": "Answer: Option A, Both Assertion A and Reason R are true and Reason R is the correct explanation of Assertion A."
+    },
+    "math-q-0ee37f86bccc4dadb921.beat.0": {
+      "text": "First, evaluate Z equals 50x plus 70y at the three corner points: 560 at A 0 comma 8, 380 at B 2 comma 4, and 500 at C 10 comma 0."
+    },
+    "math-q-0ee37f86bccc4dadb921.beat.1": {
+      "text": "Second, because the feasible region is unbounded, we must test the open half plane 50x plus 70y less than 380, or 5x plus 7y less than 38."
+    },
+    "math-q-0ee37f86bccc4dadb921.beat.2": {
+      "text": "Third, its intercepts 7.6 comma 0 and 0 comma 5.43 lie strictly on the origin side, touching the feasible region only at B 2 comma 4, so the open half plane has no point in common with the feasible region. Reason R is true."
+    },
+    "math-q-0ee37f86bccc4dadb921.beat.3": {
+      "text": "Fourth, this disjointness is precisely what proves 380 is the true minimum of an unbounded L P P, so R directly explains A, Option A."
+    },
+    "math-q-0ee37f86bccc4dadb921.beat.4": {
+      "text": "Exam tip, for unbounded feasible regions, checking a x plus b y less than m is mandatory, and that exact check is Reason R."
+    },
+    "math-q-0552bb673cd985e83fd6.prompt": {
+      "text": "Assertion Reason Question five, twenty twenty six paper, all three sets. Assertion A: Consider a Linear Programming Problem with minimise Z equals x plus 2y subject to constraints 2x plus y greater than or equal to 3, x plus 2y greater than or equal to 6, x, y greater than or equal to 0, which gives minimum Z at infinitely many points. The corner points of feasible region are 0 comma 3 and 6 comma 0. Reason R: If two corner points produce the same minimum value of the objective function, then every point on the line segment joining the points will give the same minimum value. Three seconds."
+    },
+    "math-q-0552bb673cd985e83fd6.reveal": {
+      "text": "Answer: Option A, Both Assertion A and Reason R are true and Reason R is the correct explanation of Assertion A."
+    },
+    "math-q-0552bb673cd985e83fd6.beat.0": {
+      "text": "First, 2x plus y equals 3 and x plus 2y equals 6 intersect right on the y axis at 0 comma 3, so in the first quadrant x plus 2y greater than or equal to 6 determines the feasible region with corner points 0 comma 3 and 6 comma 0."
+    },
+    "math-q-0552bb673cd985e83fd6.beat.1": {
+      "text": "Second, evaluating Z equals x plus 2y at both corners gives Z equals 6, and x plus 2y less than 6 is disjoint from x plus 2y greater than or equal to 6."
+    },
+    "math-q-0552bb673cd985e83fd6.beat.2": {
+      "text": "Third, by Reason R, whenever two corner points produce the same minimum value, every point on the line segment joining them gives that exact minimum, producing infinitely many optimal points."
+    },
+    "math-q-0552bb673cd985e83fd6.beat.3": {
+      "text": "Exam tip, notice that Z equals x plus 2y matches the constraint x plus 2y equals 6 directly, immediately telling you the entire edge gives minimum Z equals 6, Option A."
+    },
+    "outro": {
+      "text": "And that wraps up Part One of Chapter Twelve, Linear Programming, covering all thirty three unique board M C Qs from twenty twenty three to twenty twenty six. Remember the four golden rules: bounded regions always have both max and min, unbounded regions require the open half plane test, equal values at two corners give infinitely many solutions along that edge, and always verify corner points with a quick test point. Subscribe to The Last Bench and see you in Part Two!"
+    }
+  }
+}

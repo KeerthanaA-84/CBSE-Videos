@@ -1,0 +1,2035 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 15 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E', 'N C E R T').",
+      "Read matrix notation naturally in spoken form ('A transpose', 'A inverse', 'A squared', '3 by 3 matrix', 'diagonal minus 1, 1, 1', 'determinant of adjoint A').",
+      "Do not slowly read long matrix options verbatim; cue the student to scan entries and signs during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; never use Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', 'A′', 'A⁻¹', 'I₂') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T"
+  },
+  "segments": {
+    "intro": {
+      "text": "Class Twelve Maths, Chapter Three: Matrices. In Part One, we solve all one hundred and ten unique board MCQs and Assertion Reason questions from twenty twenty three to twenty twenty six, covering two hundred and two paper occurrences, fast, visual, and exam ready.",
+      "voice_note": "Upbeat, confident opener."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: one hundred and six single correct board MCQs, covering one hundred and ninety paper occurrences. We progress step by step from orders, matrix types, and equality, through multiplication and transpose symmetry, all the way to matrix inverses and determinant shortcuts. Lock your answer on the three second timer."
+    },
+    "sec_ar.narration": {
+      "text": "Section B: four Assertion and Reason board questions, covering twelve paper occurrences. Always test Assertion and Reason independently first, watch out for missing prefixes like non-diagonal, and check whether the Reason genuinely explains the Assertion."
+    },
+    "math-q-7e8168dc4cb6be47b44c.prompt": {
+      "text": "Question one, twenty twenty four paper, all three sets. If a matrix has 36 elements, how many possible orders can it have? Three seconds."
+    },
+    "math-q-7e8168dc4cb6be47b44c.reveal": {
+      "text": "Answer: Option D, 9 possible orders. Every positive divisor of 36 gives one unique order."
+    },
+    "math-q-7e8168dc4cb6be47b44c.beat.0": {
+      "text": "Every valid order m by n corresponds to a positive integer factor pair m times n equals 36."
+    },
+    "math-q-7e8168dc4cb6be47b44c.beat.1": {
+      "text": "Factorize 36 as two squared times three squared. Adding one to each exponent gives three times three, which is 9 divisors."
+    },
+    "math-q-7e8168dc4cb6be47b44c.beat.2": {
+      "text": "Listing them out gives 1 by 36, 2 by 18, 3 by 12, 4 by 9, 6 by 6, and the four reversed pairs. That is 9 orders in total, Option D."
+    },
+    "math-q-7e8168dc4cb6be47b44c.beat.3": {
+      "text": "Exam trick: never waste time guessing pairs. Prime factorize the element count and multiply each exponent plus one. It automatically counts square orders like 6 by 6 once and non-square pairs twice."
+    },
+    "math-q-176fc6d618bdf3a5b0c9.prompt": {
+      "text": "Question two, twenty twenty six paper. Which of the following cannot be the order of a row matrix? Scan the first digit of each option. Three seconds."
+    },
+    "math-q-176fc6d618bdf3a5b0c9.reveal": {
+      "text": "Answer: Option A, 2 by 1. It has 2 rows, making it a column matrix instead."
+    },
+    "math-q-176fc6d618bdf3a5b0c9.beat.0": {
+      "text": "By definition, a row matrix has strictly one row and any number of columns, so its order must be 1 by n."
+    },
+    "math-q-176fc6d618bdf3a5b0c9.beat.1": {
+      "text": "Options B, C, and D all start with 1 row. Even a 1 by 1 matrix qualifies as both a row matrix and a column matrix."
+    },
+    "math-q-176fc6d618bdf3a5b0c9.beat.2": {
+      "text": "Option A is 2 by 1, which has 2 rows and 1 column. That is a column matrix, not a row matrix, so Option A is the answer."
+    },
+    "math-q-176fc6d618bdf3a5b0c9.beat.3": {
+      "text": "Exam trap: always read order as rows by columns. A row matrix starts with 1, while a column matrix ends with 1, and a 1 by 1 matrix is both."
+    },
+    "math-q-6f9860c8489f14c934b7.prompt": {
+      "text": "Question three, twenty twenty six paper. Which of the following cannot be an order of a column matrix? Check the column count. Three seconds."
+    },
+    "math-q-6f9860c8489f14c934b7.reveal": {
+      "text": "Answer: Option A, 1 by 2. It has 2 columns, so it is a row matrix."
+    },
+    "math-q-6f9860c8489f14c934b7.beat.0": {
+      "text": "A column matrix must have strictly one column and any number of rows, so its order always has the form m by 1."
+    },
+    "math-q-6f9860c8489f14c934b7.beat.1": {
+      "text": "Options B, C, and D all end with 1 column, so every single one of them is a valid column matrix."
+    },
+    "math-q-6f9860c8489f14c934b7.beat.2": {
+      "text": "Option A is 1 by 2, which has 2 columns and only 1 row. That is a row matrix, making Option A the correct choice."
+    },
+    "math-q-6f9860c8489f14c934b7.beat.3": {
+      "text": "Exam trick: never eliminate 1 by 1 in row or column matrix questions. A single element matrix has one row and one column, so it counts as both."
+    },
+    "math-q-62133783373f4c2c2bcd.prompt": {
+      "text": "Question four, twenty twenty five paper, all three sets. What is the total number of possible 3 by 3 matrices with each entry as root 2 or root 3? Three seconds."
+    },
+    "math-q-62133783373f4c2c2bcd.reveal": {
+      "text": "Answer: Option B, 512. Nine independent entries with two choices each gives two to the ninth."
+    },
+    "math-q-62133783373f4c2c2bcd.beat.0": {
+      "text": "A general 3 by 3 matrix has 3 times 3, or 9 independent entry positions."
+    },
+    "math-q-62133783373f4c2c2bcd.beat.1": {
+      "text": "Each position can be filled in 2 ways, either root 2 or root 3. The actual radical values do not change the count."
+    },
+    "math-q-62133783373f4c2c2bcd.beat.2": {
+      "text": "By the fundamental counting principle, multiplying 2 nine times gives 2 to the power 9, which is 512, Option B."
+    },
+    "math-q-62133783373f4c2c2bcd.beat.3": {
+      "text": "Exam trick: for an unrestricted m by n matrix with k entry choices, the answer is always k to the power m times n. Save 64 only for symmetric 3 by 3 matrices."
+    },
+    "math-q-23408cf93e690630573d.prompt": {
+      "text": "Question five, twenty twenty three paper. How many symmetric matrices of order 3 by 3 can be formed with each entry 1 or minus 1? Watch the symmetry constraint. Three seconds."
+    },
+    "math-q-23408cf93e690630573d.reveal": {
+      "text": "Answer: Option B, 64. Symmetry cuts the 9 entries down to 6 free choices, giving two to the sixth."
+    },
+    "math-q-23408cf93e690630573d.beat.0": {
+      "text": "In a symmetric 3 by 3 matrix, every lower off-diagonal entry is forced to mirror its partner across the main diagonal."
+    },
+    "math-q-23408cf93e690630573d.beat.1": {
+      "text": "That leaves only 3 diagonal entries plus 3 upper entries, giving 6 free entries in total."
+    },
+    "math-q-23408cf93e690630573d.beat.2": {
+      "text": "With 2 choices for each of the 6 free entries, the total number of symmetric matrices is 2 to the sixth, which equals 64, Option B."
+    },
+    "math-q-23408cf93e690630573d.beat.3": {
+      "text": "Exam trick: memorize the 3 by 3 ladder for k choices. General gives k to the 9, symmetric gives k to the 6, diagonal gives k cubed, and scalar gives just k."
+    },
+    "math-q-039113118c205953539b.prompt": {
+      "text": "Question six, twenty twenty four paper. How many scalar matrices of order 3 exist with each entry minus 1, 0, or 1? Remember whether zero counts. Three seconds."
+    },
+    "math-q-039113118c205953539b.reveal": {
+      "text": "Answer: Option B, 3 scalar matrices: minus I, the zero matrix, and I."
+    },
+    "math-q-039113118c205953539b.beat.0": {
+      "text": "Every 3 by 3 scalar matrix has the form k times I, where all off-diagonal entries are zero and all three diagonal entries share the same value k."
+    },
+    "math-q-039113118c205953539b.beat.1": {
+      "text": "Since each entry must come from minus 1, 0, or 1, k can be minus 1, 0, or 1. Remember that the zero matrix is also a valid scalar matrix."
+    },
+    "math-q-039113118c205953539b.beat.2": {
+      "text": "That gives exactly three scalar matrices: minus I, the zero matrix, and I. So Option B is right."
+    },
+    "math-q-039113118c205953539b.beat.3": {
+      "text": "Exam trap: do not drop k equals zero and pick Option C. The zero matrix has all off-diagonal entries zero and all diagonal entries equal to zero, so it is a scalar matrix."
+    },
+    "math-q-4b9c71a7dea489514de2.prompt": {
+      "text": "Question seven, twenty twenty four paper, two sets. For a 3 by 3 matrix with a i j equal to i minus 3 j, which of these four statements is false? Three seconds."
+    },
+    "math-q-4b9c71a7dea489514de2.reveal": {
+      "text": "Answer: Option C. Here a one three is minus 8 and a three one is 0, so a one three cannot be greater than a three one."
+    },
+    "math-q-4b9c71a7dea489514de2.beat.0": {
+      "text": "Substitute directly into i minus 3j. We get a11 equals minus 2, which is negative, and a31 equals 3 minus 3, which is 0. Both A and D are true."
+    },
+    "math-q-4b9c71a7dea489514de2.beat.1": {
+      "text": "For Option B, a12 is 1 minus 6, which is minus 5, and a21 is 2 minus 3, which is minus 1. Their sum is minus 6, so B is also true."
+    },
+    "math-q-4b9c71a7dea489514de2.beat.2": {
+      "text": "Now check Option C: a13 is 1 minus 9, which is minus 8, while a31 is 0. Claiming minus 8 is greater than 0 is false, so Option C is our answer."
+    },
+    "math-q-4b9c71a7dea489514de2.beat.3": {
+      "text": "Exam trick: notice j has a negative coefficient minus 3. Making j bigger pulls the entry sharply negative, so a13 has to be much smaller than a31."
+    },
+    "math-q-5c4d6717e9d7de4747a8.prompt": {
+      "text": "Question eight, twenty twenty five paper. Let A be a 3 by 3 matrix with a i j equal to j minus 2 i. Which of these four statements is true? Watch the order of j and i. Three seconds."
+    },
+    "math-q-5c4d6717e9d7de4747a8.reveal": {
+      "text": "Answer: Option D. We get a two three equals minus 1 and a three two equals minus 4, so minus 1 is greater than minus 4."
+    },
+    "math-q-5c4d6717e9d7de4747a8.beat.0": {
+      "text": "Plug into j minus 2i. First, a12 is 2 minus 2, which is 0, not positive, eliminating A. Also a13 is 3 minus 2, which is plus 1, eliminating B."
+    },
+    "math-q-5c4d6717e9d7de4747a8.beat.1": {
+      "text": "Next test Option C: a13 is 1 and a31 is 1 minus 6, which is minus 5. Their sum is minus 4, not minus 6."
+    },
+    "math-q-5c4d6717e9d7de4747a8.beat.2": {
+      "text": "Finally check Option D: a23 is 3 minus 4, which is minus 1, while a32 is 2 minus 6, which is minus 4. Since minus 1 is greater than minus 4, Option D is true."
+    },
+    "math-q-5c4d6717e9d7de4747a8.beat.3": {
+      "text": "Exam trap: when the formula puts j before i, pause for one second so you do not plug row into j by habit. Always map first index to i and second index to j."
+    },
+    "math-q-1259b47820336c061a5b.prompt": {
+      "text": "Question nine, twenty twenty six paper. A is a 2 by 2 matrix with a i j equal to modulus of i minus 3 j, divided by 2. Find A transpose, not A. Three seconds."
+    },
+    "math-q-1259b47820336c061a5b.reveal": {
+      "text": "Answer: Option B, row one is 1 and 1 by 2, row two is 5 by 2 and 2."
+    },
+    "math-q-1259b47820336c061a5b.beat.0": {
+      "text": "First compute Row 1 of A: a11 is modulus of 1 minus 3 over 2, giving 1; and a12 is modulus of 1 minus 6 over 2, giving 5 by 2."
+    },
+    "math-q-1259b47820336c061a5b.beat.1": {
+      "text": "Next compute Row 2: a21 is modulus of 2 minus 3 over 2, which is 1 by 2, and a22 is modulus of 2 minus 6 over 2, which is 2."
+    },
+    "math-q-1259b47820336c061a5b.beat.2": {
+      "text": "Do not stop at A! The question asks for A transpose. Swapping the off-diagonal entries puts 1 by 2 on top and 5 by 2 below, giving Option B."
+    },
+    "math-q-1259b47820336c061a5b.beat.3": {
+      "text": "Exam trap: Option A is the original matrix A without taking the transpose. Whenever a matrix construction question asks for A transpose, swap a12 and a21 at the very end."
+    },
+    "math-q-79a439e3bf29cc29ab7a.prompt": {
+      "text": "Question ten, twenty twenty six paper. Let A be a 2 by 2 matrix with a i j equal to 2 i minus j, whole squared, divided by 3. Find A transpose. Three seconds."
+    },
+    "math-q-79a439e3bf29cc29ab7a.reveal": {
+      "text": "Answer: Option A, row one is 1 by 3 and 3, row two is 0 and 4 by 3."
+    },
+    "math-q-79a439e3bf29cc29ab7a.beat.0": {
+      "text": "Start with the diagonal: a11 is 1 squared over 3, which is 1 by 3, and a22 is 2 squared over 3, which is 4 by 3. That kills Options C and D immediately."
+    },
+    "math-q-79a439e3bf29cc29ab7a.beat.1": {
+      "text": "Now find the off-diagonal entries: a12 is 0 squared over 3, which is 0, and a21 is 3 squared over 3, which is 3."
+    },
+    "math-q-79a439e3bf29cc29ab7a.beat.2": {
+      "text": "Take the transpose: row 1 of A transpose gets a21 equals 3 on the top right and a12 equals 0 on the bottom left. That matches Option A."
+    },
+    "math-q-79a439e3bf29cc29ab7a.beat.3": {
+      "text": "Exam trick: to avoid forgetting the transpose, compute the top right entry of A transpose directly as a21. Checking a11 and a21 alone locks Option A in five seconds."
+    },
+    "math-q-e64d0910147150a20376.prompt": {
+      "text": "Question eleven, twenty twenty six paper. Let A be a 2 by 2 matrix with a i j equal to i plus 2 j, whole squared, over 3. Find A transpose. Three seconds."
+    },
+    "math-q-e64d0910147150a20376.reveal": {
+      "text": "Answer: Option D, row one is 3 and 16 by 3, row two is 25 by 3 and 12."
+    },
+    "math-q-e64d0910147150a20376.beat.0": {
+      "text": "Compute the diagonal first: a11 is 3 squared over 3, which is 3, and a22 is 6 squared over 3, which is 12. That knocks out Options A and B right away."
+    },
+    "math-q-e64d0910147150a20376.beat.1": {
+      "text": "Next compute off-diagonals: a12 is 5 squared over 3, giving 25 by 3, and a21 is 4 squared over 3, giving 16 by 3."
+    },
+    "math-q-e64d0910147150a20376.beat.2": {
+      "text": "Take the transpose by swapping 25 by 3 and 16 by 3. That puts 16 by 3 in row one, matching Option D."
+    },
+    "math-q-e64d0910147150a20376.beat.3": {
+      "text": "Exam trap: notice how Options C and D are exact transposes of each other. Whenever you see that pair in an exam, double check whether the question asks for A or A transpose."
+    },
+    "math-q-7e0c1e5447152af63af6.prompt": {
+      "text": "Question twelve, twenty twenty three paper. A is a 2 by 2 matrix where diagonal entries are 0 and off-diagonal entries are 1. What is A squared? Three seconds."
+    },
+    "math-q-7e0c1e5447152af63af6.reveal": {
+      "text": "Answer: Option D, the 2 by 2 identity matrix."
+    },
+    "math-q-7e0c1e5447152af63af6.beat.0": {
+      "text": "Build A directly from the rule: zeros on the main diagonal where i equals j, and ones off the diagonal. So A is row one 0, 1 and row two 1, 0."
+    },
+    "math-q-7e0c1e5447152af63af6.beat.1": {
+      "text": "Now multiply A by A using row-by-column multiplication, never entrywise squaring. Row 1 times Column 1 gives 1, and off-diagonals give 0."
+    },
+    "math-q-7e0c1e5447152af63af6.beat.2": {
+      "text": "We land right on the 2 by 2 identity matrix, row one 1, 0 and row two 0, 1. That is Option D."
+    },
+    "math-q-7e0c1e5447152af63af6.beat.3": {
+      "text": "Exam trick: recognize the anti-diagonal matrix 0, 1, 1, 0 as a row-swapper. Swapping two rows twice brings everything right back to the identity matrix I."
+    },
+    "math-q-f7e569f817145be61042.prompt": {
+      "text": "Question thirteen, twenty twenty four paper, all three sets. For a 2 by 2 matrix where a i j equals maximum of i, j minus minimum of i, j, find A squared. Three seconds."
+    },
+    "math-q-f7e569f817145be61042.reveal": {
+      "text": "Answer: Option C, the identity matrix. Maximum minus minimum gives the swap matrix, whose square is I."
+    },
+    "math-q-f7e569f817145be61042.beat.0": {
+      "text": "Notice that maximum of i and j minus minimum of i and j is simply the absolute difference, mod i minus j."
+    },
+    "math-q-f7e569f817145be61042.beat.1": {
+      "text": "Evaluating all four entries gives 0 on the diagonal and 1 off the diagonal. Watch out: Option B is A itself, not A squared!"
+    },
+    "math-q-f7e569f817145be61042.beat.2": {
+      "text": "Multiplying A by itself swaps the rows back and produces the 2 by 2 identity matrix, Option C."
+    },
+    "math-q-f7e569f817145be61042.beat.3": {
+      "text": "Exam trap: CBSE disguised the classic swap matrix using max minus min, and then planted A itself as Option B. Always check whether the question asks for A or A squared."
+    },
+    "math-q-195737eded7f04c9ed36.prompt": {
+      "text": "Question fourteen, twenty twenty six paper. A square matrix B is called a diagonal matrix under which exact entry condition? Watch equal versus not equal. Three seconds."
+    },
+    "math-q-195737eded7f04c9ed36.reveal": {
+      "text": "Answer: Option D, b i j equals 0 whenever i is not equal to j."
+    },
+    "math-q-195737eded7f04c9ed36.beat.0": {
+      "text": "In any square matrix, positions with i equal to j sit on the main diagonal, while positions with i not equal to j are off the diagonal."
+    },
+    "math-q-195737eded7f04c9ed36.beat.1": {
+      "text": "A square matrix is diagonal if and only if every off-diagonal entry is zero, meaning b i j equals 0 whenever i is not equal to j."
+    },
+    "math-q-195737eded7f04c9ed36.beat.2": {
+      "text": "Option A zeros out the diagonal instead, Option B restricts the diagonal to 1, and Option C sets off-diagonals to 1. Only Option D is right."
+    },
+    "math-q-195737eded7f04c9ed36.beat.3": {
+      "text": "Exam trick: remember a diagonal matrix only forces off-diagonal entries to zero. The diagonal entries themselves can be anything, even zero."
+    },
+    "math-q-b6321995fe532074163c.prompt": {
+      "text": "Question fifteen, twenty twenty four paper, all three sets. If A is an identity matrix, which piecewise definition of a i j is correct? Read Option A and Option D carefully. Three seconds."
+    },
+    "math-q-b6321995fe532074163c.reveal": {
+      "text": "Answer: Option D, a i j is 0 when i is not equal to j, and 1 when i equals j."
+    },
+    "math-q-b6321995fe532074163c.beat.0": {
+      "text": "Picture the identity matrix: ones run down the main diagonal where i equals j, and zeros fill every off-diagonal slot where i is not equal to j."
+    },
+    "math-q-b6321995fe532074163c.beat.1": {
+      "text": "As a piecewise formula, a i j is 1 when i equals j and 0 when i is not equal to j."
+    },
+    "math-q-b6321995fe532074163c.beat.2": {
+      "text": "Watch Option A closely: it flips the two cases and puts zeros on the diagonal. Option D puts 0 for i not equal to j and 1 for i equal to j, which is exact."
+    },
+    "math-q-b6321995fe532074163c.beat.3": {
+      "text": "Exam trap: CBSE placed the exact reversed rule in Option A to catch students skimming too fast. Always verify that i equal to j maps to 1."
+    },
+    "math-q-1df34ac63e1249d124e2.prompt": {
+      "text": "Question sixteen, twenty twenty six paper. If A is a 3 by 3 scalar matrix, which of these four statements must always be true? Three seconds."
+    },
+    "math-q-1df34ac63e1249d124e2.reveal": {
+      "text": "Answer: Option A. Every scalar matrix equals its own transpose, so it must be symmetric."
+    },
+    "math-q-1df34ac63e1249d124e2.beat.0": {
+      "text": "Any 3 by 3 scalar matrix equals k times the identity matrix, where k can be any real number like 5, 1, or 0."
+    },
+    "math-q-1df34ac63e1249d124e2.beat.1": {
+      "text": "Take its transpose: A transpose is k times I transpose, which equals k I, right back to A. So every scalar matrix is guaranteed to be symmetric."
+    },
+    "math-q-1df34ac63e1249d124e2.beat.2": {
+      "text": "Testing k equals 5 immediately disproves Options B, C, and D: 5 I is neither skew-symmetric, nor identity, nor null. Only Option A always holds."
+    },
+    "math-q-1df34ac63e1249d124e2.beat.3": {
+      "text": "Exam trick: lock in the nesting chain: identity inside scalar, inside diagonal, inside symmetric, inside square. Every matrix automatically inherits all properties to its right."
+    },
+    "math-q-e33a939dd7993043553a.prompt": {
+      "text": "Question seventeen, twenty twenty five paper. Matrix A has minus 1, 3, and 5 on the diagonal and zeros everywhere else. Notice diagonal is not an option. What is A? Three seconds."
+    },
+    "math-q-e33a939dd7993043553a.reveal": {
+      "text": "Answer: Option C, a symmetric matrix, because every diagonal matrix equals its own transpose."
+    },
+    "math-q-e33a939dd7993043553a.beat.0": {
+      "text": "First notice A is a diagonal matrix with diagonal entries minus 1, 3, and 5. Look at the options: diagonal matrix is not even listed!"
+    },
+    "math-q-e33a939dd7993043553a.beat.1": {
+      "text": "Because the diagonal entries are unequal, A is neither scalar nor identity. Because they are non-zero, A cannot be skew-symmetric."
+    },
+    "math-q-e33a939dd7993043553a.beat.2": {
+      "text": "Now take the transpose of A: every off-diagonal zero swaps with a zero, leaving A unchanged. Thus A is symmetric, Option C."
+    },
+    "math-q-e33a939dd7993043553a.beat.3": {
+      "text": "Exam trick: when CBSE gives a diagonal matrix with distinct entries and leaves diagonal out of the options, immediately look for symmetric matrix."
+    },
+    "math-q-6b9752eeb5e834772cfc.prompt": {
+      "text": "Question eighteen, twenty twenty five paper, all three sets. Matrix A has root 3, root 2, and root 5 on the diagonal with zeros elsewhere. Which matrix type is it? Three seconds."
+    },
+    "math-q-6b9752eeb5e834772cfc.reveal": {
+      "text": "Answer: Option D, a symmetric matrix. All off-diagonal zeros mean A transpose equals A."
+    },
+    "math-q-6b9752eeb5e834772cfc.beat.0": {
+      "text": "Look at the matrix: root 3, root 2, and root 5 lie along the main diagonal, with zeros everywhere else."
+    },
+    "math-q-6b9752eeb5e834772cfc.beat.1": {
+      "text": "Since the diagonal entries are all different and non-zero, A cannot be scalar, identity, or null. That eliminates A, B, and C."
+    },
+    "math-q-6b9752eeb5e834772cfc.beat.2": {
+      "text": "Taking the transpose leaves every entry in place, so A transpose equals A. That confirms A is a symmetric matrix, Option D."
+    },
+    "math-q-6b9752eeb5e834772cfc.beat.3": {
+      "text": "Exam trick: this exact diagonal-equals-symmetric concept appeared across four different 2025 board sets. Spot distinct diagonal entries and pick symmetric in two seconds."
+    },
+    "math-q-aebcc5d30a5da893fdb5.prompt": {
+      "text": "Question nineteen, twenty twenty five paper. Matrix A has row one 0, 0, minus 5; row two 0, 3, 0; row three 4.3, 0, 0. Don't blink! What kind of matrix is A? Three seconds."
+    },
+    "math-q-aebcc5d30a5da893fdb5.reveal": {
+      "text": "Answer: Option D, a square matrix. Those non-zero anti-diagonal entries rule out every other option."
+    },
+    "math-q-aebcc5d30a5da893fdb5.beat.0": {
+      "text": "Look carefully at the positions of minus 5 and 4.3: they sit on the anti-diagonal, NOT the main diagonal! Because off-diagonal entries are non-zero, A is neither diagonal nor scalar."
+    },
+    "math-q-aebcc5d30a5da893fdb5.beat.1": {
+      "text": "Check Option A: a skew-symmetric matrix must have all zeros on the main diagonal, yet a22 is 3, and 4.3 is not the negative of minus 5. So it is not skew-symmetric either."
+    },
+    "math-q-aebcc5d30a5da893fdb5.beat.2": {
+      "text": "Since A has 3 rows and 3 columns, the only true description among the options is Option D, a square matrix."
+    },
+    "math-q-aebcc5d30a5da893fdb5.beat.3": {
+      "text": "Exam trap: never confuse the anti-diagonal running top-right to bottom-left with the main diagonal. Non-zero entries at one three and three one kill diagonal, scalar, and symmetric immediately."
+    },
+    "math-q-707897ccfdee2e84375c.prompt": {
+      "text": "Question twenty, twenty twenty five paper, all three sets. Classify the 3 by 3 matrix with zero diagonal and mirrored pairs 1 and minus 1, minus 2 and 2, minus 7 and 7. Three seconds."
+    },
+    "math-q-707897ccfdee2e84375c.reveal": {
+      "text": "Answer: Option C, a skew symmetric matrix, since A transpose equals minus A."
+    },
+    "math-q-707897ccfdee2e84375c.beat.0": {
+      "text": "First glance at the main diagonal: all three diagonal entries are zero, which immediately hints at a skew-symmetric matrix."
+    },
+    "math-q-707897ccfdee2e84375c.beat.1": {
+      "text": "Now check all three mirrored pairs across the diagonal: 1 and minus 1, minus 2 and 2, minus 7 and 7. Every pair has exact opposite signs."
+    },
+    "math-q-707897ccfdee2e84375c.beat.2": {
+      "text": "Therefore A transpose equals minus A, confirming that this is a skew symmetric matrix, Option C."
+    },
+    "math-q-707897ccfdee2e84375c.beat.3": {
+      "text": "Exam trick: verify skew-symmetry in two seconds by checking two things: zeros down the main diagonal, and opposite signs across every mirrored pair."
+    },
+    "math-q-6a485cca67ce68d62ff1.prompt": {
+      "text": "Question twenty one, twenty twenty five paper. Look at matrix A with zero diagonal and entries minus 3 and 3, 8 and minus 8, 5 and minus 5. What type of matrix is A? Three seconds."
+    },
+    "math-q-6a485cca67ce68d62ff1.reveal": {
+      "text": "Answer: Option C, a skew-symmetric matrix."
+    },
+    "math-q-6a485cca67ce68d62ff1.beat.0": {
+      "text": "Because the off-diagonal entries are non-zero, A is neither a null matrix nor a diagonal matrix. Options A and D are out."
+    },
+    "math-q-6a485cca67ce68d62ff1.beat.1": {
+      "text": "Check the main diagonal: all zeros. Check the three mirror pairs: minus 3 and 3, 8 and minus 8, and 5 and minus 5. Every single pair is opposite in sign."
+    },
+    "math-q-6a485cca67ce68d62ff1.beat.2": {
+      "text": "So A transpose equals minus A, confirming Option C, a skew-symmetric matrix."
+    },
+    "math-q-6a485cca67ce68d62ff1.beat.3": {
+      "text": "Exam trick: remember that for symmetric matrices mirror pairs match in sign, while for skew-symmetric matrices the diagonal is zero and every mirror pair flips sign."
+    },
+    "math-q-ec3f5ac17d82882dcad7.prompt": {
+      "text": "Question twenty two, twenty twenty five paper, all three sets. Which of these matrices can be both symmetric and skew-symmetric at the same time? Three seconds."
+    },
+    "math-q-ec3f5ac17d82882dcad7.reveal": {
+      "text": "Answer: Option C, the null matrix, since A equals minus A forces every entry to be zero."
+    },
+    "math-q-ec3f5ac17d82882dcad7.beat.0": {
+      "text": "To be symmetric, A transpose must equal A. To be skew-symmetric, A transpose must equal minus A."
+    },
+    "math-q-ec3f5ac17d82882dcad7.beat.1": {
+      "text": "Equating both gives A equals minus A, so 2A equals the zero matrix, forcing A itself to be the null matrix O."
+    },
+    "math-q-ec3f5ac17d82882dcad7.beat.2": {
+      "text": "The unit matrix has ones on the diagonal so it cannot be skew-symmetric, general diagonal matrices fail for the same reason, and a general row matrix is not even square. Only Option C works."
+    },
+    "math-q-ec3f5ac17d82882dcad7.beat.3": {
+      "text": "Exam trick: think of matrices like numbers. Zero is the only real number equal to its own negative, and the square null matrix O is the only matrix that is both symmetric and skew-symmetric."
+    },
+    "math-q-c37f8fa7c4deecba8f57.prompt": {
+      "text": "Question twenty three, twenty twenty four paper, all three sets. If the sum of all elements of a 3 by 3 scalar matrix is 9, what is the product of all its elements? Watch out for the trap! Three seconds."
+    },
+    "math-q-c37f8fa7c4deecba8f57.reveal": {
+      "text": "Answer: Option A, zero! Six of the nine elements are zero, so the total product must be zero."
+    },
+    "math-q-c37f8fa7c4deecba8f57.beat.0": {
+      "text": "Write out the 3 by 3 scalar matrix: k down the main diagonal, and six zeros filling all off-diagonal positions."
+    },
+    "math-q-c37f8fa7c4deecba8f57.beat.1": {
+      "text": "The sum of all nine elements is 3k equals 9, so k equals 3. Now pause! Do not jump to 3 cubed equals 27!"
+    },
+    "math-q-c37f8fa7c4deecba8f57.beat.2": {
+      "text": "The question asks for the product of ALL its elements, not just the diagonal elements. Since six of the nine elements are zero, the overall product is immediately 0, Option A."
+    },
+    "math-q-c37f8fa7c4deecba8f57.beat.3": {
+      "text": "Exam trap: this is one of CBSE's sneakiest one-markers. For any scalar or diagonal matrix of order 2 or more, the product of ALL elements is always zero, no matter what the sum is."
+    },
+    "math-q-4050532c17f52a29a575.prompt": {
+      "text": "Question twenty four, twenty twenty four paper, all three sets. If the 3 by 3 matrix with a, c, 0, then b, d, 0, then 0, 0, 5 is a scalar matrix, find a plus 2 b plus 3 c plus 4 d. Three seconds."
+    },
+    "math-q-4050532c17f52a29a575.reveal": {
+      "text": "Answer: Option D, 25. Here a and d are 5 while b and c are 0."
+    },
+    "math-q-4050532c17f52a29a575.beat.0": {
+      "text": "In a scalar matrix, all main diagonal entries must be equal. Since a33 is 5, both a and d must equal 5."
+    },
+    "math-q-4050532c17f52a29a575.beat.1": {
+      "text": "Every off-diagonal entry in a scalar matrix must be zero, so both b and c equal 0."
+    },
+    "math-q-4050532c17f52a29a575.beat.2": {
+      "text": "Substitute into a plus 2b plus 3c plus 4d: that gives 5 plus 0 plus 0 plus 20, which equals 25, Option D."
+    },
+    "math-q-4050532c17f52a29a575.beat.3": {
+      "text": "Exam trick: immediately cross out any variable sitting off the diagonal because it equals zero. Here only a plus 4d survives, giving 5 times 5, which is 25."
+    },
+    "math-q-2d0726458c194444b345.prompt": {
+      "text": "Question twenty five, twenty twenty five paper. If the 3 by 3 matrix with diagonal 7, 7, y and top right entry x is a scalar matrix, find y to the power x. Watch the exponent! Three seconds."
+    },
+    "math-q-2d0726458c194444b345.reveal": {
+      "text": "Answer: Option B, 1. Because x is 0 and y is 7, y to the x is 7 to the zero, which equals 1."
+    },
+    "math-q-2d0726458c194444b345.beat.0": {
+      "text": "First spot x in position one three: because it lies off the main diagonal of a scalar matrix, x must be 0."
+    },
+    "math-q-2d0726458c194444b345.beat.1": {
+      "text": "Next spot y at position three three on the main diagonal. Since the other diagonal entries are 7, y must equal 7."
+    },
+    "math-q-2d0726458c194444b345.beat.2": {
+      "text": "Finally evaluate y to the power x: 7 to the power 0 equals 1. That gives Option B."
+    },
+    "math-q-2d0726458c194444b345.beat.3": {
+      "text": "Exam trap: never mix up y to the power x with x to the power y! Zero to the seventh is 0, which is Trap A, whereas 7 to the zero is 1, Option B."
+    },
+    "math-q-cdbb4082901017d871c2.prompt": {
+      "text": "Question twenty six, twenty twenty three paper, all three sets. If x times column 1, 2 plus y times column 2, 5 equals column 4, 9, find x and y. Three seconds."
+    },
+    "math-q-cdbb4082901017d871c2.reveal": {
+      "text": "Answer: Option B, x equals 2 and y equals 1."
+    },
+    "math-q-cdbb4082901017d871c2.beat.0": {
+      "text": "Combine the left side into one column matrix: the top entry is x plus 2y, and the bottom entry is 2x plus 5y."
+    },
+    "math-q-cdbb4082901017d871c2.beat.1": {
+      "text": "Equating corresponding rows gives two linear equations: x plus 2y equals 4, and 2x plus 5y equals 9."
+    },
+    "math-q-cdbb4082901017d871c2.beat.2": {
+      "text": "Subtract twice the first equation from the second: 5y minus 4y equals 9 minus 8, so y equals 1. Plugging back gives x equals 2, Option B."
+    },
+    "math-q-cdbb4082901017d871c2.beat.3": {
+      "text": "Exam trick: in a one-mark MCQ, plug the options into x plus 2y equals 4 first. Only x equals 2, y equals 1 also satisfies 2x plus 5y equals 9."
+    },
+    "math-q-c78754133336fe4a488d.prompt": {
+      "text": "Question twenty seven, twenty twenty three paper, all three sets. Given matrix A with row one 3, 4 and row two 5, 2, if 2 A plus B is a null matrix, what is B? Three seconds."
+    },
+    "math-q-c78754133336fe4a488d.reveal": {
+      "text": "Answer: Option B, row one minus 6, minus 8 and row two minus 10, minus 4."
+    },
+    "math-q-c78754133336fe4a488d.beat.0": {
+      "text": "Since 2A plus B is the null matrix O, moving 2A to the right gives B equals minus 2A."
+    },
+    "math-q-c78754133336fe4a488d.beat.1": {
+      "text": "Multiply every single entry of A by minus 2: 3 becomes minus 6, 4 becomes minus 8, 5 becomes minus 10, and 2 becomes minus 4."
+    },
+    "math-q-c78754133336fe4a488d.beat.2": {
+      "text": "That matches Option B directly. Notice Option A is plus 2A, planted for anyone who forgets the minus sign."
+    },
+    "math-q-c78754133336fe4a488d.beat.3": {
+      "text": "Exam trick: compute only the top-left entry minus 2 times 3 equals minus 6. Among the four choices, only Option B starts with minus 6!"
+    },
+    "math-q-d856cc90b837c87fa279.prompt": {
+      "text": "Question twenty eight, twenty twenty six paper, all three sets. Given two 2 by 3 matrices A and B with A plus B plus C equal to the zero matrix, find matrix C. Watch every sign! Three seconds."
+    },
+    "math-q-d856cc90b837c87fa279.reveal": {
+      "text": "Answer: Option C, row one 3, 3, minus 5, and row two minus 3, minus 4, minus 2."
+    },
+    "math-q-d856cc90b837c87fa279.beat.0": {
+      "text": "First add A and B entry by entry: row one gives minus 3, minus 3, 5; and row two gives 3, 4, 2."
+    },
+    "math-q-d856cc90b837c87fa279.beat.1": {
+      "text": "Since A plus B plus C equals the zero matrix, C is minus A plus B. Flipping every sign gives row one 3, 3, minus 5, and row two minus 3, minus 4, minus 2."
+    },
+    "math-q-d856cc90b837c87fa279.beat.2": {
+      "text": "Watch Option B carefully: it flipped five entries but kept plus 5 in the top right! Only Option C has minus 5 there."
+    },
+    "math-q-d856cc90b837c87fa279.beat.3": {
+      "text": "Exam trick: compute just two entries, c11 equals plus 3 to eliminate A and D, and c13 equals minus 5 to eliminate B. That locks Option C cleanly."
+    },
+    "math-q-cd82289e0142cbb89116.prompt": {
+      "text": "Question twenty nine, twenty twenty four paper, all three sets. From the matrix equality giving x plus y equals 6 and x y equals 8, find 24 over x plus 24 over y. Three seconds."
+    },
+    "math-q-cd82289e0142cbb89116.reveal": {
+      "text": "Answer: Option D, 18. Combining the fractions uses x plus y over x y directly."
+    },
+    "math-q-cd82289e0142cbb89116.beat.0": {
+      "text": "Equating the matching matrix entries immediately gives x plus y equals 6, and x y equals 8."
+    },
+    "math-q-cd82289e0142cbb89116.beat.1": {
+      "text": "Do not waste time solving a quadratic for x and y! Factor out 24 and combine 1 by x plus 1 by y into 24 times x plus y, divided by x y."
+    },
+    "math-q-cd82289e0142cbb89116.beat.2": {
+      "text": "Substitute x plus y equals 6 and x y equals 8: 24 divided by 8 is 3, and 3 times 6 gives 18, Option D."
+    },
+    "math-q-cd82289e0142cbb89116.beat.3": {
+      "text": "Exam trick: whenever matrix equality gives you x plus y and x y, rewrite symmetric targets like 1 by x plus 1 by y directly in terms of sum and product. You never need individual roots!"
+    },
+    "math-q-9be2518b49f623413093.prompt": {
+      "text": "Question thirty, twenty twenty five paper. Equating these two 2 by 2 matrices, find the value of x minus y. Look closely at the bottom-right entry! Three seconds."
+    },
+    "math-q-9be2518b49f623413093.reveal": {
+      "text": "Answer: Option B, minus 3. The bottom-right entry x plus 3 equals y gives x minus y equals minus 3 immediately."
+    },
+    "math-q-9be2518b49f623413093.beat.0": {
+      "text": "Look right at the bottom-right entry! Equating x plus 3 to y immediately rearranges to x minus y equals minus 3 in one single line!"
+    },
+    "math-q-9be2518b49f623413093.beat.1": {
+      "text": "Let us verify consistency with the other entries: 3x equals x plus 6 gives x equals 3, and x plus y equals 9 gives y equals 6. Even 3y equals 4x plus y holds as 18 equals 18."
+    },
+    "math-q-9be2518b49f623413093.beat.2": {
+      "text": "So x minus y is 3 minus 6, which equals minus 3, Option B."
+    },
+    "math-q-9be2518b49f623413093.beat.3": {
+      "text": "Exam trick: always scan all four matrix entries before algebra. Here the bottom-right entry x plus 3 equals y gives x minus y equals minus 3 instantly."
+    },
+    "math-q-2dde441d9e605c6c65f7.prompt": {
+      "text": "Question thirty one, twenty twenty five paper, all three sets. Equate these two 2 by 2 matrices with y squared minus 1 equal to 35, and find both values of x minus y. Three seconds."
+    },
+    "math-q-2dde441d9e605c6c65f7.reveal": {
+      "text": "Answer: Option B, minus 2 or 10, because x is 4 and y is plus or minus 6."
+    },
+    "math-q-2dde441d9e605c6c65f7.beat.0": {
+      "text": "From the top row, 3x equals 12 gives x equals 4, and checking 2x minus 1 equals x plus 3 gives 7 equals 7, confirming x equals 4."
+    },
+    "math-q-2dde441d9e605c6c65f7.beat.1": {
+      "text": "From the bottom-right entry, y squared minus 1 equals 35, so y squared is 36. Taking the square root gives BOTH plus 6 and minus 6."
+    },
+    "math-q-2dde441d9e605c6c65f7.beat.2": {
+      "text": "Now plug both values into x minus y: 4 minus 6 gives minus 2, and 4 minus negative 6 gives plus 10. That is Option B."
+    },
+    "math-q-2dde441d9e605c6c65f7.beat.3": {
+      "text": "Exam trap: be razor careful subtracting y from x. With x equals 4 and y equals plus or minus 6, 4 minus 6 is minus 2, while 4 minus negative 6 is plus 10."
+    },
+    "math-q-257b1cf869f5ad7d5f02.prompt": {
+      "text": "Question thirty two, twenty twenty five paper. Matrix A is 2 by 3 and matrix B is 3 by 2. Which statement about the products AB and BA is correct? Three seconds."
+    },
+    "math-q-257b1cf869f5ad7d5f02.reveal": {
+      "text": "Answer: Option C, both AB and BA are defined, with orders 2 by 2 and 3 by 3."
+    },
+    "math-q-257b1cf869f5ad7d5f02.beat.0": {
+      "text": "First count the orders: A has 2 rows and 3 columns, so it is 2 by 3. B has 3 rows and 2 columns, so it is 3 by 2."
+    },
+    "math-q-257b1cf869f5ad7d5f02.beat.1": {
+      "text": "Check AB: 2 by 3 times 3 by 2. The inner dimensions match at 3, so AB is defined and has order 2 by 2."
+    },
+    "math-q-257b1cf869f5ad7d5f02.beat.2": {
+      "text": "Now check BA: 3 by 2 times 2 by 3. The inner dimensions match at 2, so BA is also defined with order 3 by 3. Both exist, Option C."
+    },
+    "math-q-257b1cf869f5ad7d5f02.beat.3": {
+      "text": "Exam trick: whenever two matrices have swapped orders like 2 by 3 and 3 by 2, both AB and BA are ALWAYS defined, producing square matrices of orders 2 by 2 and 3 by 3."
+    },
+    "math-q-f69d2a6101e544690856.prompt": {
+      "text": "Question thirty three, twenty twenty five paper, two sets. Matrix A is 3 by 3, B is 3 by 1, and C is 1 by 3. Which of AB, AC, and BA is defined? Three seconds."
+    },
+    "math-q-f69d2a6101e544690856.reveal": {
+      "text": "Answer: Option A, only AB is defined, giving a 3 by 1 column matrix."
+    },
+    "math-q-f69d2a6101e544690856.beat.0": {
+      "text": "Ignore the entries completely and write only the orders: A is 3 by 3, B is 3 by 1, and C is 1 by 3."
+    },
+    "math-q-f69d2a6101e544690856.beat.1": {
+      "text": "Test AB: 3 by 3 times 3 by 1. The inner 3s match, so AB is defined."
+    },
+    "math-q-f69d2a6101e544690856.beat.2": {
+      "text": "Test AC: 3 by 3 times 1 by 3 fails because 3 is not 1. Test BA: 3 by 1 times 3 by 3 fails because 1 is not 3. Thus only AB is defined, Option A."
+    },
+    "math-q-f69d2a6101e544690856.beat.3": {
+      "text": "Exam trick: on any 'which product is defined' question, skip the matrix numbers entirely and just match the inner dimensions side by side."
+    },
+    "math-q-049e848abc3731e28537.prompt": {
+      "text": "Question thirty four, twenty twenty four paper. Matrix A has order 1 by 3 and B has order 3 by 1. What is the order of A transpose times B transpose? Watch the reversal trap! Three seconds."
+    },
+    "math-q-049e848abc3731e28537.reveal": {
+      "text": "Answer: Option D, 3 by 3, since A transpose is 3 by 1 and B transpose is 1 by 3."
+    },
+    "math-q-049e848abc3731e28537.beat.0": {
+      "text": "Transposing flips each matrix's order: A is 1 by 3 so A transpose is 3 by 1, and B is 3 by 1 so B transpose is 1 by 3."
+    },
+    "math-q-049e848abc3731e28537.beat.1": {
+      "text": "Now multiply A transpose times B transpose: 3 by 1 times 1 by 3. The inner 1s cancel, leaving outer dimensions 3 by 3."
+    },
+    "math-q-049e848abc3731e28537.beat.2": {
+      "text": "Watch Option A! AB has order 1 by 1, and by the reversal law A transpose B transpose equals B A whole transpose, which is 3 by 3, Option D."
+    },
+    "math-q-049e848abc3731e28537.beat.3": {
+      "text": "Exam trap: do not think A transpose B transpose has the same order as AB transpose! Reversal law says A transpose B transpose equals B A transpose, which is 3 by 3."
+    },
+    "math-q-55e775b45b101efb21de.prompt": {
+      "text": "Question thirty five, twenty twenty three paper. Matrix A is 2 by 3, and both AB and A B transpose are defined. What must be the order of matrix B? Three seconds."
+    },
+    "math-q-55e775b45b101efb21de.reveal": {
+      "text": "Answer: Option D, 3 by 3, because both rows and columns of B must equal A's 3 columns."
+    },
+    "math-q-55e775b45b101efb21de.beat.0": {
+      "text": "Let the unknown order of matrix B be p by q. Then B transpose has order q by p."
+    },
+    "math-q-55e775b45b101efb21de.beat.1": {
+      "text": "For AB to be defined, B's rows p must match A's 3 columns, so p equals 3. For A B transpose to be defined, B transpose's rows q must also match A's 3 columns, so q equals 3."
+    },
+    "math-q-55e775b45b101efb21de.beat.2": {
+      "text": "Putting p equals 3 and q equals 3 together gives order 3 by 3 for matrix B, Option D."
+    },
+    "math-q-55e775b45b101efb21de.beat.3": {
+      "text": "Exam trick: whenever both AB and A B transpose are defined, both dimensions of B must match the column count of A. So B must be a square 3 by 3 matrix."
+    },
+    "math-q-1d2d1ae36dd45a914486.prompt": {
+      "text": "Question thirty six, twenty twenty three paper. Matrix A is 3 by 4, and both A transpose B and A B transpose are defined. What is the order of matrix B? Three seconds."
+    },
+    "math-q-1d2d1ae36dd45a914486.reveal": {
+      "text": "Answer: Option A, 3 by 4, the exact same order as matrix A."
+    },
+    "math-q-1d2d1ae36dd45a914486.beat.0": {
+      "text": "Write all four orders: A is 3 by 4, A transpose is 4 by 3, B is p by q, and B transpose is q by p."
+    },
+    "math-q-1d2d1ae36dd45a914486.beat.1": {
+      "text": "From A transpose B being defined, inner dimensions give p equals 3. From A B transpose being defined, inner dimensions give q equals 4."
+    },
+    "math-q-1d2d1ae36dd45a914486.beat.2": {
+      "text": "So matrix B has order 3 by 4, which is Option A. Be careful not to pick 4 by 3, which is the order of B transpose."
+    },
+    "math-q-1d2d1ae36dd45a914486.beat.3": {
+      "text": "Exam trick: whenever one product transposes A and the other transposes B, like A transpose B and A B transpose, matrix B ALWAYS has the exact same order as matrix A!"
+    },
+    "math-q-950500d8d334919b260b.prompt": {
+      "text": "Question thirty seven, twenty twenty five paper. Matrix A has order m by n, and both A transpose B and B A transpose are defined. What is the order of B? Three seconds."
+    },
+    "math-q-950500d8d334919b260b.reveal": {
+      "text": "Answer: Option C, m by n, the exact same order as A."
+    },
+    "math-q-950500d8d334919b260b.beat.0": {
+      "text": "Since A has order m by n, A transpose has order n by m. Let matrix B have order p by q."
+    },
+    "math-q-950500d8d334919b260b.beat.1": {
+      "text": "For A transpose B to be defined, p must equal m. For B A transpose to be defined, q must equal n."
+    },
+    "math-q-950500d8d334919b260b.beat.2": {
+      "text": "Therefore matrix B has order m by n, matching Option C."
+    },
+    "math-q-950500d8d334919b260b.beat.3": {
+      "text": "Exam trick: whenever X times B and B times X are both defined, B must have the transposed order of X. Here X is A transpose, so B has the exact order of A, m by n."
+    },
+    "math-q-50dca078f096647ea9a7.prompt": {
+      "text": "Question thirty eight, twenty twenty five paper, all three sets. Both A B transpose and B transpose A are defined, and A has order n by m. Watch the letters! What is the order of B? Three seconds."
+    },
+    "math-q-50dca078f096647ea9a7.reveal": {
+      "text": "Answer: Option B, n by m, the exact same order as matrix A."
+    },
+    "math-q-50dca078f096647ea9a7.beat.0": {
+      "text": "Watch the letter order carefully! Here A is given as n by m. Let B be p by q, so B transpose is q by p."
+    },
+    "math-q-50dca078f096647ea9a7.beat.1": {
+      "text": "From A B transpose being defined, q equals m. From B transpose A being defined, p equals n. Notice that B transpose is m by n, which is Trap D!"
+    },
+    "math-q-50dca078f096647ea9a7.beat.2": {
+      "text": "The question asks for the order of B, not B transpose! Putting p equals n and q equals m gives n by m, Option B."
+    },
+    "math-q-50dca078f096647ea9a7.beat.3": {
+      "text": "Exam trap: CBSE gave A as n by m instead of m by n AND planted B transpose's order in Option D. Remember: if AB transpose and B transpose A are both defined, B ALWAYS has the exact same order as A."
+    },
+    "math-q-35134ca8c95f12ba0eed.prompt": {
+      "text": "Question thirty nine, twenty twenty four paper. The product PQ is a diagonal matrix, and Q has order 3 by 2. Use the hidden clue about diagonal matrices to find the order of P. Three seconds."
+    },
+    "math-q-35134ca8c95f12ba0eed.reveal": {
+      "text": "Answer: Option C, 2 by 3. Since PQ must be square, P takes the reversed order of Q."
+    },
+    "math-q-35134ca8c95f12ba0eed.beat.0": {
+      "text": "Let P have order m by n. Since PQ is defined and Q is 3 by 2, inner dimensions force n equals 3, and the product PQ has order m by 2."
+    },
+    "math-q-35134ca8c95f12ba0eed.beat.1": {
+      "text": "Now unlock the hidden clue: PQ is a diagonal matrix, and EVERY diagonal matrix must be square! For an m by 2 matrix to be square, m must equal 2."
+    },
+    "math-q-35134ca8c95f12ba0eed.beat.2": {
+      "text": "Putting m equals 2 and n equals 3 gives order 2 by 3 for P, Option C."
+    },
+    "math-q-35134ca8c95f12ba0eed.beat.3": {
+      "text": "Exam trick: whenever a product PQ is diagonal, scalar, identity, or symmetric, it must be square, which immediately forces P to have the exact reversed order of Q, 2 by 3."
+    },
+    "math-q-c180856cd2b11c0d8a15.prompt": {
+      "text": "Question forty, twenty twenty six paper. A 3 by 1 column matrix times matrix A produces a 3 by 3 matrix. What must be the order of A? Three seconds."
+    },
+    "math-q-c180856cd2b11c0d8a15.reveal": {
+      "text": "Answer: Option B, 1 by 3, because a 3 by 1 times a 1 by 3 produces a 3 by 3 matrix."
+    },
+    "math-q-c180856cd2b11c0d8a15.beat.0": {
+      "text": "Write the order equation: a 3 by 1 column matrix times A of order m by n equals a 3 by 3 matrix."
+    },
+    "math-q-c180856cd2b11c0d8a15.beat.1": {
+      "text": "Matching the inner dimensions gives m equals 1, and matching the outer column counts gives n equals 3."
+    },
+    "math-q-c180856cd2b11c0d8a15.beat.2": {
+      "text": "So A has order 1 by 3, which is Option B. In fact A is the row matrix minus 1, 2, 1."
+    },
+    "math-q-c180856cd2b11c0d8a15.beat.3": {
+      "text": "Exam trick: to turn a 3 by 1 column into a 3 by 3 matrix, you must right-multiply by a 1 by 3 row so the inner 1s connect and the outer 3s survive."
+    },
+    "math-q-7eca812f6c8db19c4896.prompt": {
+      "text": "Question forty one, twenty twenty six paper. Matrix B times the 1 by 3 row matrix 1, 2, 3 gives a 3 by 3 matrix. What is the order of B? Three seconds."
+    },
+    "math-q-7eca812f6c8db19c4896.reveal": {
+      "text": "Answer: Option B, 3 by 1, since 3 by 1 times 1 by 3 gives a 3 by 3 matrix."
+    },
+    "math-q-7eca812f6c8db19c4896.beat.0": {
+      "text": "Write the order equation: B of order m by n times a 1 by 3 row matrix equals a 3 by 3 matrix."
+    },
+    "math-q-7eca812f6c8db19c4896.beat.1": {
+      "text": "The inner dimensions require n equals 1, and the outer row counts require m equals 3."
+    },
+    "math-q-7eca812f6c8db19c4896.beat.2": {
+      "text": "Putting m equals 3 and n equals 1 gives order 3 by 1 for B, Option B."
+    },
+    "math-q-7eca812f6c8db19c4896.beat.3": {
+      "text": "Exam trick: remember which factor gives the output rows and columns. The left factor always supplies the output rows, so B has 3 rows and 1 column."
+    },
+    "math-q-ea21be4161ed46a7b763.prompt": {
+      "text": "Question forty two, twenty twenty six paper. If the 1 by 2 row matrix 2, 1 times X equals the 1 by 3 row matrix 3, 4, 5, what is the order of X? Three seconds."
+    },
+    "math-q-ea21be4161ed46a7b763.reveal": {
+      "text": "Answer: Option B, 2 by 3, matching the inner 2 and the output 3 columns."
+    },
+    "math-q-ea21be4161ed46a7b763.beat.0": {
+      "text": "Identify the known shapes: 2, 1 is a 1 by 2 row matrix, and 3, 4, 5 is a 1 by 3 row matrix."
+    },
+    "math-q-ea21be4161ed46a7b763.beat.1": {
+      "text": "Write 1 by 2 times m by n equals 1 by 3. Matching inner dimensions gives m equals 2, and matching outer columns gives n equals 3."
+    },
+    "math-q-ea21be4161ed46a7b763.beat.2": {
+      "text": "So X must have order 2 by 3, which is Option B."
+    },
+    "math-q-ea21be4161ed46a7b763.beat.3": {
+      "text": "Exam trick: write the blank template 1 by 2 times blank by blank equals 1 by 3. The first blank copies the inner 2, and the second blank copies the output 3, giving 2 by 3."
+    },
+    "math-q-8e34059a585b788f3123.prompt": {
+      "text": "Question forty three, twenty twenty three paper, all three sets. If matrix A is the row 1, 2, 3, what is the matrix A times A transpose? Look closely at Options A and D! Three seconds."
+    },
+    "math-q-8e34059a585b788f3123.reveal": {
+      "text": "Answer: Option D, the 1 by 1 matrix bracket 14, not the bare scalar 14."
+    },
+    "math-q-8e34059a585b788f3123.beat.0": {
+      "text": "First check the shape: A is 1 by 3 and A transpose is 3 by 1, so AA transpose must be a 1 by 1 matrix, NOT a bare number!"
+    },
+    "math-q-8e34059a585b788f3123.beat.1": {
+      "text": "Multiply row times column: 1 squared plus 2 squared plus 3 squared equals 1 plus 4 plus 9, which is 14 inside matrix brackets."
+    },
+    "math-q-8e34059a585b788f3123.beat.2": {
+      "text": "Now look at Option A versus Option D! Option A is the scalar number 14 without brackets, while Option D is the 1 by 1 matrix bracket 14. Option D is the exact right answer."
+    },
+    "math-q-8e34059a585b788f3123.beat.3": {
+      "text": "Exam trap: the product of two matrices is ALWAYS a matrix, never a plain scalar. Whenever you see 14 and bracket 14 side by side, always pick bracket 14!"
+    },
+    "math-q-51ff6e044406375123aa.prompt": {
+      "text": "Question forty four, twenty twenty three paper, two sets. Multiply the 2 by 2 matrix a, b, minus b, a by its transpose a, minus b, b, a. Three seconds."
+    },
+    "math-q-51ff6e044406375123aa.reveal": {
+      "text": "Answer: Option A, the scalar matrix with a squared plus b squared on the main diagonal and zeros off it."
+    },
+    "math-q-51ff6e044406375123aa.beat.0": {
+      "text": "Multiply Row 1 by both columns: a times a plus b times b gives a squared plus b squared, and minus ab plus ba cancels to 0."
+    },
+    "math-q-51ff6e044406375123aa.beat.1": {
+      "text": "Multiply Row 2 by both columns: minus ba plus ab gives 0, and minus b times minus b plus a squared gives a squared plus b squared."
+    },
+    "math-q-51ff6e044406375123aa.beat.2": {
+      "text": "That gives the scalar matrix with a squared plus b squared on the main diagonal and zeros off it, Option A."
+    },
+    "math-q-51ff6e044406375123aa.beat.3": {
+      "text": "Exam trick: notice the second matrix is the exact transpose of the first. Any matrix times its transpose must be symmetric, which instantly kills Options B and C!"
+    },
+    "math-q-0a8d24520298bc373062.prompt": {
+      "text": "Question forty five, twenty twenty four paper. If the row matrix 1, x times the 2 by 2 matrix 4, 0, minus 2, 0 equals the zero matrix, find x. Three seconds."
+    },
+    "math-q-0a8d24520298bc373062.reveal": {
+      "text": "Answer: Option C, x equals 2, from 4 minus 2x equals 0."
+    },
+    "math-q-0a8d24520298bc373062.beat.0": {
+      "text": "Multiplying a 1 by 2 row by a 2 by 2 matrix gives a 1 by 2 zero row matrix."
+    },
+    "math-q-0a8d24520298bc373062.beat.1": {
+      "text": "Multiply row times column 1 to get 4 minus 2x, while column 2 automatically gives 0."
+    },
+    "math-q-0a8d24520298bc373062.beat.2": {
+      "text": "Setting 4 minus 2x equal to 0 gives 2x equals 4, so x equals 2, Option C."
+    },
+    "math-q-0a8d24520298bc373062.beat.3": {
+      "text": "Exam trick: skip multiplying by any all-zero column right away. Just take the dot product of row 1, x with column 4, minus 2 and set it to zero to get x equals 2."
+    },
+    "math-q-751bce8c6b1c1ba8db1b.prompt": {
+      "text": "Question forty six, twenty twenty four paper. Equating the 1 by 3 dot product on the left with the 1 by 2 dot product on the right, find the value of x. Three seconds."
+    },
+    "math-q-751bce8c6b1c1ba8db1b.reveal": {
+      "text": "Answer: Option A, x equals minus 1, since 5x minus 2 equals minus 6 plus x."
+    },
+    "math-q-751bce8c6b1c1ba8db1b.beat.0": {
+      "text": "Multiply the left side: x times 5 plus 2 times minus 1 plus 0 times x gives the 1 by 1 matrix 5x minus 2."
+    },
+    "math-q-751bce8c6b1c1ba8db1b.beat.1": {
+      "text": "Multiply the right side: 3 times minus 2 plus 1 times x gives minus 6 plus x."
+    },
+    "math-q-751bce8c6b1c1ba8db1b.beat.2": {
+      "text": "Equate them: 5x minus 2 equals minus 6 plus x, so 4x equals minus 4, giving x equals minus 1, Option A."
+    },
+    "math-q-751bce8c6b1c1ba8db1b.beat.3": {
+      "text": "Exam trick: treat any row times column product as a quick dot product, and always plug your root back into both sides to guarantee the sign is right."
+    },
+    "math-q-1db92bde56ad051d8930.prompt": {
+      "text": "Question forty seven, twenty twenty three paper. Given this upper triangular all-ones matrix times x, y, z equals 6, 3, 2, find 2 x plus y minus z. Three seconds."
+    },
+    "math-q-1db92bde56ad051d8930.reveal": {
+      "text": "Answer: Option D, 5, from x equals 3, y equals 1, and z equals 2."
+    },
+    "math-q-1db92bde56ad051d8930.beat.0": {
+      "text": "Multiply row by column to get three super clean equations: x plus y plus z equals 6, y plus z equals 3, and z equals 2."
+    },
+    "math-q-1db92bde56ad051d8930.beat.1": {
+      "text": "Work from the bottom up: z is 2, so y is 3 minus 2 equals 1, and subtracting row two from row one gives x equals 6 minus 3, which is 3."
+    },
+    "math-q-1db92bde56ad051d8930.beat.2": {
+      "text": "Now plug into 2x plus y minus z: 2 times 3 plus 1 minus 2 equals 6 plus 1 minus 2, which is 5, Option D."
+    },
+    "math-q-1db92bde56ad051d8930.beat.3": {
+      "text": "Exam trick: when an upper-triangular matrix is filled with ones, you get each variable instantly by taking differences of the right-hand side: x is 6 minus 3, y is 3 minus 2, and z is 2."
+    },
+    "math-q-040437a56cb754e642b4.prompt": {
+      "text": "Question forty eight, twenty twenty three paper. If A is the 2 by 2 matrix 0, 1 on row one and 0, 0 on row two, what is A to the power 2023? Three seconds."
+    },
+    "math-q-040437a56cb754e642b4.reveal": {
+      "text": "Answer: Option C, the zero matrix, because A squared is already zero."
+    },
+    "math-q-040437a56cb754e642b4.beat.0": {
+      "text": "Whenever a board question asks for a huge power like A to the 2023, ALWAYS compute A squared first. Multiplying A by A gives the zero matrix O immediately!"
+    },
+    "math-q-040437a56cb754e642b4.beat.1": {
+      "text": "Since A squared is zero, A to the 2023 equals A squared times A to the 2021, which collapses straight to the zero matrix."
+    },
+    "math-q-040437a56cb754e642b4.beat.2": {
+      "text": "Do not confuse this with the matrix 1, 1, 0, 1 where the top right grows to n. Here the diagonal is zero, so Option C is right."
+    },
+    "math-q-040437a56cb754e642b4.beat.3": {
+      "text": "Exam trick: any strictly upper or lower triangular 2 by 2 matrix with zeros on the diagonal squares immediately to the zero matrix O."
+    },
+    "math-q-f7f6b928ff45992e7d46.prompt": {
+      "text": "Question forty nine, twenty twenty five paper, all three sets. If matrix A is 5 times the 3 by 3 identity matrix, what is A cubed? Don't confuse A cubed with 3 A! Three seconds."
+    },
+    "math-q-f7f6b928ff45992e7d46.reveal": {
+      "text": "Answer: Option B, diagonal 125, 125, 125, because 5 cubed is 125."
+    },
+    "math-q-f7f6b928ff45992e7d46.beat.0": {
+      "text": "Recognize A immediately as 5 times the 3 by 3 identity matrix, 5 I."
+    },
+    "math-q-f7f6b928ff45992e7d46.beat.1": {
+      "text": "Cube both sides: 5 cubed is 125, and I cubed is still I, so A cubed equals 125 I, which puts 125 in all three diagonal spots."
+    },
+    "math-q-f7f6b928ff45992e7d46.beat.2": {
+      "text": "Options A and C both compute 3A equals 15 I instead of A cubed, while Option D cubes only the first entry. Option B is exact."
+    },
+    "math-q-f7f6b928ff45992e7d46.beat.3": {
+      "text": "Exam trick: raising any diagonal matrix to the power n simply raises every diagonal entry to the power n. Never confuse A cubed with 3 times A."
+    },
+    "math-q-d41709a2f36f5ac5d3bd.prompt": {
+      "text": "Question fifty, twenty twenty three paper, two sets. Given A equals 1, 0, 2, 1 and B equals x, 0, 1, 1 with A equal to B squared, find x. Check every entry! Three seconds."
+    },
+    "math-q-d41709a2f36f5ac5d3bd.reveal": {
+      "text": "Answer: Option C, x equals 1 only. Minus 1 fails the bottom-left entry x plus 1 equals 2."
+    },
+    "math-q-d41709a2f36f5ac5d3bd.beat.0": {
+      "text": "Multiply B by B carefully: row one gives x squared and 0; row two gives x plus 1 and 1."
+    },
+    "math-q-d41709a2f36f5ac5d3bd.beat.1": {
+      "text": "Now equate B squared to A. Entry one one gives x squared equals 1, so x could be plus or minus 1. BUT entry two one gives x plus 1 equals 2, which forces x equals 1!"
+    },
+    "math-q-d41709a2f36f5ac5d3bd.beat.2": {
+      "text": "Taking the intersection of both conditions eliminates minus 1 and leaves x equals 1 only, Option C."
+    },
+    "math-q-d41709a2f36f5ac5d3bd.beat.3": {
+      "text": "Exam trap: never stop after solving x squared equals 1 and circle plus or minus 1! Always solve the linear entry first, then verify it satisfies the quadratic entry."
+    },
+    "math-q-f341796d8a37e58cf349.prompt": {
+      "text": "Question fifty one, twenty twenty four paper. Matrix A is x, 0, 1, 1 and B is 4, 0, minus 1, 1, with A squared equal to B. Find x, and watch out for the quadratic trap! Three seconds."
+    },
+    "math-q-f341796d8a37e58cf349.reveal": {
+      "text": "Answer: Option A, minus 2 only. Plus 2 violates x plus 1 equals minus 1."
+    },
+    "math-q-f341796d8a37e58cf349.beat.0": {
+      "text": "Multiply A by A: row one is x squared and 0, and row two is x plus 1 and 1."
+    },
+    "math-q-f341796d8a37e58cf349.beat.1": {
+      "text": "Solve the linear entry two one first: x plus 1 equals minus 1 immediately pins down x equals minus 2."
+    },
+    "math-q-f341796d8a37e58cf349.beat.2": {
+      "text": "Now verify minus 2 in entry one one: minus 2 whole squared equals 4, which matches! Plus 2 fails entry two one, so Option A is exact."
+    },
+    "math-q-f341796d8a37e58cf349.beat.3": {
+      "text": "Exam trap: Option C, 2 or minus 2, is the classic board trap. Solving the linear entry first instantly saves you from picking plus 2."
+    },
+    "math-q-e558f1f977723efe007c.prompt": {
+      "text": "Question fifty two, twenty twenty six paper. If matrix A with entries minus p, q on row one and r, p on row two satisfies A squared equals I, which relation holds? Three seconds."
+    },
+    "math-q-e558f1f977723efe007c.reveal": {
+      "text": "Answer: Option B, 1 minus p squared minus q r equals 0."
+    },
+    "math-q-e558f1f977723efe007c.beat.0": {
+      "text": "Multiply A by A: the diagonal entries are both p squared plus q r, while the off-diagonal entries minus pq plus pq and minus pr plus pr cancel cleanly to zero."
+    },
+    "math-q-e558f1f977723efe007c.beat.1": {
+      "text": "Equating A squared to the identity matrix I gives p squared plus q r equals 1."
+    },
+    "math-q-e558f1f977723efe007c.beat.2": {
+      "text": "Subtracting both p squared and q r from 1 gives 1 minus p squared minus q r equals 0, which is Option B."
+    },
+    "math-q-e558f1f977723efe007c.beat.3": {
+      "text": "Exam trick: when the trace is zero, A squared equals minus determinant of A times I. Even faster, test p equals 0, q equals 1, r equals 1: only Option B equals zero!"
+    },
+    "math-q-c4c947f0192bd62da1b5.prompt": {
+      "text": "Question fifty three, twenty twenty three paper. Given A equals 0, 1, minus 1, 0 and 3 I plus 4 A times 3 I minus 4 A equals x squared I, find x. Three seconds."
+    },
+    "math-q-c4c947f0192bd62da1b5.reveal": {
+      "text": "Answer: Option C, plus or minus 5, because A squared equals minus I, turning 9 I minus 16 A squared into 25 I."
+    },
+    "math-q-c4c947f0192bd62da1b5.beat.0": {
+      "text": "Because the identity matrix I commutes with A, the cross terms minus 12 A and plus 12 A cancel, leaving 9 I minus 16 A squared."
+    },
+    "math-q-c4c947f0192bd62da1b5.beat.1": {
+      "text": "Now compute A squared: multiplying 0, 1, minus 1, 0 by itself gives minus 1 on the diagonal and zeros off it, which is minus I."
+    },
+    "math-q-c4c947f0192bd62da1b5.beat.2": {
+      "text": "Substitute A squared equals minus I: 9 I plus 16 I equals 25 I. Matching x squared I gives x squared equals 25, so x is plus or minus 5, Option C."
+    },
+    "math-q-c4c947f0192bd62da1b5.beat.3": {
+      "text": "Exam trick: this matrix behaves just like the imaginary unit i! So 3 plus 4 i times 3 minus 4 i is 3 squared plus 4 squared, which is 25, giving x equals plus or minus 5."
+    },
+    "math-q-832e11cdb27337a12612.prompt": {
+      "text": "Question fifty four, twenty twenty four paper, two sets. For the classic 3 by 3 rotation matrix F of x, if F of x whole squared equals F of k x, what is k? Three seconds."
+    },
+    "math-q-832e11cdb27337a12612.reveal": {
+      "text": "Answer: Option B, k equals 2, since rotating twice by angle x rotates by 2 x."
+    },
+    "math-q-832e11cdb27337a12612.beat.0": {
+      "text": "Recognize F of x right away from NCERT Exercise 3.2: it is the 3D rotation matrix, which satisfies the angle-addition rule F of x times F of y equals F of x plus y."
+    },
+    "math-q-832e11cdb27337a12612.beat.1": {
+      "text": "Verify with just entry one one: cos x times cos x minus sin x times sin x equals cos 2x, matching F of 2x!"
+    },
+    "math-q-832e11cdb27337a12612.beat.2": {
+      "text": "Comparing F of 2x with F of k x immediately gives k equals 2, Option B."
+    },
+    "math-q-832e11cdb27337a12612.beat.3": {
+      "text": "Exam trick: think geometrically! F of x rotates a vector by angle x, so applying it twice rotates by 2x, giving k equals 2 without a single line of 3 by 3 multiplication."
+    },
+    "math-q-0e44ad78b0caedd17b76.prompt": {
+      "text": "Question fifty five, twenty twenty four paper. Matrix A has row one 1, 3 and row two 3, 4, and satisfies A squared minus k A minus 5 I equals zero. Find k. Three seconds."
+    },
+    "math-q-0e44ad78b0caedd17b76.reveal": {
+      "text": "Answer: Option B, k equals 5, right from the diagonal trace 1 plus 4."
+    },
+    "math-q-0e44ad78b0caedd17b76.beat.0": {
+      "text": "Compute just the top-left entry of A squared: 1 times 1 plus 3 times 3 equals 10."
+    },
+    "math-q-0e44ad78b0caedd17b76.beat.1": {
+      "text": "Plug into entry one one of A squared minus k A minus 5 I equals zero: 10 minus k minus 5 equals 0, giving k equals 5. Checking entry one two confirms 15 minus 3k equals 0!"
+    },
+    "math-q-0e44ad78b0caedd17b76.beat.2": {
+      "text": "Even faster, Cayley-Hamilton says every 2 by 2 matrix satisfies A squared minus trace A times A plus determinant A times I equals zero. Here trace is 1 plus 4 equals 5, Option B!"
+    },
+    "math-q-0e44ad78b0caedd17b76.beat.3": {
+      "text": "Exam trick: memorize the 2 by 2 Cayley-Hamilton shortcut: A squared minus trace A times A plus determinant A times I equals zero. Just add the diagonal entries 1 plus 4 to get k equals 5 in two seconds!"
+    },
+    "math-q-d73d28a23882f7638a76.prompt": {
+      "text": "Question fifty six, twenty twenty four paper. Matrix A has row one 3, 1 and row two minus 1, 2, with A squared plus 7 I equal to k A. Find k. Three seconds."
+    },
+    "math-q-d73d28a23882f7638a76.reveal": {
+      "text": "Answer: Option C, k equals 5, matching the trace 3 plus 2."
+    },
+    "math-q-d73d28a23882f7638a76.beat.0": {
+      "text": "Look at entry one two of A squared: 3 times 1 plus 1 times 2 equals 5. Because the identity matrix I has 0 off the diagonal, entry one two gives k directly!"
+    },
+    "math-q-d73d28a23882f7638a76.beat.1": {
+      "text": "From entry one two, 5 plus 0 equals k times 1, so k equals 5. Checking entry one one gives 8 plus 7 equals 15, which equals 5 times 3."
+    },
+    "math-q-d73d28a23882f7638a76.beat.2": {
+      "text": "Cayley-Hamilton confirms it instantly: trace is 3 plus 2 equals 5 and determinant is 6 plus 1 equals 7, giving A squared plus 7 I equals 5 A, Option C."
+    },
+    "math-q-d73d28a23882f7638a76.beat.3": {
+      "text": "Exam trick: use the trace shortcut 3 plus 2 equals 5, and cross-check in one second with the off-diagonal entry because I contributes zero off the diagonal."
+    },
+    "math-q-42ef314c80c8fa29c6a3.prompt": {
+      "text": "Question fifty seven, twenty twenty four paper, all three sets. Given matrix A equals 2, 1, minus 4, minus 2, find the infinite alternating sum I minus A plus A squared minus A cubed and so on. Three seconds."
+    },
+    "math-q-42ef314c80c8fa29c6a3.reveal": {
+      "text": "Answer: Option A, row one minus 1, minus 1 and row two 4, 3, because A squared is zero so the series equals I minus A."
+    },
+    "math-q-42ef314c80c8fa29c6a3.beat.0": {
+      "text": "Never panic when you see an infinite matrix series! Compute A squared first: 4 minus 4, 2 minus 2, minus 8 plus 8, minus 4 plus 4. A squared is the zero matrix O!"
+    },
+    "math-q-42ef314c80c8fa29c6a3.beat.1": {
+      "text": "Because A squared is zero, A cubed and every higher power are also zero. The whole infinite series collapses right down to I minus A."
+    },
+    "math-q-42ef314c80c8fa29c6a3.beat.2": {
+      "text": "Subtract A from the identity matrix I: 1 minus 2 is minus 1, 0 minus 1 is minus 1, 0 minus negative 4 is plus 4, and 1 minus negative 2 is 3. That is Option A."
+    },
+    "math-q-42ef314c80c8fa29c6a3.beat.3": {
+      "text": "Exam trick: whenever a 2 by 2 matrix has both trace zero and determinant zero, Cayley-Hamilton guarantees A squared equals O. Also watch out for Option B, which is I plus A!"
+    },
+    "math-q-77b45e96a4e53395a885.prompt": {
+      "text": "Question fifty eight, twenty twenty three paper, two sets. If A is a square matrix satisfying A squared equals A, what does I plus A whole squared minus 3 A simplify to? Three seconds."
+    },
+    "math-q-77b45e96a4e53395a885.reveal": {
+      "text": "Answer: Option A, the identity matrix I."
+    },
+    "math-q-77b45e96a4e53395a885.beat.0": {
+      "text": "Because I commutes with A, expand I plus A whole squared as I squared plus 2 A plus A squared, which simplifies to I plus 2 A plus A squared."
+    },
+    "math-q-77b45e96a4e53395a885.beat.1": {
+      "text": "Now apply the given idempotent rule A squared equals A: I plus 2 A plus A becomes I plus 3 A."
+    },
+    "math-q-77b45e96a4e53395a885.beat.2": {
+      "text": "Subtract 3 A: the 3 A terms cancel cleanly, leaving just the identity matrix I, Option A."
+    },
+    "math-q-77b45e96a4e53395a885.beat.3": {
+      "text": "Exam trick: both the zero matrix and the identity matrix satisfy A squared equals A! Plugging A equals O into I plus A whole squared minus 3 A gives I immediately, ruling out every other option!"
+    },
+    "math-q-a7c3de56dbb60a368052.prompt": {
+      "text": "Question fifty nine, twenty twenty six paper, all three sets. If A squared equals A and I minus A whole cubed equals x A plus I, what must x be? Try plugging A equals I! Three seconds."
+    },
+    "math-q-a7c3de56dbb60a368052.reveal": {
+      "text": "Answer: Option D, x equals minus 1, because I minus A whole cubed simplifies straight back to I minus A."
+    },
+    "math-q-a7c3de56dbb60a368052.beat.0": {
+      "text": "Instead of expanding a cube immediately, compute I minus A squared first: I minus 2 A plus A squared equals I minus 2 A plus A, which is right back to I minus A!"
+    },
+    "math-q-a7c3de56dbb60a368052.beat.1": {
+      "text": "So I minus A is also idempotent! Multiplying by I minus A one more time gives I minus A cubed equals I minus A."
+    },
+    "math-q-a7c3de56dbb60a368052.beat.2": {
+      "text": "Rewrite I minus A as minus 1 times A plus I. Matching with x A plus I immediately gives x equals minus 1, Option D."
+    },
+    "math-q-a7c3de56dbb60a368052.beat.3": {
+      "text": "Exam trick: plug A equals I since I squared equals I. The left side I minus I cubed becomes zero, while the right side becomes x plus 1 times I, giving x equals minus 1 in two seconds!"
+    },
+    "math-q-8460ef008c01378cba9b.prompt": {
+      "text": "Question sixty, twenty twenty six paper. If A squared equals A, what does A minus I whole cubed, minus A, simplify to? Watch the sign carefully! Three seconds."
+    },
+    "math-q-8460ef008c01378cba9b.reveal": {
+      "text": "Answer: Option B, minus I. Here A minus I cubed simplifies to A minus I, and subtracting A leaves minus I."
+    },
+    "math-q-8460ef008c01378cba9b.beat.0": {
+      "text": "Since A commutes with I, expand A minus I cubed as A cubed minus 3 A squared plus 3 A minus I. Because A cubed and A squared both equal A, the minus 3 A and plus 3 A cancel, leaving A minus I."
+    },
+    "math-q-8460ef008c01378cba9b.beat.1": {
+      "text": "Now subtract A from A minus I: the A terms cancel out cleanly, leaving minus I."
+    },
+    "math-q-8460ef008c01378cba9b.beat.2": {
+      "text": "Double-check with A equals O: minus I cubed minus O gives minus I. Double-check with A equals I: zero minus I also gives minus I. Option B is rock solid."
+    },
+    "math-q-8460ef008c01378cba9b.beat.3": {
+      "text": "Exam trap: do not confuse A minus I cubed with I minus A cubed and pick Option A! Odd powers preserve the negative sign, so testing A equals O immediately catches the minus sign on minus I."
+    },
+    "math-q-9bbbcbe7948acbfbfb92.prompt": {
+      "text": "Question sixty one, twenty twenty five paper, all three sets. If A and B are square matrices with AB equals A and BA equals B, what is A squared plus B squared? Three seconds."
+    },
+    "math-q-9bbbcbe7948acbfbfb92.reveal": {
+      "text": "Answer: Option A, A plus B. Associativity proves both A squared equals A and B squared equals B."
+    },
+    "math-q-9bbbcbe7948acbfbfb92.beat.0": {
+      "text": "Start with A squared equals A times A. Replace the first A with AB, regroup as A times BA, replace BA with B, and AB gives right back A! So A squared equals A."
+    },
+    "math-q-9bbbcbe7948acbfbfb92.beat.1": {
+      "text": "Do the exact same associativity trick for B squared: B times B equals BA times B, which is B times AB, which equals BA, giving B!"
+    },
+    "math-q-9bbbcbe7948acbfbfb92.beat.2": {
+      "text": "Adding the two results gives A squared plus B squared equals A plus B, Option A."
+    },
+    "math-q-9bbbcbe7948acbfbfb92.beat.3": {
+      "text": "Exam trick: plug A equals I and B equals O! Both AB equals A and BA equals B hold, and A squared plus B squared equals I, which matches ONLY Option A, A plus B!"
+    },
+    "math-q-9cac4904f1ec1181b564.prompt": {
+      "text": "Question sixty two, twenty twenty five paper, all three sets. Four friends simplify 4 AB plus 3 times AB plus BA, minus 4 BA for 2 by 2 matrices. Abhay says 6 AB, Bina says 7 AB minus BA, Chhaya says 8 AB, Devesh says 7 BA minus AB. Who is right? Three seconds."
+    },
+    "math-q-9cac4904f1ec1181b564.reveal": {
+      "text": "Answer: Option B, Bina, with 7 AB minus BA, because AB and BA do not commute in general."
+    },
+    "math-q-9cac4904f1ec1181b564.beat.0": {
+      "text": "First distribute the 3 across the parentheses: we get 4 AB plus 3 AB plus 3 BA minus 4 BA."
+    },
+    "math-q-9cac4904f1ec1181b564.beat.1": {
+      "text": "Combine the AB terms to get 7 AB, and combine the BA terms to get minus 1 BA. Together that is 7 AB minus BA."
+    },
+    "math-q-9cac4904f1ec1181b564.beat.2": {
+      "text": "Abhay wrongly assumed AB equals BA to get 6 AB, and Devesh flipped the terms. Only Bina got 7 AB minus BA, Option B."
+    },
+    "math-q-9cac4904f1ec1181b564.beat.3": {
+      "text": "Exam trap: treat AB and BA like completely different variables, say x and y. Then 4x plus 3 times x plus y minus 4y instantly becomes 7x minus y, which is Bina's 7 AB minus BA."
+    },
+    "math-q-54423eaef81a36620742.prompt": {
+      "text": "Question sixty three, twenty twenty five paper. For two square matrices A and B of the same order, what is A plus B times A minus B equal to? Track the signs of AB and BA! Three seconds."
+    },
+    "math-q-54423eaef81a36620742.reveal": {
+      "text": "Answer: Option A, A squared minus AB plus BA minus B squared."
+    },
+    "math-q-54423eaef81a36620742.beat.0": {
+      "text": "Apply the distributive law while strictly preserving left-to-right order: A times A minus B, plus B times A minus B."
+    },
+    "math-q-54423eaef81a36620742.beat.1": {
+      "text": "Expanding gives A squared minus AB plus BA minus B squared. Notice the negative sign belongs to AB, and the positive sign belongs to BA!"
+    },
+    "math-q-54423eaef81a36620742.beat.2": {
+      "text": "Compare Options A and B closely: Option B is actually A minus B times A plus B! For A plus B times A minus B, Option A is exact."
+    },
+    "math-q-54423eaef81a36620742.beat.3": {
+      "text": "Exam trap: never confuse A plus B times A minus B with A minus B times A plus B. Track the sign of AB: here A is positive on the left and B is negative on the right, so the AB term must be minus AB."
+    },
+    "math-q-627a5a3cd41766f51897.prompt": {
+      "text": "Question sixty four, twenty twenty five paper, all three sets. If A squared minus B squared equals A minus B times A plus B for square matrices A and B, which condition must always hold? Three seconds."
+    },
+    "math-q-627a5a3cd41766f51897.reveal": {
+      "text": "Answer: Option B, AB equals BA, because the cross terms AB minus BA must vanish."
+    },
+    "math-q-627a5a3cd41766f51897.beat.0": {
+      "text": "Expand the right-hand side carefully: A minus B times A plus B equals A squared plus AB minus BA minus B squared."
+    },
+    "math-q-627a5a3cd41766f51897.beat.1": {
+      "text": "Set this equal to A squared minus B squared. Both A squared and minus B squared cancel out, leaving AB minus BA equals zero, so AB equals BA."
+    },
+    "math-q-627a5a3cd41766f51897.beat.2": {
+      "text": "Options A, C, and D are just special cases; any two diagonal matrices commute even when neither equals the other, zero, or I. Only Option B is always true."
+    },
+    "math-q-627a5a3cd41766f51897.beat.3": {
+      "text": "Exam trick: every familiar scalar identity like A squared minus B squared or A plus B whole squared holds for square matrices if and only if A and B commute, meaning AB equals BA."
+    },
+    "math-q-cb8ecd579fa58583d77e.prompt": {
+      "text": "Question sixty five, twenty twenty three paper. If A and B are square matrices of the same order such that A plus B whole squared equals A squared plus B squared, which relation holds? Three seconds."
+    },
+    "math-q-cb8ecd579fa58583d77e.reveal": {
+      "text": "Answer: Option B, AB equals minus BA, because AB plus BA must vanish."
+    },
+    "math-q-cb8ecd579fa58583d77e.beat.0": {
+      "text": "Never write 2 AB automatically! Expand A plus B whole squared as A squared plus AB plus BA plus B squared."
+    },
+    "math-q-cb8ecd579fa58583d77e.beat.1": {
+      "text": "Equate this to A squared plus B squared and cancel A squared and B squared from both sides. That leaves AB plus BA equals O, or AB equals minus BA."
+    },
+    "math-q-cb8ecd579fa58583d77e.beat.2": {
+      "text": "Watch Options C and D: AB and BA do not need to be zero individually, they only need to be negatives of each other. So Option B is exact."
+    },
+    "math-q-cb8ecd579fa58583d77e.beat.3": {
+      "text": "Exam trick: pair these two classic board results side by side. A squared minus B squared requires AB equals plus BA, whereas A plus B whole squared equal to A squared plus B squared requires AB equals minus BA."
+    },
+    "math-q-a753fa701ed1ef6f6a82.prompt": {
+      "text": "Question sixty six, twenty twenty four paper, two sets. If A and B are two non-zero square matrices of the same order such that A plus B whole squared equals A squared plus B squared, what must hold? Three seconds."
+    },
+    "math-q-a753fa701ed1ef6f6a82.reveal": {
+      "text": "Answer: Option B, AB equals minus BA."
+    },
+    "math-q-a753fa701ed1ef6f6a82.beat.0": {
+      "text": "Expand A plus B whole squared without assuming commutativity: A squared plus AB plus BA plus B squared."
+    },
+    "math-q-a753fa701ed1ef6f6a82.beat.1": {
+      "text": "Cancel A squared and B squared from both sides to get AB plus BA equals zero, which means AB equals minus BA."
+    },
+    "math-q-a753fa701ed1ef6f6a82.beat.2": {
+      "text": "Take non-zero matrices A and B that anti-commute: AB is non-zero, yet AB equals minus BA. That rules out Options A, C, and D, leaving Option B."
+    },
+    "math-q-a753fa701ed1ef6f6a82.beat.3": {
+      "text": "Exam trick: adding the word non-zero is pure distraction here. Whether zero or non-zero, A plus B squared equals A squared plus B squared ALWAYS translates straight to AB equals minus BA."
+    },
+    "math-q-b010c2c47238a1ffe727.prompt": {
+      "text": "Question sixty seven, twenty twenty six paper, all three sets. Among these four matrix algebra statements, which ones are ALWAYS true for square matrices A and B? Three seconds."
+    },
+    "math-q-b010c2c47238a1ffe727.reveal": {
+      "text": "Answer: Option C, only statement three, A plus B whole squared equals A squared plus AB plus BA plus B squared."
+    },
+    "math-q-b010c2c47238a1ffe727.beat.0": {
+      "text": "Statements one and two both fail because matrix multiplication is not commutative in general. Without AB equals BA, A plus B times A minus B does not simplify to A squared minus B squared."
+    },
+    "math-q-b010c2c47238a1ffe727.beat.1": {
+      "text": "Statement four is a classic NCERT trap! Two non-zero matrices can multiply to give the zero matrix, so AB equals zero does NOT force A or B to be zero."
+    },
+    "math-q-b010c2c47238a1ffe727.beat.2": {
+      "text": "Only statement three, A plus B whole squared equals A squared plus AB plus BA plus B squared, uses pure distributivity and holds for all square matrices. That gives Option C."
+    },
+    "math-q-b010c2c47238a1ffe727.beat.3": {
+      "text": "Exam trick: remember the two big ways matrix algebra breaks scalar rules: matrices do not commute, and non-zero matrices can multiply to zero. Remembering those two rules solves this instantly."
+    },
+    "math-q-cf4888d531f0e10860b4.prompt": {
+      "text": "Question sixty eight, twenty twenty three paper. Given A equals 1, 0, 0, 0 and B equals 1, 1, 0, 0, find B transpose times A transpose. Three seconds."
+    },
+    "math-q-cf4888d531f0e10860b4.reveal": {
+      "text": "Answer: Option B, row one 1, 0 and row two 1, 0, which is the transpose of AB."
+    },
+    "math-q-cf4888d531f0e10860b4.beat.0": {
+      "text": "Use the reversal law: B transpose A transpose equals AB whole transpose! Computing AB first is super quick."
+    },
+    "math-q-cf4888d531f0e10860b4.beat.1": {
+      "text": "Multiply A times B: row one picks out row one of B, giving 1, 1, and row two is all zeros. Watch out: Option A is AB itself!"
+    },
+    "math-q-cf4888d531f0e10860b4.beat.2": {
+      "text": "Now transpose AB: row one 1, 1 flips into column one 1, 1, giving row one 1, 0 and row two 1, 0, Option B."
+    },
+    "math-q-cf4888d531f0e10860b4.beat.3": {
+      "text": "Exam trick: verify by multiplying B transpose times A transpose directly as well. Seeing Option A is AB reminds you not to drop that final transpose."
+    },
+    "math-q-a144ad49a09c82f5a73a.prompt": {
+      "text": "Question sixty nine, twenty twenty five paper. Among these four transpose properties for matrices A and B of suitable orders, which one is NOT correct? Three seconds."
+    },
+    "math-q-a144ad49a09c82f5a73a.reveal": {
+      "text": "Answer: Option D. AB whole transpose equals B transpose A transpose, never A transpose B transpose."
+    },
+    "math-q-a144ad49a09c82f5a73a.beat.0": {
+      "text": "Options A and B are fundamental transpose identities: transposing twice returns A, and any scalar k pulls right outside."
+    },
+    "math-q-a144ad49a09c82f5a73a.beat.1": {
+      "text": "Option C is also completely correct: transpose distributes over addition, so A transpose plus B transpose, whole transpose, equals A plus B."
+    },
+    "math-q-a144ad49a09c82f5a73a.beat.2": {
+      "text": "Now look at Option D: it claims AB whole transpose equals A transpose B transpose, forgetting to reverse the order! The reversal law demands B transpose A transpose, so Option D is incorrect."
+    },
+    "math-q-a144ad49a09c82f5a73a.beat.3": {
+      "text": "Exam trick: both transpose and inverse obey the socks-and-shoes reversal law! Addition keeps the order, while multiplication always reverses AB into B first, then A."
+    },
+    "math-q-9ec4b250ebbe5c194e62.prompt": {
+      "text": "Question seventy, twenty twenty six paper, all three sets. Check these four transpose statements carefully, especially subtraction versus multiplication. Which ones are true? Three seconds."
+    },
+    "math-q-9ec4b250ebbe5c194e62.reveal": {
+      "text": "Answer: Option D, statements one and four are true."
+    },
+    "math-q-9ec4b250ebbe5c194e62.beat.0": {
+      "text": "Statement one is true: transpose of a sum is the sum of transposes. Statement two is a sneaky trap! Subtraction does NOT reverse order; A minus B whole transpose is A transpose minus B transpose, not B transpose minus A transpose."
+    },
+    "math-q-9ec4b250ebbe5c194e62.beat.1": {
+      "text": "Statement three forgets the reversal law for products, so it is false. Statement four pulls scalar k outside AND reverses AB to B transpose A transpose, so statement four is completely true."
+    },
+    "math-q-9ec4b250ebbe5c194e62.beat.2": {
+      "text": "Therefore only statements one and four are true, matching Option D."
+    },
+    "math-q-9ec4b250ebbe5c194e62.beat.3": {
+      "text": "Exam trap: do not over-apply the reversal law to subtraction! Only products reverse order under transpose; A minus B transpose stays A transpose minus B transpose."
+    },
+    "math-q-01297e578cd29fe80de4.prompt": {
+      "text": "Question seventy one, twenty twenty three paper. If matrix A equals 5, x on row one and y, 0 on row two, and A equals A transpose, what must be true? Three seconds."
+    },
+    "math-q-01297e578cd29fe80de4.reveal": {
+      "text": "Answer: Option B, x equals y, matching the mirrored off-diagonal entries."
+    },
+    "math-q-01297e578cd29fe80de4.beat.0": {
+      "text": "Write down A transpose by swapping the rows into columns: the 5 and 0 stay on the diagonal, while x and y trade places."
+    },
+    "math-q-01297e578cd29fe80de4.beat.1": {
+      "text": "Equating A and A transpose gives 5 equals 5, 0 equals 0, and x equals y."
+    },
+    "math-q-01297e578cd29fe80de4.beat.2": {
+      "text": "Notice x and y do not need to be 0 or 5; any equal pair like x equals y equals 3 makes A symmetric. So Option B is exact."
+    },
+    "math-q-01297e578cd29fe80de4.beat.3": {
+      "text": "Exam trick: for any symmetric matrix, ignore the diagonal completely and just equate mirrored off-diagonal entries: here x equals y in one glance."
+    },
+    "math-q-6f919c3d6711febe1854.prompt": {
+      "text": "Question seventy two, twenty twenty three paper. Matrix A is symmetric with mirror pairs 4 and z, x and minus 3, y and minus 1. Find x plus y plus z. Three seconds."
+    },
+    "math-q-6f919c3d6711febe1854.reveal": {
+      "text": "Answer: Option D, 0, since minus 3 plus minus 1 plus 4 equals zero."
+    },
+    "math-q-6f919c3d6711febe1854.beat.0": {
+      "text": "Because A is symmetric, match all three mirror pairs across the main diagonal: z matches 4, x matches minus 3, and y matches minus 1."
+    },
+    "math-q-6f919c3d6711febe1854.beat.1": {
+      "text": "Now add them carefully: minus 3 plus minus 1 plus 4 equals minus 4 plus 4, which is 0."
+    },
+    "math-q-6f919c3d6711febe1854.beat.2": {
+      "text": "That matches Option D. Notice Trap C, 8, catches anyone who drops the minus signs on minus 3 and minus 1!"
+    },
+    "math-q-6f919c3d6711febe1854.beat.3": {
+      "text": "Exam trick: draw mental arcs connecting the three mirrored pairs across the diagonal, read off each signed value, and then sum them cleanly."
+    },
+    "math-q-d89a6ae9ffe4ac7efc00.prompt": {
+      "text": "Question seventy three, twenty twenty five paper. Matrix A is symmetric with 6 x matching 12, 2 x matching 4, and 4 y matching 8 x. Find 2 x plus y. Three seconds."
+    },
+    "math-q-d89a6ae9ffe4ac7efc00.reveal": {
+      "text": "Answer: Option D, 8, from x equals 2 and y equals 4."
+    },
+    "math-q-d89a6ae9ffe4ac7efc00.beat.0": {
+      "text": "Equate the first two mirror pairs: 6x equals 12 gives x equals 2, and checking 2x equals 4 also gives x equals 2."
+    },
+    "math-q-d89a6ae9ffe4ac7efc00.beat.1": {
+      "text": "From the third mirror pair, 4y equals 8x, so y equals 2x. Plugging in x equals 2 gives y equals 4."
+    },
+    "math-q-d89a6ae9ffe4ac7efc00.beat.2": {
+      "text": "Finally compute 2x plus y: 2 times 2 plus 4 equals 8, Option D."
+    },
+    "math-q-d89a6ae9ffe4ac7efc00.beat.3": {
+      "text": "Exam trick: notice entry two three equals entry three two directly says 2x equals 4! And 4y equals 8x means y equals 2x equals 4, so 2x plus y is 4 plus 4 equals 8 without even finding x!"
+    },
+    "math-q-6e1a0bea5143555f8e20.prompt": {
+      "text": "Question seventy four, twenty twenty six paper, all three sets. If this 3 by 3 matrix with upper entries a, b, c and lower entries minus 1, 0, 5 is symmetric, find 3 a plus b plus c. Three seconds."
+    },
+    "math-q-6e1a0bea5143555f8e20.reveal": {
+      "text": "Answer: Option A, 2, since 3 times minus 1 plus 0 plus 5 equals 2."
+    },
+    "math-q-6e1a0bea5143555f8e20.beat.0": {
+      "text": "Read a, b, and c straight off their mirror partners below the main diagonal: a equals minus 1, b equals 0, and c equals 5."
+    },
+    "math-q-6e1a0bea5143555f8e20.beat.1": {
+      "text": "Plug into 3 a plus b plus c: 3 times minus 1 plus 0 plus 5 equals minus 3 plus 5, which is 2."
+    },
+    "math-q-6e1a0bea5143555f8e20.beat.2": {
+      "text": "That gives Option A, 2."
+    },
+    "math-q-6e1a0bea5143555f8e20.beat.3": {
+      "text": "Exam trick: in a symmetric 3 by 3 matrix, just read the upper triangle entries directly across the diagonal from the lower triangle, keeping every minus sign intact."
+    },
+    "math-q-268033c1928c94c4aead.prompt": {
+      "text": "Question seventy five, twenty twenty four paper. Matrix A is skew-symmetric, with a on the diagonal and b and c mirroring each other. Find 2 a minus b plus c. Three seconds."
+    },
+    "math-q-268033c1928c94c4aead.reveal": {
+      "text": "Answer: Option A, 0, because diagonal entry a is 0 and mirror pair b plus c is also 0."
+    },
+    "math-q-268033c1928c94c4aead.beat.0": {
+      "text": "First use the diagonal rule: every diagonal entry of a skew-symmetric matrix must be zero, so a equals 0."
+    },
+    "math-q-268033c1928c94c4aead.beat.1": {
+      "text": "Now look at b and c: they are mirror partners across the main diagonal! In a skew-symmetric matrix, b equals minus c, so b plus c equals 0, even though we never know b or c individually!"
+    },
+    "math-q-268033c1928c94c4aead.beat.2": {
+      "text": "Substitute a equals 0 and b plus c equals 0 into 2 a minus b plus c: 2 times 0 minus 0 equals 0, Option A."
+    },
+    "math-q-268033c1928c94c4aead.beat.3": {
+      "text": "Exam trick: never panic if two unknowns mirror each other in a skew-symmetric matrix! Their sum a i j plus a j i is ALWAYS zero, and every diagonal entry is ALWAYS zero."
+    },
+    "math-q-d8bc54d12c709d1b67d9.prompt": {
+      "text": "Question seventy six, twenty twenty three paper, two sets. Express the matrix 2, 0, 5, 4 as P plus Q, where P is symmetric and Q is skew-symmetric. Find Q. Watch the signs! Three seconds."
+    },
+    "math-q-d8bc54d12c709d1b67d9.reveal": {
+      "text": "Answer: Option B, row one 0, minus 5 by 2 and row two 5 by 2, 0."
+    },
+    "math-q-d8bc54d12c709d1b67d9.beat.0": {
+      "text": "First, since Q is skew-symmetric, its main diagonal must be all zeros, which immediately eliminates Options A and D! And the skew-symmetric part is Q equals half of A minus A transpose."
+    },
+    "math-q-d8bc54d12c709d1b67d9.beat.1": {
+      "text": "Subtract A transpose from A: entry one two is 0 minus 5, which is minus 5, and entry two one is 5 minus 0, which is plus 5."
+    },
+    "math-q-d8bc54d12c709d1b67d9.beat.2": {
+      "text": "Dividing by 2 gives row one 0, minus 5 by 2, and row two 5 by 2, 0. That matches Option B."
+    },
+    "math-q-d8bc54d12c709d1b67d9.beat.3": {
+      "text": "Exam trick: zero diagonal kills Options A and D instantly, and computing just one entry q12 equals 0 minus 5 over 2, which is minus 5 by 2, locks Option B in three seconds!"
+    },
+    "math-q-fbfcd35a820d2b188c6a.prompt": {
+      "text": "Question seventy seven, twenty twenty four paper. For any square matrix A, what type of matrix is A minus A transpose always? Three seconds."
+    },
+    "math-q-fbfcd35a820d2b188c6a.reveal": {
+      "text": "Answer: Option C, a skew symmetric matrix, since its transpose equals its negative."
+    },
+    "math-q-fbfcd35a820d2b188c6a.beat.0": {
+      "text": "To classify A minus A transpose, take its transpose. By linearity, the transpose of A minus A transpose equals A transpose minus A double transpose."
+    },
+    "math-q-fbfcd35a820d2b188c6a.beat.1": {
+      "text": "Since A double transpose is A, we get A transpose minus A, which equals minus of A minus A transpose, or minus P."
+    },
+    "math-q-fbfcd35a820d2b188c6a.beat.2": {
+      "text": "Because P transpose equals minus P, A minus A transpose is ALWAYS a skew-symmetric matrix, Option C."
+    },
+    "math-q-fbfcd35a820d2b188c6a.beat.3": {
+      "text": "Exam trick: lock in NCERT Theorem 1 as a matched pair: for any square matrix A, A plus A transpose is always symmetric, and A minus A transpose is always skew-symmetric."
+    },
+    "math-q-114b8665ecc5cccc1626.prompt": {
+      "text": "Question seventy eight, twenty twenty six paper. For any square matrix A with real entries, if A plus A transpose is a symmetric matrix, which statement follows? Three seconds."
+    },
+    "math-q-114b8665ecc5cccc1626.reveal": {
+      "text": "Answer: Option B, A minus A transpose is a skew symmetric matrix."
+    },
+    "math-q-114b8665ecc5cccc1626.beat.0": {
+      "text": "First realize that A plus A transpose is symmetric for EVERY square matrix A, symmetric or not! So Options C and D are immediately false."
+    },
+    "math-q-114b8665ecc5cccc1626.beat.1": {
+      "text": "Take A equals 1, 2, 3, 4: A plus A transpose is symmetric, yet A itself is neither symmetric nor skew-symmetric!"
+    },
+    "math-q-114b8665ecc5cccc1626.beat.2": {
+      "text": "Meanwhile, A minus A transpose ALWAYS has transpose equal to its negative, so Option B is always true."
+    },
+    "math-q-114b8665ecc5cccc1626.beat.3": {
+      "text": "Exam trick: when a question says 'if A plus A transpose is symmetric', recognize that this holds for EVERY square matrix, so A itself does not have to be symmetric or skew-symmetric."
+    },
+    "math-q-a8e7f11ec8481d35c9d8.prompt": {
+      "text": "Question seventy nine, twenty twenty five paper, all three sets. The sum of two skew-symmetric matrices of the same order is always what kind of matrix? Three seconds."
+    },
+    "math-q-a8e7f11ec8481d35c9d8.reveal": {
+      "text": "Answer: Option A, a skew-symmetric matrix, since A plus B whole transpose equals minus of A plus B."
+    },
+    "math-q-a8e7f11ec8481d35c9d8.beat.0": {
+      "text": "We are given that A and B are both skew-symmetric, meaning A transpose equals minus A and B transpose equals minus B."
+    },
+    "math-q-a8e7f11ec8481d35c9d8.beat.1": {
+      "text": "Take the transpose of A plus B: by linearity, that equals A transpose plus B transpose, which becomes minus A minus B, or minus of A plus B."
+    },
+    "math-q-a8e7f11ec8481d35c9d8.beat.2": {
+      "text": "Since A plus B transpose equals minus of A plus B, their sum is ALWAYS skew-symmetric, Option A."
+    },
+    "math-q-a8e7f11ec8481d35c9d8.beat.3": {
+      "text": "Exam trick: any linear combination, sum, difference, or scalar multiple of skew-symmetric matrices stays skew-symmetric, and the same goes for symmetric matrices!"
+    },
+    "math-q-98569ca129e18bc7536d.prompt": {
+      "text": "Question eighty, twenty twenty six paper. If A and B are skew-symmetric matrices of the same order, which of AB, AB plus BA, A plus B squared, or A minus B is also skew-symmetric? Three seconds."
+    },
+    "math-q-98569ca129e18bc7536d.reveal": {
+      "text": "Answer: Option D, A minus B. Every quadratic expression flips to symmetric because two minus signs make a plus."
+    },
+    "math-q-98569ca129e18bc7536d.beat.0": {
+      "text": "Test Option D first: A minus B whole transpose is A transpose minus B transpose, which equals minus A plus B, or minus of A minus B. That is definitely skew-symmetric!"
+    },
+    "math-q-98569ca129e18bc7536d.beat.1": {
+      "text": "Check Options B and C: in both AB plus BA and A plus B whole squared, two minus signs multiply to give a plus sign, making BOTH of them symmetric, not skew-symmetric!"
+    },
+    "math-q-98569ca129e18bc7536d.beat.2": {
+      "text": "And AB transpose equals plus BA, which is neither symmetric nor skew-symmetric in general. Only Option D, A minus B, works."
+    },
+    "math-q-98569ca129e18bc7536d.beat.3": {
+      "text": "Exam trick: count the degree! Linear expressions like A plus B or A minus B pull out one minus sign and stay skew-symmetric, while quadratic expressions like A plus B squared or AB plus BA multiply two minus signs to become symmetric!"
+    },
+    "math-q-399bfe2dbc789b2b6eda.prompt": {
+      "text": "Question eighty one, twenty twenty four paper, two sets. If A and B are two skew-symmetric matrices, what kind of matrix is AB plus BA? Watch the two minus signs! Three seconds."
+    },
+    "math-q-399bfe2dbc789b2b6eda.reveal": {
+      "text": "Answer: Option B, a symmetric matrix, because minus times minus makes both terms positive."
+    },
+    "math-q-399bfe2dbc789b2b6eda.beat.0": {
+      "text": "Take the transpose of AB plus BA: applying the reversal law to each product gives B transpose A transpose plus A transpose B transpose."
+    },
+    "math-q-399bfe2dbc789b2b6eda.beat.1": {
+      "text": "Replace A transpose with minus A and B transpose with minus B. Minus times minus turns both terms positive, giving BA plus AB, which equals AB plus BA since addition is commutative!"
+    },
+    "math-q-399bfe2dbc789b2b6eda.beat.2": {
+      "text": "Since the transpose brings back the exact same matrix, AB plus BA is a symmetric matrix, Option B."
+    },
+    "math-q-399bfe2dbc789b2b6eda.beat.3": {
+      "text": "Exam trick: whether A and B are both symmetric OR both skew-symmetric, two matching signs always multiply to plus! So AB plus BA is always symmetric, and AB minus BA is always skew-symmetric."
+    },
+    "math-q-9acd0deb5bc354a4187c.prompt": {
+      "text": "Question eighty two, twenty twenty six paper, all three sets. If A and B are skew-symmetric matrices of the same order, what type of matrix is AB transpose plus BA transpose? Three seconds."
+    },
+    "math-q-9acd0deb5bc354a4187c.reveal": {
+      "text": "Answer: Option A, a symmetric matrix, because it has the exact form X plus X transpose."
+    },
+    "math-q-9acd0deb5bc354a4187c.beat.0": {
+      "text": "Take the transpose of AB transpose plus BA transpose directly using the reversal law: we get B double transpose times A transpose, plus A double transpose times B transpose."
+    },
+    "math-q-9acd0deb5bc354a4187c.beat.1": {
+      "text": "Because double transpose cancels out, this simplifies straight to BA transpose plus AB transpose, which is identical to AB transpose plus BA transpose! It is symmetric for ANY two square matrices!"
+    },
+    "math-q-9acd0deb5bc354a4187c.beat.2": {
+      "text": "You can also verify by substituting B transpose equals minus B and A transpose equals minus A: you get minus of AB plus BA, and the negative of a symmetric matrix is still symmetric, Option A."
+    },
+    "math-q-9acd0deb5bc354a4187c.beat.3": {
+      "text": "Exam trick: spot the hidden pattern! Put X equal to AB transpose; then X transpose is BA transpose! So AB transpose plus BA transpose is literally X plus X transpose, which is ALWAYS symmetric!"
+    },
+    "math-q-6b4cf656a1b95c6d457f.prompt": {
+      "text": "Question eighty three, twenty twenty three paper, all three sets. A and B are skew-symmetric matrices of the same order. Under what condition is their product AB symmetric? Watch the double negative! Three seconds."
+    },
+    "math-q-6b4cf656a1b95c6d457f.reveal": {
+      "text": "Answer: Option C, AB equals BA, because B transpose A transpose equals minus B times minus A, which is plus BA."
+    },
+    "math-q-6b4cf656a1b95c6d457f.beat.0": {
+      "text": "To test when AB is symmetric, take the transpose of AB. By the reversal law, AB whole transpose equals B transpose A transpose."
+    },
+    "math-q-6b4cf656a1b95c6d457f.beat.1": {
+      "text": "Substitute A transpose equals minus A and B transpose equals minus B. The two minus signs cancel, giving plus BA."
+    },
+    "math-q-6b4cf656a1b95c6d457f.beat.2": {
+      "text": "For AB to be symmetric, AB transpose must equal AB, which happens if and only if BA equals AB. That is Option C."
+    },
+    "math-q-6b4cf656a1b95c6d457f.beat.3": {
+      "text": "Exam trap: students often pick AB equals minus BA because A and B are skew-symmetric. Remember the two minus signs cancel to plus, so AB is symmetric if and only if AB equals plus BA!"
+    },
+    "math-q-e1021ef65c8ae874782f.prompt": {
+      "text": "Question eighty four, twenty twenty six paper. If A and B are symmetric matrices of the same order, which of these four expressions is a skew-symmetric matrix? Three seconds."
+    },
+    "math-q-e1021ef65c8ae874782f.reveal": {
+      "text": "Answer: Option D, AB minus BA, because transposing flips it to BA minus AB."
+    },
+    "math-q-e1021ef65c8ae874782f.beat.0": {
+      "text": "Quickly check Options A, B, and C: since A and B are symmetric, A squared and B squared are symmetric, so their sum and difference stay symmetric, and AB plus BA also stays symmetric."
+    },
+    "math-q-e1021ef65c8ae874782f.beat.1": {
+      "text": "Now take the transpose of AB minus BA: by the reversal law it becomes B transpose A transpose minus A transpose B transpose, which equals BA minus AB."
+    },
+    "math-q-e1021ef65c8ae874782f.beat.2": {
+      "text": "Factor out minus 1: BA minus AB equals minus of AB minus BA. So AB minus BA is skew-symmetric, Option D."
+    },
+    "math-q-e1021ef65c8ae874782f.beat.3": {
+      "text": "Exam trick: lock in the NCERT golden pair for symmetric A and B: AB plus BA is symmetric, while the commutator AB minus BA is ALWAYS skew-symmetric."
+    },
+    "math-q-1917c194bcc66273c4d2.prompt": {
+      "text": "Question eighty five, twenty twenty six paper. If A and B are symmetric matrices of the same order, what type of matrix is AB minus BA? Three seconds."
+    },
+    "math-q-1917c194bcc66273c4d2.reveal": {
+      "text": "Answer: Option D, a skew symmetric matrix."
+    },
+    "math-q-1917c194bcc66273c4d2.beat.0": {
+      "text": "Let P equal AB minus BA. Taking the transpose gives B transpose A transpose minus A transpose B transpose."
+    },
+    "math-q-1917c194bcc66273c4d2.beat.1": {
+      "text": "Using symmetry of A and B gives BA minus AB, which is minus P. Notice AB minus BA is NOT zero in general because symmetric matrices do not have to commute!"
+    },
+    "math-q-1917c194bcc66273c4d2.beat.2": {
+      "text": "Since P transpose equals minus P, AB minus BA is a skew symmetric matrix, Option D."
+    },
+    "math-q-1917c194bcc66273c4d2.beat.3": {
+      "text": "Exam trap: never pick Zero matrix here! Two symmetric matrices do not commute in general, so AB minus BA is usually non-zero and skew-symmetric."
+    },
+    "math-q-61e98fb2593cd9076a77.prompt": {
+      "text": "Question eighty six, twenty twenty five paper. For any two square matrices A and B of the same order, what type of matrix is AB transpose minus BA transpose? Three seconds."
+    },
+    "math-q-61e98fb2593cd9076a77.reveal": {
+      "text": "Answer: Option B, a skew-symmetric matrix, since it has the exact form X minus X transpose."
+    },
+    "math-q-61e98fb2593cd9076a77.beat.0": {
+      "text": "Notice A and B are just general square matrices with no symmetry assumed. Simply take the transpose of AB transpose minus BA transpose directly."
+    },
+    "math-q-61e98fb2593cd9076a77.beat.1": {
+      "text": "Applying the reversal law and canceling double transposes turns the first term into BA transpose and the second term into AB transpose, giving BA transpose minus AB transpose."
+    },
+    "math-q-61e98fb2593cd9076a77.beat.2": {
+      "text": "Factoring out minus 1 gives minus of AB transpose minus BA transpose, so it is ALWAYS a skew-symmetric matrix, Option B."
+    },
+    "math-q-61e98fb2593cd9076a77.beat.3": {
+      "text": "Exam trick: call AB transpose X! Then BA transpose is X transpose, so AB transpose minus BA transpose is literally X minus X transpose, which is always skew-symmetric."
+    },
+    "math-q-90c7e8bdfb9432b5ee4f.prompt": {
+      "text": "Question eighty seven, twenty twenty six paper. If A is symmetric and B is any matrix of the same order, what type of matrix is B A B transpose? Three seconds."
+    },
+    "math-q-90c7e8bdfb9432b5ee4f.reveal": {
+      "text": "Answer: Option C, a symmetric matrix, because sandwiching A between B and B transpose preserves A's symmetry."
+    },
+    "math-q-90c7e8bdfb9432b5ee4f.beat.0": {
+      "text": "Apply the three-factor reversal law to B A B transpose: reverse from right to left to get B double transpose, times A transpose, times B transpose."
+    },
+    "math-q-90c7e8bdfb9432b5ee4f.beat.1": {
+      "text": "Cancel double transpose on B and use A transpose equals A: we land right back on B A B transpose! Notice B does not need to be symmetric at all!"
+    },
+    "math-q-90c7e8bdfb9432b5ee4f.beat.2": {
+      "text": "Since B A B transpose equals its own transpose, it is ALWAYS a symmetric matrix, Option C."
+    },
+    "math-q-90c7e8bdfb9432b5ee4f.beat.3": {
+      "text": "Exam trick: remember the sandwich rule! Both B transpose A B and B A B transpose ALWAYS copy the symmetry type of the middle matrix A, regardless of what B is!"
+    },
+    "math-q-e82036c2113743924a47.prompt": {
+      "text": "Question eighty eight, twenty twenty three paper, all three sets. For A equals cos x, sin x, minus sin x, cos x, find x in zero to pi by two when A plus A transpose equals root 3 I. Three seconds."
+    },
+    "math-q-e82036c2113743924a47.reveal": {
+      "text": "Answer: Option B, pi by 6, since 2 cos x equals root 3 gives cos x equals root 3 by 2."
+    },
+    "math-q-e82036c2113743924a47.beat.0": {
+      "text": "Add A and A transpose: the off-diagonal sine terms cancel cleanly to zero, leaving 2 cos x down the main diagonal."
+    },
+    "math-q-e82036c2113743924a47.beat.1": {
+      "text": "Equate this to root 3 times I: 2 cos x equals root 3, so cos x equals root 3 by 2."
+    },
+    "math-q-e82036c2113743924a47.beat.2": {
+      "text": "On zero to pi by two, cosine equals root 3 by 2 at 30 degrees, which is pi by 6, Option B."
+    },
+    "math-q-e82036c2113743924a47.beat.3": {
+      "text": "Exam trick: whenever off-diagonals are opposites like sin x and minus sin x, A plus A transpose simply doubles the diagonal! Just set 2 cos x equal to root 3 and solve in five seconds."
+    },
+    "math-q-dd249a247ed75e328ae2.prompt": {
+      "text": "Question eighty nine, twenty twenty six paper. For A equals cos x, minus sin x, sin x, cos x, if A plus A transpose equals I on zero to pi by two, find x. Three seconds."
+    },
+    "math-q-dd249a247ed75e328ae2.reveal": {
+      "text": "Answer: Option C, pi by 3, since 2 cos x equals 1 gives cos x equals one half."
+    },
+    "math-q-dd249a247ed75e328ae2.beat.0": {
+      "text": "Adding A and A transpose cancels the opposite sine entries and leaves 2 cos x on the main diagonal."
+    },
+    "math-q-dd249a247ed75e328ae2.beat.1": {
+      "text": "Equating to the identity matrix I gives 2 cos x equals 1, so cos x equals 1 by 2."
+    },
+    "math-q-dd249a247ed75e328ae2.beat.2": {
+      "text": "In zero to pi by two, cosine equals one half at 60 degrees, which is pi by 3, Option C."
+    },
+    "math-q-dd249a247ed75e328ae2.beat.3": {
+      "text": "Exam trick: this is literally NCERT Exercise 3.3 Question 12. Just double the diagonal to get 2 cos x equals 1, giving cos x equals one half, so x is pi by 3."
+    },
+    "math-q-e1cea64350c30ddec51a.prompt": {
+      "text": "Question ninety, twenty twenty six paper. Look closely at the diagonal: half cos x, minus sin x, sin x, half cos x! If A plus A transpose equals I, find x in minus pi by two to pi by two. Three seconds."
+    },
+    "math-q-e1cea64350c30ddec51a.reveal": {
+      "text": "Answer: Option C, 0, because half cos x plus half cos x equals cos x equals 1."
+    },
+    "math-q-e1cea64350c30ddec51a.beat.0": {
+      "text": "Watch out! Do not auto-pilot into pi by 3! Here each diagonal entry has a factor of one half, so half cos x plus half cos x equals plain cos x!"
+    },
+    "math-q-e1cea64350c30ddec51a.beat.1": {
+      "text": "Equating A plus A transpose to the identity matrix I gives cos x equals 1."
+    },
+    "math-q-e1cea64350c30ddec51a.beat.2": {
+      "text": "On minus pi by two to pi by two, cosine equals 1 uniquely at x equals 0, Option C."
+    },
+    "math-q-e1cea64350c30ddec51a.beat.3": {
+      "text": "Exam trap: CBSE planted pi by 3 in Option B specifically for students who memorized NCERT Exercise 3.3 without noticing the one half in front of cos x!"
+    },
+    "math-q-c08b1769647c82dafba6.prompt": {
+      "text": "Question ninety one, twenty twenty six paper. Watch the diagonal! Matrix A has sine theta on the diagonal and cos theta, minus cos theta off it. If A plus A transpose equals I, find theta. Three seconds."
+    },
+    "math-q-c08b1769647c82dafba6.reveal": {
+      "text": "Answer: Option B, pi by 6, because 2 sine theta equals 1 gives sine theta equals one half."
+    },
+    "math-q-c08b1769647c82dafba6.beat.0": {
+      "text": "Look closely at the main diagonal: here sine theta is on the diagonal and opposite cosines cancel off the diagonal! Adding A and A transpose gives 2 sine theta on the diagonal."
+    },
+    "math-q-c08b1769647c82dafba6.beat.1": {
+      "text": "Equating to I gives 2 sine theta equals 1, so sine theta equals 1 by 2."
+    },
+    "math-q-c08b1769647c82dafba6.beat.2": {
+      "text": "Among the options, sine equals one half at pi by 6, which is 30 degrees, Option B."
+    },
+    "math-q-c08b1769647c82dafba6.beat.3": {
+      "text": "Exam trap: CBSE swapped sine onto the diagonal so that 2 sine theta equals 1 gives pi by 6 instead of pi by 3. Always check which trig function sits on the diagonal!"
+    },
+    "math-q-d6c75f5f1304fdb0ad76.prompt": {
+      "text": "Question ninety two, twenty twenty four paper. For A equals tan x, 1, minus 1, tan x, if A plus A transpose equals 2 root 3 I, find x in zero to pi by two. Three seconds."
+    },
+    "math-q-d6c75f5f1304fdb0ad76.reveal": {
+      "text": "Answer: Option C, pi by 3, since 2 tan x equals 2 root 3 gives tan x equals root 3."
+    },
+    "math-q-d6c75f5f1304fdb0ad76.beat.0": {
+      "text": "Add A and A transpose: plus 1 and minus 1 cancel off the diagonal, leaving 2 tan x on the main diagonal."
+    },
+    "math-q-d6c75f5f1304fdb0ad76.beat.1": {
+      "text": "Equating to 2 root 3 times I gives 2 tan x equals 2 root 3, so tan x equals root 3."
+    },
+    "math-q-d6c75f5f1304fdb0ad76.beat.2": {
+      "text": "In zero to pi by two, tangent equals root 3 at 60 degrees, which is pi by 3, Option C."
+    },
+    "math-q-d6c75f5f1304fdb0ad76.beat.3": {
+      "text": "Exam trick: double the diagonal entry straight away to get 2 tan x equals 2 root 3, cancel the 2s, and recall tan of pi by 3 equals root 3."
+    },
+    "math-q-7b5158deab86d8653ab6.prompt": {
+      "text": "Question ninety three, twenty twenty six paper. For A equals tan x, cot x, minus cot x, tan x, if A plus A transpose equals 2 I, find x in zero to pi by two. Three seconds."
+    },
+    "math-q-7b5158deab86d8653ab6.reveal": {
+      "text": "Answer: Option C, pi by 4, since 2 tan x equals 2 gives tan x equals 1."
+    },
+    "math-q-7b5158deab86d8653ab6.beat.0": {
+      "text": "Add A and A transpose: cot x and minus cot x cancel completely off the diagonal, leaving 2 tan x times I."
+    },
+    "math-q-7b5158deab86d8653ab6.beat.1": {
+      "text": "Setting 2 tan x equal to 2 gives tan x equals 1."
+    },
+    "math-q-7b5158deab86d8653ab6.beat.2": {
+      "text": "On zero to pi by two, tangent equals 1 at 45 degrees, which is pi by 4, Option C."
+    },
+    "math-q-7b5158deab86d8653ab6.beat.3": {
+      "text": "Exam trick: across all six board versions of this trig matrix question, the opposite off-diagonals always cancel, so just solve 2 times the diagonal entry equals the constant on the right!"
+    },
+    "math-q-aae09c8b10d3328b3a7c.prompt": {
+      "text": "Question ninety four, twenty twenty four paper, all three sets. If A is the diagonal matrix 2, 3, 5, what is A inverse? Watch out for those sneaky 30 factors! Three seconds."
+    },
+    "math-q-aae09c8b10d3328b3a7c.reveal": {
+      "text": "Answer: Option A, diagonal 1 by 2, 1 by 3, 1 by 5, with no extra 1 by 30 factor."
+    },
+    "math-q-aae09c8b10d3328b3a7c.beat.0": {
+      "text": "You do not need any cofactors or adjoints here! Multiplying diagonal 2, 3, 5 by diagonal 1 by 2, 1 by 3, 1 by 5 gives 1, 1, 1 on the diagonal, which is right on I!"
+    },
+    "math-q-aae09c8b10d3328b3a7c.beat.1": {
+      "text": "Checking with the adjoint formula confirms it: determinant A is 30, and adjoint A is diagonal 15, 10, 6. Dividing by 30 cancels down to diagonal half, one third, one fifth!"
+    },
+    "math-q-aae09c8b10d3328b3a7c.beat.2": {
+      "text": "Notice Options B, C, and D all throw around the determinant 30 as bait. Option A is exact with no extra factor!"
+    },
+    "math-q-aae09c8b10d3328b3a7c.beat.3": {
+      "text": "Exam trick: the inverse of any invertible diagonal matrix is simply the diagonal matrix of reciprocals, with NO extra 1 over determinant factor outside!"
+    },
+    "math-q-7c357a274d0a3cc1dbe5.prompt": {
+      "text": "Question ninety five, twenty twenty five paper, all three sets. If A is the diagonal matrix minus 1, 1, 1, what is A inverse? Watch out for Option B! Three seconds."
+    },
+    "math-q-7c357a274d0a3cc1dbe5.reveal": {
+      "text": "Answer: Option D, diagonal minus 1, 1, 1, which is A itself because A squared equals I."
+    },
+    "math-q-7c357a274d0a3cc1dbe5.beat.0": {
+      "text": "Apply the diagonal inverse rule right away: the reciprocal of minus 1 is minus 1, and the reciprocal of 1 is 1. So A inverse is diagonal minus 1, 1, 1!"
+    },
+    "math-q-7c357a274d0a3cc1dbe5.beat.1": {
+      "text": "Verify by multiplying A by itself: minus 1 squared is 1, giving the identity matrix I! Whenever A squared equals I, A is its own inverse."
+    },
+    "math-q-7c357a274d0a3cc1dbe5.beat.2": {
+      "text": "Watch Option B: multiplying A by minus A gives minus I, not I! Option D keeps the exact signs minus 1, 1, 1."
+    },
+    "math-q-7c357a274d0a3cc1dbe5.beat.3": {
+      "text": "Exam trap: do not confuse A inverse with minus A! The reciprocal of minus 1 is still minus 1, so diagonal matrices made of plus and minus 1 are ALWAYS their own inverses."
+    },
+    "math-q-829f15c04c3aff316a9d.prompt": {
+      "text": "Question ninety six, twenty twenty six paper, all three sets. For an invertible square matrix A, what is 3 A whole inverse equal to? Don't mix it up with determinant rules! Three seconds."
+    },
+    "math-q-829f15c04c3aff316a9d.reveal": {
+      "text": "Answer: Option C, one third A inverse, because 3 A times one third A inverse equals I."
+    },
+    "math-q-829f15c04c3aff316a9d.beat.0": {
+      "text": "By definition, the inverse of 3 A is the unique matrix that multiplies 3 A to produce the identity matrix I."
+    },
+    "math-q-829f15c04c3aff316a9d.beat.1": {
+      "text": "Test one third A inverse: 3 times one third equals 1, and A times A inverse equals I, giving I cleanly! Notice we do not even need to know the order of A."
+    },
+    "math-q-829f15c04c3aff316a9d.beat.2": {
+      "text": "Do not confuse this with the determinant rule where k pulls out as k to the n! For matrix inverses, a scalar k ALWAYS pulls out as plain 1 over k, giving Option C."
+    },
+    "math-q-829f15c04c3aff316a9d.beat.3": {
+      "text": "Exam trap: keep the three scalar rules separate! Transpose gives k A transpose, inverse gives 1 by k times A inverse, and only determinant raises k to the power n."
+    },
+    "math-q-213258daa83f94657707.prompt": {
+      "text": "Question ninety seven, twenty twenty four paper, all three sets. Given A inverse equals 1 by 7 times the 2 by 2 matrix 2, 1, minus 3, 2, find matrix A. Watch the factor of 7! Three seconds."
+    },
+    "math-q-213258daa83f94657707.reveal": {
+      "text": "Answer: Option B, row one 2, minus 1 and row two 3, 2, because the 7 cancels the determinant 7."
+    },
+    "math-q-213258daa83f94657707.beat.0": {
+      "text": "Call the inner matrix M, so A inverse equals 1 by 7 times M. Inverting both sides gives A equals 7 times M inverse."
+    },
+    "math-q-213258daa83f94657707.beat.1": {
+      "text": "Find M inverse using the 2 by 2 rule: determinant of M is 4 minus negative 3, which is 7! Swapping the diagonal and flipping off-diagonal signs gives 1 by 7 times 2, minus 1, 3, 2."
+    },
+    "math-q-213258daa83f94657707.beat.2": {
+      "text": "Now multiply by 7: the 7 and 1 by 7 cancel out cleanly, leaving A equals row one 2, minus 1 and row two 3, 2. That is Option B!"
+    },
+    "math-q-213258daa83f94657707.beat.3": {
+      "text": "Exam trick: notice all four options have the exact same matrix, differing only by the outside number! Just check entry one one of A times A inverse: 4 plus 3 is 7, divided by 7 is already 1, so the outside multiplier must be 1, Option B!"
+    },
+    "math-q-50cfce92aca78a40bc93.prompt": {
+      "text": "Question ninety eight, twenty twenty three paper, two sets. If a square matrix A satisfies A squared minus A plus I equals zero, what is A inverse? Watch the sign! Three seconds."
+    },
+    "math-q-50cfce92aca78a40bc93.reveal": {
+      "text": "Answer: Option C, I minus A, since A times I minus A equals I."
+    },
+    "math-q-50cfce92aca78a40bc93.beat.0": {
+      "text": "Move A squared and minus A to the right side: I equals A minus A squared, which factors cleanly as A times I minus A."
+    },
+    "math-q-50cfce92aca78a40bc93.beat.1": {
+      "text": "Since A times I minus A equals I, A inverse is directly I minus A! Equivalently, multiplying the original equation by A inverse gives A minus I plus A inverse equals zero, so A inverse equals I minus A."
+    },
+    "math-q-50cfce92aca78a40bc93.beat.2": {
+      "text": "Watch Option D carefully! A times A minus I gives minus I, not plus I. Option C, I minus A, is exact."
+    },
+    "math-q-50cfce92aca78a40bc93.beat.3": {
+      "text": "Exam trick: always double-check the sign by checking whether A times your answer equals plus I, not minus I. Here A minus A squared equals plus I, locking Option C."
+    },
+    "math-q-93e4548bb1f878535e96.prompt": {
+      "text": "Question ninety nine, twenty twenty three paper, all three sets. Given A squared minus 3 A plus I equals zero and A inverse equals x A plus y I, find x plus y. Three seconds."
+    },
+    "math-q-93e4548bb1f878535e96.reveal": {
+      "text": "Answer: Option B, 2, because A inverse equals minus A plus 3 I, giving minus 1 plus 3 equals 2."
+    },
+    "math-q-93e4548bb1f878535e96.beat.0": {
+      "text": "Multiply the entire equation A squared minus 3 A plus I equals zero by A inverse: we get A minus 3 I plus A inverse equals zero."
+    },
+    "math-q-93e4548bb1f878535e96.beat.1": {
+      "text": "Isolate A inverse on the left: A inverse equals minus 1 times A plus 3 I. Comparing with x A plus y I gives x equals minus 1 and y equals 3."
+    },
+    "math-q-93e4548bb1f878535e96.beat.2": {
+      "text": "Adding them gives x plus y equals minus 1 plus 3, which equals 2, Option B."
+    },
+    "math-q-93e4548bb1f878535e96.beat.3": {
+      "text": "Exam trick: rewrite the equation with plus I isolated first: 3 A minus A squared equals I, so A times 3 I minus A equals I! Reading off minus 1 plus 3 gives 2 with zero sign errors."
+    },
+    "math-q-b33c5a39cd3b8829c1cb.prompt": {
+      "text": "Question one hundred, twenty twenty six paper, all three sets. If A squared equals 4 A plus 3 I and A inverse equals x A plus y I, find x plus y. Watch the factor of 3! Three seconds."
+    },
+    "math-q-b33c5a39cd3b8829c1cb.reveal": {
+      "text": "Answer: Option A, minus 1, since A inverse equals one third A minus four thirds I."
+    },
+    "math-q-b33c5a39cd3b8829c1cb.beat.0": {
+      "text": "Multiply A squared equals 4 A plus 3 I through by A inverse: every power drops by one, giving A equals 4 I plus 3 A inverse."
+    },
+    "math-q-b33c5a39cd3b8829c1cb.beat.1": {
+      "text": "Subtract 4 I and divide both sides by 3: A inverse equals 1 by 3 times A minus 4 by 3 times I."
+    },
+    "math-q-b33c5a39cd3b8829c1cb.beat.2": {
+      "text": "Adding x equals 1 by 3 and y equals minus 4 by 3 gives minus 3 by 3, which simplifies cleanly to minus 1, Option A."
+    },
+    "math-q-b33c5a39cd3b8829c1cb.beat.3": {
+      "text": "Exam trick: move 4 A left to get A squared minus 4 A equals 3 I, so A inverse is A minus 4 I divided by 3! Summing the coefficients 1 minus 4 over 3 gives minus 1 instantly."
+    },
+    "math-q-ca434bb66c7327270a04.prompt": {
+      "text": "Question one hundred one, twenty twenty four paper, all three sets. Given a 3 by 3 matrix and its inverse containing an unknown lambda at entry two two, find lambda without computing the full inverse! Three seconds."
+    },
+    "math-q-ca434bb66c7327270a04.reveal": {
+      "text": "Answer: Option D, lambda equals 4, straight from Row 2 times Column 2 equals 1."
+    },
+    "math-q-ca434bb66c7327270a04.beat.0": {
+      "text": "Never waste three minutes computing cofactors of a 3 by 3 matrix! Since A times A inverse equals I, pick the simplest dot product that hits lambda!"
+    },
+    "math-q-ca434bb66c7327270a04.beat.1": {
+      "text": "Row 2 of A is minus 1, 1, 0, and Column 2 of A inverse is 3, lambda, 3. Their dot product must equal entry two two of I, which is 1!"
+    },
+    "math-q-ca434bb66c7327270a04.beat.2": {
+      "text": "That gives minus 3 plus lambda equals 1, so lambda equals 4 in one single line! Cross-checking Row 1 times Column 2 gives 21 minus 12 minus 9 equals 0. Option D is locked."
+    },
+    "math-q-ca434bb66c7327270a04.beat.3": {
+      "text": "Exam trick: whenever an MCQ gives both A and A inverse with one missing letter, pick the row with the most zeros and take a single dot product with the column containing the unknown!"
+    },
+    "math-q-f5f3a836301c78a8879f.prompt": {
+      "text": "Question one hundred two, twenty twenty four paper, Set 3. Given 3 by 3 matrices A and B with a factor of one third in front of B, if AB equals I, find lambda. Look closely, there is a famous CBSE concession here! Three seconds."
+    },
+    "math-q-f5f3a836301c78a8879f.reveal": {
+      "text": "Official CBSE answer: Option B, minus 2, OR Option C, minus 3 by 2! Let us see why CBSE gave full marks for both."
+    },
+    "math-q-f5f3a836301c78a8879f.beat.0": {
+      "text": "Watch this famous 2024 board question! Taking Row 1 of A times Column 3 of B set equal to zero gives 4 plus 2 lambda equals 0, so lambda equals minus 2, Option B. Row 2 times Column 3 also gives minus 2!"
+    },
+    "math-q-f5f3a836301c78a8879f.beat.1": {
+      "text": "Wait a second! If a student instead uses Row 3 times Column 3 set equal to 1, they get one third of 9 plus 4 lambda equals 1, so 4 lambda equals minus 6, giving lambda equals minus 3 by 2, Option C!"
+    },
+    "math-q-f5f3a836301c78a8879f.beat.2": {
+      "text": "Here is why: determinant of A is minus 1, so the true inverse of A has NO one third in front of it! Because of that printing error in the paper, CBSE's official marking scheme awarded full marks to BOTH Option B, minus 2, AND Option C, minus 3 by 2!"
+    },
+    "math-q-f5f3a836301c78a8879f.beat.3": {
+      "text": "Exam trick: when finding an unknown in an inverse, setting an off-diagonal entry equal to 0 automatically cancels any outside scalar factor and gives lambda equals minus 2. And remember CBSE granted full credit to both B and C here!"
+    },
+    "math-q-add3118fc88adbc9e946.prompt": {
+      "text": "Question one hundred three, twenty twenty four paper. For this 3 by 3 matrix containing lambda in row two to be invertible, which set of values can lambda take? Three seconds."
+    },
+    "math-q-add3118fc88adbc9e946.reveal": {
+      "text": "Answer: Option D, all real numbers except minus 10, because the determinant is lambda plus 10."
+    },
+    "math-q-add3118fc88adbc9e946.beat.0": {
+      "text": "A square matrix A is invertible if and only if its determinant is not equal to zero. That immediately points toward a set excluding one bad value, like Options C or D!"
+    },
+    "math-q-add3118fc88adbc9e946.beat.1": {
+      "text": "Expand the determinant along Column 3 to use that zero: 1 times minus 2 lambda minus 2, minus 0, plus 3 times 4 plus lambda. That simplifies cleanly to lambda plus 10!"
+    },
+    "math-q-add3118fc88adbc9e946.beat.2": {
+      "text": "For invertibility we need lambda plus 10 not equal to zero, so lambda cannot equal minus 10. Thus lambda belongs to all real numbers except minus 10, Option D."
+    },
+    "math-q-add3118fc88adbc9e946.beat.3": {
+      "text": "Exam trap: always check whether the question asks for singular or invertible! Singular gives a single number, while invertible gives R minus that number, here R minus minus 10."
+    },
+    "math-q-d1d2cf8102ed1b9ff2e6.prompt": {
+      "text": "Question one hundred four, twenty twenty three paper. If determinant of A equals determinant of k A for a square matrix A of order 2, what is the sum of all possible values of k? Three seconds."
+    },
+    "math-q-d1d2cf8102ed1b9ff2e6.reveal": {
+      "text": "Answer: Option D, 0, because k squared equals 1 gives k equals plus 1 and minus 1."
+    },
+    "math-q-d1d2cf8102ed1b9ff2e6.beat.0": {
+      "text": "For a square matrix A of order 2, pulling a scalar k out of the determinant pulls out k from each of the two rows, giving k squared times determinant A."
+    },
+    "math-q-d1d2cf8102ed1b9ff2e6.beat.1": {
+      "text": "Setting k squared determinant A equal to determinant A gives k squared equals 1, so k can be BOTH plus 1 AND minus 1!"
+    },
+    "math-q-d1d2cf8102ed1b9ff2e6.beat.2": {
+      "text": "Adding both roots, plus 1 plus minus 1 equals 0, Option D."
+    },
+    "math-q-d1d2cf8102ed1b9ff2e6.beat.3": {
+      "text": "Exam trap: never forget k equals minus 1 when the order is even! For order 2, k squared equals 1 gives both plus 1 and minus 1, whose sum is 0."
+    },
+    "math-q-eb06744dfa008e7b5810.prompt": {
+      "text": "Question one hundred five, twenty twenty three paper. Let A be a skew-symmetric matrix of order 3 with determinant x. What is 2023 to the power x? Three seconds."
+    },
+    "math-q-eb06744dfa008e7b5810.reveal": {
+      "text": "Answer: Option D, 1, because every odd-order skew-symmetric matrix has determinant 0, and 2023 to the zero is 1."
+    },
+    "math-q-eb06744dfa008e7b5810.beat.0": {
+      "text": "Because A is skew-symmetric of order 3, A transpose equals minus A. Taking determinants on both sides gives determinant A equals minus 1 cubed times determinant A, which is minus determinant A!"
+    },
+    "math-q-eb06744dfa008e7b5810.beat.1": {
+      "text": "Therefore 2 times determinant A equals 0, forcing x equals determinant A equals 0!"
+    },
+    "math-q-eb06744dfa008e7b5810.beat.2": {
+      "text": "Finally compute 2023 to the power x: 2023 to the power 0 equals 1, Option D!"
+    },
+    "math-q-eb06744dfa008e7b5810.beat.3": {
+      "text": "Exam trick: every skew-symmetric matrix of odd order has determinant zero! So any non-zero number raised to the determinant power immediately equals 1."
+    },
+    "math-q-5fc311c55365a672b523.prompt": {
+      "text": "Question one hundred six, twenty twenty four paper, all three sets. If A is a square matrix of order 3 with determinant of adjoint A equal to 8, what is the determinant of A transpose? Three seconds."
+    },
+    "math-q-5fc311c55365a672b523.reveal": {
+      "text": "Answer: Option D, 2 root 2, since determinant A squared equals 8 and transposing does not change the determinant."
+    },
+    "math-q-5fc311c55365a672b523.beat.0": {
+      "text": "For any square matrix of order n, determinant of adjoint A equals determinant A to the power n minus 1. With order 3, that gives determinant A squared equals 8!"
+    },
+    "math-q-5fc311c55365a672b523.beat.1": {
+      "text": "Taking the square root gives determinant A equals plus or minus root 8, which simplifies to plus or minus 2 root 2."
+    },
+    "math-q-5fc311c55365a672b523.beat.2": {
+      "text": "Remember transposing never changes the determinant, so determinant of A transpose equals determinant of A. Among the four choices, 2 root 2 is Option D!"
+    },
+    "math-q-5fc311c55365a672b523.beat.3": {
+      "text": "Exam trick: for a 3 by 3 matrix, determinant of adjoint A is ALWAYS determinant A squared, and transposing leaves determinant unchanged. Just take the square root of 8 to get 2 root 2!"
+    },
+    "math-q-2e8304a291ea50b6a378.prompt": {
+      "text": "Assertion-Reason one, twenty twenty four paper, all three sets. Assertion A: For any symmetric matrix A, B transpose A B is a skew-symmetric matrix. Reason R: A square matrix P is skew-symmetric if P transpose equals minus P. Three seconds."
+    },
+    "math-q-2e8304a291ea50b6a378.reveal": {
+      "text": "Answer: Option D. Assertion A is false because B transpose A B is symmetric, while Reason R is true."
+    },
+    "math-q-2e8304a291ea50b6a378.beat.0": {
+      "text": "Test Reason R first: a square matrix P is skew-symmetric if P transpose equals minus P. That is the exact NCERT definition, so Reason R is true."
+    },
+    "math-q-2e8304a291ea50b6a378.beat.1": {
+      "text": "Now test Assertion A by taking the transpose of B transpose A B: applying the reversal law gives B transpose, times A transpose, times B double transpose. Since A is symmetric, that simplifies right back to B transpose A B!"
+    },
+    "math-q-2e8304a291ea50b6a378.beat.2": {
+      "text": "So B transpose A B is symmetric, NOT skew-symmetric! Assertion A is false while Reason R is true, giving Option D."
+    },
+    "math-q-2e8304a291ea50b6a378.beat.3": {
+      "text": "Exam trick: remember the sandwich rule, B transpose A B always copies A! And whenever Assertion A is false in a CBSE Assertion-Reason question, Option D is the only possible answer."
+    },
+    "math-q-31771babf6b40c3d326b.prompt": {
+      "text": "Assertion-Reason two, twenty twenty four paper, all three sets. Assertion A: Every scalar matrix is a diagonal matrix. Reason R: In a diagonal matrix, all the diagonal elements are 0. Read Reason R slowly! Three seconds."
+    },
+    "math-q-31771babf6b40c3d326b.reveal": {
+      "text": "Answer: Option C. Assertion A is true, while Reason R is false because non-diagonal elements, not diagonal elements, are zero."
+    },
+    "math-q-31771babf6b40c3d326b.beat.0": {
+      "text": "Test Assertion A: a scalar matrix has all non-diagonal elements equal to zero and equal diagonal elements, so it is definitely a diagonal matrix. Assertion A is true."
+    },
+    "math-q-31771babf6b40c3d326b.beat.1": {
+      "text": "Now read Reason R word for word! It says all the DIAGONAL elements are zero, missing the tiny prefix non! In a diagonal matrix, all NON-diagonal elements are zero. So Reason R is false!"
+    },
+    "math-q-31771babf6b40c3d326b.beat.2": {
+      "text": "Assertion A is true and Reason R is false, which locks Option C."
+    },
+    "math-q-31771babf6b40c3d326b.beat.3": {
+      "text": "Exam trap: never speed-read Assertion-Reason definitions! Dropping the single word non-diagonal turns a true statement false, and spotting a false Reason immediately gives Option C."
+    },
+    "math-q-a207427a072b58c7fafb.prompt": {
+      "text": "Assertion-Reason three, twenty twenty five paper, all three sets. Assertion A: A equals diag 3, 5, 2 is a scalar matrix of order 3 by 3. Reason R: If a diagonal matrix has all non-zero elements equal, it is known as a scalar matrix. Three seconds."
+    },
+    "math-q-a207427a072b58c7fafb.reveal": {
+      "text": "Answer: Option D. Assertion A is false because 3, 5, and 2 are unequal, while Reason R is true."
+    },
+    "math-q-a207427a072b58c7fafb.beat.0": {
+      "text": "Check Assertion A first: diag 3, 5, 2 has three different numbers on the main diagonal! Because 3, 5, and 2 are not equal, it is a diagonal matrix, NOT a scalar matrix. So Assertion A is false!"
+    },
+    "math-q-a207427a072b58c7fafb.beat.1": {
+      "text": "Now check Reason R: if a diagonal matrix has all non-zero elements equal, it takes the form k times I, which is a scalar matrix. Reason R is true."
+    },
+    "math-q-a207427a072b58c7fafb.beat.2": {
+      "text": "Assertion A is false and Reason R is true, giving Option D."
+    },
+    "math-q-a207427a072b58c7fafb.beat.3": {
+      "text": "Exam trick: remember the three quick examples: diag 3, 5, 2 is diagonal only, diag 3, 3, 3 is scalar, and diag 1, 1, 1 is identity. Spotting A is false immediately locks Option D."
+    },
+    "math-q-e627d9ea8989bc2a6dca.prompt": {
+      "text": "Assertion-Reason four, twenty twenty six paper, all three sets. Assertion A: If A and B are square matrices so AB and BA are defined, it is not necessary that AB equals BA. Reason R: Product of two diagonal matrices of the same order is commutative. Three seconds."
+    },
+    "math-q-e627d9ea8989bc2a6dca.reveal": {
+      "text": "Answer: Option B. Both statements are true, but a commuting special case does not explain general non-commutativity."
+    },
+    "math-q-e627d9ea8989bc2a6dca.beat.0": {
+      "text": "Test Assertion A: for two square matrices of the same order, both AB and BA are defined, yet AB does not have to equal BA because matrix multiplication is not commutative in general. So Assertion A is true."
+    },
+    "math-q-e627d9ea8989bc2a6dca.beat.1": {
+      "text": "Now test Reason R: multiplying two diagonal matrices of the same order just multiplies corresponding diagonal numbers, and real number multiplication commutes! So Reason R is ALSO true!"
+    },
+    "math-q-e627d9ea8989bc2a6dca.beat.2": {
+      "text": "Now test the link: Reason R gives a special class of matrices that DO commute! Showing a case where AB equals BA cannot possibly explain why AB is not always equal to BA! So Option B is exact."
+    },
+    "math-q-e627d9ea8989bc2a6dca.beat.3": {
+      "text": "Exam trick: whenever both Assertion and Reason are true, read 'Assertion BECAUSE Reason' out loud! General matrices do not commute BECAUSE diagonal matrices commute makes no logical sense, locking Option B cleanly!"
+    },
+    "outro": {
+      "text": "And that completes all one hundred and ten unique Chapter Three Matrices board MCQs and Assertion Reason questions from twenty twenty three to twenty twenty six, covering two hundred and two paper occurrences! Revise the matrix family hierarchy, the reversal law, Cayley Hamilton for two by two matrices, and diagonal inverse shortcuts, and you will sweep Section A in the board exam. See you in Part Two!",
+      "voice_note": "Energetic, encouraging closer."
+    }
+  }
+}

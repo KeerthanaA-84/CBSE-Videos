@@ -1,0 +1,487 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student—never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 16 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E').",
+      "Read algebraic notation naturally in spoken form ('f of x equals four x plus three', 'minus three fourths', 'zero to infinity').",
+      "Do not slowly read short numeric MCQ options verbatim; summarize or cue the student to scan them during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; avoid Unicode em-dashes so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', 'f(x)', 'R', '0 to 10') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T"
+  },
+  "segments": {
+    "intro": {
+      "text": "Class Twelve Maths, Chapter One: Relations and Functions. In Part One, we crack all twenty four board MCQs and Assertion Reason questions from twenty twenty three to twenty twenty six, fast, visual, and exam ready.",
+      "voice_note": "Upbeat, confident opener."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: seventeen single correct board MCQs, starting with relations and equivalence classes, then moving to one-one and onto functions. Pause on the three second timer and lock your answer."
+    },
+    "math-q-b8c9b383d0853767ff24.beat.0": {
+      "text": "First, check the inequality b greater than six. Option D has b equal to four, which fails right away."
+    },
+    "math-q-b8c9b383d0853767ff24.beat.1": {
+      "text": "Next, test a equals b minus two on the remaining options. Eight comma seven gives eight not equal to five, and three comma eight gives three not equal to six."
+    },
+    "math-q-b8c9b383d0853767ff24.beat.2": {
+      "text": "Now test six comma eight: b is eight, strictly greater than six, and eight minus two is six. Both rules hold."
+    },
+    "math-q-b8c9b383d0853767ff24.beat.3": {
+      "text": "Exam trap: two comma four obeys a equals b minus two, so rushed students pick D. Always check the inequality after the comma first!"
+    },
+    "math-q-b8c9b383d0853767ff24.prompt": {
+      "text": "Question one, twenty twenty three paper. On natural numbers, R contains pairs a comma b where a equals b minus two and b is greater than six. Which pair belongs to R? Three seconds."
+    },
+    "math-q-b8c9b383d0853767ff24.reveal": {
+      "text": "Answer: Option B, six comma eight. Let's check why the other three fail."
+    },
+    "math-q-3418fc494130e37fd987.beat.0": {
+      "text": "For a relation on three comma five to be reflexive, the diagonal pairs three comma three and five comma five are mandatory. You have no choice on those two loops."
+    },
+    "math-q-3418fc494130e37fd987.beat.1": {
+      "text": "That leaves just two off-diagonal pairs in A cross A: three comma five and five comma three. Each one can independently be included or excluded."
+    },
+    "math-q-3418fc494130e37fd987.beat.2": {
+      "text": "Using the formula two raised to n squared minus n, for n equals two we get two raised to four minus two, which is two squared, or four reflexive relations."
+    },
+    "math-q-3418fc494130e37fd987.beat.3": {
+      "text": "Exam trick: keep the trio ready. Total relations is two to the n squared, reflexive is two to the n squared minus n, and symmetric is two to the n into n plus one by two."
+    },
+    "math-q-3418fc494130e37fd987.prompt": {
+      "text": "Question two, repeated in twenty twenty three set one and set two. Set A is three comma five. How many reflexive relations can you form on A? Three seconds."
+    },
+    "math-q-3418fc494130e37fd987.reveal": {
+      "text": "Correct answer: Option B, four. Here is the clean visual count."
+    },
+    "math-q-374582d4add24c707715.beat.0": {
+      "text": "First check reflexivity. One has a loop and two has a loop, but three comma three is missing from R. So R is not reflexive."
+    },
+    "math-q-374582d4add24c707715.beat.1": {
+      "text": "Next check symmetry. One goes to two, yet two comma one is missing. So R is not symmetric either."
+    },
+    "math-q-374582d4add24c707715.beat.2": {
+      "text": "Now check transitivity. The only two-step chains are one to one to two, and one to two to two. Both shortcut directly to one comma two, which is already in R. So R is transitive!"
+    },
+    "math-q-374582d4add24c707715.beat.3": {
+      "text": "Exam trick: never ignore an isolated element like three. Checking three comma three eliminates options A and B in two seconds."
+    },
+    "math-q-374582d4add24c707715.prompt": {
+      "text": "Question three, twenty twenty six set one. On set one, two, three, relation R has pairs one one, two two, and one two. Which properties does R satisfy? Three seconds."
+    },
+    "math-q-374582d4add24c707715.reveal": {
+      "text": "Answer: Option D, transitive only. Let's inspect all three nodes."
+    },
+    "math-q-b82b1125ed9a56929b37.beat.0": {
+      "text": "First, R is clearly not reflexive because one comma one and three comma three are missing."
+    },
+    "math-q-b82b1125ed9a56929b37.beat.1": {
+      "text": "Second, check symmetry. One comma two has its mirror two comma one, and two comma two is its own mirror. So R is symmetric."
+    },
+    "math-q-b82b1125ed9a56929b37.beat.2": {
+      "text": "Now spot the transitivity trap: one goes to two, and two comes right back to one. For transitivity, one comma one must be in R, and it is missing! So transitivity fails."
+    },
+    "math-q-b82b1125ed9a56929b37.beat.3": {
+      "text": "Exam trap: whenever a relation has a two-way pair a comma b and b comma a, transitivity demands both self-loops a comma a and b comma b."
+    },
+    "math-q-b82b1125ed9a56929b37.prompt": {
+      "text": "Question four, twenty twenty six set two. On set one, two, three, R equals one two, two one, and two two. Which option describes R? Take three seconds."
+    },
+    "math-q-b82b1125ed9a56929b37.reveal": {
+      "text": "Answer: Option D, symmetric only. Don't get tricked by transitivity here!"
+    },
+    "math-q-423fbe93875536d08d68.beat.0": {
+      "text": "First, check reflexivity: one one, two two, and three three are all inside R. So R is reflexive."
+    },
+    "math-q-423fbe93875536d08d68.beat.1": {
+      "text": "Second, check symmetry: the only cross-pairs are one three and three one, exact mirrors of each other. Symmetric holds."
+    },
+    "math-q-423fbe93875536d08d68.beat.2": {
+      "text": "Third, check transitivity: one to three to one needs one one, and three to one to three needs three three. Both are right there in R!"
+    },
+    "math-q-423fbe93875536d08d68.beat.3": {
+      "text": "Exam trick: visually group the nodes into complete blocks. Here one and three form a full clique and two stands alone. Any clean partition into cliques is automatically an equivalence relation."
+    },
+    "math-q-423fbe93875536d08d68.prompt": {
+      "text": "Question five, twenty twenty six set three. On one, two, three, R contains one three, three three, one one, two two, and three one. Which properties hold? Three seconds."
+    },
+    "math-q-423fbe93875536d08d68.reveal": {
+      "text": "Answer: Option D, reflexive, symmetric, and transitive, a full equivalence relation."
+    },
+    "math-q-42e0c2aed1c5b00603bc.beat.0": {
+      "text": "Reflexive fails immediately: nobody can be five centimeters shorter than themselves."
+    },
+    "math-q-42e0c2aed1c5b00603bc.beat.1": {
+      "text": "Symmetric fails too: if x is five centimeters shorter than y, then y is five centimeters taller than x, not shorter."
+    },
+    "math-q-42e0c2aed1c5b00603bc.beat.2": {
+      "text": "And transitivity fails because differences add up: if x is five centimeters shorter than y, and y is five centimeters shorter than z, then x is ten centimeters shorter than z, not five."
+    },
+    "math-q-42e0c2aed1c5b00603bc.beat.3": {
+      "text": "Exam trick: any exact fixed-offset relation like exactly five centimeters shorter fails all three properties. Contrast that with open inequality 'shorter than', which is transitive."
+    },
+    "math-q-42e0c2aed1c5b00603bc.prompt": {
+      "text": "Question six, twenty twenty four set three. On the set of human beings, x is related to y if x is exactly five centimeters shorter than y. Which properties hold? Three seconds."
+    },
+    "math-q-42e0c2aed1c5b00603bc.reveal": {
+      "text": "Answer: Option D, neither transitive, nor symmetric, nor reflexive. All three fail cleanly."
+    },
+    "math-q-6f979dc97ce0be1a61e4.beat.0": {
+      "text": "First decode the formula: modulus of a minus b is strictly greater than zero simply means a is not equal to b."
+    },
+    "math-q-6f979dc97ce0be1a61e4.beat.1": {
+      "text": "For reflexivity, modulus of a minus a is zero, not greater than zero, so reflexive fails. For symmetry, modulus of a minus b equals modulus of b minus a, so symmetric holds."
+    },
+    "math-q-6f979dc97ce0be1a61e4.beat.2": {
+      "text": "Now test transitivity with a bounce-back pair: one is related to two, and two is related to one, yet one is not related to one because one minus one is zero. Transitivity fails!"
+    },
+    "math-q-6f979dc97ce0be1a61e4.beat.3": {
+      "text": "Exam trap: if you pick three distinct numbers like one, two, three, you get fooled into option D. Always test c equal to a to catch non-transitive inequality relations."
+    },
+    "math-q-6f979dc97ce0be1a61e4.prompt": {
+      "text": "Question seven, twenty twenty five paper. On real numbers, a is related to b if and only if modulus of a minus b is strictly greater than zero. What is R? Three seconds."
+    },
+    "math-q-6f979dc97ce0be1a61e4.reveal": {
+      "text": "Answer: Option B, symmetric only. Watch the classic transitivity trap!"
+    },
+    "math-ch01-singleton-classes-mcq.beat.0": {
+      "text": "Under the equality relation, each number is related only to itself, never to any other element."
+    },
+    "math-ch01-singleton-classes-mcq.beat.1": {
+      "text": "So every element becomes its own singleton class: zero alone, one alone, all the way up to ten."
+    },
+    "math-ch01-singleton-classes-mcq.beat.2": {
+      "text": "Now count inclusively from zero to ten: ten minus zero plus one equals eleven classes."
+    },
+    "math-ch01-singleton-classes-mcq.beat.3": {
+      "text": "Classic board trap: students see ten and rush to option C. Remember, the identity relation on n elements always creates n classes, never forget zero!"
+    },
+    "math-ch01-singleton-classes-mcq.prompt": {
+      "text": "Question eight, twenty twenty four set two. Set A contains all integers from zero through ten, and R is the equality relation, x equals y. How many equivalence classes does R have? Three seconds."
+    },
+    "math-ch01-singleton-classes-mcq.reveal": {
+      "text": "Correct answer: Option D, eleven, not ten! Let's visualize why."
+    },
+    "math-q-ee9ebc00c3179bab1c3f.beat.0": {
+      "text": "An equivalence relation always partitions set A into non-empty, pairwise disjoint blocks. Every element lands in exactly one class."
+    },
+    "math-q-ee9ebc00c3179bab1c3f.beat.1": {
+      "text": "That means the union of all classes equals A, all elements inside one class are related, and if two classes share an element x, they must be the exact same class. So A, C, and D are all true."
+    },
+    "math-q-ee9ebc00c3179bab1c3f.beat.2": {
+      "text": "Therefore distinct classes with i not equal to j must have empty intersection. Option B claims their intersection is non-empty, which is false!"
+    },
+    "math-q-ee9ebc00c3179bab1c3f.beat.3": {
+      "text": "Exam trick: circle the word not in the stem, and notice options B and C directly contradict each other, instantly narrowing your choice."
+    },
+    "math-q-ee9ebc00c3179bab1c3f.prompt": {
+      "text": "Question nine, twenty twenty four set two. Let A one through A n be the equivalence classes of an equivalence relation on set A. Which of these four statements is not true? Three seconds."
+    },
+    "math-q-ee9ebc00c3179bab1c3f.reveal": {
+      "text": "Answer: Option B! Distinct equivalence classes cannot intersect, so A i intersection A j must be empty."
+    },
+    "math-ch01-linear-domain-mcq.beat.0": {
+      "text": "First, check one-one. Set f of a equal to f of b. Four a plus three equals four b plus three, which forces a equal to b. On the graph, every horizontal line crosses the ray only once."
+    },
+    "math-ch01-linear-domain-mcq.beat.1": {
+      "text": "Now check onto. Because x starts at zero, four x plus three can never drop below three. So the actual range is three to infinity, everything below three in the codomain is missed."
+    },
+    "math-ch01-linear-domain-mcq.beat.2": {
+      "text": "Even quicker: test y equals zero. Solving gives x equals minus three fourths, which lies outside our domain. So f is not onto."
+    },
+    "math-ch01-linear-domain-mcq.beat.3": {
+      "text": "Exam trick: never assume a linear formula is onto. Always check the domain first, then compare the actual range against the codomain."
+    },
+    "math-ch01-linear-domain-mcq.prompt": {
+      "text": "Question ten, twenty twenty four set one. Let f map non-negative reals, zero to infinity, to all real numbers, with f of x equal to four x plus three. Is f one-one, onto, both, or neither? Three seconds."
+    },
+    "math-ch01-linear-domain-mcq.reveal": {
+      "text": "Answer: Option A, one-one, but not onto. Watch why you can spot this in five seconds."
+    },
+    "math-q-b1251fa3d240292fb879.beat.0": {
+      "text": "Complete the square: x squared minus four x plus five equals x minus two whole squared plus one. That is an upward parabola with vertex at two comma one."
+    },
+    "math-q-b1251fa3d240292fb879.beat.1": {
+      "text": "Check injective: plug in x equals zero and x equals four. Both give five, so a horizontal line hits the curve twice. Not injective."
+    },
+    "math-q-b1251fa3d240292fb879.beat.2": {
+      "text": "Check surjective: since a square is never negative, f of x is always at least one. The range is one to infinity, completely missing zero and all negative numbers."
+    },
+    "math-q-b1251fa3d240292fb879.beat.3": {
+      "text": "Exam trick: any quadratic polynomial from all reals to all reals is ALWAYS neither injective nor surjective. Mark it in two seconds flat!"
+    },
+    "math-q-b1251fa3d240292fb879.prompt": {
+      "text": "Question eleven, asked in all three sets of twenty twenty four series five. Function f maps real numbers to real numbers, with f of x equal to x squared minus four x plus five. What type of function is f? Three seconds."
+    },
+    "math-q-b1251fa3d240292fb879.reveal": {
+      "text": "Answer: Option D, neither injective nor surjective. Every quadratic on R to R fails both!"
+    },
+    "math-q-d3cdc5dcbd95ab0e0104.beat.0": {
+      "text": "A function is onto if and only if its codomain equals its exact range."
+    },
+    "math-q-d3cdc5dcbd95ab0e0104.beat.1": {
+      "text": "For every real number x, x squared is greater than or equal to zero. Add one to both sides, and f of x is always greater than or equal to one."
+    },
+    "math-q-d3cdc5dcbd95ab0e0104.beat.2": {
+      "text": "Now check the endpoint: at x equals zero, f of zero is exactly one. Since one is attained, we must use a closed square bracket: one to infinity."
+    },
+    "math-q-d3cdc5dcbd95ab0e0104.beat.3": {
+      "text": "Exam trap: option B, open one to infinity, doesn't even contain f of zero! Always test whether the minimum value is actually hit."
+    },
+    "math-q-d3cdc5dcbd95ab0e0104.prompt": {
+      "text": "Question twelve, twenty twenty four set two. Function f maps all reals to set A, with f of x equal to x squared plus one. For f to be onto, what must A be? Three seconds."
+    },
+    "math-q-d3cdc5dcbd95ab0e0104.reveal": {
+      "text": "Answer: Option C, closed interval one to infinity. Never mix up the open and closed bracket!"
+    },
+    "math-q-dfc963907b2983ed7906.beat.0": {
+      "text": "Because the domain is non-negative reals, setting a squared plus one equal to b squared plus one gives a squared equals b squared, which forces a equal to b. Only the right branch exists, so f is one-one."
+    },
+    "math-q-dfc963907b2983ed7906.beat.1": {
+      "text": "Now check onto. Since x squared is at least zero, outputs start at one. So the range is one to infinity, which misses the strip from zero to one inside the codomain R plus."
+    },
+    "math-q-dfc963907b2983ed7906.beat.2": {
+      "text": "Quick counterexample: zero belongs to R plus, yet x squared plus one equals zero has no real solution. So f is not onto."
+    },
+    "math-q-dfc963907b2983ed7906.beat.3": {
+      "text": "Exam trick: the exact same formula x squared plus one changes from neither on R to R, to one-one only on R plus to R plus, to bijective on R plus to one to infinity!"
+    },
+    "math-q-dfc963907b2983ed7906.prompt": {
+      "text": "Question thirteen, twenty twenty four set one. Let R plus be all non-negative real numbers. Function f maps R plus to R plus, defined by f of x equals x squared plus one. Is f one-one, onto, both, or neither? Three seconds."
+    },
+    "math-q-dfc963907b2983ed7906.reveal": {
+      "text": "Answer: Option A, one-one, but not onto. Look how restricting the domain changes everything!"
+    },
+    "math-q-10a94021f620fc2da2d7.beat.0": {
+      "text": "Rewrite nine x squared plus six x minus five as three x plus one whole squared minus six. Notice the parabola's vertex sits at minus one third, to the left of our domain."
+    },
+    "math-q-10a94021f620fc2da2d7.beat.1": {
+      "text": "On x greater than or equal to zero, the derivative eighteen x plus six is always positive. So the function is strictly increasing and therefore one-one."
+    },
+    "math-q-10a94021f620fc2da2d7.beat.2": {
+      "text": "At x equals zero, f starts at minus five and rises continuously to infinity. That makes the range minus five to infinity, an exact match for the codomain, so f is onto too."
+    },
+    "math-q-10a94021f620fc2da2d7.beat.3": {
+      "text": "Exam trick: when both one-one and onto hold, don't stop at option A. Choose C, bijective! Check that the vertex lies left of zero and f of zero hits the codomain's left endpoint."
+    },
+    "math-q-10a94021f620fc2da2d7.prompt": {
+      "text": "Question fourteen, repeated in twenty twenty four set one and set three. Let f map non-negative reals to minus five to infinity, with f of x equal to nine x squared plus six x minus five. Then f is? Three seconds."
+    },
+    "math-q-10a94021f620fc2da2d7.reveal": {
+      "text": "Answer: Option C, bijective, both one-one and onto! Recognize this NCERT classic."
+    },
+    "math-q-dd1353e371aab562d2e4.beat.0": {
+      "text": "Take the derivative: f prime of x equals three x squared plus five, which is at least five, strictly positive for every real x. A strictly increasing function is automatically one-one."
+    },
+    "math-q-dd1353e371aab562d2e4.beat.1": {
+      "text": "Without calculus, setting f of a equal to f of b factors into a minus b times a squared plus a b plus b squared plus five, whose second factor is always positive, forcing a equal to b."
+    },
+    "math-q-dd1353e371aab562d2e4.beat.2": {
+      "text": "For onto, every odd-degree polynomial on R goes from minus infinity to plus infinity continuously, so by the intermediate value property its range is all of R."
+    },
+    "math-q-dd1353e371aab562d2e4.beat.3": {
+      "text": "Exam trick: any odd-degree polynomial from R to R is automatically onto! Just check the sign of its derivative to know instantly if it is one-one."
+    },
+    "math-q-dd1353e371aab562d2e4.prompt": {
+      "text": "Question fifteen, asked in all three sets of twenty twenty five series four. For real x, let f of x equal x cubed plus five x plus one. Is f one-one, onto, both, or neither on R? Three seconds."
+    },
+    "math-q-dd1353e371aab562d2e4.reveal": {
+      "text": "Answer: Option C, both one-one and onto on R! Here is the five-second derivative trick."
+    },
+    "math-q-41676b278190e88cab81.beat.0": {
+      "text": "For one-one, a cubed minus one equals b cubed minus one gives a cubed equals b cubed, which forces a equal to b. So f is definitely one-one."
+    },
+    "math-q-41676b278190e88cab81.beat.1": {
+      "text": "Now list a few outputs: minus one maps to minus two, zero to minus one, one to zero, and two jumps all the way to seven. Every integer from one to six is skipped!"
+    },
+    "math-q-41676b278190e88cab81.beat.2": {
+      "text": "Check y equals one: x cubed equals two gives x equals cube root of two, which is not an integer. So f is not onto."
+    },
+    "math-q-41676b278190e88cab81.beat.3": {
+      "text": "Exam trick: x cubed minus one is bijective on R to R, yet fails onto on Z to Z. Whenever you see integers or naturals, check for non-integer roots immediately!"
+    },
+    "math-q-41676b278190e88cab81.prompt": {
+      "text": "Question sixteen, twenty twenty four set three. Let Z be the set of integers, and f from Z to Z is defined by f of x equals x cubed minus one. What is f? Three seconds."
+    },
+    "math-q-41676b278190e88cab81.reveal": {
+      "text": "Answer: Option B, one-one, but not onto. Always watch integer codomains!"
+    },
+    "math-q-c1583ca79fc83ceb7654.beat.0": {
+      "text": "First check injectivity: both one and three are odd, so f of one equals zero and f of three also equals zero. Multiple inputs collide at zero, so f is not injective."
+    },
+    "math-q-c1583ca79fc83ceb7654.beat.1": {
+      "text": "Now check surjectivity onto whole numbers zero, one, two, and so on. Zero is hit by any odd number like one, and every positive integer y is hit by the even input two y, since f of two y equals y."
+    },
+    "math-q-c1583ca79fc83ceb7654.beat.2": {
+      "text": "So the odd branch covers zero and the even branch covers all positive integers. Together their range is the entire set W, making f surjective."
+    },
+    "math-q-c1583ca79fc83ceb7654.beat.3": {
+      "text": "Exam trick: any constant branch on more than one input instantly kills injectivity, while double-checking zero inside whole numbers W confirms surjectivity."
+    },
+    "math-q-c1583ca79fc83ceb7654.prompt": {
+      "text": "Question seventeen, asked in all three sets of twenty twenty five series four. Function f maps natural numbers N to whole numbers W, sending even n to n by two, and every odd n to zero. What is f? Three seconds."
+    },
+    "math-q-c1583ca79fc83ceb7654.reveal": {
+      "text": "Answer: Option B, surjective only! Watch how the two branches team up."
+    },
+    "sec_assertion_reason.narration": {
+      "text": "Section B: all seven board Assertion Reason questions from Chapter One, covering eighteen paper occurrences. Remember the three step discipline: test Assertion A, test Reason R independently, and only if both are true check whether R explains A."
+    },
+    "math-q-5f45555230ec4f1dfdf1.beat.0": {
+      "text": "First verify Assertion A: all three self-loops are present, one two and two one mirror each other, and every two-step chain stays inside the complete block one comma two. So A is true."
+    },
+    "math-q-5f45555230ec4f1dfdf1.beat.1": {
+      "text": "Second verify Reason R: an equivalence relation is by definition reflexive, symmetric, and transitive. So R is true."
+    },
+    "math-q-5f45555230ec4f1dfdf1.beat.2": {
+      "text": "Finally check the link: R states the exact defining criterion that makes A an equivalence relation, so Option A is locked."
+    },
+    "math-q-5f45555230ec4f1dfdf1.beat.3": {
+      "text": "Exam trick: on a three-element set, three self-loops plus one complete symmetric pair always form five pairs and always partition into a pair plus a singleton."
+    },
+    "math-q-5f45555230ec4f1dfdf1.prompt": {
+      "text": "Assertion Reason one, twenty twenty six series five. Assertion A: relation R with one one, one two, two one, two two, and three three on one two three is an equivalence relation. Reason R: reflexive, symmetric, and transitive means equivalence. Three seconds."
+    },
+    "math-q-5f45555230ec4f1dfdf1.reveal": {
+      "text": "Answer: Option A, both Assertion and Reason are true, and Reason correctly explains Assertion."
+    },
+    "math-q-403a9b86fe6f158cfeb8.beat.0": {
+      "text": "First test Assertion A. For reflexivity, x plus x, which is two x, must be prime for every natural number. At x equals two, two plus two is four, not prime. So R is indeed not reflexive, making A true."
+    },
+    "math-q-403a9b86fe6f158cfeb8.beat.1": {
+      "text": "Now test Reason R carefully. It claims two n is composite for ALL natural numbers n. Plug in n equals one: two times one is two, which is prime, not composite! So Reason R is false."
+    },
+    "math-q-403a9b86fe6f158cfeb8.beat.2": {
+      "text": "Assertion true and Reason false immediately gives Option C."
+    },
+    "math-q-403a9b86fe6f158cfeb8.beat.3": {
+      "text": "Classic board trap: two is the only even prime! Whenever a statement claims something holds for all natural numbers, always test the boundary case n equals one."
+    },
+    "math-q-403a9b86fe6f158cfeb8.prompt": {
+      "text": "Assertion Reason two, twenty twenty four series four. Assertion A: x plus y is prime on natural numbers is not reflexive. Reason R: two n is composite for all natural numbers n. Three seconds."
+    },
+    "math-q-403a9b86fe6f158cfeb8.reveal": {
+      "text": "Answer: Option C! Assertion A is true, but Reason R is false because two is prime!"
+    },
+    "math-ch01-integer-bijection-ar.beat.0": {
+      "text": "First check injectivity: three a minus five equals three b minus five forces a equal to b, so f is injective."
+    },
+    "math-ch01-integer-bijection-ar.beat.1": {
+      "text": "Now test surjectivity onto integers: pick y equals zero. Solving three x minus five equals zero gives x equals five thirds, not an integer! Outputs jump by three, skipping two thirds of all integers. So Assertion A is false."
+    },
+    "math-ch01-integer-bijection-ar.beat.2": {
+      "text": "Reason R simply states the exact definition of bijective, both surjective and injective, so Reason R is true. That locks Option D."
+    },
+    "math-ch01-integer-bijection-ar.beat.3": {
+      "text": "Exam trick: a linear function a x plus b from Z to Z is onto ONLY when a equals plus or minus one. Any larger slope skips integers!"
+    },
+    "math-ch01-integer-bijection-ar.prompt": {
+      "text": "Assertion Reason three, twenty twenty five series one. Assertion A: f from Z to Z, three x minus five, is bijective. Reason R: bijective means both surjective and injective. Three seconds."
+    },
+    "math-ch01-integer-bijection-ar.reveal": {
+      "text": "Answer: Option D! Assertion A is false, while Reason R is true."
+    },
+    "math-q-4dc6eddd753352300cc8.beat.0": {
+      "text": "First check one-one: a cubed plus two equals b cubed plus two gives a cubed equals b cubed, forcing a equal to b. So f is one-one."
+    },
+    "math-q-4dc6eddd753352300cc8.beat.1": {
+      "text": "Now solve x cubed plus two equals y to get x equals cube root of y minus two. Plug in y equals one, two, or four: none of them yield a natural number x! The range starts at three, then jumps to ten and twenty nine."
+    },
+    "math-q-4dc6eddd753352300cc8.beat.2": {
+      "text": "So f is not onto, making Assertion A true. Reason R gives that exact inverse formula showing pre-images fail to exist across all y in N, so the official C B S E key is Option A."
+    },
+    "math-q-4dc6eddd753352300cc8.beat.3": {
+      "text": "Exam tip: note the board phrasing here means the pre-image does not exist for every y in N, even though y equals three works. Always verify with y equals one or two!"
+    },
+    "math-q-4dc6eddd753352300cc8.prompt": {
+      "text": "Assertion Reason four, twenty twenty six series four. Assertion A: f from N to N, x cubed plus two, is one-one but not onto. Reason R: for codomain y in N, x equals cube root of y minus two does not exist in N. Three seconds."
+    },
+    "math-q-4dc6eddd753352300cc8.reveal": {
+      "text": "Answer: Option A! Both Assertion and Reason are true, and Reason explains Assertion per the official C B S E marking scheme."
+    },
+    "math-q-9fb677140f746016b48e.beat.0": {
+      "text": "On minus one to one, x squared only takes values from zero to one. The entire negative half from minus one to zero inside codomain A is missed, so f is not onto. Assertion A is true."
+    },
+    "math-q-9fb677140f746016b48e.beat.1": {
+      "text": "Reason R tests y equals minus one, which lies inside A. Solving x squared equals minus one gives plus or minus root minus one, imaginary numbers outside A. So Reason R is true."
+    },
+    "math-q-9fb677140f746016b48e.beat.2": {
+      "text": "Showing a single codomain value with no pre-image is a complete proof that a function is not onto. Thus R directly explains A, giving Option A."
+    },
+    "math-q-9fb677140f746016b48e.beat.3": {
+      "text": "Exam trick: even powers like x squared can never output negatives. Whenever a real codomain contains negative numbers, x squared is instantly not onto."
+    },
+    "math-q-9fb677140f746016b48e.prompt": {
+      "text": "Assertion Reason five, twenty twenty five series five. Assertion A: on A equals minus one to one, f of x equals x squared is not onto. Reason R: y equals minus one gives x equals plus or minus root minus one, not in A. Three seconds."
+    },
+    "math-q-9fb677140f746016b48e.reveal": {
+      "text": "Answer: Option A! Both Assertion and Reason are true, and Reason is the exact counterexample explaining Assertion."
+    },
+    "math-q-148bbe33a8bbe3828bdd.beat.0": {
+      "text": "Find each domain separately. Exponential e to the x works for every real number R, while log x requires x strictly greater than zero, so its domain is zero to infinity."
+    },
+    "math-q-148bbe33a8bbe3828bdd.beat.1": {
+      "text": "Intersect the two domains: R intersection zero to infinity equals zero to infinity, NOT R! At zero or any negative x, log x is undefined. So Assertion A is false."
+    },
+    "math-q-148bbe33a8bbe3828bdd.beat.2": {
+      "text": "Reason R states the exact rule: domain of a sum equals the intersection of the individual domains. So Reason R is true, giving Option D."
+    },
+    "math-q-148bbe33a8bbe3828bdd.beat.3": {
+      "text": "Exam trick: when combining functions, intersection means the strictest restriction always wins. Never confuse intersection with union!"
+    },
+    "math-q-148bbe33a8bbe3828bdd.prompt": {
+      "text": "Assertion Reason six, twenty twenty five series six. Assertion A: for e to the x plus log x, domain of f plus g is all reals R. Reason R: domain of f plus g is domain of f intersection domain of g. Three seconds."
+    },
+    "math-q-148bbe33a8bbe3828bdd.reveal": {
+      "text": "Answer: Option D! Assertion A is false, and Reason R is true."
+    },
+    "math-q-bc1744c6414ffddbfc86.beat.0": {
+      "text": "First count total functions from five elements to two elements. Each of the five elements in P has two choices in Q, giving two to the power five, or thirty two total functions."
+    },
+    "math-q-bc1744c6414ffddbfc86.beat.1": {
+      "text": "Which of those thirty two fail to be onto? Only two constant functions: sending all five inputs to q one, or all five to q two. Subtract two from thirty two, leaving exactly thirty onto functions. Assertion A is true!"
+    },
+    "math-q-bc1744c6414ffddbfc86.beat.2": {
+      "text": "Now look at Reason R: n raised to m counts TOTAL functions, NOT onto functions! So Reason R is false, locking Option C."
+    },
+    "math-q-bc1744c6414ffddbfc86.beat.3": {
+      "text": "Exam trick: onto functions from m elements to two elements is always two to the m minus two. Never confuse n to the m total functions with onto functions!"
+    },
+    "math-q-bc1744c6414ffddbfc86.prompt": {
+      "text": "Assertion Reason seven, twenty twenty three paper. Assertion A: onto functions from five elements to two elements is thirty. Reason R: onto functions from m elements to n elements is n raised to m. Three seconds."
+    },
+    "math-q-bc1744c6414ffddbfc86.reveal": {
+      "text": "Answer: Option C! Assertion A is true, thirty onto functions, while Reason R confuses total functions with onto functions."
+    },
+    "outro": {
+      "text": "That wraps up Part One: all twenty four unique Chapter One MCQs and Assertion Reason questions, covering forty three board paper occurrences. Next up in Part Two, we tackle all two-mark very short answer proofs. See you there!",
+      "voice_note": "Energetic wrap-up."
+    }
+  }
+}

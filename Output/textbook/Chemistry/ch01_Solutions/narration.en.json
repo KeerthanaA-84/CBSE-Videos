@@ -1,0 +1,880 @@
+{
+  "language": "en",
+  "locale": "en-US",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+9%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "High-energy, enthusiastic, relatable CBSE Chemistry educator who hooks students with real-world mysteries before breaking down formulas and board traps.",
+    "pacing": "Brisk and punchy (+9% base rate, +11% on hooks and rapid-fire exercise digests). Pause naturally before exam traps so key takeaways land clearly.",
+    "math_reading_rules": "Read chemical formulas clearly (e.g., 'C H C l 3' or 'chloroform', 'K 2 S O 4' or 'potassium sulfate'). Read Greek symbols like Delta T b, Delta T f, Pi, and alpha naturally.",
+    "punctuation_rules": "Use plain ASCII commas and periods only. Never use Unicode em-dashes, en-dashes, or ellipses in spoken text.",
+    "localization_instructions": "When translating to Hindi, Tamil, or another regional language, keep all segment keys identical, preserve the energetic teacher tone, keep chemical symbols/SI units clear, and update voice_profile.voice."
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "NCERT": "N C E R T",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "RLVP": "R L V P",
+    "SPM": "semi permeable membrane",
+    "ppm": "parts per million",
+    "RO": "R O",
+    "RBCs": "red blood cells",
+    "K_H": "K H",
+    "K_b": "K b",
+    "K_f": "K f",
+    "K_a": "K a",
+    "K_sp": "K s p"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench! Ever wondered why cold soda stays fizzy, why salt melts ice on frozen roads, or why scuba divers cannot shoot straight to the surface? All of that is Class 12 Chemistry Unit 1, Solutions! Let's master every fundamental, visual, exam trap, and NCERT exercise in one energetic session.",
+      "rate_override": "+10%"
+    },
+    "ch01_reallife_bridge.beat.0": {
+      "text": "Before we dive into formulas, look around your everyday world. Carbonated soda fizzes when pressure drops, scuba divers manage dissolved nitrogen in blood, winter road crews scatter salt to melt ice, and hospital saline drips match blood osmotic pressure at 0.9 percent. Every single one of those is Unit 1, Solutions, in action!",
+      "rate_override": "+9%"
+    },
+    "ch01_reallife_bridge.beat.1": {
+      "text": "And here is the best news. You only need three Class 11 basics to unlock this entire chapter. First, the mole concept to convert grams into particle counts. Second, intermolecular forces and hydrogen bonding to predict whether two liquids mix ideally or form azeotropes. Third, gas pressure and equilibrium, which directly power Henry's law and osmotic pressure.",
+      "rate_override": "+9%"
+    },
+    "ch01_reallife_bridge.beat.2": {
+      "text": "On the Class 12 map, Unit 1 builds in four clean stages, concentration units, solubility and Raoult's law, the four colligative properties, and the van't Hoff factor. Even better, the molarity and ion concepts you master right here become the foundation for Unit 2 Electrochemistry and Unit 3 Chemical Kinetics. Let's jump right into Part 1!",
+      "rate_override": "+10%"
+    },
+    "sec_part1.narration": {
+      "text": "Part 1! Let's nail the types of solutions and every concentration formula you need for numericals.",
+      "rate_override": "+10%"
+    },
+    "topic_1_1_types.prompt": {
+      "text": "Think solutions are only liquids in a beaker? Think again! Brass ingots in your hands and the air you breathe right now are both true solutions, because every homogeneous mixture of two or more components is a solution!",
+      "rate_override": "+10%"
+    },
+    "topic_1_1_types.beat.0": {
+      "text": "Here is the golden rule. The component in the largest quantity is the solvent, and the solvent decides the physical state of the solution, whether gas, liquid, or solid."
+    },
+    "topic_1_1_types.beat.1": {
+      "text": "In gaseous solutions, gas is the solvent. Think air, chloroform vapour in nitrogen, or solid camphor subliming into nitrogen gas."
+    },
+    "topic_1_1_types.beat.2": {
+      "text": "In liquid solutions, liquid is the solvent, like dissolved oxygen keeping fish alive, ethanol in water, or glucose in water."
+    },
+    "topic_1_1_types.beat.3": {
+      "text": "Exam tip! Two solid solutions show up constantly in 1-mark MCQs. Hydrogen in palladium is gas in solid, and sodium amalgam with mercury is liquid in solid. Lock those two in!",
+      "rate_override": "+11%"
+    },
+    "topic_1_2a_percent_ppm.prompt": {
+      "text": "Did you know 1 parts per million of fluoride protects your teeth, while 1.5 parts per million mottles them? In chemistry, vague words like dilute fail, so we use exact quantitative concentration units.",
+      "rate_override": "+10%"
+    },
+    "topic_1_2a_percent_ppm.beat.0": {
+      "text": "First, mass percentage w by w is solute mass divided by total solution mass times 100. Commercial bleach is 3.62 percent sodium hypochlorite by mass."
+    },
+    "topic_1_2a_percent_ppm.beat.1": {
+      "text": "For liquids, use volume percentage V by V, like 35 percent ethylene glycol antifreeze in car radiators. In medicine and pharmacy, mass by volume w by V means grams of solute per 100 millilitres of solution."
+    },
+    "topic_1_2a_percent_ppm.beat.2": {
+      "text": "For trace amounts like pollutants or dissolved oxygen in seawater, 5.8 grams in a million grams, use parts per million, which multiplies the ratio by 10 to the power 6."
+    },
+    "topic_1_2a_percent_ppm.beat.3": {
+      "text": "Board trap alert! If a problem says 10 percent glucose by mass, that means 10 grams of glucose plus 90 grams of water, NOT 100 grams of water. Always subtract from 100!",
+      "rate_override": "+11%"
+    },
+    "topic_1_2b_mole_M_m.beat.0": {
+      "text": "Now for the big three! Mole fraction x is moles of one component over total moles, and all mole fractions always add up to 1. In Example 1.1, 20 percent ethylene glycol gives x equal to 0.068."
+    },
+    "topic_1_2b_mole_M_m.beat.1": {
+      "text": "Molarity capital M is moles of solute per litre of total solution. In Example 1.2, 5 grams of NaOH, 0.125 moles, in 450 millilitres, 0.45 litres, gives 0.278 molar."
+    },
+    "topic_1_2b_mole_M_m.beat.2": {
+      "text": "Molality small m is moles of solute per kilogram of solvent only! In Example 1.3, 2.5 grams of ethanoic acid in 75 grams of benzene gives 0.556 molal."
+    },
+    "topic_1_2b_mole_M_m.beat.3": {
+      "text": "Here is the number one board exam trap! Molarity depends on volume, so it changes with temperature. Molality, mole fraction, and mass percentage depend only on mass, so they NEVER change with temperature!",
+      "rate_override": "+11%"
+    },
+    "topic_1_3_henry_law.prompt": {
+      "text": "Why do scuba divers risk painful nitrogen bubbles in their blood, called the bends, when rising too fast? Because pressure controls how much gas dissolves in a liquid!",
+      "rate_override": "+10%"
+    },
+    "topic_1_3_henry_law.beat.0": {
+      "text": "First fundamental: like dissolves like. Polar water dissolves polar salts, not nonpolar naphthalene. Also, dissolving gas in liquid is exothermic, so warming a soda pushes gas right back out!"
+    },
+    "topic_1_3_henry_law.beat.1": {
+      "text": "Look at NCERT Figure 1.1. Pressing down the piston packs gas molecules tighter above the liquid, boosting collisions so more gas dissolves. That gives Henry's Law: partial pressure p equals K_H times mole fraction x."
+    },
+    "topic_1_3_henry_law.beat.2": {
+      "text": "On the p versus x graph in Figure 1.2, the slope is Henry's constant K_H. In Example 1.4, nitrogen at 0.987 bar with K_H equal to 76.48 kilobar gives 0.716 millimoles in 1 litre of water. Always convert kilobar to bar!"
+    },
+    "topic_1_3_henry_law.beat.3": {
+      "text": "Big exam tip! Higher K_H means LOWER solubility. That is why cold water holds more oxygen for fish, soda bottles are sealed under high pressure, scuba tanks add 11.7 percent helium to prevent bends, and climbers at high altitude suffer anoxia.",
+      "rate_override": "+10%"
+    },
+    "sec_part2.narration": {
+      "text": "Part 2! Vapour pressure, Raoult's law, and why real solutions deviate from ideal behaviour.",
+      "rate_override": "+10%"
+    },
+    "topic_1_4_raoult.prompt": {
+      "text": "When two volatile liquids boil together, which phase is richer in the more volatile component, the liquid or the vapour above it? Let's see how Raoult and Dalton team up!",
+      "rate_override": "+10%"
+    },
+    "topic_1_4_raoult.beat.0": {
+      "text": "Raoult's Law says each liquid's partial vapour pressure equals its pure vapour pressure times its liquid mole fraction x. Adding them gives a straight line for p total against x 2."
+    },
+    "topic_1_4_raoult.beat.1": {
+      "text": "To find composition in the vapour phase, use Dalton's Law: p i equals y i times p total. Keep x for liquid and y for vapour strictly separate!"
+    },
+    "topic_1_4_raoult.beat.2": {
+      "text": "In Example 1.5, mixing chloroform at 200 millimetres mercury with dichloromethane at 415 gives total pressure 347.9. Dividing 285.5 by 347.9 gives vapour mole fraction 0.82!"
+    },
+    "topic_1_4_raoult.beat.3": {
+      "text": "Quick exam trick! The vapour phase is ALWAYS richer in the more volatile component. Dichloromethane jumped from 0.688 in liquid to 0.82 in vapour, an instant self-check in the exam hall!",
+      "rate_override": "+11%"
+    },
+    "topic_1_5_ideal_nonideal.beat.0": {
+      "text": "An ideal solution obeys Raoult's law everywhere because A to B attractions match A to A and B to B. So delta H mix and delta V mix are both zero, like n-hexane plus n-heptane."
+    },
+    "topic_1_5_ideal_nonideal.beat.1": {
+      "text": "In positive deviation, adding acetone breaks ethanol's hydrogen bonds. New A to B forces are weaker, molecules escape easily, vapour pressure bulges UP, and delta H mix is positive."
+    },
+    "topic_1_5_ideal_nonideal.beat.2": {
+      "text": "In negative deviation, chloroform forms a brand new hydrogen bond with acetone! Molecules are held tighter, vapour pressure dips DOWN, and delta H mix is negative."
+    },
+    "topic_1_5_ideal_nonideal.beat.3": {
+      "text": "Exam flip rule! Large positive deviation, higher vapour pressure, forms a minimum-boiling azeotrope like 95 percent ethanol. Large negative deviation forms a maximum-boiling azeotrope like 68 percent nitric acid. Neither can be separated by fractional distillation!",
+      "rate_override": "+10%"
+    },
+    "sec_part3.narration": {
+      "text": "Part 3! The four colligative properties and the van't Hoff factor, the highest-weightage numerical zone in Unit 1!",
+      "rate_override": "+10%"
+    },
+    "topic_1_6ab_rlvp_bp.prompt": {
+      "text": "Why does adding a pinch of salt make water boil above 100 degrees Celsius? Non-volatile solute particles block the liquid surface, lowering vapour pressure so you need extra heat to boil!",
+      "rate_override": "+10%"
+    },
+    "topic_1_6ab_rlvp_bp.beat.0": {
+      "text": "That gives our first colligative property, relative lowering of vapour pressure! As NCERT Figure 1.4 shows, solute blocks escaping solvent, so delta p over p naught equals solute mole fraction x 2. Example 1.6 solves molar mass as 170 grams per mole."
+    },
+    "topic_1_6ab_rlvp_bp.beat.1": {
+      "text": "Because the solution curve sits lower on Figure 1.7, it reaches 1 atmosphere at a higher temperature! Elevation delta T b equals K_b times molality m."
+    },
+    "topic_1_6ab_rlvp_bp.beat.2": {
+      "text": "Rearranging gives molar mass M 2. In Example 1.7, 18 grams of glucose in 1 kilogram of water gives 0.1 molal, raising boiling point to 373.202 Kelvin. Example 1.8 gives 58 grams per mole."
+    },
+    "topic_1_6ab_rlvp_bp.beat.3": {
+      "text": "Exam trap! Only drop n 2 from the RLVP denominator when the solution is very dilute. And remember, a temperature difference delta T has the exact same value in Kelvin or Celsius!",
+      "rate_override": "+11%"
+    },
+    "topic_1_6c_freezing_point.prompt": {
+      "text": "Why do snowy cities spread salt on icy roads and why do cars need ethylene glycol antifreeze? Because dissolved solutes push the freezing point of water well below zero!",
+      "rate_override": "+10%"
+    },
+    "topic_1_6c_freezing_point.beat.0": {
+      "text": "A liquid freezes when its vapour pressure equals the solid solvent's vapour pressure. Lowering the solution's vapour pressure shifts that intersection left to a lower freezing temperature T f."
+    },
+    "topic_1_6c_freezing_point.beat.1": {
+      "text": "Depression in freezing point delta T f equals K_f times molality m. In Example 1.9, 45 grams of ethylene glycol in 600 grams of water gives 1.2 molal, dropping the freezing point by 2.2 Kelvin to 270.95 Kelvin."
+    },
+    "topic_1_6c_freezing_point.beat.2": {
+      "text": "In Example 1.10, 1 gram of solute in 50 grams of benzene lowers the freezing point by 0.40 Kelvin. Plugging into M 2 with K_f 5.12 gives 256 grams per mole."
+    },
+    "topic_1_6c_freezing_point.beat.3": {
+      "text": "Careful with the sign trap! Boiling point goes UP, so add delta T b. Freezing point goes DOWN, so always SUBTRACT delta T f from 273.15 Kelvin!",
+      "rate_override": "+11%"
+    },
+    "topic_1_6de_osmosis_ro.prompt": {
+      "text": "Hospital IV drips must strictly match 0.9 percent saline! Too salty, and blood cells shrivel; too dilute, and they swell and burst. Let's see how osmosis and reverse osmosis work!",
+      "rate_override": "+10%"
+    },
+    "topic_1_6de_osmosis_ro.beat.0": {
+      "text": "In osmosis, solvent flows across a semipermeable membrane from pure solvent, or dilute side, into the concentrated solution, raising the funnel level in Figure 1.9."
+    },
+    "topic_1_6de_osmosis_ro.beat.1": {
+      "text": "The extra pressure Pi needed to stop that flow in Figure 1.10 equals C R T! In Example 1.11, using R equal to 0.083 litre bar per Kelvin per mole gives a protein molar mass of 61,022 grams per mole."
+    },
+    "topic_1_6de_osmosis_ro.beat.2": {
+      "text": "Solutions with equal osmotic pressure are isotonic, like 0.9 percent NaCl. Hypertonic solutions above 0.9 percent shrink cells, pickling mangoes and killing bacteria; hypotonic solutions swell cells and cause edema."
+    },
+    "topic_1_6de_osmosis_ro.beat.3": {
+      "text": "Push harder than Pi on seawater using a cellulose acetate membrane, as in Figure 1.11, and pure fresh water squeezes out! That is Reverse Osmosis, used in desalination plants."
+    },
+    "topic_1_6de_osmosis_ro.beat.4": {
+      "text": "Guaranteed 2-mark board question! Why is osmotic pressure best for biomolecules and polymers? Three reasons: measured at room temperature so proteins do not denature, uses molarity, and gives a large readable pressure even for dilute solutions!",
+      "rate_override": "+10%"
+    },
+    "topic_1_7_vant_hoff.prompt": {
+      "text": "Why does 1 mole of table salt lower the freezing point almost twice as much as 1 mole of glucose? Because colligative properties count particles, not molecules!",
+      "rate_override": "+10%"
+    },
+    "topic_1_7_vant_hoff.beat.0": {
+      "text": "NaCl splits into two ions, multiplying particle count so observed molar mass looks half the normal value. Meanwhile, benzoic acid in benzene pairs into dimers, halving particle count! van't Hoff factor i equals normal molar mass over abnormal molar mass."
+    },
+    "topic_1_7_vant_hoff.beat.1": {
+      "text": "The fix is super clean: multiply all four colligative equations by i! As Table 1.4 shows, dilution weakens interionic pull, so i approaches 2 for NaCl and 3 for potassium sulfate."
+    },
+    "topic_1_7_vant_hoff.beat.2": {
+      "text": "In Example 1.12, benzoic acid gives observed mass 241.98, so i equals 0.504, meaning 99.2 percent association! In Example 1.13, acetic acid gives i equal to 1.041, degree of dissociation 0.041, and K_a equal to 1.86 times 10 to the minus 5."
+    },
+    "topic_1_7_vant_hoff.beat.3": {
+      "text": "Gold shortcut! For dissociation, alpha is i minus 1 over n minus 1. For association, alpha is 1 minus i over 1 minus 1 by n. And for full dissociation, just count total ions: BaCl2 is 3, aluminum sulfate is 5!",
+      "rate_override": "+11%"
+    },
+    "outro": {
+      "text": "And that is Unit 1 Solutions completely mastered! Keep these 5 rules close: check temperature independence, watch higher K_H equals lower solubility, flip positive versus negative azeotropes, multiply all colligative formulas by i, and subtract delta T f. You just solved every concept, example, intext question, and back exercise! See you in Chapter 2, Electrochemistry!",
+      "rate_override": "+10%"
+    },
+    "sec_part4.narration": {
+      "text": "Part 4! Let's solve all 12 NCERT Intext questions, one exact question per page, fast and crystal clear.",
+      "rate_override": "+10%"
+    },
+    "intext_1_1.beat.0": {
+      "text": "Total mass of the solution is 22 plus 122, which equals 144 grams.",
+      "rate_override": "+11%"
+    },
+    "intext_1_1.beat.1": {
+      "text": "Mass percentage of benzene is 22 over 144 times 100, giving 15.28 percent.",
+      "rate_override": "+11%"
+    },
+    "intext_1_1.beat.2": {
+      "text": "Subtracting from 100 gives carbon tetrachloride as 84.72 percent. Done!",
+      "rate_override": "+11%"
+    },
+    "intext_1_2.beat.0": {
+      "text": "In 100 grams of solution, moles of benzene are 30 over 78, 0.385, and CCl4 are 70 over 154, 0.455.",
+      "rate_override": "+11%"
+    },
+    "intext_1_2.beat.1": {
+      "text": "Dividing 0.385 by total moles 0.840 gives mole fraction of benzene as 0.459.",
+      "rate_override": "+11%"
+    },
+    "intext_1_2.beat.2": {
+      "text": "And mole fraction of CCl4 is 1 minus 0.459, which is 0.541.",
+      "rate_override": "+11%"
+    },
+    "intext_1_3.beat.0": {
+      "text": "First in part a, include the six water molecules to get molar mass 291 grams per mole.",
+      "rate_override": "+11%"
+    },
+    "intext_1_3.beat.1": {
+      "text": "So moles 0.103 divided by 4.3 litres gives 0.024 molar.",
+      "rate_override": "+11%"
+    },
+    "intext_1_3.beat.2": {
+      "text": "In part b, use M1 V1 equals M2 V2. 0.5 times 30 divided by 500 gives 0.03 molar.",
+      "rate_override": "+11%"
+    },
+    "intext_1_4.beat.0": {
+      "text": "0.25 molal means 0.25 moles, or 15 grams, of urea in 1000 grams of water, making 1015 grams of solution.",
+      "rate_override": "+11%"
+    },
+    "intext_1_4.beat.1": {
+      "text": "To make 2500 grams of solution, scale by ratio: 15 times 2500 over 1015 gives 36.95 grams.",
+      "rate_override": "+11%"
+    },
+    "intext_1_4.beat.2": {
+      "text": "Watch out, 2.5 kilograms is total solution mass, so scaling from 1015 grams keeps your answer exact.",
+      "rate_override": "+11%"
+    },
+    "intext_1_5.beat.0": {
+      "text": "In 100 grams solution, moles of KI are 20 over 166, 0.1205. Dividing by 0.080 kilograms water gives 1.5 molal.",
+      "rate_override": "+11%"
+    },
+    "intext_1_5.beat.1": {
+      "text": "For molarity, volume is 100 divided by density 1.202, which is 0.0832 litres, giving 1.45 molar.",
+      "rate_override": "+11%"
+    },
+    "intext_1_5.beat.2": {
+      "text": "Finally, moles of water are 4.444, so mole fraction of KI is 0.1205 over 4.565, which equals 0.0263.",
+      "rate_override": "+11%"
+    },
+    "intext_1_6.beat.0": {
+      "text": "0.195 molal means 0.195 moles of H2S in 55.55 moles of water, giving mole fraction 0.00350.",
+      "rate_override": "+11%"
+    },
+    "intext_1_6.beat.1": {
+      "text": "Applying Henry's law, K H equals 0.987 bar divided by 0.00350, which equals 282 bar.",
+      "rate_override": "+11%"
+    },
+    "intext_1_6.beat.2": {
+      "text": "Remember, NCERT takes standard STP pressure as 0.987 bar to match the official answer 282 bar.",
+      "rate_override": "+11%"
+    },
+    "intext_1_7.beat.0": {
+      "text": "First convert 2.5 atmospheres to Pascals by multiplying by 1.01325 times 10 to the 5, giving 2.533 times 10 to the 5 Pascals.",
+      "rate_override": "+11%"
+    },
+    "intext_1_7.beat.1": {
+      "text": "Dividing by K H gives mole fraction 1.517 times 10 to the minus 3. Multiplying by 27.78 moles of water gives 0.0421 moles of CO2.",
+      "rate_override": "+11%"
+    },
+    "intext_1_7.beat.2": {
+      "text": "Finally, multiply moles by 44 grams per mole to get 1.85 grams of CO2 dissolved.",
+      "rate_override": "+11%"
+    },
+    "intext_1_8.beat.0": {
+      "text": "Plug into p total equals 450 plus 250 x B. Solving gives x B equal to 0.60 and x A equal to 0.40.",
+      "rate_override": "+11%"
+    },
+    "intext_1_8.beat.1": {
+      "text": "Next find partial pressures: p A is 180 and p B is 420 millimetres mercury.",
+      "rate_override": "+11%"
+    },
+    "intext_1_8.beat.2": {
+      "text": "Dividing by total pressure 600 gives vapour mole fractions y A equal to 0.30 and y B equal to 0.70.",
+      "rate_override": "+11%"
+    },
+    "intext_1_9.beat.0": {
+      "text": "Moles of urea are 50 over 60, 0.833, and moles of water are 850 over 18, 47.22.",
+      "rate_override": "+11%"
+    },
+    "intext_1_9.beat.1": {
+      "text": "Relative lowering of vapour pressure equals x 2, which is 0.833 over 48.053, giving 0.0173.",
+      "rate_override": "+11%"
+    },
+    "intext_1_9.beat.2": {
+      "text": "Multiplying 23.8 by 1 minus 0.0173 gives the solution vapour pressure as 23.4 millimetres mercury.",
+      "rate_override": "+11%"
+    },
+    "intext_1_10.beat.0": {
+      "text": "First find the boiling point elevation: 100 minus 99.63 equals 0.37 Kelvin.",
+      "rate_override": "+11%"
+    },
+    "intext_1_10.beat.1": {
+      "text": "Now plug into w 2 equals M 2 times delta T b times w 1, over 1000 times K b.",
+      "rate_override": "+11%"
+    },
+    "intext_1_10.beat.2": {
+      "text": "Calculating 63,270 divided by 520 gives 121.67 grams of sucrose!",
+      "rate_override": "+11%"
+    },
+    "intext_1_11.beat.0": {
+      "text": "Molar mass of ascorbic acid C6 H8 O6 is 72 plus 8 plus 96, which equals 176 grams per mole.",
+      "rate_override": "+11%"
+    },
+    "intext_1_11.beat.1": {
+      "text": "Substitute into the freezing depression formula: 176 times 1.5 times 75, divided by 1000 times 3.9.",
+      "rate_override": "+11%"
+    },
+    "intext_1_11.beat.2": {
+      "text": "That simplifies to 19,800 over 3,900, giving 5.077 grams of Vitamin C.",
+      "rate_override": "+11%"
+    },
+    "intext_1_12.beat.0": {
+      "text": "To get Pascals directly, convert 450 millilitres to 4.5 times 10 to the minus 4 cubic metres, and 37 Celsius to 310 Kelvin.",
+      "rate_override": "+11%"
+    },
+    "intext_1_12.beat.1": {
+      "text": "Now plug into Pi equals n R T over V using R equal to 8.314 Joules per Kelvin per mole.",
+      "rate_override": "+11%"
+    },
+    "intext_1_12.beat.2": {
+      "text": "Calculating gives 30.96 Pascals, proving why osmotic pressure excels for high-molar-mass polymers!",
+      "rate_override": "+11%"
+    },
+    "sec_part5.narration": {
+      "text": "Part 5! Now let's crush all 41 NCERT end-of-chapter exercises, one exact question per page, with clear steps and verified answers.",
+      "rate_override": "+10%"
+    },
+    "ex_1_01.beat.0": {
+      "text": "A solution is a homogeneous mixture of two or more substances whose composition is uniform throughout.",
+      "rate_override": "+11%"
+    },
+    "ex_1_01.beat.1": {
+      "text": "Based on the solvent, there are three main classes and nine total types: gaseous, liquid, and solid solutions.",
+      "rate_override": "+11%"
+    },
+    "ex_1_01.beat.2": {
+      "text": "Solid solutions include hydrogen in palladium, sodium amalgam, and copper-gold alloys.",
+      "rate_override": "+11%"
+    },
+    "ex_1_02.beat.0": {
+      "text": "In a gas-in-solid solution, gas is the solute and solid is the solvent.",
+      "rate_override": "+11%"
+    },
+    "ex_1_02.beat.1": {
+      "text": "The classic textbook example is hydrogen gas dissolved in palladium metal.",
+      "rate_override": "+11%"
+    },
+    "ex_1_02.beat.2": {
+      "text": "Be careful not to confuse this with camphor in nitrogen, which is solid in gas.",
+      "rate_override": "+11%"
+    },
+    "ex_1_03.beat.0": {
+      "text": "Mole fraction is the ratio of moles of a component to total moles in the solution, and it is unitless.",
+      "rate_override": "+11%"
+    },
+    "ex_1_03.beat.1": {
+      "text": "Molality is moles of solute per kilogram of solvent, while molarity is moles of solute per litre of solution.",
+      "rate_override": "+11%"
+    },
+    "ex_1_03.beat.2": {
+      "text": "Mass percentage is mass of component over total solution mass times 100.",
+      "rate_override": "+11%"
+    },
+    "ex_1_04.beat.0": {
+      "text": "Take 100 grams of solution containing 68 grams of nitric acid. Moles equal 68 over 63, which is 1.079.",
+      "rate_override": "+11%"
+    },
+    "ex_1_04.beat.1": {
+      "text": "Volume of 100 grams solution is 100 over 1.504, giving 66.49 millilitres or 0.06649 litres.",
+      "rate_override": "+11%"
+    },
+    "ex_1_04.beat.2": {
+      "text": "Dividing 1.079 moles by 0.06649 litres gives 16.23 molar.",
+      "rate_override": "+11%"
+    },
+    "ex_1_05.beat.0": {
+      "text": "In 100 grams solution, 10 grams glucose is 0.0556 moles in 0.090 kilograms water, giving 0.617 molal.",
+      "rate_override": "+11%"
+    },
+    "ex_1_05.beat.1": {
+      "text": "Water is 5 moles, so mole fraction of glucose is 0.01 and water is 0.99.",
+      "rate_override": "+11%"
+    },
+    "ex_1_05.beat.2": {
+      "text": "Volume is 100 over 1.2, 0.08333 litres, so molarity equals 0.67 molar.",
+      "rate_override": "+11%"
+    },
+    "ex_1_06.beat.0": {
+      "text": "Let x be the moles of each salt. Then 106 x plus 84 x equals 1 gram, giving x equal to 0.00526 moles.",
+      "rate_override": "+11%"
+    },
+    "ex_1_06.beat.1": {
+      "text": "Since carbonate takes 2 HCl and bicarbonate takes 1, total HCl needed is 3 x, or 0.01579 moles.",
+      "rate_override": "+11%"
+    },
+    "ex_1_06.beat.2": {
+      "text": "Dividing by 0.1 molar gives 0.1578 litres, or 157.8 millilitres.",
+      "rate_override": "+11%"
+    },
+    "ex_1_07.beat.0": {
+      "text": "First solution gives 25 percent of 300, 75 grams; second gives 40 percent of 400, 160 grams. Total solute is 235 grams.",
+      "rate_override": "+11%"
+    },
+    "ex_1_07.beat.1": {
+      "text": "Total solution mass is 300 plus 400, equal to 700 grams.",
+      "rate_override": "+11%"
+    },
+    "ex_1_07.beat.2": {
+      "text": "Dividing 235 by 700 times 100 gives 33.57 percent, rounded to 33.5 percent in NCERT.",
+      "rate_override": "+11%"
+    },
+    "ex_1_08.beat.0": {
+      "text": "Moles of ethylene glycol equal 222.6 over 62, 3.59 moles. Dividing by 0.2 kilograms water gives 17.95 molal.",
+      "rate_override": "+11%"
+    },
+    "ex_1_08.beat.1": {
+      "text": "Total solution mass is 422.6 grams. Dividing by density 1.072 gives 0.3942 litres.",
+      "rate_override": "+11%"
+    },
+    "ex_1_08.beat.2": {
+      "text": "Dividing 3.59 moles by 0.3942 litres gives 9.10 molar.",
+      "rate_override": "+11%"
+    },
+    "ex_1_09.beat.0": {
+      "text": "15 parts per million means 15 grams per 10 to the 6 grams. Multiplying by 100 gives 1.5 times 10 to the minus 3 percent.",
+      "rate_override": "+11%"
+    },
+    "ex_1_09.beat.1": {
+      "text": "15 grams of chloroform over 119.5 gives 0.1255 moles in 1000 kilograms of water.",
+      "rate_override": "+11%"
+    },
+    "ex_1_09.beat.2": {
+      "text": "Dividing by 1000 kilograms gives molality 1.25 times 10 to the minus 4.",
+      "rate_override": "+11%"
+    },
+    "ex_1_10.beat.0": {
+      "text": "Both pure alcohol and pure water molecules are held together by strong intermolecular hydrogen bonds.",
+      "rate_override": "+11%"
+    },
+    "ex_1_10.beat.1": {
+      "text": "When mixed, new H-bonds form between alcohol and water, though slightly weaker than pure water interactions.",
+      "rate_override": "+11%"
+    },
+    "ex_1_10.beat.2": {
+      "text": "Because escaping tendency increases, alcohol-water solutions show positive deviation from Raoult's law.",
+      "rate_override": "+11%"
+    },
+    "ex_1_11.beat.0": {
+      "text": "Dissolution of a gas in a liquid is an exothermic process, just like condensation, releasing heat.",
+      "rate_override": "+11%"
+    },
+    "ex_1_11.beat.1": {
+      "text": "By Le Chatelier's principle, raising temperature shifts equilibrium backward, driving gas out of solution.",
+      "rate_override": "+11%"
+    },
+    "ex_1_11.beat.2": {
+      "text": "That is also why Henry's constant K H rises with temperature, lowering gas solubility.",
+      "rate_override": "+11%"
+    },
+    "ex_1_12.beat.0": {
+      "text": "Henry's law states that at constant temperature, the partial pressure of a gas in vapour phase is proportional to its mole fraction in solution: p equals K H x.",
+      "rate_override": "+11%"
+    },
+    "ex_1_12.beat.1": {
+      "text": "Applications include bottling soda under high CO2 pressure, and diluting scuba air with 11.7 percent helium to avoid bends.",
+      "rate_override": "+11%"
+    },
+    "ex_1_12.beat.2": {
+      "text": "And at high altitudes, lower oxygen pressure reduces blood oxygen, causing anoxia.",
+      "rate_override": "+11%"
+    },
+    "ex_1_13.beat.0": {
+      "text": "By Henry's law, mass of dissolved gas is directly proportional to partial pressure, so proportionality constant k is 6.56 times 10 to the minus 3 grams per bar.",
+      "rate_override": "+11%"
+    },
+    "ex_1_13.beat.1": {
+      "text": "For 5.00 times 10 to the minus 2 grams, divide by 6.56 times 10 to the minus 3 to get 7.62 bar.",
+      "rate_override": "+11%"
+    },
+    "ex_1_13.beat.2": {
+      "text": "Notice roughly 7.6 times more gas requires 7.6 times higher pressure. Clean!",
+      "rate_override": "+11%"
+    },
+    "ex_1_14.beat.0": {
+      "text": "In positive deviation, A-B attractions are weaker, so vapour pressure is higher than Raoult's prediction and delta H mix is positive, endothermic.",
+      "rate_override": "+11%"
+    },
+    "ex_1_14.beat.1": {
+      "text": "In negative deviation, A-B attractions are stronger, lowering vapour pressure, and delta H mix is negative, exothermic.",
+      "rate_override": "+11%"
+    },
+    "ex_1_14.beat.2": {
+      "text": "Think of it simply: forming stronger bonds releases heat, making delta H negative.",
+      "rate_override": "+11%"
+    },
+    "ex_1_15.beat.0": {
+      "text": "At the normal boiling point of water, pure vapour pressure p 1 naught is implicitly 1.013 bar!",
+      "rate_override": "+11%"
+    },
+    "ex_1_15.beat.1": {
+      "text": "Using exact RLVP with 1.013 minus 1.004 gives molar mass around 40.9 to 41.35 grams per mole.",
+      "rate_override": "+11%"
+    },
+    "ex_1_15.beat.2": {
+      "text": "Always state p 1 naught equals 1.013 bar upfront so your examiner awards full marks.",
+      "rate_override": "+11%"
+    },
+    "ex_1_16.beat.0": {
+      "text": "Moles of heptane are 26 over 100, 0.26, and octane are 35 over 114, 0.307, giving mole fractions 0.459 and 0.541.",
+      "rate_override": "+11%"
+    },
+    "ex_1_16.beat.1": {
+      "text": "Multiplying by pure vapour pressures gives 48.24 kilopascals for heptane and 25.34 for octane.",
+      "rate_override": "+11%"
+    },
+    "ex_1_16.beat.2": {
+      "text": "Adding them gives total vapour pressure 73.58 kilopascals!",
+      "rate_override": "+11%"
+    },
+    "ex_1_17.beat.0": {
+      "text": "A 1 molal aqueous solution has 1 mole of solute in 55.5 moles of water, so x 2 is 0.0177.",
+      "rate_override": "+11%"
+    },
+    "ex_1_17.beat.1": {
+      "text": "Now multiply pure pressure 12.3 kilopascals by 1 minus 0.0177.",
+      "rate_override": "+11%"
+    },
+    "ex_1_17.beat.2": {
+      "text": "That gives 12.08 kilopascals! Remembering 1 over 56.5 equals 0.0177 saves time in MCQs.",
+      "rate_override": "+11%"
+    },
+    "ex_1_18.beat.0": {
+      "text": "Octane C8 H18 has molar mass 114, so 114 grams is exactly 1 mole!",
+      "rate_override": "+11%"
+    },
+    "ex_1_18.beat.1": {
+      "text": "A 20 percent drop is large, so keep n 2 in the denominator: 0.20 equals n 2 over 1 plus n 2, giving n 2 equal to 0.25 moles.",
+      "rate_override": "+11%"
+    },
+    "ex_1_18.beat.2": {
+      "text": "Multiplying 0.25 moles by 40 grams per mole gives 10 grams! Using the dilute shortcut here would wrongly give 8 grams.",
+      "rate_override": "+11%"
+    },
+    "ex_1_19.beat.0": {
+      "text": "Write Raoult's law inverted: p naught over 2.8 equals 1 plus n 2 over 5, and p naught over 2.9 equals 1 plus n 2 over 6.",
+      "rate_override": "+11%"
+    },
+    "ex_1_19.beat.1": {
+      "text": "Equating n 2 from both equations directly gives pure water vapour pressure p naught equal to 3.53 kilopascals.",
+      "rate_override": "+11%"
+    },
+    "ex_1_19.beat.2": {
+      "text": "Substituting back gives n 2 equal to 1.304 moles, so molar mass M 2 is 30 over 1.304, 23 grams per mole!",
+      "rate_override": "+11%"
+    },
+    "ex_1_20.beat.0": {
+      "text": "For cane sugar, freezing depression is 273.15 minus 271, equal to 2.15 Kelvin.",
+      "rate_override": "+11%"
+    },
+    "ex_1_20.beat.1": {
+      "text": "Since both are 5 percent in 95 grams water, depression scales inversely with molar mass: 2.15 times 342 over 180 gives 4.085 Kelvin.",
+      "rate_override": "+11%"
+    },
+    "ex_1_20.beat.2": {
+      "text": "Subtracting 4.085 from 273.15 gives the glucose freezing point as 269.07 Kelvin.",
+      "rate_override": "+11%"
+    },
+    "ex_1_21.beat.0": {
+      "text": "First compute both molar masses: 255 divided by 2.3 gives 110.87 for A B 2, and 255 over 1.3 gives 196.15 for A B 4.",
+      "rate_override": "+11%"
+    },
+    "ex_1_21.beat.1": {
+      "text": "Subtract the two equations so A cancels out: 2 B equals 85.28, giving atomic mass B as 42.64 u.",
+      "rate_override": "+11%"
+    },
+    "ex_1_21.beat.2": {
+      "text": "Plugging B back gives atomic mass A equal to 25.58 u!",
+      "rate_override": "+11%"
+    },
+    "ex_1_22.beat.0": {
+      "text": "36 grams of glucose in 1 litre equals 36 over 180, which is 0.20 molar.",
+      "rate_override": "+11%"
+    },
+    "ex_1_22.beat.1": {
+      "text": "At constant temperature, concentration is proportional to osmotic pressure, so C 2 equals 0.20 times 1.52 over 4.98.",
+      "rate_override": "+11%"
+    },
+    "ex_1_22.beat.2": {
+      "text": "That gives 0.061 molar directly without needing R!",
+      "rate_override": "+11%"
+    },
+    "ex_1_23.beat.0": {
+      "text": "Both n-hexane with n-octane and iodine with CCl4 are nonpolar pairs, so London dispersion forces dominate.",
+      "rate_override": "+11%"
+    },
+    "ex_1_23.beat.1": {
+      "text": "Sodium perchlorate in water dissociates into ions, giving strong ion-dipole interactions.",
+      "rate_override": "+11%"
+    },
+    "ex_1_23.beat.2": {
+      "text": "Methanol and acetone interact via hydrogen bonding and dipole forces, while acetonitrile and acetone show dipole-dipole interactions.",
+      "rate_override": "+11%"
+    },
+    "ex_1_24.beat.0": {
+      "text": "Since n-octane is completely nonpolar, less polar solutes dissolve better while ionic or strongly H-bonded ones dissolve poorly.",
+      "rate_override": "+11%"
+    },
+    "ex_1_24.beat.1": {
+      "text": "KCl is ionic so practically insoluble; methanol has strong H-bonding; acetonitrile is less polar; and cyclohexane is nonpolar just like octane.",
+      "rate_override": "+11%"
+    },
+    "ex_1_24.beat.2": {
+      "text": "So increasing solubility in n-octane goes KCl, methanol, acetonitrile, then cyclohexane.",
+      "rate_override": "+11%"
+    },
+    "ex_1_25.beat.0": {
+      "text": "Toluene and chloroform cannot form effective hydrogen bonds with water, so they are insoluble.",
+      "rate_override": "+11%"
+    },
+    "ex_1_25.beat.1": {
+      "text": "Phenol and pentanol have an O H group for H-bonding, but their large nonpolar hydrocarbon parts make them only partially soluble.",
+      "rate_override": "+11%"
+    },
+    "ex_1_25.beat.2": {
+      "text": "Formic acid and ethylene glycol are small molecules with strong hydrogen bonding, making them highly soluble in water.",
+      "rate_override": "+11%"
+    },
+    "ex_1_26.beat.0": {
+      "text": "92 grams of sodium ions divided by 23 gives exactly 4 moles.",
+      "rate_override": "+11%"
+    },
+    "ex_1_26.beat.1": {
+      "text": "Using total mass 1092 grams and density 1.25 gives volume 0.8736 litres and molarity 4.58 molar.",
+      "rate_override": "+11%"
+    },
+    "ex_1_26.beat.2": {
+      "text": "Note that NCERT treats 1 kilogram as solution mass to get 0.8 litres and 5 molar, printed as 5 m in the key. Showing both is super safe!",
+      "rate_override": "+11%"
+    },
+    "ex_1_27.beat.0": {
+      "text": "Copper sulfide dissociates into one Cu 2 plus and one S 2 minus ion, each of concentration s.",
+      "rate_override": "+11%"
+    },
+    "ex_1_27.beat.1": {
+      "text": "So K s p equals s squared, meaning s is the square root of 6 times 10 to the minus 16.",
+      "rate_override": "+11%"
+    },
+    "ex_1_27.beat.2": {
+      "text": "That equals 2.45 times 10 to the minus 8 molar!",
+      "rate_override": "+11%"
+    },
+    "ex_1_28.beat.0": {
+      "text": "Total mass of the solution is 6.5 plus 450, which equals 456.5 grams.",
+      "rate_override": "+11%"
+    },
+    "ex_1_28.beat.1": {
+      "text": "Dividing 6.5 by 456.5 and multiplying by 100 gives 1.424 percent.",
+      "rate_override": "+11%"
+    },
+    "ex_1_28.beat.2": {
+      "text": "Remember not to divide by 450 alone, always use total solution mass 456.5 grams.",
+      "rate_override": "+11%"
+    },
+    "ex_1_29.beat.0": {
+      "text": "Molar mass of nalorphene is 311. So 1.5 milligrams equals 4.82 times 10 to the minus 6 moles.",
+      "rate_override": "+11%"
+    },
+    "ex_1_29.beat.1": {
+      "text": "Dividing moles by molality 1.5 times 10 to the minus 3 gives 3.215 times 10 to the minus 3 kilograms, or 3.2 grams of water.",
+      "rate_override": "+11%"
+    },
+    "ex_1_29.beat.2": {
+      "text": "Adding the tiny 1.5 milligram dose keeps total solution mass at 3.2 grams!",
+      "rate_override": "+11%"
+    },
+    "ex_1_30.beat.0": {
+      "text": "Moles needed equal molarity 0.15 times 0.250 litres, which is 0.0375 moles.",
+      "rate_override": "+11%"
+    },
+    "ex_1_30.beat.1": {
+      "text": "Molar mass of benzoic acid is 122 grams per mole.",
+      "rate_override": "+11%"
+    },
+    "ex_1_30.beat.2": {
+      "text": "Multiplying 0.0375 by 122 gives 4.575 grams of benzoic acid.",
+      "rate_override": "+11%"
+    },
+    "ex_1_31.beat.0": {
+      "text": "Fluorine is more electronegative than chlorine, so minus I effect increases from acetic to trichloroacetic to trifluoroacetic acid, making it the strongest acid.",
+      "rate_override": "+11%"
+    },
+    "ex_1_31.beat.1": {
+      "text": "Stronger ionization produces more H plus and carboxylate ions, increasing the van't Hoff factor i.",
+      "rate_override": "+11%"
+    },
+    "ex_1_31.beat.2": {
+      "text": "Since delta T f equals i K f m, trifluoroacetic acid shows the largest freezing point depression!",
+      "rate_override": "+11%"
+    },
+    "ex_1_32.beat.0": {
+      "text": "Molar mass of 2-chlorobutanoic acid is 122.5, giving 0.0816 moles in 0.25 kilograms water, so molality is 0.3265.",
+      "rate_override": "+11%"
+    },
+    "ex_1_32.beat.1": {
+      "text": "Using alpha equals square root of K a over C gives alpha 0.065, so van't Hoff factor i is 1.065.",
+      "rate_override": "+11%"
+    },
+    "ex_1_32.beat.2": {
+      "text": "Finally multiply 1.065 times 1.86 times 0.3265 to get 0.650 Kelvin.",
+      "rate_override": "+11%"
+    },
+    "ex_1_33.beat.0": {
+      "text": "Molar mass of fluoroacetic acid is 78, so 19.5 grams is 0.25 moles in 0.5 kilograms water, giving molality 0.50.",
+      "rate_override": "+11%"
+    },
+    "ex_1_33.beat.1": {
+      "text": "Dividing observed 1.0 Kelvin by calculated 0.93 Kelvin gives i equal to 1.0753, so degree of dissociation alpha is 0.0753.",
+      "rate_override": "+11%"
+    },
+    "ex_1_33.beat.2": {
+      "text": "Plugging into K a equals C alpha squared over 1 minus alpha gives 3.07 times 10 to the minus 3!",
+      "rate_override": "+11%"
+    },
+    "ex_1_34.beat.0": {
+      "text": "Moles of glucose are 25 over 180, 0.1389, and moles of water are 450 over 18, exactly 25.",
+      "rate_override": "+11%"
+    },
+    "ex_1_34.beat.1": {
+      "text": "By Raoult's law, multiply 17.535 by water mole fraction 25 over 25.1389.",
+      "rate_override": "+11%"
+    },
+    "ex_1_34.beat.2": {
+      "text": "That gives 17.44 millimetres of mercury.",
+      "rate_override": "+11%"
+    },
+    "ex_1_35.beat.0": {
+      "text": "Simply divide partial pressure 760 by K H 4.27 times 10 to the 5.",
+      "rate_override": "+11%"
+    },
+    "ex_1_35.beat.1": {
+      "text": "That gives mole fraction solubility of methane as 1.78 times 10 to the minus 3.",
+      "rate_override": "+11%"
+    },
+    "ex_1_35.beat.2": {
+      "text": "Matches the NCERT answer 178 times 10 to the minus 5.",
+      "rate_override": "+11%"
+    },
+    "ex_1_36.beat.0": {
+      "text": "Moles of A are 0.714 and B are 5.556, giving mole fractions x A equal to 0.114 and x B equal to 0.886.",
+      "rate_override": "+11%"
+    },
+    "ex_1_36.beat.1": {
+      "text": "Partial pressure of B is 0.886 times 500, 443 torr, leaving p A equal to 475 minus 443, 32 torr.",
+      "rate_override": "+11%"
+    },
+    "ex_1_36.beat.2": {
+      "text": "Now divide p A by x A: 32 over 0.114 gives pure A vapour pressure as 280.7 torr.",
+      "rate_override": "+11%"
+    },
+    "ex_1_37.beat.0": {
+      "text": "Test at x acetone equal to 0.508: ideal total pressure is 688.2 millimetres mercury.",
+      "rate_override": "+11%"
+    },
+    "ex_1_37.beat.1": {
+      "text": "From the table, observed total pressure is only 580.4, well below the ideal 688.2!",
+      "rate_override": "+11%"
+    },
+    "ex_1_37.beat.2": {
+      "text": "Because chloroform forms a hydrogen bond with acetone, escaping tendency drops, showing negative deviation.",
+      "rate_override": "+11%"
+    },
+    "ex_1_38.beat.0": {
+      "text": "Moles of benzene are 1.026 and toluene are 1.087, giving liquid mole fractions x B 0.485 and x T 0.515.",
+      "rate_override": "+11%"
+    },
+    "ex_1_38.beat.1": {
+      "text": "Multiply by pure vapour pressures to get p B 24.62, p T 16.50, and total pressure 41.12.",
+      "rate_override": "+11%"
+    },
+    "ex_1_38.beat.2": {
+      "text": "Dividing 24.62 by 41.12 gives vapour mole fraction of benzene as 0.60!",
+      "rate_override": "+11%"
+    },
+    "ex_1_39.beat.0": {
+      "text": "Convert 10 atmospheres to 7600 millimetres. Oxygen gets 20 percent, 1520, and nitrogen gets 79 percent, 6004 millimetres.",
+      "rate_override": "+11%"
+    },
+    "ex_1_39.beat.1": {
+      "text": "Dividing 1520 by 3.30 times 10 to the 7 gives mole fraction of dissolved oxygen as 4.6 times 10 to the minus 5.",
+      "rate_override": "+11%"
+    },
+    "ex_1_39.beat.2": {
+      "text": "And for nitrogen, 6004 over 6.51 times 10 to the 7 gives 9.22 times 10 to the minus 5.",
+      "rate_override": "+11%"
+    },
+    "ex_1_40.beat.0": {
+      "text": "Rearranging Pi equals i n R T over V gives n equal to 0.75 times 2.5 divided by 2.47 times 0.0821 times 300.",
+      "rate_override": "+11%"
+    },
+    "ex_1_40.beat.1": {
+      "text": "That evaluates to 0.0308 moles, or 0.03 moles in the NCERT key.",
+      "rate_override": "+11%"
+    },
+    "ex_1_40.beat.2": {
+      "text": "Multiplying by molar mass 111 gives 3.42 grams. Write both moles and grams for full credit!",
+      "rate_override": "+11%"
+    },
+    "ex_1_41.beat.0": {
+      "text": "Potassium sulfate splits completely into two K plus ions and one sulfate ion, so van't Hoff factor i equals 3.",
+      "rate_override": "+11%"
+    },
+    "ex_1_41.beat.1": {
+      "text": "Converting 25 milligrams to 0.025 grams and dividing by 174 gives 1.437 times 10 to the minus 4 moles.",
+      "rate_override": "+11%"
+    },
+    "ex_1_41.beat.2": {
+      "text": "Plugging into Pi equals i C R T gives 5.27 times 10 to the minus 3 atmospheres!",
+      "rate_override": "+11%"
+    }
+  }
+}

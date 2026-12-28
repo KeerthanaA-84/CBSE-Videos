@@ -1,0 +1,613 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 15 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E', 'N C E R T').",
+      "Read calculus notation naturally in spoken form ('d y by d x', 'f prime of x', 'd V by d t', 'cos inverse x', 'e to the minus x').",
+      "Cue the student to scan options during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; never use Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', 'dy/dx', \"f'(x)\") aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench. Class Twelve Maths, Chapter Six: Application of Derivatives. In Part One, we solve all thirty one unique board MCQs and Assertion Reason questions from twenty twenty three to twenty twenty six, covering all sixty four paper occurrences, fast, visual, and exam ready.",
+      "voice_note": "Upbeat, confident opener."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: 30 single correct board MCQs, covering 61 paper occurrences. We move step by step from rate of change word problems, through increasing and decreasing intervals, to maxima, minima, and critical points. Lock your answer on the three second timer."
+    },
+    "math-q-5c2279e03c2c93702c99.prompt": {
+      "text": "Question one, twenty twenty four paper. If the sides of a square decrease at 1.5 centimeters per second, what is the rate of decrease of its perimeter? Three seconds."
+    },
+    "math-q-5c2279e03c2c93702c99.reveal": {
+      "text": "Answer: Option B, 6 centimeters per second."
+    },
+    "math-q-5c2279e03c2c93702c99.beat.0": {
+      "text": "Let each side of the square be x. Then perimeter P equals 4x, and the side rate d x by d t is minus 1.5."
+    },
+    "math-q-5c2279e03c2c93702c99.beat.1": {
+      "text": "Differentiate P with respect to time t. We get d P by d t equals 4 times d x by d t."
+    },
+    "math-q-5c2279e03c2c93702c99.beat.2": {
+      "text": "Substitute 1.5 for the decrease rate. 4 times 1.5 gives 6 centimeters per second, Option B."
+    },
+    "math-q-5c2279e03c2c93702c99.beat.3": {
+      "text": "Exam trick, perimeter is linear in side x, so simply multiply the side rate by 4. Do not square it to 2.25."
+    },
+    "math-q-8de4d4d8995f99d94f62.prompt": {
+      "text": "Question two, twenty twenty five paper. The edge of a cube increases at 5 centimeters per second. How fast does its surface area increase when the edge is 2 centimeters? Three seconds."
+    },
+    "math-q-8de4d4d8995f99d94f62.reveal": {
+      "text": "Answer: Option B, 120 square centimeters per second."
+    },
+    "math-q-8de4d4d8995f99d94f62.beat.0": {
+      "text": "A cube has six square faces, so total surface area S equals 6 a squared, where a is 2 and d a by d t is 5."
+    },
+    "math-q-8de4d4d8995f99d94f62.beat.1": {
+      "text": "Differentiate S with respect to time t using the chain rule. d S by d t equals 12 a times d a by d t."
+    },
+    "math-q-8de4d4d8995f99d94f62.beat.2": {
+      "text": "Plug in a equals 2 and d a by d t equals 5. 12 times 2 times 5 equals 120 square centimeters per second, Option B."
+    },
+    "math-q-8de4d4d8995f99d94f62.beat.3": {
+      "text": "Exam trap, remember a cube has 6 faces, not 1. Computing 2 a times d a by d t gives 20, missing the factor of 6."
+    },
+    "math-q-11eaf92a8eb23263379f.prompt": {
+      "text": "Question three, twenty twenty four paper. Find the rate of change of the surface area of a sphere with respect to its radius r when r equals 4 centimeters. Three seconds."
+    },
+    "math-q-11eaf92a8eb23263379f.reveal": {
+      "text": "Answer: Option C, 32 pi square centimeters per centimeter."
+    },
+    "math-q-11eaf92a8eb23263379f.beat.0": {
+      "text": "Write the surface area of a sphere of radius r. S equals 4 pi r squared."
+    },
+    "math-q-11eaf92a8eb23263379f.beat.1": {
+      "text": "Notice the question asks for rate with respect to r, not time t. Differentiate directly with respect to r to get 8 pi r."
+    },
+    "math-q-11eaf92a8eb23263379f.beat.2": {
+      "text": "Substitute r equals 4. 8 pi times 4 equals 32 pi square centimeters per centimeter, Option C."
+    },
+    "math-q-11eaf92a8eb23263379f.beat.3": {
+      "text": "Exam trap, Option A is 64 pi, which is S itself at r equals 4. Always differentiate 4 pi r squared first to get 8 pi r."
+    },
+    "math-q-598f77cff4ed87461740.prompt": {
+      "text": "Question four, twenty twenty six paper, all three sets. Find the rate of change of volume of a sphere with respect to its diameter when radius is 5 centimeters. Three seconds."
+    },
+    "math-q-598f77cff4ed87461740.reveal": {
+      "text": "Answer: Option C, 50 pi cubic centimeters per centimeter."
+    },
+    "math-q-598f77cff4ed87461740.beat.0": {
+      "text": "Express volume in terms of diameter D. Since r equals D by 2, V equals 4 by 3 pi times D by 2 cubed, which simplifies to pi D cubed by 6."
+    },
+    "math-q-598f77cff4ed87461740.beat.1": {
+      "text": "Differentiate V with respect to D. d V by d D equals 3 pi D squared by 6, which is pi D squared by 2."
+    },
+    "math-q-598f77cff4ed87461740.beat.2": {
+      "text": "Since r equals 5, diameter D equals 10. Plug in D equals 10 to get 100 pi by 2, equals 50 pi, Option C."
+    },
+    "math-q-598f77cff4ed87461740.beat.3": {
+      "text": "Exam trick, d V by d D equals d V by d r divided by 2. Since d V by d r is 4 pi r squared, d V by d D is simply 2 pi r squared, which gives 50 pi in two seconds."
+    },
+    "math-q-d753f402a94c5a81bd84.prompt": {
+      "text": "Question five, twenty twenty five paper. A spherical ball has variable diameter 5 by 2 times 3x plus 1. Find the rate of change of volume with respect to x at x equals 1. Three seconds."
+    },
+    "math-q-d753f402a94c5a81bd84.reveal": {
+      "text": "Answer: Option C, 375 pi."
+    },
+    "math-q-d753f402a94c5a81bd84.beat.0": {
+      "text": "Diameter is 5 by 2 times 3x plus 1, so divide by 2 to get radius r equals 5 by 4 times 3x plus 1."
+    },
+    "math-q-d753f402a94c5a81bd84.beat.1": {
+      "text": "Substitute r into V equals 4 by 3 pi r cubed. We get V equals 125 pi by 48 times 3x plus 1 cubed."
+    },
+    "math-q-d753f402a94c5a81bd84.beat.2": {
+      "text": "Differentiate by chain rule, remembering the inner factor 3. At x equals 1, 3x plus 1 is 4, so d V by d x equals 375 pi by 16 times 16, which is 375 pi, Option C."
+    },
+    "math-q-d753f402a94c5a81bd84.beat.3": {
+      "text": "Exam trick, use d V by d x equals 4 pi r squared times d r by d x directly. At x equals 1, r is 5 and d r by d x is 15 by 4, giving 100 pi times 15 by 4 equals 375 pi."
+    },
+    "math-q-b17bd956c02eea4e62b9.prompt": {
+      "text": "Question six, twenty twenty six paper. What is the surface area of a sphere when its volume changes at the same rate as its radius? Three seconds."
+    },
+    "math-q-b17bd956c02eea4e62b9.reveal": {
+      "text": "Answer: Option B, 1 square unit."
+    },
+    "math-q-b17bd956c02eea4e62b9.beat.0": {
+      "text": "Volume of a sphere is V equals 4 by 3 pi r cubed. Differentiate with respect to time t to get d V by d t equals 4 pi r squared times d r by d t."
+    },
+    "math-q-b17bd956c02eea4e62b9.beat.1": {
+      "text": "The problem states that volume changes at the same rate as radius, meaning d V by d t equals d r by d t."
+    },
+    "math-q-b17bd956c02eea4e62b9.beat.2": {
+      "text": "Cancel the nonzero d r by d t from both sides. That leaves 4 pi r squared equals 1, which is the exact surface area, Option B."
+    },
+    "math-q-b17bd956c02eea4e62b9.beat.3": {
+      "text": "Exam trick, d V by d r itself equals the surface area 4 pi r squared. Whenever d V by d r equals 1, surface area is instantly 1 square unit, no need to solve for r."
+    },
+    "math-q-e83709b91b5994e45b82.prompt": {
+      "text": "Question seven, twenty twenty five paper. A cylindrical tank of radius 10 centimeters is filled with sugar at 100 pi cubic centimeters per second. How fast does the height rise? Three seconds."
+    },
+    "math-q-e83709b91b5994e45b82.reveal": {
+      "text": "Answer: Option C, 1 centimeter per second."
+    },
+    "math-q-e83709b91b5994e45b82.beat.0": {
+      "text": "In a cylinder with fixed radius r equals 10, volume is V equals pi r squared h equals 100 pi h."
+    },
+    "math-q-e83709b91b5994e45b82.beat.1": {
+      "text": "Differentiate with respect to t holding radius constant. d V by d t equals 100 pi times d h by d t."
+    },
+    "math-q-e83709b91b5994e45b82.beat.2": {
+      "text": "Set d V by d t equals 100 pi. Dividing both sides by 100 pi gives d h by d t equals 1 centimeter per second, Option C."
+    },
+    "math-q-e83709b91b5994e45b82.beat.3": {
+      "text": "Exam trick, for any vertical cylinder, d h by d t is simply d V by d t divided by the base area pi r squared."
+    },
+    "math-q-3df46d78a2196c86d5fe.prompt": {
+      "text": "Question eight, twenty twenty six paper. A cylindrical tank of radius 10 meters is filled with sand at 314 cubic meters per hour. How fast does the height increase? Three seconds."
+    },
+    "math-q-3df46d78a2196c86d5fe.reveal": {
+      "text": "Answer: Option B, 1 meter per hour."
+    },
+    "math-q-3df46d78a2196c86d5fe.beat.0": {
+      "text": "Again the cylinder radius is fixed at r equals 10 meters, so volume is V equals 100 pi h."
+    },
+    "math-q-3df46d78a2196c86d5fe.beat.1": {
+      "text": "Differentiate with respect to t. d V by d t equals 100 pi times d h by d t, and we are given d V by d t equals 314."
+    },
+    "math-q-3df46d78a2196c86d5fe.beat.2": {
+      "text": "Using pi equals 3.14, 100 pi equals 314. So d h by d t equals 314 divided by 314, which is 1 meter per hour, Option B."
+    },
+    "math-q-3df46d78a2196c86d5fe.beat.3": {
+      "text": "Exam trick, whenever C B S E gives 314 or 628 in a cylinder question, immediately recognize 100 pi equals 314."
+    },
+    "math-q-444e9c6ff53ef2824fc4.prompt": {
+      "text": "Question nine, twenty twenty four paper, all three sets. On y equals 7x minus x cubed, x increases at 2 units per second. How fast is the slope changing when x equals 5? Three seconds."
+    },
+    "math-q-444e9c6ff53ef2824fc4.reveal": {
+      "text": "Answer: Option A, minus 60 units per second."
+    },
+    "math-q-444e9c6ff53ef2824fc4.beat.0": {
+      "text": "First find the slope m of the curve. m equals d y by d x equals 7 minus 3 x squared."
+    },
+    "math-q-444e9c6ff53ef2824fc4.beat.1": {
+      "text": "Next differentiate the slope m with respect to time t. d m by d t equals minus 6 x times d x by d t."
+    },
+    "math-q-444e9c6ff53ef2824fc4.beat.2": {
+      "text": "Plug in x equals 5 and d x by d t equals 2. Minus 6 times 5 times 2 equals minus 60 units per second, Option A."
+    },
+    "math-q-444e9c6ff53ef2824fc4.beat.3": {
+      "text": "Exam trap, do not stop at d y by d t. The question asks for the rate of change of the slope, so you must differentiate twice."
+    },
+    "math-q-0751fdc4ea0333ed5e65.prompt": {
+      "text": "Question ten, twenty twenty six paper. Distance S equals 72t plus 3t squared minus t cubed. Find the time taken by the particle to come to rest. Three seconds."
+    },
+    "math-q-0751fdc4ea0333ed5e65.reveal": {
+      "text": "Answer: Option B, 6 seconds."
+    },
+    "math-q-0751fdc4ea0333ed5e65.beat.0": {
+      "text": "Velocity v is the derivative d S by d t, which equals 72 plus 6t minus 3t squared."
+    },
+    "math-q-0751fdc4ea0333ed5e65.beat.1": {
+      "text": "When the particle comes to rest, velocity v equals 0. Divide by minus 3 to get t squared minus 2t minus 24 equals 0."
+    },
+    "math-q-0751fdc4ea0333ed5e65.beat.2": {
+      "text": "Factor as t minus 6 times t plus 4 equals 0. Since time t is non negative, t equals 6 seconds, Option B."
+    },
+    "math-q-0751fdc4ea0333ed5e65.beat.3": {
+      "text": "Exam trick, come to rest always means d S by d t equals 0, and always reject negative time roots."
+    },
+    "math-q-46872cbf02cce6d1d682.prompt": {
+      "text": "Question eleven, twenty twenty four paper, all three sets. If f is continuous on closed a b and differentiable on open a b, when is f strictly increasing in open a b? Three seconds."
+    },
+    "math-q-46872cbf02cce6d1d682.reveal": {
+      "text": "Answer: Option B, f prime of x greater than 0 for all x in open a b."
+    },
+    "math-q-46872cbf02cce6d1d682.beat.0": {
+      "text": "By the Mean Value Theorem on any two points x1 less than x2 in open a b, f of x2 minus f of x1 equals f prime of c times x2 minus x1."
+    },
+    "math-q-46872cbf02cce6d1d682.beat.1": {
+      "text": "If f prime of x is strictly greater than 0 on open a b, then f of x2 is strictly greater than f of x1, so f is strictly increasing."
+    },
+    "math-q-46872cbf02cce6d1d682.beat.2": {
+      "text": "Check the distractors. Negative derivative gives strictly decreasing, zero derivative gives constant, and f of x greater than 0 only tells sign of y. So Option B is right."
+    },
+    "math-q-46872cbf02cce6d1d682.beat.3": {
+      "text": "Exam trap, do not confuse Option B f prime of x greater than 0 with Option D f of x greater than 0. Monotonicity depends on the derivative, not function sign."
+    },
+    "math-q-369e209a2aad6d5f7470.prompt": {
+      "text": "Question twelve, twenty twenty three paper. The function f of x equals x cubed plus 3x is increasing in which interval? Three seconds."
+    },
+    "math-q-369e209a2aad6d5f7470.reveal": {
+      "text": "Answer: Option C, all real numbers R."
+    },
+    "math-q-369e209a2aad6d5f7470.beat.0": {
+      "text": "Differentiate f of x equals x cubed plus 3x. We get f prime of x equals 3x squared plus 3."
+    },
+    "math-q-369e209a2aad6d5f7470.beat.1": {
+      "text": "Notice 3x squared is at least 0 for every real number x, so 3x squared plus 3 is always at least 3, strictly positive."
+    },
+    "math-q-369e209a2aad6d5f7470.beat.2": {
+      "text": "Since f prime of x is positive on the entire real line, f is increasing on R, which is Option C."
+    },
+    "math-q-369e209a2aad6d5f7470.beat.3": {
+      "text": "Exam trick, even powers plus positive constants are strictly positive for all real x, giving interval R immediately."
+    },
+    "math-q-17d1c5b8194741dbac69.prompt": {
+      "text": "Question thirteen, twenty twenty four paper, all three sets. Describe the monotonicity of f of x equals x cubed minus 3x squared plus 12x minus 18. Three seconds."
+    },
+    "math-q-17d1c5b8194741dbac69.reveal": {
+      "text": "Answer: Option B, strictly increasing on R."
+    },
+    "math-q-17d1c5b8194741dbac69.beat.0": {
+      "text": "Take the first derivative. f prime of x equals 3x squared minus 6x plus 12."
+    },
+    "math-q-17d1c5b8194741dbac69.beat.1": {
+      "text": "Factor out 3 and complete the square. f prime of x equals 3 times x minus 1 squared plus 9."
+    },
+    "math-q-17d1c5b8194741dbac69.beat.2": {
+      "text": "Since x minus 1 squared is never negative, f prime of x is at least 9, strictly positive on all of R. Thus Option B."
+    },
+    "math-q-17d1c5b8194741dbac69.beat.3": {
+      "text": "Exam trick, for a quadratic derivative a x squared plus b x plus c with a positive and discriminant negative, f prime is always positive on R."
+    },
+    "math-q-8b2e87d3d061d87efd38.prompt": {
+      "text": "Question fourteen, twenty twenty five paper, all three sets. In which interval is the function f of x equals x squared minus 4x plus 6 increasing? Three seconds."
+    },
+    "math-q-8b2e87d3d061d87efd38.reveal": {
+      "text": "Answer: Option D, closed 2 to infinity."
+    },
+    "math-q-8b2e87d3d061d87efd38.beat.0": {
+      "text": "Compute the derivative. f prime of x equals 2x minus 4, which equals 2 times x minus 2."
+    },
+    "math-q-8b2e87d3d061d87efd38.beat.1": {
+      "text": "For f to be increasing, we need f prime of x greater than or equal to 0, which gives x greater than or equal to 2."
+    },
+    "math-q-8b2e87d3d061d87efd38.beat.2": {
+      "text": "Therefore f is increasing on the interval closed 2 to infinity, matching Option D."
+    },
+    "math-q-8b2e87d3d061d87efd38.beat.3": {
+      "text": "Exam trick, for an upward parabola x squared plus b x plus c, the vertex is at minus b by 2a equals 2, so it always increases to the right of the vertex."
+    },
+    "math-q-189a7927ef1cb1ee4f4a.prompt": {
+      "text": "Question fifteen, twenty twenty three paper, sets one and two. Find the interval in which f of x equals 2x cubed plus 9x squared plus 12x minus 1 is decreasing. Three seconds."
+    },
+    "math-q-189a7927ef1cb1ee4f4a.reveal": {
+      "text": "Answer: Option B, open interval minus 2 to minus 1."
+    },
+    "math-q-189a7927ef1cb1ee4f4a.beat.0": {
+      "text": "Differentiate f of x. f prime of x equals 6x squared plus 18x plus 12."
+    },
+    "math-q-189a7927ef1cb1ee4f4a.beat.1": {
+      "text": "Factor out 6 to get 6 times x squared plus 3x plus 2, which factors cleanly into 6 times x plus 1 times x plus 2."
+    },
+    "math-q-189a7927ef1cb1ee4f4a.beat.2": {
+      "text": "By the wavy curve method, f prime of x is negative strictly between the roots minus 2 and minus 1. That gives Option B."
+    },
+    "math-q-189a7927ef1cb1ee4f4a.beat.3": {
+      "text": "Exam trick, an upward cubic with positive x cubed coefficient always decreases between its two critical points and increases outside."
+    },
+    "math-q-693c59c42d614e72fc36.prompt": {
+      "text": "Question sixteen, twenty twenty five paper, all three sets. If f of x equals 2x plus cos x, which statement is true about f of x? Three seconds."
+    },
+    "math-q-693c59c42d614e72fc36.reveal": {
+      "text": "Answer: Option C, f of x is an increasing function."
+    },
+    "math-q-693c59c42d614e72fc36.beat.0": {
+      "text": "Differentiate f of x equals 2x plus cos x. We obtain f prime of x equals 2 minus sin x."
+    },
+    "math-q-693c59c42d614e72fc36.beat.1": {
+      "text": "Because sin x always lies between minus 1 and 1, 2 minus sin x always lies between 1 and 3."
+    },
+    "math-q-693c59c42d614e72fc36.beat.2": {
+      "text": "Since f prime of x is at least 1, it is never zero and always positive. So f has no extremum and is strictly increasing, Option C."
+    },
+    "math-q-693c59c42d614e72fc36.beat.3": {
+      "text": "Exam trick, whenever the linear coefficient exceeds 1 against sine or cosine, the derivative never touches zero, guaranteeing monotonic behavior."
+    },
+    "math-q-175e54d921ba0ce0c1c9.prompt": {
+      "text": "Question seventeen, twenty twenty five paper, all three sets. For f from R to R given by f of x equals 2x minus sin x, identify the behavior of f. Three seconds."
+    },
+    "math-q-175e54d921ba0ce0c1c9.reveal": {
+      "text": "Answer: Option B, an increasing function."
+    },
+    "math-q-175e54d921ba0ce0c1c9.beat.0": {
+      "text": "Compute the first derivative. f prime of x equals 2 minus cos x."
+    },
+    "math-q-175e54d921ba0ce0c1c9.beat.1": {
+      "text": "Since cos x is bounded in minus 1 to 1, 2 minus cos x lies between 1 and 3 for every real x."
+    },
+    "math-q-175e54d921ba0ce0c1c9.beat.2": {
+      "text": "Because f prime of x is strictly positive everywhere on R, f is an increasing function, Option B."
+    },
+    "math-q-175e54d921ba0ce0c1c9.beat.3": {
+      "text": "Exam trick, just like 2x plus cos x, the 2 dominates cosine bounded by 1, ruling out maxima at pi by 2 or 0."
+    },
+    "math-q-3559971dd686b8347eda.prompt": {
+      "text": "Question eighteen, twenty twenty four paper, all three sets. The function f of x equals kx minus sin x is strictly increasing for which values of k? Three seconds."
+    },
+    "math-q-3559971dd686b8347eda.reveal": {
+      "text": "Answer: Option A, k greater than 1."
+    },
+    "math-q-3559971dd686b8347eda.beat.0": {
+      "text": "Differentiate with respect to x. f prime of x equals k minus cos x."
+    },
+    "math-q-3559971dd686b8347eda.beat.1": {
+      "text": "To ensure f prime of x is strictly positive for all real x, we need k greater than cos x everywhere."
+    },
+    "math-q-3559971dd686b8347eda.beat.2": {
+      "text": "Since the maximum value of cos x is 1, choosing k greater than 1 guarantees f prime of x is greater than 0 everywhere, Option A."
+    },
+    "math-q-3559971dd686b8347eda.beat.3": {
+      "text": "Exam trick, for k x minus sin x to stay positive, k must beat the maximum of cosine, which is 1, giving k greater than 1."
+    },
+    "math-q-f686e093989e62042940.prompt": {
+      "text": "Question nineteen, twenty twenty three paper, all three sets. If f of x equals a times x minus cos x is strictly decreasing in R, then a belongs to which set? Three seconds."
+    },
+    "math-q-f686e093989e62042940.reveal": {
+      "text": "Answer: Option C, open minus infinity to 0."
+    },
+    "math-q-f686e093989e62042940.beat.0": {
+      "text": "Differentiate f of x. f prime of x equals a times 1 plus sin x."
+    },
+    "math-q-f686e093989e62042940.beat.1": {
+      "text": "Notice 1 plus sin x is always non negative, and equals zero only at isolated points where sin x is minus 1."
+    },
+    "math-q-f686e093989e62042940.beat.2": {
+      "text": "If a equals 0, f is constant, not strictly decreasing. So for f prime to stay negative, a must be strictly less than 0, Option C."
+    },
+    "math-q-f686e093989e62042940.beat.3": {
+      "text": "Exam trap, never include 0 in the interval for strictly decreasing, because a equals 0 turns f into the zero constant function."
+    },
+    "math-q-4453a5334abda05d982a.prompt": {
+      "text": "Question twenty, twenty twenty five paper, all three sets. Find lambda so that f of x equals sin x minus cos x minus lambda x plus C decreases for all real x. Three seconds."
+    },
+    "math-q-4453a5334abda05d982a.reveal": {
+      "text": "Answer: Option C, lambda greater than or equal to root 2."
+    },
+    "math-q-4453a5334abda05d982a.beat.0": {
+      "text": "Differentiate f of x. f prime of x equals cos x plus sin x minus lambda."
+    },
+    "math-q-4453a5334abda05d982a.beat.1": {
+      "text": "For f to decrease for all real x, we require f prime of x less than or equal to 0, meaning lambda greater than or equal to cos x plus sin x."
+    },
+    "math-q-4453a5334abda05d982a.beat.2": {
+      "text": "The maximum value of a cos x plus b sin x is square root of a squared plus b squared, which here is root 2. So lambda is at least root 2, Option C."
+    },
+    "math-q-4453a5334abda05d982a.beat.3": {
+      "text": "Exam trap, Option B says lambda at least 1, which fails when x equals pi by 4 where cos x plus sin x reaches root 2."
+    },
+    "math-q-15068162248ba7677e1f.prompt": {
+      "text": "Question twenty one, twenty twenty four paper. The point of inflexion of a function f of x is the point where what condition holds? Three seconds."
+    },
+    "math-q-15068162248ba7677e1f.reveal": {
+      "text": "Answer: Option C, f prime of x equals 0 and f prime of x does not change sign from left to right."
+    },
+    "math-q-15068162248ba7677e1f.beat.0": {
+      "text": "By the First Derivative Test, if f prime changes from positive to negative, that point is a local maximum, which rules out Option A."
+    },
+    "math-q-15068162248ba7677e1f.beat.1": {
+      "text": "If f prime changes from negative to positive, that point is a local minimum, which rules out Option B."
+    },
+    "math-q-15068162248ba7677e1f.beat.2": {
+      "text": "When f prime is zero at the critical point and keeps the same sign on both sides, it is neither max nor min, so it is a point of inflexion, Option C."
+    },
+    "math-q-15068162248ba7677e1f.beat.3": {
+      "text": "Exam trick, think of f of x equals x cubed at x equals 0. f prime is 3x squared, which is 0 at 0 and stays positive on both sides."
+    },
+    "math-q-3212062990bedb9ec171.prompt": {
+      "text": "Question twenty two, twenty twenty five paper. The function f of x equals x to the power x has a critical point at which x? Three seconds."
+    },
+    "math-q-3212062990bedb9ec171.reveal": {
+      "text": "Answer: Option B, x equals e to the minus 1."
+    },
+    "math-q-3212062990bedb9ec171.beat.0": {
+      "text": "Take natural log on both sides. log y equals x log x for x greater than 0."
+    },
+    "math-q-3212062990bedb9ec171.beat.1": {
+      "text": "Differentiate implicitly. 1 by y times d y by d x equals 1 plus log x, so f prime of x equals x to the x times 1 plus log x."
+    },
+    "math-q-3212062990bedb9ec171.beat.2": {
+      "text": "Set f prime of x equal to 0. Since x to the x is never zero, 1 plus log x equals 0, giving log x equals minus 1, so x equals e to the minus 1, Option B."
+    },
+    "math-q-3212062990bedb9ec171.beat.3": {
+      "text": "Exam trick, memorize the N C E R T classic. x to the x reaches its minimum at x equals 1 by e, which is e inverse."
+    },
+    "math-q-62056b0921350aadc55c.prompt": {
+      "text": "Question twenty three, twenty twenty five paper, all three sets. The slope of the curve y equals minus x cubed plus 3x squared plus 8x minus 20 is maximum at which point? Three seconds."
+    },
+    "math-q-62056b0921350aadc55c.reveal": {
+      "text": "Answer: Option A, the point 1 comma minus 10."
+    },
+    "math-q-62056b0921350aadc55c.beat.0": {
+      "text": "First write the slope function m of x equals d y by d x equals minus 3x squared plus 6x plus 8."
+    },
+    "math-q-62056b0921350aadc55c.beat.1": {
+      "text": "Maximize the slope by setting d m by d x equals 0. Minus 6x plus 6 equals 0 gives x equals 1, and second derivative minus 6 is negative, confirming maximum slope."
+    },
+    "math-q-62056b0921350aadc55c.beat.2": {
+      "text": "Find the y coordinate on the curve at x equals 1. y equals minus 1 plus 3 plus 8 minus 20, which equals minus 10. So the point is 1 comma minus 10, Option A."
+    },
+    "math-q-62056b0921350aadc55c.beat.3": {
+      "text": "Exam trap, Option B is 1 comma 10, where 11 is the value of the slope m at x equals 1 or a sign slip on y. Always plug x equals 1 into the original curve y."
+    },
+    "math-q-ea1b1c472805fc9d7bab.prompt": {
+      "text": "Question twenty four, twenty twenty four paper, all three sets. The function f of x equals x by 2 plus 2 by x has a local minima at x equal to what? Three seconds."
+    },
+    "math-q-ea1b1c472805fc9d7bab.reveal": {
+      "text": "Answer: Option A, x equals 2."
+    },
+    "math-q-ea1b1c472805fc9d7bab.beat.0": {
+      "text": "Differentiate f of x. f prime of x equals 1 by 2 minus 2 by x squared."
+    },
+    "math-q-ea1b1c472805fc9d7bab.beat.1": {
+      "text": "Set f prime of x equal to 0. That gives x squared equals 4, so the critical points are x equals 2 and x equals minus 2."
+    },
+    "math-q-ea1b1c472805fc9d7bab.beat.2": {
+      "text": "Test with the second derivative f double prime of x equals 4 by x cubed. At x equals 2, f double prime is positive 1 by 2, confirming local minima at x equals 2, Option A."
+    },
+    "math-q-ea1b1c472805fc9d7bab.beat.3": {
+      "text": "Exam trick, x equals minus 2 gives f double prime negative, which is the local maxima. By A M G M for positive x, x by 2 plus 2 by x is minimized when the two terms are equal, at x equals 2."
+    },
+    "math-q-955fa3e1599b7f0b3fe7.prompt": {
+      "text": "Question twenty five, twenty twenty six paper, all three sets. For f of x equals x plus 1 by x with x nonzero, which statement is true? Three seconds."
+    },
+    "math-q-955fa3e1599b7f0b3fe7.reveal": {
+      "text": "Answer: Option C, local maximum value is minus 2."
+    },
+    "math-q-955fa3e1599b7f0b3fe7.beat.0": {
+      "text": "Differentiate f of x. f prime of x equals 1 minus 1 by x squared. Setting it to 0 gives x equals 1 and x equals minus 1."
+    },
+    "math-q-955fa3e1599b7f0b3fe7.beat.1": {
+      "text": "Use f double prime of x equals 2 by x cubed. At x equals 1, f double prime is 2, positive, so local minimum value is f of 1 equals 2."
+    },
+    "math-q-955fa3e1599b7f0b3fe7.beat.2": {
+      "text": "At x equals minus 1, f double prime is minus 2, negative, so local maximum value is f of minus 1 equals minus 2, matching Option C."
+    },
+    "math-q-955fa3e1599b7f0b3fe7.beat.3": {
+      "text": "Exam trap, local minimum value 2 is actually greater than local maximum value minus 2, which makes Option D false. Never assume local min is smaller than local max."
+    },
+    "math-q-79348bf0aee1725e70de.prompt": {
+      "text": "Question twenty six, twenty twenty six paper. Find the least value of f of x equals e to the minus x in the closed interval 0 to 3. Three seconds."
+    },
+    "math-q-79348bf0aee1725e70de.reveal": {
+      "text": "Answer: Option A, e to the minus 3."
+    },
+    "math-q-79348bf0aee1725e70de.beat.0": {
+      "text": "Differentiate f of x equals e to the minus x. We get f prime of x equals minus e to the minus x."
+    },
+    "math-q-79348bf0aee1725e70de.beat.1": {
+      "text": "Because e to the minus x is always positive, f prime is strictly negative everywhere, so f is strictly decreasing on closed 0 to 3."
+    },
+    "math-q-79348bf0aee1725e70de.beat.2": {
+      "text": "A strictly decreasing function takes its least value at the right endpoint x equals 3, giving f of 3 equals e to the minus 3, Option A."
+    },
+    "math-q-79348bf0aee1725e70de.beat.3": {
+      "text": "Exam trick, exponential functions are always positive, so Option B minus 1 and Option D minus e cubed are impossible right away."
+    },
+    "math-q-22403f092047c961ed8b.prompt": {
+      "text": "Question twenty seven, twenty twenty six paper. What is the absolute maximum value of f of x equals x squared plus 1 in the interval minus 5 to 2? Three seconds."
+    },
+    "math-q-22403f092047c961ed8b.reveal": {
+      "text": "Answer: Option A, 26."
+    },
+    "math-q-22403f092047c961ed8b.beat.0": {
+      "text": "Find critical points in minus 5 to 2. f prime of x equals 2x equals 0 gives x equals 0."
+    },
+    "math-q-22403f092047c961ed8b.beat.1": {
+      "text": "Evaluate f at the critical point and both endpoints. f of 0 is 1, f of 2 is 5, and f of minus 5 is 25 plus 1 equals 26."
+    },
+    "math-q-22403f092047c961ed8b.beat.2": {
+      "text": "Comparing 1, 5, and 26, the absolute maximum value is 26, which is Option A."
+    },
+    "math-q-22403f092047c961ed8b.beat.3": {
+      "text": "Exam trap, do not plug in only the positive endpoint x equals 2 to get 5. Always test both endpoints minus 5 and 2."
+    },
+    "math-q-10fe4ad57f158aedbe4f.prompt": {
+      "text": "Question twenty eight, twenty twenty six paper, all three sets. Find the absolute minimum value of f of x equals x minus 2 whole squared plus 5 in the interval minus 3 to 2. Three seconds."
+    },
+    "math-q-10fe4ad57f158aedbe4f.reveal": {
+      "text": "Answer: Option C, 5."
+    },
+    "math-q-10fe4ad57f158aedbe4f.beat.0": {
+      "text": "Notice f of x is already in vertex form, x minus 2 squared plus 5, and x equals 2 lies inside the closed interval minus 3 to 2."
+    },
+    "math-q-10fe4ad57f158aedbe4f.beat.1": {
+      "text": "Since x minus 2 squared is always greater than or equal to 0, f of x is always at least 5."
+    },
+    "math-q-10fe4ad57f158aedbe4f.beat.2": {
+      "text": "Check endpoints for completeness. f of minus 3 is 30 and f of 2 is 5. So the absolute minimum value is 5, Option C."
+    },
+    "math-q-10fe4ad57f158aedbe4f.beat.3": {
+      "text": "Exam trap, Option B is 2, which is the x coordinate where the minimum occurs, not the minimum value f of x."
+    },
+    "math-q-4d291376036be032a45c.prompt": {
+      "text": "Question twenty nine, twenty twenty five paper, all three sets. Find the absolute maximum value of f of x equals x cubed minus 3x plus 2 in the interval 0 to 2. Three seconds."
+    },
+    "math-q-4d291376036be032a45c.reveal": {
+      "text": "Answer: Option C, 4."
+    },
+    "math-q-4d291376036be032a45c.beat.0": {
+      "text": "Find critical points in 0 to 2. f prime of x equals 3x squared minus 3 equals 0 gives x equals plus or minus 1."
+    },
+    "math-q-4d291376036be032a45c.beat.1": {
+      "text": "Only x equals 1 lies in closed 0 to 2, so reject minus 1. Now list candidates 0, 1, and 2."
+    },
+    "math-q-4d291376036be032a45c.beat.2": {
+      "text": "Evaluate f at each point. f of 0 equals 2, f of 1 equals 0, and f of 2 equals 8 minus 6 plus 2 equals 4. Maximum is 4, Option C."
+    },
+    "math-q-4d291376036be032a45c.beat.3": {
+      "text": "Exam trick, critical point x equals 1 actually gives the minimum value 0, so the maximum on 0 to 2 must come from the endpoints."
+    },
+    "math-q-3bfb373d1b651d00745f.prompt": {
+      "text": "Question thirty, twenty twenty six paper. Find the least value of f of x equals x cubed minus 12x for x in closed 0 to 3. Three seconds."
+    },
+    "math-q-3bfb373d1b651d00745f.reveal": {
+      "text": "Answer: Option A, minus 16."
+    },
+    "math-q-3bfb373d1b651d00745f.beat.0": {
+      "text": "Differentiate f of x. f prime of x equals 3x squared minus 12 equals 0 gives x squared equals 4, so x equals 2 in closed 0 to 3."
+    },
+    "math-q-3bfb373d1b651d00745f.beat.1": {
+      "text": "Evaluate f at the critical point and endpoints 0, 2, and 3."
+    },
+    "math-q-3bfb373d1b651d00745f.beat.2": {
+      "text": "f of 0 is 0, f of 2 is 8 minus 24 equals minus 16, and f of 3 is 27 minus 36 equals minus 9. The least value is minus 16, Option A."
+    },
+    "math-q-3bfb373d1b651d00745f.beat.3": {
+      "text": "Exam trick, reject x equals minus 2 immediately since it is outside 0 to 3, and compare only 0, 2, and 3."
+    },
+    "sec_ar.narration": {
+      "text": "Section B: 1 Assertion Reason board question, covering 3 paper occurrences from twenty twenty three. Evaluate Assertion A and Reason R independently before locking your option."
+    },
+    "math-q-dbb4d657ab40784440b8.prompt": {
+      "text": "Assertion Reason question one, twenty twenty three paper, all three sets. Assertion: Maximum value of cos inverse x whole squared is pi squared. Reason: Range of the principal value branch of cos inverse x is closed minus pi by 2 to pi by 2. Three seconds."
+    },
+    "math-q-dbb4d657ab40784440b8.reveal": {
+      "text": "Answer: Option C, Assertion A is true, but Reason R is false."
+    },
+    "math-q-dbb4d657ab40784440b8.beat.0": {
+      "text": "Check Reason R first. The principal value range of cos inverse x is closed 0 to pi, not minus pi by 2 to pi by 2, which belongs to sin inverse x. So Reason R is false."
+    },
+    "math-q-dbb4d657ab40784440b8.beat.1": {
+      "text": "Now check Assertion A. Since cos inverse x ranges from 0 to pi, squaring it gives values from 0 to pi squared."
+    },
+    "math-q-dbb4d657ab40784440b8.beat.2": {
+      "text": "At x equals minus 1, cos inverse of minus 1 is pi, so cos inverse x whole squared reaches its maximum pi squared. Thus Assertion A is true, giving Option C."
+    },
+    "math-q-dbb4d657ab40784440b8.beat.3": {
+      "text": "Exam trick, as soon as you spot Reason R has the wrong range for cos inverse x, Option C is the only choice where R is false and A is true."
+    },
+    "outro": {
+      "text": "And that completes all thirty one unique Chapter Six Application of Derivatives board MCQs and Assertion Reason questions from twenty twenty three to twenty twenty six, covering all sixty four paper occurrences! Revise chain rule rate problems, derivative sign charts, closed interval endpoint checks, and local min versus max traps, and you will sweep Section A in the board exam. See you in Part Two!",
+      "voice_note": "Energetic, encouraging closer."
+    }
+  }
+}

@@ -1,0 +1,957 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 15 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E', 'N C E R T').",
+      "Read vectors, fractions, and radicals naturally in spoken form ('i hat', 'j hat', 'k hat', '1 by root 2', 'root of a squared plus c squared').",
+      "Cue the student to scan options during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; never use Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', 'x', 'y', 'z') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T",
+    "DCs": "D Cs",
+    "DRs": "D Rs",
+    "LCM": "L C M"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench. Class Twelve Maths, Chapter Eleven: Three Dimensional Geometry. In Part One, we cover all fifty unique board M C Qs from twenty twenty three to twenty twenty six, spanning ninety nine paper occurrences, visual, fast, and exam ready.",
+      "voice_note": "Upbeat, confident opener."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: forty three single correct board M C Qs, covering seventy eight paper occurrences across direction cosines, direction ratios, vector and Cartesian line equations, perpendicular distances, and angles between lines. Lock your choice during the three second timer."
+    },
+    "math-q-a130ce5b8f3700780f80.prompt": {
+      "text": "Question one, twenty twenty three paper. Find the direction cosines of a line perpendicular to both the x axis and the z axis. Three seconds."
+    },
+    "math-q-a130ce5b8f3700780f80.reveal": {
+      "text": "Answer: Option D, 0, 1, 0."
+    },
+    "math-q-a130ce5b8f3700780f80.beat.0": {
+      "text": "A line perpendicular to both the x axis and the z axis must run parallel to the y axis."
+    },
+    "math-q-a130ce5b8f3700780f80.beat.1": {
+      "text": "So it makes ninety degrees with the x axis, zero degrees with the y axis, and ninety degrees with the z axis."
+    },
+    "math-q-a130ce5b8f3700780f80.beat.2": {
+      "text": "Taking cosines gives cos 90, cos 0, cos 90, which is 0, 1, 0, Option D."
+    },
+    "math-q-a130ce5b8f3700780f80.beat.3": {
+      "text": "Exam trick, the direction cosines of the x, y, and z axes are simply the unit vectors 1 0 0, 0 1 0, and 0 0 1. Also note 1 1 1 cannot even be direction cosines since its sum of squares is 3, not 1."
+    },
+    "math-q-297cb84100adb78302fd.prompt": {
+      "text": "Question two, twenty twenty three paper. What are the direction ratios of a line parallel to the z axis? Three seconds."
+    },
+    "math-q-297cb84100adb78302fd.reveal": {
+      "text": "Answer: Option D, 0, 0, 1."
+    },
+    "math-q-297cb84100adb78302fd.beat.0": {
+      "text": "A line parallel to the z axis points in the direction of the unit vector k hat."
+    },
+    "math-q-297cb84100adb78302fd.beat.1": {
+      "text": "Writing k hat in components gives 0 i hat plus 0 j hat plus 1 k hat, so its direction ratios are 0, 0, 1."
+    },
+    "math-q-297cb84100adb78302fd.beat.2": {
+      "text": "That matches Option D directly."
+    },
+    "math-q-297cb84100adb78302fd.beat.3": {
+      "text": "Exam trap, never pick Option C, 0, 0, 0, because the zero vector has no direction and can never serve as direction ratios."
+    },
+    "math-q-99b310a96b4678db04e5.prompt": {
+      "text": "Question three, twenty twenty three paper. Find the direction cosines of the line x minus 1 by 2 equals 1 minus y by 3 equals 2 z minus 1 by 12. Three seconds."
+    },
+    "math-q-99b310a96b4678db04e5.reveal": {
+      "text": "Answer: Option D, 2 by 7, minus 3 by 7, 6 by 7."
+    },
+    "math-q-99b310a96b4678db04e5.beat.0": {
+      "text": "First, rewrite every numerator so x, y, and z each have coefficient plus 1. Multiply top and bottom of the middle fraction by minus 1 to get y minus 1 over minus 3, and divide top and bottom of the third fraction by 2 to get z minus half over 6."
+    },
+    "math-q-99b310a96b4678db04e5.beat.1": {
+      "text": "Now the direction ratios are 2, minus 3, and 6, and their magnitude is root of 4 plus 9 plus 36, which equals root 49, or 7."
+    },
+    "math-q-99b310a96b4678db04e5.beat.2": {
+      "text": "Dividing each direction ratio by 7 gives 2 by 7, minus 3 by 7, and 6 by 7, Option D."
+    },
+    "math-q-99b310a96b4678db04e5.beat.3": {
+      "text": "Exam trap, never read denominators before making coefficients of x, y, and z equal to plus 1, otherwise you fall right into Option A or Option B."
+    },
+    "math-q-4ca1b376dd572732e7d6.prompt": {
+      "text": "Question four, twenty twenty three paper. Find the equation of a line passing through the point 1, 2, 3 and equally inclined to the coordinate axes. Three seconds."
+    },
+    "math-q-4ca1b376dd572732e7d6.reveal": {
+      "text": "Answer: Option D, x minus 1 by 1 equals y minus 2 by 1 equals z minus 3 by 1."
+    },
+    "math-q-4ca1b376dd572732e7d6.beat.0": {
+      "text": "Equally inclined to the coordinate axes means the line makes equal angles with x, y, and z axes, so its direction cosines are equal and its direction ratios are 1, 1, 1."
+    },
+    "math-q-4ca1b376dd572732e7d6.beat.1": {
+      "text": "Next, place the given point 1, 2, 3 in the numerators as x minus 1, y minus 2, and z minus 3."
+    },
+    "math-q-4ca1b376dd572732e7d6.beat.2": {
+      "text": "Putting direction ratios 1, 1, 1 in the denominators gives Option D."
+    },
+    "math-q-4ca1b376dd572732e7d6.beat.3": {
+      "text": "Exam trap, Option C puts the point 1, 2, 3 in the denominators and 1, 1, 1 in the numerators. Always remember, point on top, direction on bottom."
+    },
+    "math-q-4ee645984e5a290d976c.prompt": {
+      "text": "Question five, twenty twenty three paper. Find the equation of a line passing through the point 1, 1, 1 and parallel to the z axis. Three seconds."
+    },
+    "math-q-4ee645984e5a290d976c.reveal": {
+      "text": "Answer: Option D, x minus 1 by 0 equals y minus 1 by 0 equals z minus 1 by 1."
+    },
+    "math-q-4ee645984e5a290d976c.beat.0": {
+      "text": "A line parallel to the z axis has direction ratios 0, 0, 1."
+    },
+    "math-q-4ee645984e5a290d976c.beat.1": {
+      "text": "Since the line passes through 1, 1, 1, the numerators must be x minus 1, y minus 1, and z minus 1."
+    },
+    "math-q-4ee645984e5a290d976c.beat.2": {
+      "text": "Putting 0, 0, 1 in the denominators gives Option D."
+    },
+    "math-q-4ee645984e5a290d976c.beat.3": {
+      "text": "Exam trick, always plug the given point 1, 1, 1 back into the equations. Option C gives x equals 0 and y equals 0, which misses 1, 1, 1 completely."
+    },
+    "math-q-5cb7e611d88e7d357f20.prompt": {
+      "text": "Question six, twenty twenty three paper. Find the equation of a line passing through the origin and making 30, 60, and 90 degrees with the x, y, and z axes respectively. Three seconds."
+    },
+    "math-q-5cb7e611d88e7d357f20.reveal": {
+      "text": "Answer: Option B, 2 x by root 3 equals 2 y by 1 equals z by 0."
+    },
+    "math-q-5cb7e611d88e7d357f20.beat.0": {
+      "text": "Take cosines of the three angles: cos 30 is root 3 by 2, cos 60 is 1 by 2, and cos 90 is 0."
+    },
+    "math-q-5cb7e611d88e7d357f20.beat.1": {
+      "text": "Since the line passes through the origin, write x over root 3 by 2 equals y over 1 by 2 equals z over 0."
+    },
+    "math-q-5cb7e611d88e7d357f20.beat.2": {
+      "text": "Flipping the fractions in the denominators gives 2 x by root 3 equals 2 y by 1 equals z by 0, Option B."
+    },
+    "math-q-5cb7e611d88e7d357f20.beat.3": {
+      "text": "Exam trap, dividing y by one half gives 2 y over 1, not y over 2 as in Option A, and cos 90 is 0, ruling out Option D."
+    },
+    "math-q-34b12cdd9ed7385f0f22.prompt": {
+      "text": "Question seven, twenty twenty three paper. If magnitude of a cross b equals root 3 and a dot b equals minus 3, find the angle between vector a and vector b. Three seconds."
+    },
+    "math-q-34b12cdd9ed7385f0f22.reveal": {
+      "text": "Answer: Option D, 5 pi by 6."
+    },
+    "math-q-34b12cdd9ed7385f0f22.beat.0": {
+      "text": "Divide magnitude of a cross b by a dot b. Since the magnitudes of a and b cancel, you get tan theta directly."
+    },
+    "math-q-34b12cdd9ed7385f0f22.beat.1": {
+      "text": "Plugging in the numbers gives tan theta equals root 3 over minus 3, which simplifies to minus 1 by root 3."
+    },
+    "math-q-34b12cdd9ed7385f0f22.beat.2": {
+      "text": "Because a dot b is negative, theta must be obtuse in the second quadrant, so theta equals pi minus pi by 6, which is 5 pi by 6, Option D."
+    },
+    "math-q-34b12cdd9ed7385f0f22.beat.3": {
+      "text": "Exam trick, a negative dot product immediately eliminates acute angles pi by 6 and pi by 3, leaving only obtuse choices."
+    },
+    "math-q-c177cfe3150f66a6f915.prompt": {
+      "text": "Question eight, twenty twenty three paper. Find the direction cosines of vector B A, where A is 1, 2, minus 1 and B is 3, 4, 0. Three seconds."
+    },
+    "math-q-c177cfe3150f66a6f915.reveal": {
+      "text": "Answer: Option B, minus 2 by 3, minus 2 by 3, minus 1 by 3."
+    },
+    "math-q-c177cfe3150f66a6f915.beat.0": {
+      "text": "Watch the order of letters: vector B A means head A minus tail B, giving 1 minus 3, 2 minus 4, minus 1 minus 0, which is minus 2, minus 2, minus 1."
+    },
+    "math-q-c177cfe3150f66a6f915.beat.1": {
+      "text": "Find its magnitude: square root of 4 plus 4 plus 1 equals root 9, which is 3."
+    },
+    "math-q-c177cfe3150f66a6f915.beat.2": {
+      "text": "Dividing each component by 3 gives minus 2 by 3, minus 2 by 3, minus 1 by 3, Option B."
+    },
+    "math-q-c177cfe3150f66a6f915.beat.3": {
+      "text": "Exam trap, computing A B instead of B A flips every sign into Option D, and forgetting to divide by 3 leaves direction ratios in Option A."
+    },
+    "math-q-5b89f602bdd4c57af842.prompt": {
+      "text": "Question nine, twenty twenty three paper. Find the equation of a line passing through 2, minus 1, 0 and parallel to x by 1 equals y minus 1 by 2 equals 2 minus z by 2. Three seconds."
+    },
+    "math-q-5b89f602bdd4c57af842.reveal": {
+      "text": "Answer: Option D, x minus 2 by 1 equals y plus 1 by 2 equals z by minus 2."
+    },
+    "math-q-5b89f602bdd4c57af842.beat.0": {
+      "text": "First, watch out for 2 minus z in the third fraction. Factor out minus 1 to rewrite it as z minus 2 over minus 2."
+    },
+    "math-q-5b89f602bdd4c57af842.beat.1": {
+      "text": "That gives direction ratios 1, 2, and minus 2 for any parallel line."
+    },
+    "math-q-5b89f602bdd4c57af842.beat.2": {
+      "text": "Now plug the point 2, minus 1, 0 into the numerators: x minus 2, y plus 1, and z, giving Option D."
+    },
+    "math-q-5b89f602bdd4c57af842.beat.3": {
+      "text": "Exam trap, plugging 2, minus 1, 0 into the numerators gives zero equals zero equals zero only in Option D, making a one second sanity check."
+    },
+    "math-q-33d2c6efd176d9e08064.prompt": {
+      "text": "Question ten, twenty twenty three paper. Find lambda if the angle between the two lines in p and q is pi by 2. Three seconds."
+    },
+    "math-q-33d2c6efd176d9e08064.reveal": {
+      "text": "Answer: Option A, minus 4."
+    },
+    "math-q-33d2c6efd176d9e08064.beat.0": {
+      "text": "First, pull out the parameter q in the second line to isolate its direction vector: 1 i hat plus lambda j hat plus 1 k hat."
+    },
+    "math-q-33d2c6efd176d9e08064.beat.1": {
+      "text": "The direction vector of the first line, multiplying p, is 2 i hat plus j hat plus 2 k hat."
+    },
+    "math-q-33d2c6efd176d9e08064.beat.2": {
+      "text": "Since the angle is pi by 2, their dot product is zero: 2 times 1 plus 1 times lambda plus 2 times 1 equals 0, giving lambda equals minus 4, Option A."
+    },
+    "math-q-33d2c6efd176d9e08064.beat.3": {
+      "text": "Exam trick, just read the coefficients of q directly and ignore the constant 1 terms, which belong only to the starting point."
+    },
+    "math-q-1cff8cd7fee9cbc5aa00.prompt": {
+      "text": "Question eleven, twenty twenty three paper. If the point P a, b, 0 lies on the line x plus 1 by 2 equals y plus 2 by 3 equals z plus 3 by 4, find a comma b. Three seconds."
+    },
+    "math-q-1cff8cd7fee9cbc5aa00.reveal": {
+      "text": "Answer: Option C, 1 by 2, 1 by 4."
+    },
+    "math-q-1cff8cd7fee9cbc5aa00.beat.0": {
+      "text": "Substitute z equals 0 into the third fraction to lock the common ratio at 0 plus 3 by 4, which is 3 by 4."
+    },
+    "math-q-1cff8cd7fee9cbc5aa00.beat.1": {
+      "text": "Next, set a plus 1 by 2 equal to 3 by 4, giving a plus 1 equals 3 by 2, so a equals 1 by 2."
+    },
+    "math-q-1cff8cd7fee9cbc5aa00.beat.2": {
+      "text": "Then set b plus 2 by 3 equal to 3 by 4, giving b plus 2 equals 9 by 4, so b equals 1 by 4, Option C."
+    },
+    "math-q-1cff8cd7fee9cbc5aa00.beat.3": {
+      "text": "Exam trick, always start with whichever coordinate is already a known number to nail the line parameter in one step."
+    },
+    "math-q-7c26663ac9ef103130b2.prompt": {
+      "text": "Question twelve, twenty twenty three paper, two sets. If the direction cosines of a line are 1 by a, 1 by a, 1 by a, find the condition on a. Three seconds."
+    },
+    "math-q-7c26663ac9ef103130b2.reveal": {
+      "text": "Answer: Option D, a equals plus or minus root 3."
+    },
+    "math-q-7c26663ac9ef103130b2.beat.0": {
+      "text": "The sum of squares of direction cosines always equals 1, so 1 by a squared plus 1 by a squared plus 1 by a squared equals 1."
+    },
+    "math-q-7c26663ac9ef103130b2.beat.1": {
+      "text": "That simplifies to 3 by a squared equals 1, so a squared equals 3, giving a equals plus or minus root 3."
+    },
+    "math-q-7c26663ac9ef103130b2.beat.2": {
+      "text": "This matches Option D, as printed in Set 1. Note that Set 2's marking scheme had a printing typo saying a equals 2, while mathematically Option D is exact."
+    },
+    "math-q-7c26663ac9ef103130b2.beat.3": {
+      "text": "Exam trick, whenever all three direction cosines are equal, set 3 times the square equal to 1 and never drop the plus or minus sign."
+    },
+    "math-q-0dd95a28bda1c70a3390.prompt": {
+      "text": "Question thirteen, twenty twenty three paper, all three sets. What is the distance of the point p, q, r from the y axis? Three seconds."
+    },
+    "math-q-0dd95a28bda1c70a3390.reveal": {
+      "text": "Answer: Option D, root of p squared plus r squared."
+    },
+    "math-q-0dd95a28bda1c70a3390.beat.0": {
+      "text": "Drop a perpendicular from p, q, r onto the y axis. Since x and z are zero on the y axis, the foot is 0, q, 0."
+    },
+    "math-q-0dd95a28bda1c70a3390.beat.1": {
+      "text": "Using the distance formula between p, q, r and 0, q, 0, the q terms cancel, leaving root of p squared plus r squared."
+    },
+    "math-q-0dd95a28bda1c70a3390.beat.2": {
+      "text": "That is Option D across all three sets."
+    },
+    "math-q-0dd95a28bda1c70a3390.beat.3": {
+      "text": "Exam trick, distance from a point to any coordinate axis is the root of the sum of squares of the other two coordinates. Absolute q is the distance to the x z plane, not the y axis."
+    },
+    "math-q-4d8a5e904cfe24511664.prompt": {
+      "text": "Question fourteen, twenty twenty three paper. The point x, y, 0 on the x y plane divides the segment joining 1, 2, 3 and 3, 2, 1 in what ratio? Three seconds."
+    },
+    "math-q-4d8a5e904cfe24511664.reveal": {
+      "text": "Answer: Option D, 3 is to 1 externally."
+    },
+    "math-q-4d8a5e904cfe24511664.beat.0": {
+      "text": "Assume the ratio is k is to 1 and apply the section formula to the z coordinate, which is 0 on the x y plane."
+    },
+    "math-q-4d8a5e904cfe24511664.beat.1": {
+      "text": "That gives k times 1 plus 1 times 3 over k plus 1 equals 0, so k equals minus 3."
+    },
+    "math-q-4d8a5e904cfe24511664.beat.2": {
+      "text": "The minus sign means external division in the ratio 3 is to 1, Option D."
+    },
+    "math-q-4d8a5e904cfe24511664.beat.3": {
+      "text": "Exam trick, both points have positive z coordinates, 3 and 1, so they lie on the same side of the x y plane. A segment on one side can only be cut externally, ruling out A, B, and C in one glance."
+    },
+    "math-q-4f28097e021586065a72.prompt": {
+      "text": "Question fifteen, twenty twenty three paper, all three sets. If a line makes angles of 90, 135, and 45 degrees with the x, y, and z axes, find its direction cosines. Three seconds."
+    },
+    "math-q-4f28097e021586065a72.reveal": {
+      "text": "Answer: Option A, 0, minus 1 by root 2, 1 by root 2."
+    },
+    "math-q-4f28097e021586065a72.beat.0": {
+      "text": "Take cosines of the three angles: cos 90 degrees is 0, which immediately eliminates Options B and C."
+    },
+    "math-q-4f28097e021586065a72.beat.1": {
+      "text": "Next, 135 degrees lies in the second quadrant, so cos 135 equals minus cos 45, which is minus 1 by root 2."
+    },
+    "math-q-4f28097e021586065a72.beat.2": {
+      "text": "Finally, cos 45 is positive 1 by root 2, giving 0, minus 1 by root 2, 1 by root 2, Option A."
+    },
+    "math-q-4f28097e021586065a72.beat.3": {
+      "text": "Exam trap, an obtuse angle between 90 and 180 degrees always gives a negative direction cosine, so don't drop the minus sign into Option D."
+    },
+    "math-q-87a63daece85aa8f6b8c.prompt": {
+      "text": "Question sixteen, twenty twenty three paper, all three sets. Find the angle between the lines 2 x equals 3 y equals minus z and 6 x equals minus y equals minus 4 z. Three seconds."
+    },
+    "math-q-87a63daece85aa8f6b8c.reveal": {
+      "text": "Answer: Option D, 90 degrees."
+    },
+    "math-q-87a63daece85aa8f6b8c.beat.0": {
+      "text": "Divide the first line 2 x equals 3 y equals minus z by the L C M of 2, 3, and 1, which is 6, giving direction ratios 3, 2, minus 6."
+    },
+    "math-q-87a63daece85aa8f6b8c.beat.1": {
+      "text": "Divide the second line 6 x equals minus y equals minus 4 z by the L C M of 6, 1, and 4, which is 12, giving direction ratios 2, minus 12, minus 3."
+    },
+    "math-q-87a63daece85aa8f6b8c.beat.2": {
+      "text": "Take the dot product: 3 times 2 is 6, 2 times minus 12 is minus 24, and minus 6 times minus 3 is plus 18. That sums to 0, so the angle is 90 degrees, Option D."
+    },
+    "math-q-87a63daece85aa8f6b8c.beat.3": {
+      "text": "Exam trick, dividing a x equals b y equals c z by the L C M gives clean integer direction ratios with zero fractions to juggle."
+    },
+    "math-q-5db007052798b79b3038.prompt": {
+      "text": "Question seventeen, twenty twenty four paper, all three sets. If the direction cosines of a line are root 3 k, root 3 k, root 3 k, find k. Three seconds."
+    },
+    "math-q-5db007052798b79b3038.reveal": {
+      "text": "Answer: Option D, plus or minus 1 by 3."
+    },
+    "math-q-5db007052798b79b3038.beat.0": {
+      "text": "Use l squared plus m squared plus n squared equals 1: root 3 k whole squared, added three times, equals 1."
+    },
+    "math-q-5db007052798b79b3038.beat.1": {
+      "text": "Since root 3 squared is 3, each term is 3 k squared, giving 9 k squared equals 1."
+    },
+    "math-q-5db007052798b79b3038.beat.2": {
+      "text": "So k squared is 1 by 9, meaning k equals plus or minus 1 by 3, Option D."
+    },
+    "math-q-5db007052798b79b3038.beat.3": {
+      "text": "Exam trap, check by plugging k equals plus or minus 1 by 3 back in: root 3 over 3 equals 1 by root 3, whose squares sum to 1."
+    },
+    "math-q-9f409b83aa30f575c6e8.prompt": {
+      "text": "Question eighteen, twenty twenty four paper, all three sets. Find the distance of the point P a, b, c from the y axis. Three seconds."
+    },
+    "math-q-9f409b83aa30f575c6e8.reveal": {
+      "text": "Answer: Option C, square root of a squared plus c squared."
+    },
+    "math-q-9f409b83aa30f575c6e8.beat.0": {
+      "text": "The closest point on the y axis to a, b, c is 0, b, 0."
+    },
+    "math-q-9f409b83aa30f575c6e8.beat.1": {
+      "text": "Applying the 3D distance formula eliminates b and gives square root of a squared plus c squared."
+    },
+    "math-q-9f409b83aa30f575c6e8.beat.2": {
+      "text": "That is Option C across all three sets."
+    },
+    "math-q-9f409b83aa30f575c6e8.beat.3": {
+      "text": "Exam trap, Option D gives a squared plus c squared without the square root, which is distance squared, not distance."
+    },
+    "math-q-35e95c65fb57c26dd76d.prompt": {
+      "text": "Question nineteen, twenty twenty four paper, all three sets. A line makes 30 degrees with the positive x axis and 120 degrees with the positive y axis. Find its angle with the positive z axis. Three seconds."
+    },
+    "math-q-35e95c65fb57c26dd76d.reveal": {
+      "text": "Answer: Option A, 90 degrees."
+    },
+    "math-q-35e95c65fb57c26dd76d.beat.0": {
+      "text": "Evaluate cos 30 degrees as root 3 by 2 and cos 120 degrees as minus 1 by 2."
+    },
+    "math-q-35e95c65fb57c26dd76d.beat.1": {
+      "text": "Squaring and adding gives 3 by 4 plus 1 by 4, which already equals 1."
+    },
+    "math-q-35e95c65fb57c26dd76d.beat.2": {
+      "text": "So cos squared gamma must be 0, giving gamma equals 90 degrees, Option A."
+    },
+    "math-q-35e95c65fb57c26dd76d.beat.3": {
+      "text": "Exam trick, whenever cos squared alpha plus cos squared beta equals 1, the line lies right inside the x y plane, making 90 degrees with the z axis."
+    },
+    "math-q-df959246fa056a89f4bb.prompt": {
+      "text": "Question twenty, twenty twenty four paper, all three sets. Find the coordinates of the foot of the perpendicular drawn from 0, 1, 2 onto the x axis. Three seconds."
+    },
+    "math-q-df959246fa056a89f4bb.reveal": {
+      "text": "Answer: Option D, 0, 0, 0."
+    },
+    "math-q-df959246fa056a89f4bb.beat.0": {
+      "text": "To project any point x naught, y naught, z naught onto the x axis, keep x naught and set y and z to zero."
+    },
+    "math-q-df959246fa056a89f4bb.beat.1": {
+      "text": "Here x naught is already 0, so the foot of the perpendicular is 0, 0, 0."
+    },
+    "math-q-df959246fa056a89f4bb.beat.2": {
+      "text": "That gives Option D across all three sets."
+    },
+    "math-q-df959246fa056a89f4bb.beat.3": {
+      "text": "Exam trap, root 5 in Option C is the distance from 0, 1, 2 to the x axis, not its x coordinate. Always distinguish projection from distance."
+    },
+    "math-q-86a325119bdea5c15300.prompt": {
+      "text": "Question twenty one, twenty twenty four paper, all three sets. Find the direction ratios of a vector parallel to x minus 1 by 2 equals minus y equals 2 z plus 1 by 6. Three seconds."
+    },
+    "math-q-86a325119bdea5c15300.reveal": {
+      "text": "Answer: Option D, 2, minus 1, 3."
+    },
+    "math-q-86a325119bdea5c15300.beat.0": {
+      "text": "Rewrite minus y as y minus 0 divided by minus 1 so the coefficient of y is plus 1."
+    },
+    "math-q-86a325119bdea5c15300.beat.1": {
+      "text": "Divide top and bottom of 2 z plus 1 by 6 by 2 to get z plus half over 3."
+    },
+    "math-q-86a325119bdea5c15300.beat.2": {
+      "text": "Reading the three denominators gives direction ratios 2, minus 1, 3, Option D."
+    },
+    "math-q-86a325119bdea5c15300.beat.3": {
+      "text": "Exam trap, forgetting to divide 6 by 2 gives Option A, and dropping the minus sign on y gives Option C."
+    },
+    "math-q-e3560a665d590e1a5605.prompt": {
+      "text": "Question twenty two, twenty twenty four paper, all three sets. If alpha, beta, gamma are a line's direction angles, which of the four statements is not true? Three seconds."
+    },
+    "math-q-e3560a665d590e1a5605.reveal": {
+      "text": "Answer: Option D, cos alpha plus cos beta plus cos gamma equals 1."
+    },
+    "math-q-e3560a665d590e1a5605.beat.0": {
+      "text": "Option A, sum of cos squared equals 1, is the core direction cosine identity, and replacing cos squared with 1 minus sin squared proves Option B, sum of sin squared equals 2."
+    },
+    "math-q-e3560a665d590e1a5605.beat.1": {
+      "text": "For Option C, cos 2 alpha equals 2 cos squared alpha minus 1, so summing over all three angles gives 2 times 1 minus 3, which is minus 1. True as well."
+    },
+    "math-q-e3560a665d590e1a5605.beat.2": {
+      "text": "Option D claims the plain sum cos alpha plus cos beta plus cos gamma equals 1. Take the equally inclined line with each cosine equal to 1 by root 3, and the sum is root 3, not 1. So Option D is false."
+    },
+    "math-q-e3560a665d590e1a5605.beat.3": {
+      "text": "Exam trick, memorize all three golden identities: sum of cos squared is 1, sum of sin squared is 2, and sum of cos 2 alpha is minus 1."
+    },
+    "math-q-152d653bbf0cac1c1b10.prompt": {
+      "text": "Question twenty three, twenty twenty four paper, all three sets. If a line makes an angle of pi by 4 with both the positive x axis and z axis, find its angle with the positive y axis. Three seconds."
+    },
+    "math-q-152d653bbf0cac1c1b10.reveal": {
+      "text": "Answer: Option C, pi by 2."
+    },
+    "math-q-152d653bbf0cac1c1b10.beat.0": {
+      "text": "Cosine of pi by 4 is 1 by root 2, so cos squared is 1 by 2."
+    },
+    "math-q-152d653bbf0cac1c1b10.beat.1": {
+      "text": "Adding the x and z contributions gives one half plus one half, which equals 1, forcing cos squared beta to be 0."
+    },
+    "math-q-152d653bbf0cac1c1b10.beat.2": {
+      "text": "Therefore cos beta is 0, so beta equals pi by 2, Option C."
+    },
+    "math-q-152d653bbf0cac1c1b10.beat.3": {
+      "text": "Exam trick, two 45 degree angles with x and z place the line along the bisector in the x z plane, automatically perpendicular to the y axis."
+    },
+    "math-q-a884baa3f6759bcf7753.prompt": {
+      "text": "Question twenty four, twenty twenty four paper, all three sets. Find p if the lines 1 minus x by 2 equals y minus 1 by 3 equals z by 1 and 2 x minus 3 by 2 p equals y by minus 1 equals z minus 4 by 7 are perpendicular. Three seconds."
+    },
+    "math-q-a884baa3f6759bcf7753.reveal": {
+      "text": "Answer: Option C, 2."
+    },
+    "math-q-a884baa3f6759bcf7753.beat.0": {
+      "text": "First, rewrite 1 minus x over 2 as x minus 1 over minus 2, so the first line has direction ratios minus 2, 3, 1."
+    },
+    "math-q-a884baa3f6759bcf7753.beat.1": {
+      "text": "In the second line, divide top and bottom of 2 x minus 3 over 2 p by 2 to get x minus 3 by 2 over p. So its direction ratios are p, minus 1, 7."
+    },
+    "math-q-a884baa3f6759bcf7753.beat.2": {
+      "text": "Set the dot product to zero: minus 2 p minus 3 plus 7 equals 0, giving 2 p equals 4, so p equals 2, Option C."
+    },
+    "math-q-a884baa3f6759bcf7753.beat.3": {
+      "text": "Exam trap, CBSE packed two sign-and-scaling traps in the same x term. Always make every variable coefficient plus 1 before dotting."
+    },
+    "math-q-932599df46137a5d2c81.prompt": {
+      "text": "Question twenty five, twenty twenty four paper. Find the Cartesian equation of a line passing through position vector i hat minus j hat and parallel to r equals i hat plus k hat plus mu times 2 i hat minus j hat. Three seconds."
+    },
+    "math-q-932599df46137a5d2c81.reveal": {
+      "text": "Answer: Option B, x minus 1 by 2 equals y plus 1 by minus 1 equals z by 0."
+    },
+    "math-q-932599df46137a5d2c81.beat.0": {
+      "text": "From the point's position vector i hat minus j hat, the coordinates are 1, minus 1, 0, giving numerators x minus 1, y plus 1, and z."
+    },
+    "math-q-932599df46137a5d2c81.beat.1": {
+      "text": "From the parallel line, read only the coefficient of mu, which is 2 i hat minus j hat plus 0 k hat, giving direction ratios 2, minus 1, 0."
+    },
+    "math-q-932599df46137a5d2c81.beat.2": {
+      "text": "Putting them together gives Option B."
+    },
+    "math-q-932599df46137a5d2c81.beat.3": {
+      "text": "Exam trap, Option D uses the point 1, 0, 1 from the second line instead of our point 1, minus 1, 0. Always take only the direction vector from a parallel line."
+    },
+    "math-q-c1c6fe16f62146e1fcc8.prompt": {
+      "text": "Question twenty six, twenty twenty four paper. Find the vector equation of a line passing through 1, minus 1, 0 and parallel to the Y axis. Three seconds."
+    },
+    "math-q-c1c6fe16f62146e1fcc8.reveal": {
+      "text": "Answer: Option B, r equals i hat minus j hat plus lambda j hat."
+    },
+    "math-q-c1c6fe16f62146e1fcc8.beat.0": {
+      "text": "The position vector of 1, minus 1, 0 is i hat minus j hat, which immediately rules out Option D."
+    },
+    "math-q-c1c6fe16f62146e1fcc8.beat.1": {
+      "text": "Since the line is parallel to the Y axis, its direction vector is j hat."
+    },
+    "math-q-c1c6fe16f62146e1fcc8.beat.2": {
+      "text": "Putting r equals a plus lambda b gives i hat minus j hat plus lambda j hat, Option B."
+    },
+    "math-q-c1c6fe16f62146e1fcc8.beat.3": {
+      "text": "Exam trick, setting lambda equals 0 returns the point 1, minus 1, 0, and increasing lambda moves purely along j hat, parallel to the Y axis."
+    },
+    "math-q-c003f5e5bf29eee5cbbb.prompt": {
+      "text": "Question twenty seven, twenty twenty four paper, all three sets. What angle does the line x by 1 equals y by minus 1 equals z by 0 make with the positive Y axis? Three seconds."
+    },
+    "math-q-c003f5e5bf29eee5cbbb.reveal": {
+      "text": "Answer: Option B, 3 pi by 4."
+    },
+    "math-q-c003f5e5bf29eee5cbbb.beat.0": {
+      "text": "The direction vector is 1, minus 1, 0, whose magnitude is square root of 1 plus 1 plus 0, which is root 2."
+    },
+    "math-q-c003f5e5bf29eee5cbbb.beat.1": {
+      "text": "So cos beta equals the y component minus 1 divided by root 2."
+    },
+    "math-q-c003f5e5bf29eee5cbbb.beat.2": {
+      "text": "Since direction angles always lie between 0 and pi, beta equals pi minus pi by 4, which is 3 pi by 4, Option B."
+    },
+    "math-q-c003f5e5bf29eee5cbbb.beat.3": {
+      "text": "Exam trap, 5 pi by 4 in Option C and 7 pi by 4 in Option D are greater than pi, so they can never be direction angles."
+    },
+    "math-q-18a40858264eb9d5952e.prompt": {
+      "text": "Question twenty eight, twenty twenty four paper, all three sets. Find the Cartesian equation of the line through 1, minus 3, 2 and parallel to r equals 2 plus lambda i hat plus lambda j hat plus 2 lambda minus 1 k hat. Three seconds."
+    },
+    "math-q-18a40858264eb9d5952e.reveal": {
+      "text": "Answer: Option D, x minus 1 by 1 equals y plus 3 by 1 equals z minus 2 by 2."
+    },
+    "math-q-18a40858264eb9d5952e.beat.0": {
+      "text": "First split the parallel line into constant terms and lambda terms: 2 i hat minus k hat plus lambda times i hat plus j hat plus 2 k hat."
+    },
+    "math-q-18a40858264eb9d5952e.beat.1": {
+      "text": "So the direction ratios are the coefficients of lambda: 1, 1, and 2."
+    },
+    "math-q-18a40858264eb9d5952e.beat.2": {
+      "text": "Using the point 1, minus 3, 2 in the numerators gives x minus 1 by 1 equals y plus 3 by 1 equals z minus 2 by 2, Option D."
+    },
+    "math-q-18a40858264eb9d5952e.beat.3": {
+      "text": "Exam trap, Option A accidentally puts the constant vector 2, 0, minus 1 into the denominators instead of the lambda coefficients 1, 1, 2."
+    },
+    "math-q-0f516de4d96955629566.prompt": {
+      "text": "Question twenty nine, twenty twenty five paper, all three sets. A line makes angles 3 pi by 4, pi by 3, and theta with the positive x, y, and z axes. Find theta. Watch closely, three seconds."
+    },
+    "math-q-0f516de4d96955629566.reveal": {
+      "text": "Official C B S E Concession: No option is correct, full 1 mark awarded for attempting."
+    },
+    "math-q-0f516de4d96955629566.beat.0": {
+      "text": "Squaring and adding cos 3 pi by 4 and cos pi by 3 gives 1 by 2 plus 1 by 4, leaving cos squared theta equals 1 by 4, so cos theta is plus or minus 1 by 2."
+    },
+    "math-q-0f516de4d96955629566.beat.1": {
+      "text": "Because direction angles lie between 0 and pi, cos theta equals minus 1 by 2 gives 2 pi by 3, not minus pi by 3, while pi by 3 is not the only answer."
+    },
+    "math-q-0f516de4d96955629566.beat.2": {
+      "text": "Therefore none of the four options is mathematically right, and the official C B S E marking scheme awarded full 1 mark to every student who attempted the question."
+    },
+    "math-q-0f516de4d96955629566.beat.3": {
+      "text": "Exam tip, always remember that direction angles live in 0 to pi, and never skip an ambiguous board question on your sheet."
+    },
+    "math-q-3ed1c19e49cd30b1387a.prompt": {
+      "text": "Question thirty, twenty twenty five paper, all three sets. Find the equation of a line parallel to 3 i hat plus j hat plus 2 k hat and passing through 4, minus 3, 7. Three seconds."
+    },
+    "math-q-3ed1c19e49cd30b1387a.reveal": {
+      "text": "Answer: Option C, x equals 3 t plus 4, y equals t minus 3, z equals 2 t plus 7."
+    },
+    "math-q-3ed1c19e49cd30b1387a.beat.0": {
+      "text": "Write the parametric form x, y, z equals the point 4, minus 3, 7 plus t times the direction 3, 1, 2."
+    },
+    "math-q-3ed1c19e49cd30b1387a.beat.1": {
+      "text": "Expanding gives x equals 3 t plus 4, y equals t minus 3, and z equals 2 t plus 7."
+    },
+    "math-q-3ed1c19e49cd30b1387a.beat.2": {
+      "text": "That matches Option C across all three sets."
+    },
+    "math-q-3ed1c19e49cd30b1387a.beat.3": {
+      "text": "Exam trick, plug in t equals 0 to test the point in one second. Only Option C returns 4, minus 3, 7 with direction coefficients 3, 1, 2."
+    },
+    "math-q-699ca0f10563c934a6d7.prompt": {
+      "text": "Question thirty one, twenty twenty five paper, all three sets. The line x equals 1 plus 5 mu, y equals minus 5 plus mu, z equals minus 6 minus 3 mu passes through which point? Three seconds."
+    },
+    "math-q-699ca0f10563c934a6d7.reveal": {
+      "text": "Answer: Option C, 1, minus 5, minus 6."
+    },
+    "math-q-699ca0f10563c934a6d7.beat.0": {
+      "text": "Set the parameter mu equal to 0 to read the base point right off the constant terms."
+    },
+    "math-q-699ca0f10563c934a6d7.beat.1": {
+      "text": "At mu equals 0, x is 1, y is minus 5, and z is minus 6."
+    },
+    "math-q-699ca0f10563c934a6d7.beat.2": {
+      "text": "That matches Option C across all three sets."
+    },
+    "math-q-699ca0f10563c934a6d7.beat.3": {
+      "text": "Exam trick, watch the minus sign on minus 6 so you don't slip into Option A, which has plus 6."
+    },
+    "math-q-1eff0bf59d80df59098a.prompt": {
+      "text": "Question thirty two, twenty twenty five paper. If the direction cosines of a line are lambda, lambda, lambda, then what is lambda equal to? Three seconds."
+    },
+    "math-q-1eff0bf59d80df59098a.reveal": {
+      "text": "Answer: Option D, plus or minus 1 by root 3."
+    },
+    "math-q-1eff0bf59d80df59098a.beat.0": {
+      "text": "Set the sum of squares equal to 1: lambda squared plus lambda squared plus lambda squared equals 1, so 3 lambda squared equals 1."
+    },
+    "math-q-1eff0bf59d80df59098a.beat.1": {
+      "text": "Taking square roots gives lambda equals plus or minus 1 by root 3, because a line has two opposite directions."
+    },
+    "math-q-1eff0bf59d80df59098a.beat.2": {
+      "text": "Therefore Option D is the complete answer."
+    },
+    "math-q-1eff0bf59d80df59098a.beat.3": {
+      "text": "Exam trap, Options A and B only show one sign each. Whenever plus or minus is offered for direction cosines of an undirected line, include both signs."
+    },
+    "math-q-26c8badcf0acf2be8296.prompt": {
+      "text": "Question thirty three, twenty twenty five paper. Find the coordinates of the foot of the perpendicular drawn from minus 2, 3, 5 onto the y axis. Three seconds."
+    },
+    "math-q-26c8badcf0acf2be8296.reveal": {
+      "text": "Answer: Option B, 0, 3, 0."
+    },
+    "math-q-26c8badcf0acf2be8296.beat.0": {
+      "text": "Any point on the y axis has x equal to 0 and z equal to 0."
+    },
+    "math-q-26c8badcf0acf2be8296.beat.1": {
+      "text": "Keeping the y coordinate 3 from minus 2, 3, 5 gives the foot 0, 3, 0."
+    },
+    "math-q-26c8badcf0acf2be8296.beat.2": {
+      "text": "That is Option B."
+    },
+    "math-q-26c8badcf0acf2be8296.beat.3": {
+      "text": "Exam trick, notice Option B is the only choice whose x and z coordinates are both zero, so it is the only point that even lies on the y axis."
+    },
+    "math-q-37f03e7c9cbaef79ab6c.prompt": {
+      "text": "Question thirty four, twenty twenty six paper. Find the length of the perpendicular drawn from 1, 2, 3 onto the line x by 0 equals y by 1 equals z by 0. Three seconds."
+    },
+    "math-q-37f03e7c9cbaef79ab6c.reveal": {
+      "text": "Answer: Option C, root 10."
+    },
+    "math-q-37f03e7c9cbaef79ab6c.beat.0": {
+      "text": "Recognize x by 0 equals y by 1 equals z by 0 as the equation of the y axis."
+    },
+    "math-q-37f03e7c9cbaef79ab6c.beat.1": {
+      "text": "The foot of the perpendicular from 1, 2, 3 on the y axis is 0, 2, 0."
+    },
+    "math-q-37f03e7c9cbaef79ab6c.beat.2": {
+      "text": "So the perpendicular length is square root of 1 squared plus 3 squared, which equals root 10, Option C."
+    },
+    "math-q-37f03e7c9cbaef79ab6c.beat.3": {
+      "text": "Exam trap, Option D root 14 includes 2 squared and gives the distance to the origin instead of the y axis."
+    },
+    "math-q-a8d4648a97e1942d74a9.prompt": {
+      "text": "Question thirty five, twenty twenty six paper. Find the length of the perpendicular drawn from 2, 5, 7 onto the line x by 1 equals y by 0 equals z by 0. Three seconds."
+    },
+    "math-q-a8d4648a97e1942d74a9.reveal": {
+      "text": "Answer: Option C, root 74."
+    },
+    "math-q-a8d4648a97e1942d74a9.beat.0": {
+      "text": "The line x by 1 equals y by 0 equals z by 0 has y equals 0 and z equals 0, which is simply the x axis."
+    },
+    "math-q-a8d4648a97e1942d74a9.beat.1": {
+      "text": "So the foot of the perpendicular from 2, 5, 7 is 2, 0, 0."
+    },
+    "math-q-a8d4648a97e1942d74a9.beat.2": {
+      "text": "The perpendicular distance is square root of 5 squared plus 7 squared, which is root of 25 plus 49, or root 74, Option C."
+    },
+    "math-q-a8d4648a97e1942d74a9.beat.3": {
+      "text": "Exam trap, Option D root 78 includes 2 squared, which is the distance to the origin rather than the x axis."
+    },
+    "math-q-e3930e366675785b6664.prompt": {
+      "text": "Question thirty six, twenty twenty six paper. Find the length of the perpendicular drawn from 3, 4, 2 onto the line x by 0 equals y by 0 equals z by 1. Three seconds."
+    },
+    "math-q-e3930e366675785b6664.reveal": {
+      "text": "Answer: Option C, 5."
+    },
+    "math-q-e3930e366675785b6664.beat.0": {
+      "text": "Notice x by 0 equals y by 0 equals z by 1 sets x and y to zero, so it is the z axis."
+    },
+    "math-q-e3930e366675785b6664.beat.1": {
+      "text": "Dropping a perpendicular from 3, 4, 2 to the z axis lands at 0, 0, 2."
+    },
+    "math-q-e3930e366675785b6664.beat.2": {
+      "text": "The distance is root of 3 squared plus 4 squared, a 3 4 5 triangle giving 5, Option C."
+    },
+    "math-q-e3930e366675785b6664.beat.3": {
+      "text": "Exam trap, Option D root 29 adds 2 squared for the origin distance, and Option A is merely the z coordinate."
+    },
+    "math-q-7eee2e611bc40fa8a3c9.prompt": {
+      "text": "Question thirty seven, twenty twenty six paper. Find the direction cosines of the line 1 minus x by 0 equals y equals z. Three seconds."
+    },
+    "math-q-7eee2e611bc40fa8a3c9.reveal": {
+      "text": "Answer: Option B, 0, minus 1 by root 2, minus 1 by root 2."
+    },
+    "math-q-7eee2e611bc40fa8a3c9.beat.0": {
+      "text": "Rewriting 1 minus x by 0 equals y by 1 equals z by 1 gives direction ratios 0, 1, 1."
+    },
+    "math-q-7eee2e611bc40fa8a3c9.beat.1": {
+      "text": "Dividing by the magnitude root 2 gives plus or minus 0, 1 by root 2, 1 by root 2."
+    },
+    "math-q-7eee2e611bc40fa8a3c9.beat.2": {
+      "text": "Taking the negative orientation matches Option B directly."
+    },
+    "math-q-7eee2e611bc40fa8a3c9.beat.3": {
+      "text": "Exam trap, Option D gives 0, minus 1, minus 1, whose squares sum to 2, not 1. Those are only direction ratios, not direction cosines."
+    },
+    "math-q-3f316b46bd03b7727bc8.prompt": {
+      "text": "Question thirty eight, twenty twenty six paper. Find the direction cosines of 2 x minus 1 by 4 equals 1 minus y by 3 equals minus z by 6. Three seconds."
+    },
+    "math-q-3f316b46bd03b7727bc8.reveal": {
+      "text": "Answer: Option B, 2 by 7, minus 3 by 7, minus 6 by 7."
+    },
+    "math-q-3f316b46bd03b7727bc8.beat.0": {
+      "text": "Rewrite each fraction so x, y, and z all have coefficient plus 1: x minus half over 2 equals y minus 1 over minus 3 equals z over minus 6."
+    },
+    "math-q-3f316b46bd03b7727bc8.beat.1": {
+      "text": "Now the direction ratios are 2, minus 3, and minus 6, whose magnitude is root of 4 plus 9 plus 36, or 7."
+    },
+    "math-q-3f316b46bd03b7727bc8.beat.2": {
+      "text": "Dividing by 7 gives 2 by 7, minus 3 by 7, and minus 6 by 7, Option B."
+    },
+    "math-q-3f316b46bd03b7727bc8.beat.3": {
+      "text": "Exam trap, Option A lists raw direction ratios, Option C missed the minus sign on minus z, and Option D forgot to divide 4 by 2."
+    },
+    "math-q-a2fca48075ef3611331b.prompt": {
+      "text": "Question thirty nine, twenty twenty six paper. Find the direction cosines of the line x equals y equals 1 minus z. Three seconds."
+    },
+    "math-q-a2fca48075ef3611331b.reveal": {
+      "text": "Answer: Option B, 1 by root 3, 1 by root 3, minus 1 by root 3."
+    },
+    "math-q-a2fca48075ef3611331b.beat.0": {
+      "text": "Rewrite x equals y equals 1 minus z in standard symmetric form as x over 1 equals y over 1 equals z minus 1 over minus 1."
+    },
+    "math-q-a2fca48075ef3611331b.beat.1": {
+      "text": "So the direction ratios are 1, 1, minus 1, with magnitude root 3."
+    },
+    "math-q-a2fca48075ef3611331b.beat.2": {
+      "text": "Dividing by root 3 gives 1 by root 3, 1 by root 3, minus 1 by root 3, Option B."
+    },
+    "math-q-a2fca48075ef3611331b.beat.3": {
+      "text": "Exam trap, Option D misses the minus sign hidden inside 1 minus z."
+    },
+    "math-q-89e8ba490e5e2513ded0.prompt": {
+      "text": "Question forty, twenty twenty six paper. Direction ratios of two parallel lines are 12, minus 3, 9 and 4, q, minus p. Find p and q respectively. Three seconds."
+    },
+    "math-q-89e8ba490e5e2513ded0.reveal": {
+      "text": "Answer: Option C, minus 3, minus 1."
+    },
+    "math-q-89e8ba490e5e2513ded0.beat.0": {
+      "text": "For parallel lines, the direction ratios are proportional: 12 by 4 equals minus 3 by q equals 9 by minus p, and that ratio is 3."
+    },
+    "math-q-89e8ba490e5e2513ded0.beat.1": {
+      "text": "Setting minus 3 by q equals 3 gives q equals minus 1. Setting 9 by minus p equals 3 gives minus p equals 3, so p equals minus 3."
+    },
+    "math-q-89e8ba490e5e2513ded0.beat.2": {
+      "text": "Watch the order asked: p and q respectively, which is minus 3, minus 1, Option C."
+    },
+    "math-q-89e8ba490e5e2513ded0.beat.3": {
+      "text": "Exam trap, Option D lists minus 1, minus 3 in q comma p order, hoping you rush past the wording."
+    },
+    "math-q-90810763bb8b2844026b.prompt": {
+      "text": "Question forty one, twenty twenty six paper. Direction ratios of two lines are 1, 0, 0 and 0, minus 1, 0. Find direction ratios of the line perpendicular to both. Three seconds."
+    },
+    "math-q-90810763bb8b2844026b.reveal": {
+      "text": "Answer: Option B, 0, 0, minus 1."
+    },
+    "math-q-90810763bb8b2844026b.beat.0": {
+      "text": "Take the cross product of i hat and minus j hat, which equals minus k hat."
+    },
+    "math-q-90810763bb8b2844026b.beat.1": {
+      "text": "In component form, minus k hat is 0, 0, minus 1."
+    },
+    "math-q-90810763bb8b2844026b.beat.2": {
+      "text": "That matches Option B directly."
+    },
+    "math-q-90810763bb8b2844026b.beat.3": {
+      "text": "Exam trick, being perpendicular to 1, 0, 0 forces the x component to be 0, and perpendicular to 0, minus 1, 0 forces the y component to be 0. Only Option B satisfies both."
+    },
+    "math-q-bb9434bff668ba529e7c.prompt": {
+      "text": "Question forty two, twenty twenty six paper. Direction ratios of two lines are 1, minus 2, 3 and minus 2, p, minus 6. Find p if the lines are parallel. Three seconds."
+    },
+    "math-q-bb9434bff668ba529e7c.reveal": {
+      "text": "Answer: Option B, 4."
+    },
+    "math-q-bb9434bff668ba529e7c.beat.0": {
+      "text": "For parallel lines, set up the ratio: minus 2 over 1 equals p over minus 2 equals minus 6 over 3."
+    },
+    "math-q-bb9434bff668ba529e7c.beat.1": {
+      "text": "The scale factor is minus 2, so p equals minus 2 times minus 2, which is positive 4."
+    },
+    "math-q-bb9434bff668ba529e7c.beat.2": {
+      "text": "That gives Option B."
+    },
+    "math-q-bb9434bff668ba529e7c.beat.3": {
+      "text": "Exam trap, if you accidentally took the dot product instead of ratios, you would get p equals minus 10 in Option C, which is the perpendicular answer, not parallel."
+    },
+    "math-q-70060b7be8c12e35f63b.prompt": {
+      "text": "Question forty three, twenty twenty six paper, all three sets. If l 1, m 1, n 1 and l 2, m 2, n 2 are direction cosines of two lines and theta is the acute angle between them, which formula holds? Three seconds."
+    },
+    "math-q-70060b7be8c12e35f63b.reveal": {
+      "text": "Answer: Option D, cos theta equals absolute value of l 1 l 2 plus m 1 m 2 plus n 1 n 2."
+    },
+    "math-q-70060b7be8c12e35f63b.beat.0": {
+      "text": "Because direction cosines form unit vectors, their dot product directly gives cosine of the angle between the chosen directions."
+    },
+    "math-q-70060b7be8c12e35f63b.beat.1": {
+      "text": "However, the question asks specifically for the acute angle theta, where cos theta must be non-negative."
+    },
+    "math-q-70060b7be8c12e35f63b.beat.2": {
+      "text": "Taking the absolute value ensures cos theta is greater than or equal to 0, giving Option D."
+    },
+    "math-q-70060b7be8c12e35f63b.beat.3": {
+      "text": "Exam trap, Option A drops the modulus bars, which can return a negative cosine and an obtuse angle."
+    },
+    "sec_ar.narration": {
+      "text": "Section B: seven Assertion Reason board questions, covering twenty one paper occurrences across two point line equations, direction cosine identities, and parallel versus perpendicular conditions. Remember, check Assertion and Reason independently first, then check if Reason explains Assertion."
+    },
+    "math-q-5b064290c8b4674feae2.prompt": {
+      "text": "Assertion Reason one, twenty twenty three paper, all three sets. Assertion A: equation of line through 1, 2, 3 and 3, minus 1, 3 is x minus 3 by 2 equals y plus 1 by 3 equals z minus 3 by 0. Reason R: the two-point formula x minus x 1 over x 2 minus x 1. Three seconds."
+    },
+    "math-q-5b064290c8b4674feae2.reveal": {
+      "text": "Answer: Option D, Assertion A is false, and Reason R is true."
+    },
+    "math-q-5b064290c8b4674feae2.beat.0": {
+      "text": "First check Reason R: it states the exact standard two-point Cartesian equation of a line in space, so Reason R is true."
+    },
+    "math-q-5b064290c8b4674feae2.beat.1": {
+      "text": "Now compute the direction ratios from 1, 2, 3 to 3, minus 1, 3: 3 minus 1 is 2, minus 1 minus 2 is minus 3, and 3 minus 3 is 0."
+    },
+    "math-q-5b064290c8b4674feae2.beat.2": {
+      "text": "Assertion A wrote plus 3 instead of minus 3 under y plus 1, so Assertion A is false, giving Option D."
+    },
+    "math-q-5b064290c8b4674feae2.beat.3": {
+      "text": "Exam trick, plug the first point 1, 2, 3 into Assertion A: x gives minus 1 while y gives plus 1, instantly exposing the sign flip."
+    },
+    "math-q-2658204ca76b7aff5813.prompt": {
+      "text": "Assertion Reason two, twenty twenty three paper, all three sets. Assertion A: sin squared alpha plus sin squared beta plus sin squared gamma equals 2. Reason R: the sum of squares of direction cosines is 1. Three seconds."
+    },
+    "math-q-2658204ca76b7aff5813.reveal": {
+      "text": "Answer: Option A, both A and R are true, and R is the correct explanation of A."
+    },
+    "math-q-2658204ca76b7aff5813.beat.0": {
+      "text": "Reason R states that cos squared alpha plus cos squared beta plus cos squared gamma equals 1, which is true."
+    },
+    "math-q-2658204ca76b7aff5813.beat.1": {
+      "text": "Replacing each cos squared with 1 minus sin squared gives 3 minus the sum of sin squared equals 1."
+    },
+    "math-q-2658204ca76b7aff5813.beat.2": {
+      "text": "Rearranging yields sin squared alpha plus sin squared beta plus sin squared gamma equals 2. So Assertion A is true, and Reason R directly proves it, Option A."
+    },
+    "math-q-2658204ca76b7aff5813.beat.3": {
+      "text": "Exam trick, test with the x axis, angles 0, 90, 90: sin squared gives 0 plus 1 plus 1 equals 2."
+    },
+    "math-q-38eb6158162f5903e33f.prompt": {
+      "text": "Assertion Reason three, twenty twenty three paper, all three sets. Assertion A: the line through 4, 7, 8 and 2, 3, 4 is parallel to the line through minus 1, minus 2, 1 and 1, 2, 5. Reason R: lines are parallel if b 1 dot b 2 equals 0. Three seconds."
+    },
+    "math-q-38eb6158162f5903e33f.reveal": {
+      "text": "Answer: Option C, Assertion A is true, and Reason R is false."
+    },
+    "math-q-38eb6158162f5903e33f.beat.0": {
+      "text": "Find direction ratios of the first line: 2 minus 4, 3 minus 7, 4 minus 8 gives minus 2, minus 4, minus 4."
+    },
+    "math-q-38eb6158162f5903e33f.beat.1": {
+      "text": "For the second line, 1 minus minus 1, 2 minus minus 2, 5 minus 1 gives 2, 4, 4, which is minus 1 times the first vector. So the lines are parallel and Assertion A is true."
+    },
+    "math-q-38eb6158162f5903e33f.beat.2": {
+      "text": "However, Reason R says lines are parallel when b 1 dot b 2 equals 0, which is actually the condition for perpendicular lines. So Reason R is false, Option C."
+    },
+    "math-q-38eb6158162f5903e33f.beat.3": {
+      "text": "Exam trick, whenever an Assertion Reason mixes the word parallel with dot product zero, Reason is false on sight."
+    },
+    "math-q-55d773e6d01f6577fbb0.prompt": {
+      "text": "Assertion Reason four, twenty twenty three paper, all three sets. Assertion A: two lines are perpendicular when b 1 dot b 2 equals 0. Reason R: the angle theta between them satisfies cos theta equals b 1 dot b 2 over magnitudes of b 1 and b 2. Three seconds."
+    },
+    "math-q-55d773e6d01f6577fbb0.reveal": {
+      "text": "Answer: Option A, both A and R are true, and R is the correct explanation of A."
+    },
+    "math-q-55d773e6d01f6577fbb0.beat.0": {
+      "text": "Reason R gives the standard cosine angle formula between two lines using their direction vectors, so Reason R is true."
+    },
+    "math-q-55d773e6d01f6577fbb0.beat.1": {
+      "text": "Setting theta equal to 90 degrees makes cos 90 equal to 0, which forces the numerator b 1 dot b 2 to be zero."
+    },
+    "math-q-55d773e6d01f6577fbb0.beat.2": {
+      "text": "Therefore Assertion A is true and directly explained by Reason R, giving Option A across all three sets."
+    },
+    "math-q-55d773e6d01f6577fbb0.beat.3": {
+      "text": "Exam trick, whenever Reason states the general angle formula and Assertion states the 90 degree special case, both are true and Reason explains Assertion."
+    },
+    "math-q-6f7e1da80b3fa486c767.prompt": {
+      "text": "Assertion Reason five, twenty twenty four paper, all three sets. Assertion A: a line in space cannot be drawn perpendicular to x, y, and z axes simultaneously. Reason R: cos squared alpha plus cos squared beta plus cos squared gamma equals 1. Three seconds."
+    },
+    "math-q-6f7e1da80b3fa486c767.reveal": {
+      "text": "Answer: Option A, both A and R are true, and R is the correct explanation of A."
+    },
+    "math-q-6f7e1da80b3fa486c767.beat.0": {
+      "text": "Reason R states the fundamental identity cos squared alpha plus cos squared beta plus cos squared gamma equals 1, which is true."
+    },
+    "math-q-6f7e1da80b3fa486c767.beat.1": {
+      "text": "If a line were perpendicular to all three axes, alpha, beta, and gamma would all equal 90 degrees, making the sum 0 plus 0 plus 0 equals 0, contradicting 1."
+    },
+    "math-q-6f7e1da80b3fa486c767.beat.2": {
+      "text": "Hence Assertion A is true and Reason R is its exact proof, giving Option A across all three sets."
+    },
+    "math-q-6f7e1da80b3fa486c767.beat.3": {
+      "text": "Exam trick, in 3D space a line can be perpendicular to two axes at most, which locks it along the third axis."
+    },
+    "math-q-04b8dee87f7d94fe4c39.prompt": {
+      "text": "Assertion Reason six, twenty twenty six paper, all three sets. Assertion A: lines x equals p y plus q, z equals r y plus s and x equals p prime y plus q prime, z equals r prime y plus s prime are perpendicular when p p prime plus r r prime equals 1. Reason R: two lines are perpendicular if b 1 dot b 2 equals 0. Three seconds."
+    },
+    "math-q-04b8dee87f7d94fe4c39.reveal": {
+      "text": "Answer: Option D, Assertion A is false, and Reason R is true."
+    },
+    "math-q-04b8dee87f7d94fe4c39.beat.0": {
+      "text": "Isolate y in each line: x minus q by p equals y by 1 equals z minus s by r, giving direction ratios p, 1, r and p prime, 1, r prime."
+    },
+    "math-q-04b8dee87f7d94fe4c39.beat.1": {
+      "text": "Applying Reason R, which is true, set the dot product to zero: p p prime plus 1 times 1 plus r r prime equals 0."
+    },
+    "math-q-04b8dee87f7d94fe4c39.beat.2": {
+      "text": "Moving 1 to the right gives p p prime plus r r prime equals minus 1, not plus 1. So Assertion A is false and Reason R is true, Option D."
+    },
+    "math-q-04b8dee87f7d94fe4c39.beat.3": {
+      "text": "Exam trap, this famous N C E R T form always yields minus 1 because of the hidden 1 in the y denominator."
+    },
+    "math-q-6836fb020aff3bb36d67.prompt": {
+      "text": "Assertion Reason seven, twenty twenty six paper, all three sets. Assertion A: a line can have direction cosines 1, 1, 1. Reason R: cos theta equals 1 is possible for theta equals 0. Three seconds."
+    },
+    "math-q-6836fb020aff3bb36d67.reveal": {
+      "text": "Answer: Option D, Assertion A is false, but Reason R is true."
+    },
+    "math-q-6836fb020aff3bb36d67.beat.0": {
+      "text": "Check Assertion A using the sum of squares rule: 1 squared plus 1 squared plus 1 squared equals 3, not 1. So 1, 1, 1 can be direction ratios, never direction cosines. Assertion A is false."
+    },
+    "math-q-6836fb020aff3bb36d67.beat.1": {
+      "text": "Now check Reason R: cos 0 indeed equals 1, so Reason R is true."
+    },
+    "math-q-6836fb020aff3bb36d67.beat.2": {
+      "text": "Since Assertion is false and Reason is true, the answer is Option D."
+    },
+    "math-q-6836fb020aff3bb36d67.beat.3": {
+      "text": "Exam trick, one angle can be 0 degrees, making one cosine equal to 1, but all three cosines can never equal 1 simultaneously."
+    },
+    "outro": {
+      "text": "That wraps up all fifty unique Three Dimensional Geometry M C Qs across ninety nine board paper occurrences from twenty twenty three to twenty twenty six. Remember to standardize every x, y, and z coefficient to plus 1 before reading direction ratios, drop the named coordinate when finding distance to an axis, and remember p p prime plus r r prime equals minus 1 for perpendicular lines. Subscribe to The Last Bench, and see you in Part Two for subjective board questions."
+    }
+  }
+}

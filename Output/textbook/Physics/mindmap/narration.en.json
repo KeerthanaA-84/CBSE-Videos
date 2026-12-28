@@ -1,0 +1,76 @@
+{
+  "language": "en",
+  "locale": "en-US",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Cinematic documentary storyteller and inspiring Class 12 Physics mentor connecting invisible fields and waves to everyday technology.",
+    "pacing": "Steady documentary pace (+8% base rate, +10% on intro).",
+    "punctuation_rules": "Plain ASCII commas and periods only. Never use Unicode em-dashes, en-dashes, or ellipses."
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "NCERT": "N C E R T",
+    "MRI": "M R I",
+    "EMI": "E M I",
+    "AC": "A C",
+    "DC": "D C",
+    "EM": "E M",
+    "5G": "5 G",
+    "LEDs": "L E Ds"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench! Class 12 Physics spans fourteen chapters, from invisible electric fields to telescopes, nuclear power, and smartphone chips. Rather than memorizing disconnected formulas, let us see how every single chapter forms one continuous story.",
+      "rate_override": "+10%"
+    },
+    "physics_big_picture.beat.0": {
+      "text": "Organize Class 12 Physics into three grand worlds. World 1, Electromagnetism, follows charges from stillness to light waves. World 2, Optics, zooms into light as rays and waves. And World 3, Modern Physics and Chips, dives inside photons, atoms, nuclei, and semiconductors."
+    },
+    "physics_big_picture.beat.1": {
+      "text": "Look at how World 1 flows step by step across Chapters 1 to 8."
+    },
+    "physics_world1_em.beat.0": {
+      "text": "Chapters 1 and 2 start with charges at rest. Using vectors and work-energy fundamentals, you learn how electric fields push charges, how potential measures energy, and how capacitors store charge in touchscreens, defibrillators, and lightning clouds."
+    },
+    "physics_world1_em.beat.1": {
+      "text": "Let those charges move in Chapter 3, Current Electricity, and you power home circuits. Instantly, moving charges create magnetic fields in Chapters 4 and 5, explaining electric motors and powerful hospital M R I magnets."
+    },
+    "physics_world1_em.beat.2": {
+      "text": "Now reverse the trick in Chapters 6, 7, and 8! Changing magnetic flux induces alternating current in wind turbines and transformers, while oscillating electric and magnetic fields race through space as light, Wi-Fi, and 5 G waves."
+    },
+    "physics_world2_optics.beat.0": {
+      "text": "That brings us straight into World 2, Optics! Chapter 9, Ray Optics, uses simple geometry and Snell's law to treat light as straight rays, explaining camera lenses, telescopes, and high-speed optical fiber internet."
+    },
+    "physics_world2_optics.beat.1": {
+      "text": "Then Chapter 10, Wave Optics, brings back the wave picture from Chapter 8 to explain rainbow interference fringes, diffraction, and anti-glare polarized sunglasses."
+    },
+    "physics_world3_modern.beat.0": {
+      "text": "World 3 reveals the quantum universe. Chapter 11 shows light also travels as photon packets powering solar panels. Chapter 12 uses those ideas plus electrostatics to explain quantized Bohr atoms and neon spectra. And Chapter 13 unlocks nuclear binding energy, E equals m c squared, powering both nuclear stations and our Sun."
+    },
+    "physics_world3_modern.beat.1": {
+      "text": "Finally, Chapter 14, Semiconductors, brings atomic energy bands back into electric circuits! Doping silicon creates p-n junctions, rectifiers, L E Ds, and the microchips inside every phone."
+    },
+    "physics_master_journey.beat.0": {
+      "text": "Here is your smart study plan. Conquer vectors and flux in Chapters 1 to 4 first, and Chapters 5 through 8 fall smoothly into place."
+    },
+    "physics_master_journey.beat.1": {
+      "text": "Next, pair Ray Optics geometry with Wave Optics phase diagrams so Chapters 9 and 10 reinforce each other."
+    },
+    "physics_master_journey.beat.2": {
+      "text": "Finish with Modern Physics and Semiconductors, Chapters 11 to 14. Zooming out, all fourteen chapters form one unbroken story from a single electron charge to the digital world."
+    },
+    "outro": {
+      "text": "That is Class 12 Physics in one unforgettable big picture! Hit like, subscribe to The Last Bench, and start Chapter 1 next!",
+      "rate_override": "+9%"
+    }
+  }
+}

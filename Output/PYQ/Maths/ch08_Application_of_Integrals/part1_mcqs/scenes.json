@@ -1,0 +1,1759 @@
+{
+  "schema_version": "2.0.0",
+  "subject": "Mathematics",
+  "subject_code": "041",
+  "mode": "pyq",
+  "chapter_id": "ch08",
+  "chapter_number": 8,
+  "chapter_title": "Application of Integrals",
+  "subtitle": "CBSE Class XII Mathematics • Part 1: All 1-Mark MCQs (2024–2026)",
+  "source_chapter_file": "../../../../../docs/PYQ/Maths/database/cleaned/chapters/ch08.json",
+  "merged_filename": "ch08_part1_mcqs.mp4",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "theme": {
+    "preset": "blackboard"
+  },
+  "intro": {
+    "clip_id": "intro",
+    "narration_key": "intro",
+    "badge": "CBSE CLASS XII  •  MATHEMATICS (041)",
+    "chapter_tag": "CHAPTER 08  •  PART 1 (1-MARK PYQs)",
+    "title": "Application of Integrals",
+    "tagline": "All 13 Unique Board MCQs (33 Paper Occurrences • 2024–2026)"
+  },
+  "items": [
+    {
+      "kind": "section",
+      "id": "sec_mcq_single",
+      "narration_key": "sec_mcq_single.narration",
+      "badge": "PART 1  •  1-MARK MCQs",
+      "title": "Single-Correct Board MCQs",
+      "subtitle": "13 Unique Questions (33 Paper Occurrences)  •  Parabolas, Modulus, Lines & Circles"
+    },
+    {
+      "id": "math-q-3875a5e9804d288e8a0d",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 01 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-5-1-q13",
+          "year": 2024,
+          "paper_code": "65/5/1",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-3875a5e9804d288e8a0d.prompt",
+        "math_line": "y² = 4x,   X-axis,   x ∈ [0, 1]   ⇒   Area = ?",
+        "highlight_token": "and the X-axis",
+        "question_line": "Area of the region bounded by curve y² = 4x and the X-axis between x = 0 and x = 1 is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "2/3"
+        },
+        {
+          "label": "B",
+          "text": "8/3"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "4/3"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-3875a5e9804d288e8a0d.reveal",
+        "headline": "Option D — 4/3",
+        "subline": "Since the X-axis bounds the region, take the upper branch y = 2√x: ∫₀¹ 2√x dx = 4/3."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-3875a5e9804d288e8a0d.beat.0",
+          "tag": "STEP 1  •  READ THE BOUNDARIES CAREFULLY",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y² = 4x  ⇒  y = 2√x   (1st quadrant, bounded by X-axis)"
+            }
+          ],
+          "sub": "The X-axis acts as the lower boundary y = 0."
+        },
+        {
+          "narration_key": "math-q-3875a5e9804d288e8a0d.beat.1",
+          "tag": "STEP 2  •  SET UP VERTICAL-STRIP INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = ∫₀¹ y dx = ∫₀¹ 2√x dx"
+            }
+          ],
+          "sub": "Integrate from x = 0 to x = 1 (single branch only)."
+        },
+        {
+          "narration_key": "math-q-3875a5e9804d288e8a0d.beat.2",
+          "tag": "STEP 3  •  EVALUATE POWER RULE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "2 · [ "
+            },
+            {
+              "kind": "frac",
+              "num": "2",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " x^(3/2) ]₀¹ = "
+            },
+            {
+              "kind": "frac",
+              "num": "4",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": "(1 − 0) = "
+            },
+            {
+              "kind": "frac",
+              "num": "4",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": "  ⇒  Option D"
+            }
+          ],
+          "sub": "Matches CBSE official key D."
+        },
+        {
+          "narration_key": "math-q-3875a5e9804d288e8a0d.beat.3",
+          "tag": "⚡ EXAM TRAP  •  WITH X-AXIS = ONE HALF (4/3), WITHOUT = BOTH (8/3)!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Watch the next question! 'y² = 4x and X-axis' gives 4/3 (one side); omitting 'X-axis' doubles it to 8/3!"
+            }
+          ],
+          "sub": "Always underline whether X-axis is listed as a boundary.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "y² = 4x & X-axis on [0, 1]",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='135' x2='330' y2='135' stroke='#94a3b8' stroke-width='2'/><line x1='80' y1='20' x2='80' y2='200' stroke='#94a3b8' stroke-width='2'/><path d='M 80 135 Q 140 85 240 55 L 240 135 Z' fill='rgba(56,189,248,0.26)' stroke='none'/><path d='M 240 55 Q 140 85 80 135 Q 140 185 240 205' fill='none' stroke='#38bdf8' stroke-width='2.8'/><line x1='240' y1='40' x2='240' y2='200' stroke='#fbbf24' stroke-width='2' stroke-dasharray='5,4'/><rect x='155' y='83' width='12' height='52' fill='rgba(52,211,153,0.45)' stroke='#34d399' stroke-width='1.5'/><text x='185' y='120' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>4/3</text><text x='246' y='50' fill='#fbbf24' font-size='12' font-weight='bold'>x = 1</text><text x='262' y='72' fill='#38bdf8' font-size='12' font-weight='bold'>y² = 4x</text><text x='66' y='150' fill='#cbd5e1' font-size='12'>O</text></svg>",
+        "caption": "Bounded by X-axis: single upper branch y = 2√x gives 4/3"
+      }
+    },
+    {
+      "id": "math-q-43a54bbb855fe651c65b",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 02 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-5-2-q13",
+          "year": 2024,
+          "paper_code": "65/5/2",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-43a54bbb855fe651c65b.prompt",
+        "math_line": "y² = 4x   and   x = 1   ⇒   Total Area = ?",
+        "highlight_token": "No X-axis boundary!",
+        "question_line": "The area of the region bounded by the curve y² = 4x and x = 1 is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "4/3"
+        },
+        {
+          "label": "B",
+          "text": "8/3"
+        },
+        {
+          "label": "C",
+          "text": "64/3"
+        },
+        {
+          "label": "D",
+          "text": "32/3"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-43a54bbb855fe651c65b.reveal",
+        "headline": "Option B — 8/3",
+        "subline": "Without the X-axis restriction, both symmetric halves of y² = 4x up to x = 1 are enclosed: 2 × (4/3) = 8/3."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-43a54bbb855fe651c65b.beat.0",
+          "tag": "STEP 1  •  SPOT SYMMETRY ABOUT X-AXIS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y² = 4x  &  x = 1  enclose BOTH y > 0 and y < 0 halves"
+            }
+          ],
+          "sub": "No 'X-axis' boundary is mentioned in the question."
+        },
+        {
+          "narration_key": "math-q-43a54bbb855fe651c65b.beat.1",
+          "tag": "STEP 2  •  DOUBLE THE FIRST-QUADRANT INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = 2 ∫₀¹ 2√x dx = 4 ∫₀¹ x^(1/2) dx"
+            }
+          ],
+          "sub": "Factor of 2 accounts for top and bottom halves."
+        },
+        {
+          "narration_key": "math-q-43a54bbb855fe651c65b.beat.2",
+          "tag": "STEP 3  •  COMPUTE VALUE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "4 · [ "
+            },
+            {
+              "kind": "frac",
+              "num": "2",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " x^(3/2) ]₀¹ = "
+            },
+            {
+              "kind": "frac",
+              "num": "8",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": "  ⇒  Option B"
+            }
+          ],
+          "sub": "Matches CBSE official key B."
+        },
+        {
+          "narration_key": "math-q-43a54bbb855fe651c65b.beat.3",
+          "tag": "⚡ EXAM TRICK  •  PARABOLA + LATUS RECTUM = (8/3) a²!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "y² = 4ax has a = 1, and x = 1 IS the latus rectum! Full area = 8a²/3 = 8/3 in 1 second."
+            }
+          ],
+          "sub": "Half (with X-axis, MCQ 01) = 4a²/3 = 4/3!",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Full Parabola y² = 4x up to x = 1",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='115' x2='330' y2='115' stroke='#94a3b8' stroke-width='2'/><line x1='80' y1='20' x2='80' y2='205' stroke='#94a3b8' stroke-width='2'/><path d='M 80 115 Q 140 60 235 38 L 235 192 Q 140 170 80 115 Z' fill='rgba(52,211,153,0.24)' stroke='#38bdf8' stroke-width='2.8'/><line x1='235' y1='25' x2='235' y2='200' stroke='#fbbf24' stroke-width='2.2' stroke-dasharray='5,4'/><text x='185' y='92' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>4/3</text><text x='185' y='148' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>4/3</text><text x='245' y='46' fill='#fbbf24' font-size='12' font-weight='bold'>x = 1</text><text x='245' y='198' fill='#fbbf24' font-size='13' font-weight='bold'>Total = 8/3</text></svg>",
+        "caption": "Both symmetric halves enclosed between y² = 4x and x = 1 give 8/3"
+      }
+    },
+    {
+      "id": "math-q-e7f428d792f5f985de08",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 03 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-6-1-q17",
+          "year": 2025,
+          "paper_code": "65/6/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-6-2-q14",
+          "year": 2025,
+          "paper_code": "65/6/2",
+          "question_number": 14,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-6-3-q15",
+          "year": 2025,
+          "paper_code": "65/6/3",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-e7f428d792f5f985de08.prompt",
+        "math_line": "y² = x   between   x = 0   and   x = 1   ⇒   Area = ?",
+        "highlight_token": "Both symmetric branches",
+        "question_line": "The area of the region bounded by the curve y² = x between x = 0 and x = 1 is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "3/2 sq units"
+        },
+        {
+          "label": "B",
+          "text": "2/3 sq units"
+        },
+        {
+          "label": "C",
+          "text": "3 sq units"
+        },
+        {
+          "label": "D",
+          "text": "4/3 sq units"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-e7f428d792f5f985de08.reveal",
+        "headline": "Option D — 4/3 sq units",
+        "subline": "Both halves of y² = x from x = 0 to x = 1 give 2 ∫₀¹ √x dx = 2 × (2/3) = 4/3 sq units."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-e7f428d792f5f985de08.beat.0",
+          "tag": "STEP 1  •  IDENTIFY SYMMETRIC REGION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y² = x  ⇒  y = ±√x   on   x ∈ [0, 1]"
+            }
+          ],
+          "sub": "Region spans both above and below the X-axis."
+        },
+        {
+          "narration_key": "math-q-e7f428d792f5f985de08.beat.1",
+          "tag": "STEP 2  •  DOUBLE THE FIRST-QUADRANT INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = 2 ∫₀¹ √x dx"
+            }
+          ],
+          "sub": "Vertical strip height from −√x to +√x is 2√x."
+        },
+        {
+          "narration_key": "math-q-e7f428d792f5f985de08.beat.2",
+          "tag": "STEP 3  •  INTEGRATE AND SIMPLIFY",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "2 · [ "
+            },
+            {
+              "kind": "frac",
+              "num": "2",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " x^(3/2) ]₀¹ = "
+            },
+            {
+              "kind": "frac",
+              "num": "4",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " sq units  ⇒  Option D"
+            }
+          ],
+          "sub": "Confirmed across all 3 sets of 2025 65/6."
+        },
+        {
+          "narration_key": "math-q-e7f428d792f5f985de08.beat.3",
+          "tag": "⚡ EXAM TRICK  •  2/3 OF ENCLOSING RECTANGLE!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Parabola box from x=0 to x=1 has height 2 (y=−1 to +1), box area = 1×2 = 2 → parabola takes (2/3)×2 = 4/3!"
+            }
+          ],
+          "sub": "Avoid Option B (2/3), which only counts the upper half!",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "y² = x between x = 0 and x = 1",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='115' x2='330' y2='115' stroke='#94a3b8' stroke-width='2'/><line x1='85' y1='20' x2='85' y2='205' stroke='#94a3b8' stroke-width='2'/><rect x='85' y='45' width='150' height='140' fill='none' stroke='#64748b' stroke-width='1.4' stroke-dasharray='4,4'/><path d='M 85 115 Q 145 65 235 45 L 235 185 Q 145 165 85 115 Z' fill='rgba(56,189,248,0.25)' stroke='#38bdf8' stroke-width='2.8'/><line x1='235' y1='30' x2='235' y2='198' stroke='#fbbf24' stroke-width='2' stroke-dasharray='5,4'/><text x='185' y='92' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>2/3</text><text x='185' y='146' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>2/3</text><text x='245' y='52' fill='#fbbf24' font-size='12' font-weight='bold'>x = 1</text><text x='245' y='195' fill='#fbbf24' font-size='13' font-weight='bold'>2/3 × Box(2) = 4/3</text></svg>",
+        "caption": "2/3 of the 1 × 2 bounding rectangle gives 4/3 sq units"
+      }
+    },
+    {
+      "id": "math-q-80e9ac04f99addb111ed",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 04 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-1-1-q17",
+          "year": 2025,
+          "paper_code": "65/1/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-2-q18",
+          "year": 2025,
+          "paper_code": "65/1/2",
+          "question_number": 18,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-3-q18",
+          "year": 2025,
+          "paper_code": "65/1/3",
+          "question_number": 18,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-80e9ac04f99addb111ed.prompt",
+        "math_line": "Shaded region: y² = x,   x = 4   &   x-axis (1st quadrant)",
+        "highlight_token": "Only upper branch shaded",
+        "question_line": "The area of the shaded region bounded by the curves y² = x, x = 4 and the x-axis is given by:",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Figure (1st Quadrant Shaded)",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='145' x2='330' y2='145' stroke='#94a3b8' stroke-width='2'/><line x1='75' y1='25' x2='75' y2='200' stroke='#94a3b8' stroke-width='2'/><path d='M 75 145 Q 130 95 255 65 L 255 145 Z' fill='rgba(56,189,248,0.28)' stroke='none'/><path d='M 290 58 Q 140 90 75 145 Q 140 185 255 202' fill='none' stroke='#38bdf8' stroke-width='2.6'/><line x1='255' y1='40' x2='255' y2='195' stroke='#fbbf24' stroke-width='2'/><text x='262' y='110' fill='#fbbf24' font-size='13' font-weight='bold'>x = 4</text><text x='120' y='162' fill='#cbd5e1' font-size='11'>1</text><text x='165' y='162' fill='#cbd5e1' font-size='11'>2</text><text x='210' y='162' fill='#cbd5e1' font-size='11'>3</text><text x='255' y='162' fill='#fbbf24' font-size='11' font-weight='bold'>4</text><text x='62' y='110' fill='#cbd5e1' font-size='11'>1</text><text x='62' y='72' fill='#cbd5e1' font-size='11'>2</text><text x='56' y='182' fill='#cbd5e1' font-size='11'>−1</text></svg>",
+          "caption": "Only the region above the x-axis (y ≥ 0) is shaded"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "∫₀⁴ x dx"
+        },
+        {
+          "label": "B",
+          "text": "∫₀² y² dy"
+        },
+        {
+          "label": "C",
+          "text": "2 ∫₀⁴ √x dx"
+        },
+        {
+          "label": "D",
+          "text": "∫₀⁴ √x dx"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-80e9ac04f99addb111ed.reveal",
+        "headline": "Option D — ∫₀⁴ √x dx",
+        "subline": "The figure shades only the first-quadrant portion above the x-axis, so y = +√x gives ∫₀⁴ √x dx (no factor of 2)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-80e9ac04f99addb111ed.beat.0",
+          "tag": "STEP 1  •  READ SHADED REGION FROM FIGURE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y ≥ 0   ⇒   y = +√x,   x ∈ [0, 4]"
+            }
+          ],
+          "sub": "Only the upper half above the x-axis is shaded."
+        },
+        {
+          "narration_key": "math-q-80e9ac04f99addb111ed.beat.1",
+          "tag": "STEP 2  •  SET UP VERTICAL STRIP INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = ∫₀⁴ y dx = ∫₀⁴ √x dx"
+            }
+          ],
+          "sub": "Vertical strip runs from y = 0 (x-axis) to y = √x."
+        },
+        {
+          "narration_key": "math-q-80e9ac04f99addb111ed.beat.2",
+          "tag": "STEP 3  •  RULE OUT DISTRACTORS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "∫₀² y² dy is y-axis side;  2∫₀⁴ √x dx doubles it  ⇒  Option D"
+            }
+          ],
+          "sub": "Confirmed across all 3 sets of 2025 65/1."
+        },
+        {
+          "narration_key": "math-q-80e9ac04f99addb111ed.beat.3",
+          "tag": "⚡ EXAM TRAP  •  DON'T AUTO-PICK 2∫₀⁴ √x dx!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Look at the figure! Because the x-axis is the bottom edge, there is NO symmetry below — Option D, not C!"
+            }
+          ],
+          "sub": "Check shading before multiplying by 2.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Vertical Strip: y = √x from x = 0 to 4",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='145' x2='330' y2='145' stroke='#94a3b8' stroke-width='2'/><line x1='75' y1='25' x2='75' y2='200' stroke='#94a3b8' stroke-width='2'/><path d='M 75 145 Q 130 95 255 65 L 255 145 Z' fill='rgba(56,189,248,0.25)' stroke='none'/><path d='M 290 58 Q 140 90 75 145 Q 140 185 255 202' fill='none' stroke='#38bdf8' stroke-width='2.6'/><line x1='255' y1='40' x2='255' y2='195' stroke='#fbbf24' stroke-width='2'/><rect x='172' y='92' width='12' height='53' fill='rgba(52,211,153,0.5)' stroke='#34d399' stroke-width='1.5'/><text x='178' y='162' text-anchor='middle' fill='#34d399' font-size='12' font-weight='bold'>dx</text><text x='255' y='162' text-anchor='middle' fill='#fbbf24' font-size='12' font-weight='bold'>4</text><text x='185' y='40' text-anchor='middle' fill='#34d399' font-size='14' font-weight='bold'>Area = ∫₀⁴ √x dx</text></svg>",
+        "caption": "Single vertical strip of height y = √x from x = 0 to x = 4"
+      }
+    },
+    {
+      "id": "math-q-4dc69d4472d1880ab84e",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 05 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-1-q17",
+          "year": 2025,
+          "paper_code": "65/4/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-2-q15",
+          "year": 2025,
+          "paper_code": "65/4/2",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-3-q11",
+          "year": 2025,
+          "paper_code": "65/4/3",
+          "question_number": 11,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4dc69d4472d1880ab84e.prompt",
+        "math_line": "y = √x,   x = 0,   x = 4,   x-axis   ⇒   Area = ?",
+        "highlight_token": "y = +√x (upper branch only)",
+        "question_line": "The area of the region enclosed by the curve y = √x and the lines x = 0 and x = 4 and x-axis is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "16/9 sq. units"
+        },
+        {
+          "label": "B",
+          "text": "32/9 sq. units"
+        },
+        {
+          "label": "C",
+          "text": "16/3 sq. units"
+        },
+        {
+          "label": "D",
+          "text": "32/3 sq. units"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4dc69d4472d1880ab84e.reveal",
+        "headline": "Option C — 16/3 sq. units",
+        "subline": "∫₀⁴ √x dx = [ (2/3) x^(3/2) ]₀⁴ = (2/3) × 8 = 16/3 sq. units."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4dc69d4472d1880ab84e.beat.0",
+          "tag": "STEP 1  •  SET UP DEFINITE INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = ∫₀⁴ √x dx = ∫₀⁴ x^(1/2) dx"
+            }
+          ],
+          "sub": "Since y = √x ≥ 0, only the 1st-quadrant arc exists."
+        },
+        {
+          "narration_key": "math-q-4dc69d4472d1880ab84e.beat.1",
+          "tag": "STEP 2  •  APPLY POWER RULE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "= [ "
+            },
+            {
+              "kind": "frac",
+              "num": "2",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " x^(3/2) ]₀⁴ = "
+            },
+            {
+              "kind": "frac",
+              "num": "2",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " (4^(3/2) − 0)"
+            }
+          ],
+          "sub": "Note: 4^(3/2) = (√4)³ = 2³ = 8."
+        },
+        {
+          "narration_key": "math-q-4dc69d4472d1880ab84e.beat.2",
+          "tag": "STEP 3  •  CONCLUDE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "2",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " × 8 = "
+            },
+            {
+              "kind": "frac",
+              "num": "16",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " sq. units  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches CBSE official key across all 3 sets."
+        },
+        {
+          "narration_key": "math-q-4dc69d4472d1880ab84e.beat.3",
+          "tag": "⚡ EXAM TRICK  •  2/3 OF 4 × 2 BOX = 16/3!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "At x = 4, y = 2. Enclosing rectangle is 4 × 2 = 8, so parabola area = (2/3) × 8 = 16/3!"
+            }
+          ],
+          "sub": "Watch Option D (32/3), which forgets y = √x is single-valued (y ≥ 0)!",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Area under y = √x on [0, 4]",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='170' x2='330' y2='170' stroke='#94a3b8' stroke-width='2'/><line x1='70' y1='25' x2='70' y2='195' stroke='#94a3b8' stroke-width='2'/><rect x='70' y='60' width='200' height='110' fill='none' stroke='#64748b' stroke-width='1.5' stroke-dasharray='4,4'/><path d='M 70 170 Q 130 95 270 60 L 270 170 Z' fill='rgba(52,211,153,0.24)' stroke='#38bdf8' stroke-width='2.8'/><line x1='270' y1='45' x2='270' y2='175' stroke='#fbbf24' stroke-width='2'/><text x='180' y='132' text-anchor='middle' fill='#34d399' font-size='14' font-weight='bold'>(2/3) × (4 × 2) = 16/3</text><text x='270' y='190' text-anchor='middle' fill='#fbbf24' font-size='12' font-weight='bold'>(4, 0)</text><text x='278' y='56' fill='#fbbf24' font-size='12' font-weight='bold'>(4, 2)</text><text x='56' y='186' fill='#cbd5e1' font-size='12'>O</text></svg>",
+        "caption": "y = √x takes 2/3 of the 4 × 2 rectangle = 16/3 sq. units"
+      }
+    },
+    {
+      "id": "math-q-99698bd313965f03d276",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 06 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-5-3-q13",
+          "year": 2024,
+          "paper_code": "65/5/3",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-99698bd313965f03d276.prompt",
+        "math_line": "y = √x,   Y-axis,   y = 0   and   y = 3   ⇒   Area = ?",
+        "highlight_token": "Y-axis & y-limits [0, 3]",
+        "question_line": "The area bounded by the curve y = √x, Y-axis and between the lines y = 0 and y = 3 is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "2√3"
+        },
+        {
+          "label": "B",
+          "text": "27"
+        },
+        {
+          "label": "C",
+          "text": "9"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-99698bd313965f03d276.reveal",
+        "headline": "Option C — 9",
+        "subline": "Rewrite y = √x as x = y². Integrating with respect to y gives ∫₀³ y² dy = [y³/3]₀³ = 9."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-99698bd313965f03d276.beat.0",
+          "tag": "STEP 1  •  SOLVE FOR x IN TERMS OF y",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y = √x  ⇒  x = y²   (for y ≥ 0)"
+            }
+          ],
+          "sub": "Because the region is bounded by the Y-axis, use x dy."
+        },
+        {
+          "narration_key": "math-q-99698bd313965f03d276.beat.1",
+          "tag": "STEP 2  •  SET UP HORIZONTAL-STRIP INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = ∫₀³ x dy = ∫₀³ y² dy"
+            }
+          ],
+          "sub": "Limits run along the Y-axis from y = 0 to y = 3."
+        },
+        {
+          "narration_key": "math-q-99698bd313965f03d276.beat.2",
+          "tag": "STEP 3  •  EVALUATE INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "[ "
+            },
+            {
+              "kind": "frac",
+              "num": "y³",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " ]₀³ = "
+            },
+            {
+              "kind": "frac",
+              "num": "27",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " = 9  ⇒  Option C"
+            }
+          ],
+          "sub": "Matches CBSE official key C."
+        },
+        {
+          "narration_key": "math-q-99698bd313965f03d276.beat.3",
+          "tag": "⚡ EXAM TRICK  •  1/3 OF 9 × 3 BOX = 9!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "At y = 3, x = 9. The Y-axis side is the 1/3 complement of the 9 × 3 rectangle: (1/3) × 27 = 9!"
+            }
+          ],
+          "sub": "Watch Option B (27), which forgets to divide by 3!",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "x = y² with Y-axis from y = 0 to 3",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='180' x2='330' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='70' y1='25' x2='70' y2='198' stroke='#94a3b8' stroke-width='2'/><path d='M 70 180 L 70 50 L 270 50 Q 150 95 70 180 Z' fill='rgba(56,189,248,0.26)' stroke='none'/><path d='M 70 180 Q 150 95 270 50' fill='none' stroke='#38bdf8' stroke-width='2.8'/><line x1='70' y1='50' x2='285' y2='50' stroke='#fbbf24' stroke-width='2' stroke-dasharray='5,4'/><rect x='70' y='92' width='80' height='12' fill='rgba(52,211,153,0.48)' stroke='#34d399' stroke-width='1.5'/><text x='135' y='77' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>Area = 9</text><text x='54' y='55' text-anchor='end' fill='#fbbf24' font-size='12' font-weight='bold'>y = 3</text><text x='275' y='42' fill='#cbd5e1' font-size='12'>(9, 3)</text><text x='165' y='102' fill='#34d399' font-size='12' font-weight='bold'>dy</text></svg>",
+        "caption": "Horizontal strip x dy = y² dy from y = 0 to y = 3"
+      }
+    },
+    {
+      "id": "math-q-12dd91ed78dcee582666",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 07 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-1-q15",
+          "year": 2025,
+          "paper_code": "65/2/1",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-2-q07",
+          "year": 2025,
+          "paper_code": "65/2/2",
+          "question_number": 7,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-3-q09",
+          "year": 2025,
+          "paper_code": "65/2/3",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-12dd91ed78dcee582666.prompt",
+        "math_line": "Shaded region: y = x²,   0 ≤ x ≤ 2   &   y-axis",
+        "highlight_token": "y-limits [0, 4]",
+        "question_line": "The area of the shaded region (figure) represented by the curves y = x², 0 ≤ x ≤ 2 and y-axis is given by:",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Figure (y-axis Shaded)",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='70' y1='180' x2='290' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='120' y1='25' x2='120' y2='198' stroke='#94a3b8' stroke-width='2'/><path d='M 120 180 L 120 45 L 220 45 Q 195 145 120 180 Z' fill='rgba(56,189,248,0.28)' stroke='none'/><path d='M 120 180 Q 195 145 220 45' fill='none' stroke='#38bdf8' stroke-width='2.6'/><line x1='220' y1='45' x2='220' y2='180' stroke='#fbbf24' stroke-width='2'/><line x1='120' y1='45' x2='220' y2='45' stroke='#94a3b8' stroke-width='1.5' stroke-dasharray='4,3'/><text x='108' y='50' text-anchor='end' fill='#fbbf24' font-size='12' font-weight='bold'>4</text><text x='108' y='116' text-anchor='end' fill='#cbd5e1' font-size='12'>2</text><text x='108' y='192' text-anchor='end' fill='#cbd5e1' font-size='12'>0</text><text x='220' y='196' text-anchor='middle' fill='#fbbf24' font-size='12' font-weight='bold'>2</text><text x='232' y='125' fill='#fbbf24' font-size='12' font-weight='bold'>x = 2</text></svg>",
+          "caption": "Shaded region lies between the y-axis and y = x² up to y = 4"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "∫₀² x² dx"
+        },
+        {
+          "label": "B",
+          "text": "∫₀² √y dy"
+        },
+        {
+          "label": "C",
+          "text": "∫₀⁴ x² dx"
+        },
+        {
+          "label": "D",
+          "text": "∫₀⁴ √y dy"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-12dd91ed78dcee582666.reveal",
+        "headline": "Option D — ∫₀⁴ √y dy",
+        "subline": "At x = 2, y = 4. Using horizontal strips against the y-axis, x = √y from y = 0 to 4 gives ∫₀⁴ √y dy."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-12dd91ed78dcee582666.beat.0",
+          "tag": "STEP 1  •  FIND TOP y-LIMIT AT x = 2",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x = 2   ⇒   y = 2² = 4   ⇒   y ∈ [0, 4]"
+            }
+          ],
+          "sub": "The shaded region reaches y = 4 at the top."
+        },
+        {
+          "narration_key": "math-q-12dd91ed78dcee582666.beat.1",
+          "tag": "STEP 2  •  EXPRESS x IN TERMS OF y",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y = x²,  x ≥ 0   ⇒   x = √y"
+            }
+          ],
+          "sub": "Horizontal strips run from the y-axis (x = 0) to x = √y."
+        },
+        {
+          "narration_key": "math-q-12dd91ed78dcee582666.beat.2",
+          "tag": "STEP 3  •  WRITE INTEGRAL IN dy",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = ∫₀⁴ x dy = ∫₀⁴ √y dy  ⇒  Option D"
+            }
+          ],
+          "sub": "Confirmed across all 3 sets of 2025 65/2."
+        },
+        {
+          "narration_key": "math-q-12dd91ed78dcee582666.beat.3",
+          "tag": "⚡ EXAM TRAP  •  DON'T MIX UP x-LIMIT 2 WITH y-LIMIT 4!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Option A (∫₀² x² dx) is the unshaded region on x-axis; Option B stops at y = 2 instead of y = 4!"
+            }
+          ],
+          "sub": "Match the differential dy with y-limits [0, 4]!",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Horizontal Strip: x = √y from y = 0 to 4",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='70' y1='180' x2='290' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='120' y1='25' x2='120' y2='198' stroke='#94a3b8' stroke-width='2'/><path d='M 120 180 L 120 45 L 220 45 Q 195 145 120 180 Z' fill='rgba(56,189,248,0.25)' stroke='none'/><path d='M 120 180 Q 195 145 220 45' fill='none' stroke='#38bdf8' stroke-width='2.8'/><line x1='120' y1='45' x2='220' y2='45' stroke='#fbbf24' stroke-width='2' stroke-dasharray='4,3'/><rect x='120' y='98' width='76' height='11' fill='rgba(52,211,153,0.5)' stroke='#34d399' stroke-width='1.5'/><text x='204' y='107' fill='#34d399' font-size='12' font-weight='bold'>dy</text><text x='108' y='50' text-anchor='end' fill='#fbbf24' font-size='12' font-weight='bold'>y=4</text><text x='108' y='186' text-anchor='end' fill='#cbd5e1' font-size='12'>y=0</text><text x='245' y='70' fill='#34d399' font-size='13' font-weight='bold'>∫₀⁴ √y dy</text></svg>",
+        "caption": "Integrating x dy = √y dy over y ∈ [0, 4]"
+      }
+    },
+    {
+      "id": "math-q-4c2c109c18297f193a4b",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 08 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-1-q10",
+          "year": 2026,
+          "paper_code": "65/2/1",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-2-2-q03",
+          "year": 2026,
+          "paper_code": "65/2/2",
+          "question_number": 3,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-2-3-q14",
+          "year": 2026,
+          "paper_code": "65/2/3",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4c2c109c18297f193a4b.prompt",
+        "math_line": "y = x²   and   y = 16   ⇒   Area Expression = ?",
+        "highlight_token": "Symmetric bowl up to y = 16",
+        "question_line": "Which of the following expressions will give the area of region bounded by the curve y = x² and line y = 16?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "∫₀⁴ x² dx"
+        },
+        {
+          "label": "B",
+          "text": "2 ∫₀⁴ x² dx"
+        },
+        {
+          "label": "C",
+          "text": "∫₀¹⁶ √y dy"
+        },
+        {
+          "label": "D",
+          "text": "2 ∫₀¹⁶ √y dy"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4c2c109c18297f193a4b.reveal",
+        "headline": "Option D — 2 ∫₀¹⁶ √y dy",
+        "subline": "The bowl between y = x² and y = 16 is symmetric about the y-axis for y ∈ [0, 16], giving 2 ∫₀¹⁶ √y dy."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4c2c109c18297f193a4b.beat.0",
+          "tag": "STEP 1  •  SKETCH y = x² AND LINE y = 16",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x² = 16  ⇒  x = ±4;   y runs from 0 to 16"
+            }
+          ],
+          "sub": "The enclosed bowl sits inside the parabola, symmetric about y-axis."
+        },
+        {
+          "narration_key": "math-q-4c2c109c18297f193a4b.beat.1",
+          "tag": "STEP 2  •  USE HORIZONTAL STRIPS IN dy",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Right half: x = √y   ⇒   Full width = 2√y"
+            }
+          ],
+          "sub": "Both quadrants I and II contribute equal area."
+        },
+        {
+          "narration_key": "math-q-4c2c109c18297f193a4b.beat.2",
+          "tag": "STEP 3  •  WRITE AREA INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = 2 ∫₀¹⁶ √y dy  ⇒  Option D"
+            }
+          ],
+          "sub": "Confirmed across all 3 sets of 2026 65/2."
+        },
+        {
+          "narration_key": "math-q-4c2c109c18297f193a4b.beat.3",
+          "tag": "⚡ EXAM TRAP  •  2∫₀⁴ x² dx IS OUTSIDE THE PARABOLA!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Option B (2∫₀⁴ x² dx) gives the region BELOW the curve on the x-axis, NOT the bowl below y = 16!"
+            }
+          ],
+          "sub": "Horizontal strips from y = 0 to 16 immediately give 2 ∫₀¹⁶ √y dy.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Symmetric Bowl: y = x² and y = 16",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='180' x2='320' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='180' y1='25' x2='180' y2='200' stroke='#94a3b8' stroke-width='2'/><path d='M 90 50 L 270 50 Q 240 155 180 180 Q 120 155 90 50 Z' fill='rgba(56,189,248,0.25)' stroke='none'/><path d='M 80 32 Q 115 155 180 180 Q 245 155 280 32' fill='none' stroke='#38bdf8' stroke-width='2.8'/><line x1='65' y1='50' x2='295' y2='50' stroke='#fbbf24' stroke-width='2.2'/><rect x='118' y='98' width='124' height='11' fill='rgba(52,211,153,0.48)' stroke='#34d399' stroke-width='1.5'/><text x='180' y='40' text-anchor='middle' fill='#fbbf24' font-size='13' font-weight='bold'>y = 16</text><text x='180' y='135' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>2 ∫₀¹⁶ √y dy</text><text x='90' y='196' text-anchor='middle' fill='#cbd5e1' font-size='11'>−4</text><text x='270' y='196' text-anchor='middle' fill='#cbd5e1' font-size='11'>+4</text></svg>",
+        "caption": "Symmetry across y-axis gives width 2√y from y = 0 to y = 16"
+      }
+    },
+    {
+      "id": "math-q-632b0a542a3ad71ddf9e",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 09 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-5-1-q13",
+          "year": 2025,
+          "paper_code": "65/5/1",
+          "question_number": 13,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-2-q10",
+          "year": 2025,
+          "paper_code": "65/5/2",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-3-q09",
+          "year": 2025,
+          "paper_code": "65/5/3",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-632b0a542a3ad71ddf9e.prompt",
+        "math_line": "y = x|x|,   x-axis,   x = −2   and   x = 2   ⇒   Area = ?",
+        "highlight_token": "Geometric Area ≥ 0 (NOT 0!)",
+        "question_line": "The area of the region enclosed between the curve y = x|x|, x-axis, x = −2 and x = 2 is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "8/3"
+        },
+        {
+          "label": "B",
+          "text": "16/3"
+        },
+        {
+          "label": "C",
+          "text": "0"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-632b0a542a3ad71ddf9e.reveal",
+        "headline": "Option B — 16/3",
+        "subline": "Both halves have equal positive area ∫₀² x² dx = 8/3, so total enclosed area is 2 × (8/3) = 16/3."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-632b0a542a3ad71ddf9e.beat.0",
+          "tag": "STEP 1  •  SPLIT MODULUS y = x|x|",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y = −x² (x < 0),   y = +x² (x ≥ 0)"
+            }
+          ],
+          "sub": "Left wing lies below x-axis; right wing lies above x-axis."
+        },
+        {
+          "narration_key": "math-q-632b0a542a3ad71ddf9e.beat.1",
+          "tag": "STEP 2  •  ADD POSITIVE AREAS (USE |y|)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = ∫₋₂⁰ |−x²| dx + ∫₀² x² dx = 2 ∫₀² x² dx"
+            }
+          ],
+          "sub": "Geometric area never cancels!"
+        },
+        {
+          "narration_key": "math-q-632b0a542a3ad71ddf9e.beat.2",
+          "tag": "STEP 3  •  EVALUATE INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "2 · [ "
+            },
+            {
+              "kind": "frac",
+              "num": "x³",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " ]₀² = 2 · "
+            },
+            {
+              "kind": "frac",
+              "num": "8",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "16",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": "  ⇒  Option B"
+            }
+          ],
+          "sub": "Confirmed across all 3 sets of 2025 65/5."
+        },
+        {
+          "narration_key": "math-q-632b0a542a3ad71ddf9e.beat.3",
+          "tag": "⚡ EXAM TRAP  •  INTEGRAL = 0, BUT AREA = 16/3!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "y = x|x| is odd so ∫₋₂² x|x| dx = 0 (Option C!), but geometric area adds both wings: 2a³/3 = 16/3!"
+            }
+          ],
+          "sub": "For y = x|x| on [−a, a], Area is always 2a³/3!",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "y = x|x| on [−2, 2]: Area = 8/3 + 8/3 = 16/3",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='110' x2='325' y2='110' stroke='#94a3b8' stroke-width='2'/><line x1='180' y1='20' x2='180' y2='200' stroke='#94a3b8' stroke-width='2'/><path d='M 90 185 L 90 110 L 180 110 Q 130 130 90 185 Z' fill='rgba(52,211,153,0.24)' stroke='none'/><path d='M 180 110 L 270 110 L 270 35 Q 230 90 180 110 Z' fill='rgba(56,189,248,0.24)' stroke='none'/><path d='M 90 185 Q 130 130 180 110 Q 230 90 270 35' fill='none' stroke='#38bdf8' stroke-width='2.8'/><line x1='90' y1='110' x2='90' y2='185' stroke='#fbbf24' stroke-width='2'/><line x1='270' y1='35' x2='270' y2='110' stroke='#fbbf24' stroke-width='2'/><text x='125' y='138' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>+8/3</text><text x='235' y='92' text-anchor='middle' fill='#38bdf8' font-size='13' font-weight='bold'>+8/3</text><text x='90' y='100' text-anchor='middle' fill='#fbbf24' font-size='12' font-weight='bold'>−2</text><text x='270' y='127' text-anchor='middle' fill='#fbbf24' font-size='12' font-weight='bold'>+2</text><text x='265' y='175' text-anchor='middle' fill='#fbbf24' font-size='13' font-weight='bold'>Area = 16/3</text></svg>",
+        "caption": "Areas add positively: |−8/3| + 8/3 = 16/3 (never 0!)"
+      }
+    },
+    {
+      "id": "math-q-322567b5e48a13619be2",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 10 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-1-q10",
+          "year": 2026,
+          "paper_code": "65/1/1",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-1-2-q03",
+          "year": 2026,
+          "paper_code": "65/1/2",
+          "question_number": 3,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-1-3-q14",
+          "year": 2026,
+          "paper_code": "65/1/3",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-322567b5e48a13619be2.prompt",
+        "math_line": "y = x|x|,   x-axis,   x = −1   and   x = 1   ⇒   Area = ?",
+        "highlight_token": "2a³/3 with a = 1",
+        "question_line": "The area bounded by the curve y = x|x|, x-axis and the ordinates x = −1 and x = 1 is given by:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "1/3"
+        },
+        {
+          "label": "C",
+          "text": "2/3"
+        },
+        {
+          "label": "D",
+          "text": "4/3"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-322567b5e48a13619be2.reveal",
+        "headline": "Option C — 2/3",
+        "subline": "By symmetry, Area = 2 ∫₀¹ x² dx = 2 [x³/3]₀¹ = 2/3."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-322567b5e48a13619be2.beat.0",
+          "tag": "STEP 1  •  DEFINE y = x|x| PIECEWISE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y = −x² on [−1, 0],   y = x² on [0, 1]"
+            }
+          ],
+          "sub": "Symmetric wings of equal area on each side of origin."
+        },
+        {
+          "narration_key": "math-q-322567b5e48a13619be2.beat.1",
+          "tag": "STEP 2  •  DOUBLE THE POSITIVE HALF",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = 2 ∫₀¹ x² dx"
+            }
+          ],
+          "sub": "Take absolute value for the [−1, 0] wing."
+        },
+        {
+          "narration_key": "math-q-322567b5e48a13619be2.beat.2",
+          "tag": "STEP 3  •  EVALUATE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "2 · [ "
+            },
+            {
+              "kind": "frac",
+              "num": "x³",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " ]₀¹ = "
+            },
+            {
+              "kind": "frac",
+              "num": "2",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": "  ⇒  Option C"
+            }
+          ],
+          "sub": "Confirmed across all 3 sets of 2026 65/1."
+        },
+        {
+          "narration_key": "math-q-322567b5e48a13619be2.beat.3",
+          "tag": "⚡ EXAM TRICK  •  SAME TRAP AS 2025: 2a³/3 = 2(1)³/3 = 2/3!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "CBSE repeated the exact 2025 trap with limits [−1, 1]! Reject Option A (0) and Option B (1/3) instantly."
+            }
+          ],
+          "sub": "For y = x|x| on [−a, a], Area = 2a³/3!",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "y = x|x| on [−1, 1]: Area = 1/3 + 1/3 = 2/3",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='110' x2='325' y2='110' stroke='#94a3b8' stroke-width='2'/><line x1='180' y1='20' x2='180' y2='200' stroke='#94a3b8' stroke-width='2'/><path d='M 105 180 L 105 110 L 180 110 Q 138 128 105 180 Z' fill='rgba(52,211,153,0.24)' stroke='none'/><path d='M 180 110 L 255 110 L 255 40 Q 222 92 180 110 Z' fill='rgba(56,189,248,0.24)' stroke='none'/><path d='M 105 180 Q 138 128 180 110 Q 222 92 255 40' fill='none' stroke='#38bdf8' stroke-width='2.8'/><line x1='105' y1='110' x2='105' y2='180' stroke='#fbbf24' stroke-width='2'/><line x1='255' y1='40' x2='255' y2='110' stroke='#fbbf24' stroke-width='2'/><text x='136' y='136' text-anchor='middle' fill='#34d399' font-size='13' font-weight='bold'>+1/3</text><text x='224' y='94' text-anchor='middle' fill='#38bdf8' font-size='13' font-weight='bold'>+1/3</text><text x='105' y='100' text-anchor='middle' fill='#fbbf24' font-size='12' font-weight='bold'>−1</text><text x='255' y='127' text-anchor='middle' fill='#fbbf24' font-size='12' font-weight='bold'>+1</text><text x='260' y='175' text-anchor='middle' fill='#fbbf24' font-size='13' font-weight='bold'>Area = 2/3</text></svg>",
+        "caption": "2a³/3 formula with a = 1 gives 2/3 immediately"
+      }
+    },
+    {
+      "id": "math-q-4971f4c94e7fa644a5c8",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 11 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-1-q11",
+          "year": 2026,
+          "paper_code": "65/4/1",
+          "question_number": 11,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-4-2-q10",
+          "year": 2026,
+          "paper_code": "65/4/2",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-4-3-q04",
+          "year": 2026,
+          "paper_code": "65/4/3",
+          "question_number": 4,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4971f4c94e7fa644a5c8.prompt",
+        "math_line": "y = x,   x-axis,   x ∈ [0, 2]   ⇒   Area = ?",
+        "highlight_token": "Right triangle (base 2, height 2)",
+        "question_line": "The area of the region bounded by the curve y = x and x-axis, between x = 0 and x = 2 is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "2 sq. units"
+        },
+        {
+          "label": "B",
+          "text": "1/2 sq. unit"
+        },
+        {
+          "label": "C",
+          "text": "1 sq. unit"
+        },
+        {
+          "label": "D",
+          "text": "4 sq. units"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4971f4c94e7fa644a5c8.reveal",
+        "headline": "Option A — 2 sq. units",
+        "subline": "∫₀² x dx = [x²/2]₀² = 4/2 = 2 sq. units (or triangle area ½ × 2 × 2 = 2)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4971f4c94e7fa644a5c8.beat.0",
+          "tag": "STEP 1  •  VERIFY SIGN ON [0, 2]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y = x ≥ 0   on   x ∈ [0, 2]"
+            }
+          ],
+          "sub": "Line lies completely above the x-axis from (0, 0) to (2, 2)."
+        },
+        {
+          "narration_key": "math-q-4971f4c94e7fa644a5c8.beat.1",
+          "tag": "STEP 2  •  SET UP DEFINITE INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = ∫₀² x dx = [ "
+            },
+            {
+              "kind": "frac",
+              "num": "x²",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " ]₀²"
+            }
+          ],
+          "sub": "Simple power rule integration."
+        },
+        {
+          "narration_key": "math-q-4971f4c94e7fa644a5c8.beat.2",
+          "tag": "STEP 3  •  COMPUTE VALUE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "2²",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " − 0 = 2 sq. units  ⇒  Option A"
+            }
+          ],
+          "sub": "Confirmed across all 3 sets of 2026 65/4."
+        },
+        {
+          "narration_key": "math-q-4971f4c94e7fa644a5c8.beat.3",
+          "tag": "⚡ EXAM TRICK  •  RIGHT TRIANGLE ½ × BASE × HEIGHT!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "y = x forms a right triangle with base = 2 and height = 2 → ½ × 2 × 2 = 2 sq. units in 2 seconds!"
+            }
+          ],
+          "sub": "Don't pick Option D (4), which forgets the 1/2!",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Triangle under y = x on [0, 2]",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='50' y1='175' x2='315' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='95' y1='25' x2='95' y2='198' stroke='#94a3b8' stroke-width='2'/><polygon points='95,175 235,175 235,45' fill='rgba(52,211,153,0.25)' stroke='#38bdf8' stroke-width='2.8'/><line x1='95' y1='175' x2='265' y2='17' stroke='#38bdf8' stroke-width='2.4'/><line x1='235' y1='45' x2='235' y2='175' stroke='#fbbf24' stroke-width='2'/><text x='190' y='142' text-anchor='middle' fill='#34d399' font-size='14' font-weight='bold'>Area = ½(2)(2) = 2</text><text x='235' y='192' text-anchor='middle' fill='#fbbf24' font-size='12' font-weight='bold'>(2, 0)</text><text x='246' y='52' fill='#fbbf24' font-size='12' font-weight='bold'>(2, 2)</text><text x='80' y='190' fill='#cbd5e1' font-size='12'>O</text></svg>",
+        "caption": "Right triangle with base 2 and height 2 has area 2 sq. units"
+      }
+    },
+    {
+      "id": "math-q-338ed3b337938e325178",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 12 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-5-1-q12",
+          "year": 2026,
+          "paper_code": "65/5/1",
+          "question_number": 12,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-2-q14",
+          "year": 2026,
+          "paper_code": "65/5/2",
+          "question_number": 14,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-3-q15",
+          "year": 2026,
+          "paper_code": "65/5/3",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-338ed3b337938e325178.prompt",
+        "math_line": "y = 2x − 4,   y-axis,   x-axis,   x = 1   ⇒   Area = ?",
+        "highlight_token": "Line lies BELOW x-axis on [0, 1]!",
+        "question_line": "An ant is observed crawling on a sheet of paper along a straight line given by equation y = 2x − 4. Area of the surface covered by the ant bounded by y-axis, x-axis and x = 1 is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "1 sq. unit"
+        },
+        {
+          "label": "B",
+          "text": "3 sq. units"
+        },
+        {
+          "label": "C",
+          "text": "2 sq. units"
+        },
+        {
+          "label": "D",
+          "text": "4 sq. units"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-338ed3b337938e325178.reveal",
+        "headline": "Option B — 3 sq. units",
+        "subline": "On [0, 1], y = 2x − 4 < 0, so Area = |∫₀¹ (2x − 4) dx| = |1 − 4| = 3 sq. units."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-338ed3b337938e325178.beat.0",
+          "tag": "STEP 1  •  CHECK SIGN OF y = 2x − 4 ON [0, 1]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x = 0 ⇒ y = −4;   x = 1 ⇒ y = −2   (below x-axis!)"
+            }
+          ],
+          "sub": "The entire segment on [0, 1] is in Quadrant IV (y < 0)."
+        },
+        {
+          "narration_key": "math-q-338ed3b337938e325178.beat.1",
+          "tag": "STEP 2  •  TAKE ABSOLUTE VALUE OF INTEGRAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = | ∫₀¹ (2x − 4) dx | = | [x² − 4x]₀¹ |"
+            }
+          ],
+          "sub": "Since area is positive, take modulus of the negative integral."
+        },
+        {
+          "narration_key": "math-q-338ed3b337938e325178.beat.2",
+          "tag": "STEP 3  •  COMPUTE AREA",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "| (1 − 4) − 0 | = |−3| = 3 sq. units  ⇒  Option B"
+            }
+          ],
+          "sub": "Confirmed across all 3 sets of 2026 65/5."
+        },
+        {
+          "narration_key": "math-q-338ed3b337938e325178.beat.3",
+          "tag": "⚡ EXAM TRICK  •  TRAPEZIUM IN QUADRANT IV = ½(4 + 2) × 1 = 3!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Parallel heights are |−4| = 4 and |−2| = 2 across width 1 → trapezium area ½(4 + 2)(1) = 3!"
+            }
+          ],
+          "sub": "Faster and error-proof vs. sign slips in integration!",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "y = 2x − 4 on [0, 1] (Trapezium in Q-IV)",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='45' y1='45' x2='320' y2='45' stroke='#94a3b8' stroke-width='2'/><line x1='95' y1='20' x2='95' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='95,45 185,45 185,115 95,185' fill='rgba(248,113,113,0.24)' stroke='none'/><line x1='80' y1='197' x2='290' y2='33' stroke='#38bdf8' stroke-width='2.8'/><line x1='185' y1='45' x2='185' y2='115' stroke='#fbbf24' stroke-width='2'/><text x='140' y='96' text-anchor='middle' fill='#fbbf24' font-size='14' font-weight='bold'>Area = 3</text><text x='185' y='36' text-anchor='middle' fill='#fbbf24' font-size='12' font-weight='bold'>x = 1</text><text x='275' y='36' text-anchor='middle' fill='#cbd5e1' font-size='11'>(2, 0)</text><text x='86' y='186' text-anchor='end' fill='#cbd5e1' font-size='11'>(0, −4)</text><text x='194' y='125' fill='#cbd5e1' font-size='11'>(1, −2)</text></svg>",
+        "caption": "Trapezium below x-axis with heights 4 and 2, width 1: ½(4+2)(1) = 3"
+      }
+    },
+    {
+      "id": "math-q-421171ebea5f0c32921c",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 13 / 13",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-3-1-q12",
+          "year": 2026,
+          "paper_code": "65/3/1",
+          "question_number": 12,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-3-2-q05",
+          "year": 2026,
+          "paper_code": "65/3/2",
+          "question_number": 5,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-3-3-q16",
+          "year": 2026,
+          "paper_code": "65/3/3",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-421171ebea5f0c32921c.prompt",
+        "math_line": "Circle x² + y² = 9,   shaded above y = 1",
+        "highlight_token": "Both sides of Y-axis (2×)",
+        "question_line": "The area of the shaded region of the circle given below is equal to:",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Circle Figure (x² + y² = 9, y ≥ 1)",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><defs><clipPath id='cap13'><rect x='40' y='15' width='280' height='70'/></clipPath></defs><line x1='60' y1='110' x2='300' y2='110' stroke='#94a3b8' stroke-width='2'/><line x1='180' y1='18' x2='180' y2='202' stroke='#94a3b8' stroke-width='2'/><circle cx='180' cy='110' r='75' fill='rgba(56,189,248,0.28)' clip-path='url(#cap13)'/><circle cx='180' cy='110' r='75' fill='none' stroke='#38bdf8' stroke-width='2.6'/><line x1='80' y1='85' x2='280' y2='85' stroke='#fbbf24' stroke-width='2'/><text x='262' y='62' fill='#38bdf8' font-size='12' font-weight='bold'>x² + y² = 9</text><text x='284' y='90' fill='#fbbf24' font-size='12' font-weight='bold'>y = 1</text><text x='168' y='125' fill='#cbd5e1' font-size='12'>O</text></svg>",
+          "caption": "Circular cap of x² + y² = 9 above the line y = 1"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "∫₁³ √(9 − y²) dy"
+        },
+        {
+          "label": "B",
+          "text": "2 ∫₁³ √(9 − y²) dy"
+        },
+        {
+          "label": "C",
+          "text": "∫₀³ √(9 − x²) dx"
+        },
+        {
+          "label": "D",
+          "text": "2 ∫₀³ √(9 − x²) dx"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-421171ebea5f0c32921c.reveal",
+        "headline": "Option B — 2 ∫₁³ √(9 − y²) dy",
+        "subline": "Circle radius is 3, so y runs from 1 to 3. Symmetric halves on both sides of the y-axis give 2 ∫₁³ √(9 − y²) dy."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-421171ebea5f0c32921c.beat.0",
+          "tag": "STEP 1  •  FIND TOP y-LIMIT FROM RADIUS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x² + y² = 3²  ⇒  r = 3   ⇒   y ∈ [1, 3]"
+            }
+          ],
+          "sub": "The shaded cap starts at y = 1 and peaks at (0, 3)."
+        },
+        {
+          "narration_key": "math-q-421171ebea5f0c32921c.beat.1",
+          "tag": "STEP 2  •  SOLVE FOR x IN TERMS OF y",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x = ±√(9 − y²)   ⇒   Right half: x = √(9 − y²)"
+            }
+          ],
+          "sub": "Horizontal strips run symmetrically across the y-axis."
+        },
+        {
+          "narration_key": "math-q-421171ebea5f0c32921c.beat.2",
+          "tag": "STEP 3  •  DOUBLE FOR BOTH SIDES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Area = 2 ∫₁³ √(9 − y²) dy  ⇒  Option B"
+            }
+          ],
+          "sub": "Confirmed across all 3 sets of 2026 65/3."
+        },
+        {
+          "narration_key": "math-q-421171ebea5f0c32921c.beat.3",
+          "tag": "⚡ EXAM TRAP  •  DON'T FORGET FACTOR 2 FOR FULL CAP!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Option A (∫₁³ √(9 − y²) dy) only covers Quadrant I! Both left and right of the y-axis are shaded → 2×!"
+            }
+          ],
+          "sub": "Options C and D integrate from 0 to 3 (whole semicircle!).",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Horizontal Strip on Cap: y ∈ [1, 3]",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><defs><clipPath id='capSol'><rect x='40' y='15' width='280' height='70'/></clipPath></defs><line x1='60' y1='110' x2='300' y2='110' stroke='#94a3b8' stroke-width='2'/><line x1='180' y1='18' x2='180' y2='202' stroke='#94a3b8' stroke-width='2'/><circle cx='180' cy='110' r='75' fill='rgba(56,189,248,0.24)' clip-path='url(#capSol)'/><circle cx='180' cy='110' r='75' fill='none' stroke='#38bdf8' stroke-width='2.6'/><line x1='80' y1='85' x2='280' y2='85' stroke='#fbbf24' stroke-width='2'/><rect x='122' y='56' width='116' height='9' fill='rgba(52,211,153,0.55)' stroke='#34d399' stroke-width='1.4'/><text x='180' y='28' text-anchor='middle' fill='#fbbf24' font-size='12' font-weight='bold'>(0, 3)</text><text x='284' y='90' fill='#fbbf24' font-size='12' font-weight='bold'>y = 1</text><text x='260' y='50' fill='#34d399' font-size='12' font-weight='bold'>width 2√(9−y²)</text><text x='168' y='125' fill='#cbd5e1' font-size='12'>O</text></svg>",
+        "caption": "Horizontal strip of width 2√(9 − y²) from y = 1 to y = 3"
+      }
+    }
+  ],
+  "outro": {
+    "clip_id": "outro",
+    "narration_key": "outro",
+    "badge": "CHAPTER 08  •  PART 1 COMPLETE",
+    "title": "Application of Integrals — 1-Mark PYQs Mastered!",
+    "summary": [
+      "Check 'and X-axis': y² = 4x & X-axis gives 4/3 (one half); y² = 4x & x = 1 gives 8/3 (both halves)",
+      "Match strips & limits: Y-axis boundaries use x dy (e.g. ∫₀⁴ √y dy at x = 2, or 2∫₁³ √(9−y²) dy)",
+      "Area is ALWAYS positive: y = x|x| on [−a, a] gives Area = 2a³/3 (never 0); below x-axis take |∫|",
+      "Geometry shortcuts: Parabola = (2/3) × Box, Triangle = ½bh, Trapezium = ½(h₁ + h₂)w"
+    ]
+  }
+}

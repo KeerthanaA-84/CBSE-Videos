@@ -1,0 +1,7082 @@
+{
+  "schema_version": "1.1.0",
+  "subject": "Maths",
+  "paper_id": "2022-65-2-2",
+  "year": 2022,
+  "paper_code": "65/2/2",
+  "maximum_marks": 40,
+  "expected_question_count": 14,
+  "source_ids": [
+    "2022-65-2-2-questions",
+    "2022-65-2-2-answers"
+  ],
+  "sanity_issues": [],
+  "questions": [
+    {
+      "id": "math-2022-65-2-2-q01",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 1,
+      "section": "A",
+      "marks": 2,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch13",
+        "chapter_ids": [
+          "ch13"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch13",
+            "score": 9,
+            "matches": [
+              {
+                "term": "die is",
+                "in": "question"
+              },
+              {
+                "term": "probability",
+                "in": "question"
+              },
+              {
+                "term": "dice",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "1. A pair of dice is thrown. It is given that the sum of numbers appearing on\nboth dice is an even number. Find the probability that the number\nappearing on at least one die is 3. 2",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 3,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              344.96,
+              583.32,
+              422.44
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "1. A pair of dice is thrown. It is given that the sum of numbers appearing on\nboth dice is an even number. Find the probability that the number\nappearing on at least one die is 3. 2",
+            "image": {
+              "path": "assets/67/6722cee5ff64ef3fa10f50a39c498a644174b8409083ada4a5f05de6df4c1ce8.webp",
+              "sha256": "6722cee5ff64ef3fa10f50a39c498a644174b8409083ada4a5f05de6df4c1ce8",
+              "width": 1143,
+              "height": 156,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "1.\nA pair of dice is thrown. It is given that the sum of numbers appearing on\n2\nboth dice is an even number. Find the probability that the number\nappearing on at least one die is 3.\nSol. A: number appearing on at least one dice is 3\nB: sum of numbers appearing on both dice is even\n½\nClearly, 𝐴∩𝐵= {(3,1), (3,5), (1,3), (5,3), (3,3)}\n5 36 ⁄\n𝐴 𝑃(𝐴∩𝐵)\n𝑃( 𝐵) = 𝑃(𝐵) =\n18 36 1\n⁄\n½\n5\n= 18\n2",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 3,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              191.31,
+              583.32,
+              399.4
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "1.\nA pair of dice is thrown. It is given that the sum of numbers appearing on\n2\nboth dice is an even number. Find the probability that the number\nappearing on at least one die is 3.\nSol. A: number appearing on at least one dice is 3\nB: sum of numbers appearing on both dice is even\n½\nClearly, 𝐴∩𝐵= {(3,1), (3,5), (1,3), (5,3), (3,3)}\n5 36 ⁄\n𝐴 𝑃(𝐴∩𝐵)\n𝑃( 𝐵) = 𝑃(𝐵) =\n18 36 1\n⁄\n½\n5\n= 18\n2",
+            "image": {
+              "path": "assets/a1/a1bc6f85f89a12fe1c44a5cce05a5c408333ddb1a0a08c31f5ea976b35bc86ba.webp",
+              "sha256": "a1bc6f85f89a12fe1c44a5cce05a5c408333ddb1a0a08c31f5ea976b35bc86ba",
+              "width": 1143,
+              "height": 417,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "A: number appearing on at least one dice is 3",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "B: sum of numbers appearing on both dice is even",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "Clearly, 𝐴∩𝐵= {(3,1), (3,5), (1,3), (5,3), (3,3)}",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "5 36",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "𝐴",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "𝑃(𝐴∩𝐵)",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "⁄",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "𝑃(",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "𝐵) =",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "𝑃(𝐵) =",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "18 36",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "⁄",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "5",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "18",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "=",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              215.53,
+              556.32,
+              228.81
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.84,
+              289.61,
+              556.78,
+              300.65
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              325.12,
+              556.56,
+              338.4
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.0,
+              340.96,
+              557.76,
+              354.24
+            ]
+          },
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              375.52,
+              556.32,
+              388.8
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q02",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 2,
+      "section": "A",
+      "marks": 2,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch10",
+        "chapter_ids": [
+          "ch10"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch10",
+            "score": 6,
+            "matches": [
+              {
+                "term": "vector",
+                "in": "question"
+              },
+              {
+                "term": "unit vector",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "> > > 5 > >\n2. a and b are two unit vectors such that |2a + 3 b | = | 3a 2 b |. Find\n> 9\nthe angle between a and b . 2",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 3,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              414.44,
+              583.32,
+              480.52
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "> > > 5 > >\n2. a and b are two unit vectors such that |2a + 3 b | = | 3a 2 b |. Find\n> 9\nthe angle between a and b . 2",
+            "image": {
+              "path": "assets/e4/e4b30b4e9b9824bfd18afd7303f0d6de4b7c04937ff7c90571e53f0cb28b0a3a.webp",
+              "sha256": "e4b30b4e9b9824bfd18afd7303f0d6de4b7c04937ff7c90571e53f0cb28b0a3a",
+              "width": 1143,
+              "height": 134,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "2. > > > H> > >\na and b are two unit vectors such that |2a +3b . | = | 3a —2b |. Find ;\n2\nthe angle between a > >\nand b.\nSol. |2𝑎⃗+ 3𝑏⃗⃗| = |3𝑎⃗−2𝑏⃗⃗|\n2 2\n⟹|2𝑎⃗+ 3𝑏⃗⃗| = |3𝑎⃗−2𝑏⃗⃗|\n⟹4|𝑎⃗|2 + 12 𝑎⃗. 𝑏⃗⃗+ 9|𝑏⃗⃗| 2 = 9|𝑎⃗|2 −12 𝑎⃗. 𝑏⃗⃗+ 4|𝑏⃗⃗| 2\n1\nAs |𝑎⃗| = |𝑏⃗⃗| = 1\n2 ½\n∴24 𝑎⃗. 𝑏⃗⃗= 5|𝑎⃗|2 −5|𝑏⃗⃗|\n= 0 ⟹𝑎⃗. 𝑏⃗⃗= 0\n\nSo, 𝑎⃗ ⊥𝑏⃗⃗ or Angle between them is ½\n2\n2\nFind :",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 3,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              391.4,
+              583.32,
+              645.73
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "2. > > > H> > >\na and b are two unit vectors such that |2a +3b . | = | 3a —2b |. Find ;\n2\nthe angle between a > >\nand b.\nSol. |2𝑎⃗+ 3𝑏⃗⃗| = |3𝑎⃗−2𝑏⃗⃗|\n2 2\n⟹|2𝑎⃗+ 3𝑏⃗⃗| = |3𝑎⃗−2𝑏⃗⃗|\n⟹4|𝑎⃗|2 + 12 𝑎⃗. 𝑏⃗⃗+ 9|𝑏⃗⃗| 2 = 9|𝑎⃗|2 −12 𝑎⃗. 𝑏⃗⃗+ 4|𝑏⃗⃗| 2\n1\nAs |𝑎⃗| = |𝑏⃗⃗| = 1\n2 ½\n∴24 𝑎⃗. 𝑏⃗⃗= 5|𝑎⃗|2 −5|𝑏⃗⃗|\n= 0 ⟹𝑎⃗. 𝑏⃗⃗= 0\n\nSo, 𝑎⃗ ⊥𝑏⃗⃗ or Angle between them is ½\n2\n2\nFind :",
+            "image": {
+              "path": "assets/f3/f3e877381e1b0f57d459082cc694acd28177caebabcde357e5954b22b3bdb984.webp",
+              "sha256": "f3e877381e1b0f57d459082cc694acd28177caebabcde357e5954b22b3bdb984",
+              "width": 1143,
+              "height": 510,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "|2𝑎⃗+ 3𝑏⃗⃗| = |3𝑎⃗−2𝑏⃗⃗|",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "⟹|2𝑎⃗+ 3𝑏⃗⃗|",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "= |3𝑎⃗−2𝑏⃗⃗|",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "⟹4|𝑎⃗|2 + 12 𝑎⃗. 𝑏⃗⃗+ 9|𝑏⃗⃗|",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "= 9|𝑎⃗|2 −12 𝑎⃗. 𝑏⃗⃗+ 4|𝑏⃗⃗|",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "As |𝑎⃗| = |𝑏⃗⃗| = 1",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "∴24 𝑎⃗. 𝑏⃗⃗= 5|𝑎⃗|2 −5|𝑏⃗⃗|",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "= 0 ⟹𝑎⃗. 𝑏⃗⃗= 0",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "So, 𝑎⃗ ⊥𝑏⃗⃗ or Angle between them is",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "Find :",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              415.62,
+              556.56,
+              428.9
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              514.62,
+              556.56,
+              527.9
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.0,
+              552.21,
+              558.0,
+              565.49
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.0,
+              583.77,
+              558.0,
+              597.05
+            ]
+          },
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              609.21,
+              556.56,
+              622.49
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q03",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 3,
+      "section": "A",
+      "marks": 2,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch07",
+        "chapter_ids": [
+          "ch07"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch07",
+            "score": 3,
+            "matches": [
+              {
+                "term": "dt",
+                "in": "answer"
+              },
+              {
+                "term": "∫",
+                "in": "answer"
+              },
+              {
+                "term": "dx",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "3. (a) Find : 2\nsin 3 x\ndx\nsin x\nOR\n(b) Evaluate : 2\n1\nlog 3\n2\nx\nJ — e\ndx\n2 x\ne 1\n0",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 3,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              472.52,
+              583.32,
+              694.0
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "3. (a) Find : 2\nsin 3 x\ndx\nsin x\nOR\n(b) Evaluate : 2\n1\nlog 3\n2\nx\nJ — e\ndx\n2 x\ne 1\n0",
+            "image": {
+              "path": "assets/82/82a7df7148950b3de98644653f8c909141c4d14fcd33bd660055fde9289bd74a.webp",
+              "sha256": "82a7df7148950b3de98644653f8c909141c4d14fcd33bd660055fde9289bd74a",
+              "width": 1143,
+              "height": 443,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "3.(a)\ni} sin 3x dx\n2\nsin x\n− 3\nsin3 x 3sin x 4sin x\nSol.  =  ½\ndx dx\nsin x sin x\n(1−cos2𝑥)\n= ∫[3 −4 ]𝑑𝑥\n½\n2\n=  (1 + 2cos2 ) x dx\n1\n= x + sin 2 x + C\n2\nOr\nEvaluate :\n3.(b)\n5183\n2\nJ eae\neX 41\n0\nx = x =\nSol. Let e t e dx , dt ½\n_ 1 ee x J_\n2 log3 e 3 dt\n  = \ndx\n½\n0 2 x + 1 2 +\ne 1 t 1\nrv 3\ntan− 1\n= t\n½\n1\n  \n= − =\n½\n3 4 12\n2",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 3,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              633.95,
+              583.32,
+              791.44
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "3.(a)\ni} sin 3x dx\n2\nsin x",
+            "image": {
+              "path": "assets/5b/5b64e51d196ddde9d8ea9f9c711875dba980ea990346ca5b93c9b727a78a6e2c.webp",
+              "sha256": "5b64e51d196ddde9d8ea9f9c711875dba980ea990346ca5b93c9b727a78a6e2c",
+              "width": 1143,
+              "height": 316,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 4,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              552.31
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "− 3\nsin3 x 3sin x 4sin x\nSol.  =  ½\ndx dx\nsin x sin x\n(1−cos2𝑥)\n= ∫[3 −4 ]𝑑𝑥\n½\n2\n=  (1 + 2cos2 ) x dx\n1\n= x + sin 2 x + C\n2\nOr\nEvaluate :\n3.(b)\n5183\n2\nJ eae\neX 41\n0\nx = x =\nSol. Let e t e dx , dt ½\n_ 1 ee x J_\n2 log3 e 3 dt\n  = \ndx\n½\n0 2 x + 1 2 +\ne 1 t 1\nrv 3\ntan− 1\n= t\n½\n1\n  \n= − =\n½\n3 4 12\n2",
+            "image": {
+              "path": "assets/10/10d84885a4ea69e434ee14677b7ca4c23740998196f52a1b0470906fbc0bbeac.webp",
+              "sha256": "10d84885a4ea69e434ee14677b7ca4c23740998196f52a1b0470906fbc0bbeac",
+              "width": 1143,
+              "height": 1085,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 2,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 3,
+            "text": "Sol.",
+            "source_segment": 1
+          },
+          {
+            "order": 4,
+            "text": "dx",
+            "source_segment": 1
+          },
+          {
+            "order": 5,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 6,
+            "text": "dx",
+            "source_segment": 1
+          },
+          {
+            "order": 7,
+            "text": "sin",
+            "source_segment": 1
+          },
+          {
+            "order": 8,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 9,
+            "text": "sin",
+            "source_segment": 1
+          },
+          {
+            "order": 10,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 11,
+            "text": "(1−cos2𝑥)",
+            "source_segment": 1
+          },
+          {
+            "order": 12,
+            "text": "= ∫[3 −4",
+            "source_segment": 1
+          },
+          {
+            "order": 13,
+            "text": "]𝑑𝑥",
+            "source_segment": 1
+          },
+          {
+            "order": 14,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 15,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 16,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 17,
+            "text": "(1",
+            "source_segment": 1
+          },
+          {
+            "order": 18,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 19,
+            "text": "2cos2 )",
+            "source_segment": 1
+          },
+          {
+            "order": 20,
+            "text": "x dx",
+            "source_segment": 1
+          },
+          {
+            "order": 21,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 22,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 23,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 24,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 25,
+            "text": "sin 2",
+            "source_segment": 1
+          },
+          {
+            "order": 26,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 27,
+            "text": "C",
+            "source_segment": 1
+          },
+          {
+            "order": 28,
+            "text": "Or",
+            "source_segment": 1
+          },
+          {
+            "order": 29,
+            "text": "Evaluate",
+            "source_segment": 1
+          },
+          {
+            "order": 30,
+            "text": ":",
+            "source_segment": 1
+          },
+          {
+            "order": 31,
+            "text": "3.(b)",
+            "source_segment": 1
+          },
+          {
+            "order": 32,
+            "text": "5183",
+            "source_segment": 1
+          },
+          {
+            "order": 33,
+            "text": "J eae",
+            "source_segment": 1
+          },
+          {
+            "order": 34,
+            "text": "eX 41",
+            "source_segment": 1
+          },
+          {
+            "order": 35,
+            "text": "0",
+            "source_segment": 1
+          },
+          {
+            "order": 36,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 37,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 38,
+            "text": "Sol.",
+            "source_segment": 1
+          },
+          {
+            "order": 39,
+            "text": "Let",
+            "source_segment": 1
+          },
+          {
+            "order": 40,
+            "text": "e",
+            "source_segment": 1
+          },
+          {
+            "order": 41,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 42,
+            "text": "t e dx",
+            "source_segment": 1
+          },
+          {
+            "order": 43,
+            "text": ",",
+            "source_segment": 1
+          },
+          {
+            "order": 44,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 45,
+            "text": "dt",
+            "source_segment": 1
+          },
+          {
+            "order": 46,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 47,
+            "text": "_",
+            "source_segment": 1
+          },
+          {
+            "order": 48,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 49,
+            "text": "2 log3",
+            "source_segment": 1
+          },
+          {
+            "order": 50,
+            "text": "ee",
+            "source_segment": 1
+          },
+          {
+            "order": 51,
+            "text": "e",
+            "source_segment": 1
+          },
+          {
+            "order": 52,
+            "text": "J_",
+            "source_segment": 1
+          },
+          {
+            "order": 53,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 54,
+            "text": "dt",
+            "source_segment": 1
+          },
+          {
+            "order": 55,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 56,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 57,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 58,
+            "text": "dx",
+            "source_segment": 1
+          },
+          {
+            "order": 59,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 60,
+            "text": "0",
+            "source_segment": 1
+          },
+          {
+            "order": 61,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 62,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 63,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 64,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 65,
+            "text": "e",
+            "source_segment": 1
+          },
+          {
+            "order": 66,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 67,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 68,
+            "text": "t",
+            "source_segment": 1
+          },
+          {
+            "order": 69,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 70,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 71,
+            "text": "rv",
+            "source_segment": 1
+          },
+          {
+            "order": 72,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 73,
+            "text": "tan−",
+            "source_segment": 1
+          },
+          {
+            "order": 74,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 75,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 76,
+            "text": "t",
+            "source_segment": 1
+          },
+          {
+            "order": 77,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 78,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 79,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 80,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 81,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 82,
+            "text": "−",
+            "source_segment": 1
+          },
+          {
+            "order": 83,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 84,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 85,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 86,
+            "text": "12",
+            "source_segment": 1
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              663.21,
+              556.56,
+              676.49
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.84,
+              88.1,
+              556.78,
+              99.14
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.84,
+              128.42,
+              556.78,
+              139.46
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              178.93,
+              556.56,
+              192.21
+            ]
+          },
+          {
+            "raw_text": "2",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              209.29,
+              556.56,
+              222.57
+            ]
+          },
+          {
+            "raw_text": "2",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              297.76,
+              556.56,
+              311.04
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.0,
+              391.38,
+              558.0,
+              404.66
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.0,
+              428.94,
+              558.0,
+              442.22
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.0,
+              466.5,
+              558.0,
+              479.78
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.0,
+              504.18,
+              558.0,
+              517.46
+            ]
+          },
+          {
+            "raw_text": "2",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              528.42,
+              556.56,
+              541.7
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q04",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 4,
+      "section": "A",
+      "marks": 2,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch13",
+        "chapter_ids": [
+          "ch13"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch13",
+            "score": 3,
+            "matches": [
+              {
+                "term": "probability",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "2 and 5 3 ,\n4. Probabilities of A and B solving a specific problem are 3\nrespectively. If both of them try independently to solve the problem, then\nfind the probability that the problem is solved. 2\nat",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 3,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              684.06,
+              583.32,
+              775.42
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "2 and 5 3 ,\n4. Probabilities of A and B solving a specific problem are 3\nrespectively. If both of them try independently to solve the problem, then\nfind the probability that the problem is solved. 2",
+            "image": {
+              "path": "assets/1b/1bcd5a14150ef3f0df98f81a0a77ab2c0bd87749be4d2a377e037503284a4e44.webp",
+              "sha256": "1bcd5a14150ef3f0df98f81a0a77ab2c0bd87749be4d2a377e037503284a4e44",
+              "width": 1143,
+              "height": 183,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              79.6
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "at",
+            "image": {
+              "path": "assets/f1/f138fb9d1cbaafb054a8b3c06ccd2b4e153c882e55ff8303f43d95846492ed28.webp",
+              "sha256": "f138fb9d1cbaafb054a8b3c06ccd2b4e153c882e55ff8303f43d95846492ed28",
+              "width": 1143,
+              "height": 140,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "4.\nProbabilities of A and B solving a specific problem are 3 and =\n2\n‘ 5\nrespectively. If both of them try independently to solve the problem, then\nfind the probability that the problem is solved.\nSol. P (Problem is solved) =1 – P (Problem not solved)\n1\n= −P A P B 1 ( ) ( )\n1 2\n= − 1 \n3 5\n13\n=\n15\n1\n2\n",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 4,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              544.31,
+              583.32,
+              791.44
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "4.\nProbabilities of A and B solving a specific problem are 3 and =\n2\n‘ 5\nrespectively. If both of them try independently to solve the problem, then\nfind the probability that the problem is solved.\nSol. P (Problem is solved) =1 – P (Problem not solved)\n1\n= −P A P B 1 ( ) ( )\n1 2\n= − 1 \n3 5\n13\n=\n15\n1\n2",
+            "image": {
+              "path": "assets/ed/edbe8903e31ade2d75d90051481fb389c6a23bfb49cfbbd8a86ef9456c0a3f93.webp",
+              "sha256": "edbe8903e31ade2d75d90051481fb389c6a23bfb49cfbbd8a86ef9456c0a3f93",
+              "width": 1143,
+              "height": 495,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              78.51
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "",
+            "image": {
+              "path": "assets/07/07d9c13ef0db0c2b9c55c50ee0d1869ea562b4b0d26b02e987c22ab41787a6b3.webp",
+              "sha256": "07d9c13ef0db0c2b9c55c50ee0d1869ea562b4b0d26b02e987c22ab41787a6b3",
+              "width": 1143,
+              "height": 138,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "P (Problem is solved) =1 – P (Problem not solved)",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "= −P A P B",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "( ) ( )",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "1 2",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "= −",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "3 5",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "13",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "15",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              571.53,
+              556.56,
+              584.81
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              635.73,
+              556.56,
+              649.01
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              725.03,
+              556.56,
+              738.31
+            ]
+          },
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              749.27,
+              556.56,
+              762.55
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q05",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 5,
+      "section": "A",
+      "marks": 2,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch11",
+        "chapter_ids": [
+          "ch11"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch11",
+            "score": 6,
+            "matches": [
+              {
+                "term": "point on the line",
+                "in": "question"
+              },
+              {
+                "term": "cartesian equation",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "5. Write the cartesian equation of the line PQ passing through points\nP(2, 2, 1) and Q(5, 1,  2). Hence, find the y-coordinate of the point on the\nline PQ whose z-coordinate is   2. 2",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              71.6,
+              583.32,
+              154.6
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "5. Write the cartesian equation of the line PQ passing through points\nP(2, 2, 1) and Q(5, 1,  2). Hence, find the y-coordinate of the point on the\nline PQ whose z-coordinate is   2. 2",
+            "image": {
+              "path": "assets/4d/4dc62dbf42219852e670fc4bf84db7f736d783a50f36ae95b50b8231d51d93b5.webp",
+              "sha256": "4dc62dbf42219852e670fc4bf84db7f736d783a50f36ae95b50b8231d51d93b5",
+              "width": 1143,
+              "height": 167,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "5.\nWrite the cartesian equation of the line PQ passing through points\n2\nP(2, 2, 1) and Q(5, 1, — 2). Hence, find the y-coordinate of the point on the\nline PQ whose z-coordinate is — 2.\nSol. Required equation of line is given by\n𝑥−2 = 𝑦−2 −1 = 𝑧−1 1\n−3\n3\ny − 2 − 3 ½\nputting z = –2, we get = = 1\n− 1 − 3\ny − 2 = − 1 y = 1 ½\n2",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              69.51,
+              583.32,
+              302.78
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "5.\nWrite the cartesian equation of the line PQ passing through points\n2\nP(2, 2, 1) and Q(5, 1, — 2). Hence, find the y-coordinate of the point on the\nline PQ whose z-coordinate is — 2.\nSol. Required equation of line is given by\n𝑥−2 = 𝑦−2 −1 = 𝑧−1 1\n−3\n3\ny − 2 − 3 ½\nputting z = –2, we get = = 1\n− 1 − 3\ny − 2 = − 1 y = 1 ½\n2",
+            "image": {
+              "path": "assets/b3/b3b56e2d51f2147f323e6a0297ae9e8daec4d529c8f63c7b399c2f25ed744d59.webp",
+              "sha256": "b3b56e2d51f2147f323e6a0297ae9e8daec4d529c8f63c7b399c2f25ed744d59",
+              "width": 1143,
+              "height": 467,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "Required equation of line is given by",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "𝑥−2",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "= 𝑦−2",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "−1 = 𝑧−1",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "−3",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "y",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "putting z = –2, we get",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "= −",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "y",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "y",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "1",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              96.73,
+              556.56,
+              110.01
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              164.89,
+              556.56,
+              178.17
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.0,
+              221.29,
+              558.0,
+              234.57
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.0,
+              253.96,
+              558.0,
+              267.24
+            ]
+          },
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              283.0,
+              556.56,
+              296.28
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q06",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 6,
+      "section": "A",
+      "marks": 2,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch09",
+        "chapter_ids": [
+          "ch09"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch09",
+            "score": 6,
+            "matches": [
+              {
+                "term": "differential equation",
+                "in": "question"
+              },
+              {
+                "term": "particular solution",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch07",
+            "score": 2,
+            "matches": [
+              {
+                "term": "∫",
+                "in": "answer"
+              },
+              {
+                "term": "dx",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "dy\n2\n6. Find the particular solution of the differential equation 2 y , given\ndx\ny = 1 when x = 1. 2\nSECTION B\nQuestions number 7 to 10 carry 3 marks each.",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              145.01,
+              583.32,
+              281.32
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "dy\n2\n6. Find the particular solution of the differential equation 2 y , given\ndx\ny = 1 when x = 1. 2\nSECTION B\nQuestions number 7 to 10 carry 3 marks each.",
+            "image": {
+              "path": "assets/8f/8fb1e42771b9183a1b5953388e3153b7dd399069ab900b37d6562120eb5d7b72.webp",
+              "sha256": "8fb1e42771b9183a1b5953388e3153b7dd399069ab900b37d6562120eb5d7b72",
+              "width": 1143,
+              "height": 273,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "6. Find the particular solution of the differential equation “ = 2y?, given\n2\ny=1whenx=1. x\nSol. Given differential equation can be written as\ndy\n= 2 dx\n½\n2\ny\ndy\n = \n2 dx\n2\ny\n−= 1\n2x + C 1\ny\nputting x = 1, y = gives 1 C = − 3\n1\n− = 2 x − 3\n½\ny\n−1\nOr  𝑦= 2𝑥−3\n2\nSECTION – B",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              294.78,
+              583.32,
+              593.35
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "6. Find the particular solution of the differential equation “ = 2y?, given\n2\ny=1whenx=1. x\nSol. Given differential equation can be written as\ndy\n= 2 dx\n½\n2\ny\ndy\n = \n2 dx\n2\ny\n−= 1\n2x + C 1\ny\nputting x = 1, y = gives 1 C = − 3\n1\n− = 2 x − 3\n½\ny\n−1\nOr  𝑦= 2𝑥−3\n2\nSECTION – B",
+            "image": {
+              "path": "assets/72/72326a76e2b3b76866f1f08d10bd6f697b1058240f3df07924ad2a4f83879551.webp",
+              "sha256": "72326a76e2b3b76866f1f08d10bd6f697b1058240f3df07924ad2a4f83879551",
+              "width": 1143,
+              "height": 598,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "Given differential equation can be written as",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "dy",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "dx",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "y",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "dy",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "dx",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "y",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "−=",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "2x",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "C",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "y",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "putting",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "1,",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "y",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "= gives",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "C = −",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 36,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 37,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 38,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 39,
+            "text": "y",
+            "source_segment": 0
+          },
+          {
+            "order": 40,
+            "text": "−1",
+            "source_segment": 0
+          },
+          {
+            "order": 41,
+            "text": "Or  𝑦=",
+            "source_segment": 0
+          },
+          {
+            "order": 42,
+            "text": "2𝑥−3",
+            "source_segment": 0
+          },
+          {
+            "order": 43,
+            "text": "SECTION – B",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              318.04,
+              556.56,
+              331.32
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.84,
+              376.73,
+              556.78,
+              387.77
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.8,
+              443.95,
+              555.82,
+              454.99
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.84,
+              511.03,
+              556.78,
+              522.07
+            ]
+          },
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              561.33,
+              556.56,
+              574.61
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q07",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 7,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch11",
+        "chapter_ids": [
+          "ch11"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch11",
+            "score": 10,
+            "matches": [
+              {
+                "term": "distance between the lines",
+                "in": "question"
+              },
+              {
+                "term": "shortest distance",
+                "in": "answer"
+              },
+              {
+                "term": "equation of the plane",
+                "in": "question"
+              },
+              {
+                "term": "plane",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "7. (a) Find the equation of the plane passing through points (2, 1, 0),\n(3,  2,  2) and (1, 1,  7). Also, obtain its distance from the origin. 3\nOR\ny 1 z 2\n(b) Find the distance between the lines x and\n2 3\ny 2 z 1\nx 1 + —_ . 3\n+ - OO SO\n2 3",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              273.32,
+              583.32,
+              414.52
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "7. (a) Find the equation of the plane passing through points (2, 1, 0),\n(3,  2,  2) and (1, 1,  7). Also, obtain its distance from the origin. 3\nOR\ny 1 z 2\n(b) Find the distance between the lines x and\n2 3\ny 2 z 1\nx 1 + —_ . 3\n+ - OO SO\n2 3",
+            "image": {
+              "path": "assets/69/69ae956e3bb7acab33bc80f3213337bb456cc22438c15e923125960b787e095c.webp",
+              "sha256": "69ae956e3bb7acab33bc80f3213337bb456cc22438c15e923125960b787e095c",
+              "width": 1143,
+              "height": 284,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "7.(a)\nFind the equation of the plane passing through points (2, 1, 0),\n3\n(3, —2,-—2) and (1, 1, —7). Also, obtain its distance from the origin.\nSol.\nEquation of plane is given by\nx − 2 y − 1 z\n1 − 3 − 2 = 0 1½\n− 1 0 − 7\n21(𝑥−2) + 9(𝑦−1) −3𝑧= 0\n1\ni.e., 7 x + 3 y − z = 17\nDistance of plane from origin is\n|0+0−0−17| 17\n𝑑= = √59\n√59 ½\n3\nOr\n7.(b)\nFind the distance between the lines x=yot = z72 and\n3\nyt+2 <z-1 2 3\nx+1=——= —.,\n2 3\n} =| Sol.\nx y − 1 z − 2 x + 1 y + 2 z − 1\nFor lines = = and = =\n1 2 3 1 2 3\nLet 𝑎1⃗⃗⃗⃗⃗= 𝑗̂ + 2𝑘̂, 𝑏⃗⃗= 𝑖̂ + 2𝑗̂ + 3𝑘̂\n𝑎2⃗⃗⃗⃗⃗= −𝑖̂ −2𝑗̂ + 𝑘̂, 𝑏⃗⃗= 𝑖̂ + 2𝑗̂ + 3𝑘̂\n½\nClearly lines are parallel\nHence, Shortest distance or distance is given by\n|(𝑎2⃗⃗⃗⃗⃗−𝑎1⃗⃗⃗⃗⃗) × 𝑏⃗⃗|\n|𝑏⃗⃗|\n½\n𝑎2⃗⃗⃗⃗⃗−𝑎1⃗⃗⃗⃗⃗= −𝑖̂ −3𝑗̂ −𝑘̂\n𝑖̂ 𝑗̂ 𝑘̂\n(𝑎2⃗⃗⃗⃗⃗−𝑎1⃗⃗⃗⃗⃗) × 𝑏⃗⃗= | −1 −3 −1 |\n1 2 3\n= − ˆ + ˆ + ˆ\n7 i 2 j k\n1\n√14 or 3 21\nRequired distance = √49+4+1 √1+4+9 = √54\n7\n1\n3",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              585.35,
+              583.32,
+              791.44
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "7.(a)\nFind the equation of the plane passing through points (2, 1, 0),\n3\n(3, —2,-—2) and (1, 1, —7). Also, obtain its distance from the origin.\nSol.\nEquation of plane is given by\nx − 2 y − 1 z\n1 − 3 − 2 = 0 1½\n− 1 0 − 7\n21(𝑥−2) + 9(𝑦−1) −3𝑧= 0",
+            "image": {
+              "path": "assets/cf/cf53a6b8b6a41aee802530154afb3dc3a54935e5aa379658d0ba29cfe5770b20.webp",
+              "sha256": "cf53a6b8b6a41aee802530154afb3dc3a54935e5aa379658d0ba29cfe5770b20",
+              "width": 1143,
+              "height": 413,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 6,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              581.71
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "1\ni.e., 7 x + 3 y − z = 17\nDistance of plane from origin is\n|0+0−0−17| 17\n𝑑= = √59\n√59 ½\n3\nOr\n7.(b)\nFind the distance between the lines x=yot = z72 and\n3\nyt+2 <z-1 2 3\nx+1=——= —.,\n2 3\n} =| Sol.\nx y − 1 z − 2 x + 1 y + 2 z − 1\nFor lines = = and = =\n1 2 3 1 2 3\nLet 𝑎1⃗⃗⃗⃗⃗= 𝑗̂ + 2𝑘̂, 𝑏⃗⃗= 𝑖̂ + 2𝑗̂ + 3𝑘̂\n𝑎2⃗⃗⃗⃗⃗= −𝑖̂ −2𝑗̂ + 𝑘̂, 𝑏⃗⃗= 𝑖̂ + 2𝑗̂ + 3𝑘̂\n½\nClearly lines are parallel\nHence, Shortest distance or distance is given by\n|(𝑎2⃗⃗⃗⃗⃗−𝑎1⃗⃗⃗⃗⃗) × 𝑏⃗⃗|\n|𝑏⃗⃗|\n½\n𝑎2⃗⃗⃗⃗⃗−𝑎1⃗⃗⃗⃗⃗= −𝑖̂ −3𝑗̂ −𝑘̂\n𝑖̂ 𝑗̂ 𝑘̂\n(𝑎2⃗⃗⃗⃗⃗−𝑎1⃗⃗⃗⃗⃗) × 𝑏⃗⃗= | −1 −3 −1 |\n1 2 3\n= − ˆ + ˆ + ˆ\n7 i 2 j k\n1\n√14 or 3 21\nRequired distance = √49+4+1 √1+4+9 = √54\n7\n1\n3",
+            "image": {
+              "path": "assets/26/26ab96ed707a0b38a3f2e3e2dc49a47840627af13be8dbe262cb022d79e45f15.webp",
+              "sha256": "26ab96ed707a0b38a3f2e3e2dc49a47840627af13be8dbe262cb022d79e45f15",
+              "width": 1143,
+              "height": 1144,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "Equation of plane is given by",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "y",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "z",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "7",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "21(𝑥−2) + 9(𝑦−1) −3𝑧= 0",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 24,
+            "text": "−",
+            "source_segment": 1
+          },
+          {
+            "order": 25,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 26,
+            "text": "i.e., 7",
+            "source_segment": 1
+          },
+          {
+            "order": 27,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 28,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 29,
+            "text": "y",
+            "source_segment": 1
+          },
+          {
+            "order": 30,
+            "text": "z",
+            "source_segment": 1
+          },
+          {
+            "order": 31,
+            "text": "17",
+            "source_segment": 1
+          },
+          {
+            "order": 32,
+            "text": "Distance of plane from origin is",
+            "source_segment": 1
+          },
+          {
+            "order": 33,
+            "text": "|0+0−0−17|",
+            "source_segment": 1
+          },
+          {
+            "order": 34,
+            "text": "17",
+            "source_segment": 1
+          },
+          {
+            "order": 35,
+            "text": "𝑑=",
+            "source_segment": 1
+          },
+          {
+            "order": 36,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 37,
+            "text": "√59",
+            "source_segment": 1
+          },
+          {
+            "order": 38,
+            "text": "√59",
+            "source_segment": 1
+          },
+          {
+            "order": 39,
+            "text": "Or",
+            "source_segment": 1
+          },
+          {
+            "order": 40,
+            "text": "7.(b)",
+            "source_segment": 1
+          },
+          {
+            "order": 41,
+            "text": "Find the distance between the lines x=yot = z72 and",
+            "source_segment": 1
+          },
+          {
+            "order": 42,
+            "text": "yt+2",
+            "source_segment": 1
+          },
+          {
+            "order": 43,
+            "text": "<z-1",
+            "source_segment": 1
+          },
+          {
+            "order": 44,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 45,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 46,
+            "text": "x+1=——= —.,",
+            "source_segment": 1
+          },
+          {
+            "order": 47,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 48,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 49,
+            "text": "} =|",
+            "source_segment": 1
+          },
+          {
+            "order": 50,
+            "text": "Sol.",
+            "source_segment": 1
+          },
+          {
+            "order": 51,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 52,
+            "text": "y",
+            "source_segment": 1
+          },
+          {
+            "order": 53,
+            "text": "−",
+            "source_segment": 1
+          },
+          {
+            "order": 54,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 55,
+            "text": "z",
+            "source_segment": 1
+          },
+          {
+            "order": 56,
+            "text": "−",
+            "source_segment": 1
+          },
+          {
+            "order": 57,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 58,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 59,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 60,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 61,
+            "text": "y",
+            "source_segment": 1
+          },
+          {
+            "order": 62,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 63,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 64,
+            "text": "z",
+            "source_segment": 1
+          },
+          {
+            "order": 65,
+            "text": "−",
+            "source_segment": 1
+          },
+          {
+            "order": 66,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 67,
+            "text": "For lines",
+            "source_segment": 1
+          },
+          {
+            "order": 68,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 69,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 70,
+            "text": "and",
+            "source_segment": 1
+          },
+          {
+            "order": 71,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 72,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 73,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 74,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 75,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 76,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 77,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 78,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 79,
+            "text": "Let 𝑎1⃗⃗⃗⃗⃗= 𝑗̂ + 2𝑘̂, 𝑏⃗⃗= 𝑖̂ + 2𝑗̂ + 3𝑘̂",
+            "source_segment": 1
+          },
+          {
+            "order": 80,
+            "text": "𝑎2⃗⃗⃗⃗⃗= −𝑖̂ −2𝑗̂ + 𝑘̂, 𝑏⃗⃗= 𝑖̂ + 2𝑗̂ + 3𝑘̂",
+            "source_segment": 1
+          },
+          {
+            "order": 81,
+            "text": "Clearly lines are parallel",
+            "source_segment": 1
+          },
+          {
+            "order": 82,
+            "text": "Hence, Shortest distance or distance is given by",
+            "source_segment": 1
+          },
+          {
+            "order": 83,
+            "text": "|(𝑎2⃗⃗⃗⃗⃗−𝑎1⃗⃗⃗⃗⃗) × 𝑏⃗⃗|",
+            "source_segment": 1
+          },
+          {
+            "order": 84,
+            "text": "|𝑏⃗⃗|",
+            "source_segment": 1
+          },
+          {
+            "order": 85,
+            "text": "𝑎2⃗⃗⃗⃗⃗−𝑎1⃗⃗⃗⃗⃗= −𝑖̂ −3𝑗̂ −𝑘̂",
+            "source_segment": 1
+          },
+          {
+            "order": 86,
+            "text": "𝑖̂",
+            "source_segment": 1
+          },
+          {
+            "order": 87,
+            "text": "𝑗̂",
+            "source_segment": 1
+          },
+          {
+            "order": 88,
+            "text": "𝑘̂",
+            "source_segment": 1
+          },
+          {
+            "order": 89,
+            "text": "(𝑎2⃗⃗⃗⃗⃗−𝑎1⃗⃗⃗⃗⃗) × 𝑏⃗⃗= |",
+            "source_segment": 1
+          },
+          {
+            "order": 90,
+            "text": "|",
+            "source_segment": 1
+          },
+          {
+            "order": 91,
+            "text": "−1",
+            "source_segment": 1
+          },
+          {
+            "order": 92,
+            "text": "−3",
+            "source_segment": 1
+          },
+          {
+            "order": 93,
+            "text": "−1",
+            "source_segment": 1
+          },
+          {
+            "order": 94,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 95,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 96,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 97,
+            "text": "ˆ",
+            "source_segment": 1
+          },
+          {
+            "order": 98,
+            "text": "ˆ",
+            "source_segment": 1
+          },
+          {
+            "order": 99,
+            "text": "ˆ",
+            "source_segment": 1
+          },
+          {
+            "order": 100,
+            "text": "= −",
+            "source_segment": 1
+          },
+          {
+            "order": 101,
+            "text": "7",
+            "source_segment": 1
+          },
+          {
+            "order": 102,
+            "text": "i",
+            "source_segment": 1
+          },
+          {
+            "order": 103,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 104,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 105,
+            "text": "j",
+            "source_segment": 1
+          },
+          {
+            "order": 106,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 107,
+            "text": "k",
+            "source_segment": 1
+          },
+          {
+            "order": 108,
+            "text": "√14 or 3 21",
+            "source_segment": 1
+          },
+          {
+            "order": 109,
+            "text": "Required distance = √49+4+1",
+            "source_segment": 1
+          },
+          {
+            "order": 110,
+            "text": "√1+4+9 = √54",
+            "source_segment": 1
+          },
+          {
+            "order": 111,
+            "text": "7",
+            "source_segment": 1
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              608.61,
+              556.56,
+              621.89
+            ]
+          },
+          {
+            "raw_text": "1½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              543.0,
+              675.69,
+              561.0,
+              688.97
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              72.97,
+              556.56,
+              86.25
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.0,
+              143.17,
+              558.0,
+              156.45
+            ]
+          },
+          {
+            "raw_text": "3",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              159.61,
+              556.56,
+              172.89
+            ]
+          },
+          {
+            "raw_text": "3",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              206.89,
+              556.56,
+              220.17
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.0,
+              329.68,
+              558.0,
+              342.96
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.0,
+              429.3,
+              558.0,
+              442.58
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              504.9,
+              556.56,
+              518.18
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              549.57,
+              556.56,
+              562.85
+            ]
+          },
+          {
+            "raw_text": "3",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              565.89,
+              556.56,
+              579.17
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q08",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 8,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch09",
+        "chapter_ids": [
+          "ch09"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch09",
+            "score": 6,
+            "matches": [
+              {
+                "term": "differential equation",
+                "in": "question"
+              },
+              {
+                "term": "general solution",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch07",
+            "score": 2,
+            "matches": [
+              {
+                "term": "∫",
+                "in": "answer"
+              },
+              {
+                "term": "dx",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "8. Find the general solution of the differential equation\ndy y\nx y x sin 0 . 3\n—_ _ + ——\ndx x",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              406.52,
+              583.32,
+              479.32
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "8. Find the general solution of the differential equation\ndy y\nx y x sin 0 . 3\n—_ _ + ——\ndx x",
+            "image": {
+              "path": "assets/a7/a7243f43b1e13de6795000daf14a5a8881cb5c891d0bee9f897daa55b6fd67b0.webp",
+              "sha256": "a7243f43b1e13de6795000daf14a5a8881cb5c891d0bee9f897daa55b6fd67b0",
+              "width": 1143,
+              "height": 146,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "8.\nFind the general solution of the differential equation\n3\nx _yaxsinZ =o.\ndx x\nSol.\n𝑑𝑦 𝑦\n𝑥 𝑑𝑥−𝑦+ 𝑥𝑠𝑖𝑛 𝑥= 0\n𝑑𝑦 𝑦 𝑦 𝑦 ½\n⇒ 𝑑𝑥= 𝑥−𝑠𝑖𝑛 𝑥             ( 𝑥= 𝑣)\n𝑑𝑣\n⇒𝑣+ 𝑥 𝑑𝑥= 𝑣−𝑠𝑖𝑛𝑣 ½\n𝑑𝑥\ncosec 𝑣 𝑑𝑣= − 𝑥\n½\n⇒𝑙𝑜𝑔| cosec 𝑣−𝑐𝑜𝑡𝑣| + 𝑙𝑜𝑔|𝑥| = 𝑙𝑜𝑔𝐶 1\n𝑦 𝑦\n⇒𝑥(𝑐𝑜𝑠𝑒𝑐 𝑥−𝑐𝑜𝑡 𝑥) = 𝐶 ½\n3\n9.(a)\nEvaluate :\n3\n1\n)\ntan7! x dx\n0\nSol.\n1 1\n − 1 − 1 \nConsider (tan x dx ) = tan x x −  x dx\n+ 2\n1 x\n1 1\n= 𝑥 𝑡𝑎𝑛−1𝑥− 2 log(1 + 𝑥2)\n1\n∫(𝑡𝑎𝑛−1 𝑥)𝑑𝑥= 𝑥𝑡𝑎𝑛−1 𝑥− 1 1 2 𝑙𝑜𝑔(1 + 𝑥2)\n]\n0\n0\n 1 log 2\n= − 1\n4 2\n3\nOr",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 6,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              573.71,
+              583.32,
+              791.44
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "8.\nFind the general solution of the differential equation\n3\nx _yaxsinZ =o.\ndx x\nSol.\n𝑑𝑦 𝑦\n𝑥 𝑑𝑥−𝑦+ 𝑥𝑠𝑖𝑛 𝑥= 0\n𝑑𝑦 𝑦 𝑦 𝑦 ½\n⇒ 𝑑𝑥= 𝑥−𝑠𝑖𝑛 𝑥             ( 𝑥= 𝑣)\n𝑑𝑣\n⇒𝑣+ 𝑥 𝑑𝑥= 𝑣−𝑠𝑖𝑛𝑣 ½\n𝑑𝑥\ncosec 𝑣 𝑑𝑣= − 𝑥\n½",
+            "image": {
+              "path": "assets/15/15148855b48f015194672846fe778ec8a47607b828342a6f60a435dccbe2fe54.webp",
+              "sha256": "15148855b48f015194672846fe778ec8a47607b828342a6f60a435dccbe2fe54",
+              "width": 1143,
+              "height": 436,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              347.06
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "⇒𝑙𝑜𝑔| cosec 𝑣−𝑐𝑜𝑡𝑣| + 𝑙𝑜𝑔|𝑥| = 𝑙𝑜𝑔𝐶 1\n𝑦 𝑦\n⇒𝑥(𝑐𝑜𝑠𝑒𝑐 𝑥−𝑐𝑜𝑡 𝑥) = 𝐶 ½\n3\n9.(a)\nEvaluate :\n3\n1\n)\ntan7! x dx\n0\nSol.\n1 1\n − 1 − 1 \nConsider (tan x dx ) = tan x x −  x dx\n+ 2\n1 x\n1 1\n= 𝑥 𝑡𝑎𝑛−1𝑥− 2 log(1 + 𝑥2)\n1\n∫(𝑡𝑎𝑛−1 𝑥)𝑑𝑥= 𝑥𝑡𝑎𝑛−1 𝑥− 1 1 2 𝑙𝑜𝑔(1 + 𝑥2)\n]\n0\n0\n 1 log 2\n= − 1\n4 2\n3\nOr",
+            "image": {
+              "path": "assets/00/00f00420668f15eaff5353ffed854194fbba3e6d949f40ff8fca7a38e104ece8.webp",
+              "sha256": "00f00420668f15eaff5353ffed854194fbba3e6d949f40ff8fca7a38e104ece8",
+              "width": 1143,
+              "height": 675,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "𝑑𝑦",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "𝑦",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "𝑥",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "𝑑𝑥−𝑦+ 𝑥𝑠𝑖𝑛",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "𝑥= 0",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "𝑑𝑦",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "𝑦",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "𝑦",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "𝑦",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "⇒",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "𝑑𝑥=",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "𝑥−𝑠𝑖𝑛",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "𝑥             (",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "𝑥= 𝑣)",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "𝑑𝑣",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "⇒𝑣+ 𝑥",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "𝑑𝑥= 𝑣−𝑠𝑖𝑛𝑣",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "𝑑𝑥",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "cosec 𝑣 𝑑𝑣= −",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "𝑥",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "⇒𝑙𝑜𝑔| cosec 𝑣−𝑐𝑜𝑡𝑣| + 𝑙𝑜𝑔|𝑥| = 𝑙𝑜𝑔𝐶",
+            "source_segment": 1
+          },
+          {
+            "order": 23,
+            "text": "𝑦",
+            "source_segment": 1
+          },
+          {
+            "order": 24,
+            "text": "𝑦",
+            "source_segment": 1
+          },
+          {
+            "order": 25,
+            "text": "𝑥) = 𝐶",
+            "source_segment": 1
+          },
+          {
+            "order": 26,
+            "text": "⇒𝑥(𝑐𝑜𝑠𝑒𝑐",
+            "source_segment": 1
+          },
+          {
+            "order": 27,
+            "text": "𝑥−𝑐𝑜𝑡",
+            "source_segment": 1
+          },
+          {
+            "order": 28,
+            "text": "9.(a)",
+            "source_segment": 1
+          },
+          {
+            "order": 29,
+            "text": "Evaluate",
+            "source_segment": 1
+          },
+          {
+            "order": 30,
+            "text": ":",
+            "source_segment": 1
+          },
+          {
+            "order": 31,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 32,
+            "text": ")",
+            "source_segment": 1
+          },
+          {
+            "order": 33,
+            "text": "tan7! x dx",
+            "source_segment": 1
+          },
+          {
+            "order": 34,
+            "text": "0",
+            "source_segment": 1
+          },
+          {
+            "order": 35,
+            "text": "Sol.",
+            "source_segment": 1
+          },
+          {
+            "order": 36,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 37,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 38,
+            "text": "−",
+            "source_segment": 1
+          },
+          {
+            "order": 39,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 40,
+            "text": "−",
+            "source_segment": 1
+          },
+          {
+            "order": 41,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 42,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 43,
+            "text": "Consider",
+            "source_segment": 1
+          },
+          {
+            "order": 44,
+            "text": "(tan",
+            "source_segment": 1
+          },
+          {
+            "order": 45,
+            "text": "x dx",
+            "source_segment": 1
+          },
+          {
+            "order": 46,
+            "text": ")",
+            "source_segment": 1
+          },
+          {
+            "order": 47,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 48,
+            "text": "tan",
+            "source_segment": 1
+          },
+          {
+            "order": 49,
+            "text": "x x",
+            "source_segment": 1
+          },
+          {
+            "order": 50,
+            "text": "−",
+            "source_segment": 1
+          },
+          {
+            "order": 51,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 52,
+            "text": "x dx",
+            "source_segment": 1
+          },
+          {
+            "order": 53,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 54,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 55,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 56,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 57,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 58,
+            "text": "= 𝑥 𝑡𝑎𝑛−1𝑥−",
+            "source_segment": 1
+          },
+          {
+            "order": 59,
+            "text": "2 log(1 + 𝑥2)",
+            "source_segment": 1
+          },
+          {
+            "order": 60,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 61,
+            "text": "∫(𝑡𝑎𝑛−1 𝑥)𝑑𝑥= 𝑥𝑡𝑎𝑛−1 𝑥−",
+            "source_segment": 1
+          },
+          {
+            "order": 62,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 63,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 64,
+            "text": "2 𝑙𝑜𝑔(1 + 𝑥2)",
+            "source_segment": 1
+          },
+          {
+            "order": 65,
+            "text": "]",
+            "source_segment": 1
+          },
+          {
+            "order": 66,
+            "text": "0",
+            "source_segment": 1
+          },
+          {
+            "order": 67,
+            "text": "0",
+            "source_segment": 1
+          },
+          {
+            "order": 68,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 69,
+            "text": "1 log 2",
+            "source_segment": 1
+          },
+          {
+            "order": 70,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 71,
+            "text": "−",
+            "source_segment": 1
+          },
+          {
+            "order": 72,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 73,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 74,
+            "text": "Or",
+            "source_segment": 1
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              596.97,
+              556.56,
+              610.25
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.0,
+              674.37,
+              558.0,
+              687.65
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.0,
+              700.07,
+              558.0,
+              713.35
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.0,
+              725.75,
+              558.0,
+              739.03
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              72.97,
+              556.56,
+              86.25
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.0,
+              91.81,
+              558.0,
+              105.09
+            ]
+          },
+          {
+            "raw_text": "3",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              115.21,
+              556.56,
+              128.49
+            ]
+          },
+          {
+            "raw_text": "3",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              146.17,
+              556.56,
+              159.45
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              204.61,
+              556.56,
+              217.89
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              242.2,
+              556.56,
+              255.48
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              298.6,
+              556.56,
+              311.88
+            ]
+          },
+          {
+            "raw_text": "3",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              314.92,
+              556.56,
+              328.2
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q09",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 9,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch07",
+        "chapter_ids": [
+          "ch07"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch07",
+            "score": 3,
+            "matches": [
+              {
+                "term": "partial fraction",
+                "in": "answer"
+              },
+              {
+                "term": "∫",
+                "in": "answer"
+              },
+              {
+                "term": "dx",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "9. (a) Evaluate : 3\n1\ntan 1\nx dx\n0\nOR\n(b) Find : 3\nas 2 x\ndx\n2\nx 3 x 2",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              471.32,
+              583.32,
+              687.52
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "9. (a) Evaluate : 3\n1\ntan 1\nx dx\n0\nOR\n(b) Find : 3\nas 2 x\ndx\n2\nx 3 x 2",
+            "image": {
+              "path": "assets/df/df0a4be6dceb59a955f9e477a002fcf8176ea10df624c4871bc99234cfb92d58.webp",
+              "sha256": "df0a4be6dceb59a955f9e477a002fcf8176ea10df624c4871bc99234cfb92d58",
+              "width": 1143,
+              "height": 434,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "9.(b)\nFind :\n3\n2\nx° +3x+2\nSol.\n2 x dx  2 x\n=  = \nI dx ½\n2 + + ( x + 1)( x + 2)\nx 3 x 2\n −  1½\n2 4\n=  + using partial fraction\n  dx\n x + 1 x + 2 \n= − 2log | x + 1| + 4log | x + 2 | + C\n1\n3",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              339.06,
+              583.32,
+              521.32
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "9.(b)\nFind :\n3\n2\nx° +3x+2\nSol.\n2 x dx  2 x\n=  = \nI dx ½\n2 + + ( x + 1)( x + 2)\nx 3 x 2\n −  1½\n2 4\n=  + using partial fraction\n  dx\n x + 1 x + 2 \n= − 2log | x + 1| + 4log | x + 2 | + C\n1\n3",
+            "image": {
+              "path": "assets/cc/ccd13d34998b35f2c0ab4ce2621b39e2678beb787f00c8df5a5406b71b572ccc.webp",
+              "sha256": "ccd13d34998b35f2c0ab4ce2621b39e2678beb787f00c8df5a5406b71b572ccc",
+              "width": 1143,
+              "height": 365,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "x dx",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "I",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "dx",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "(",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "1)(",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "2)",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "4",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "dx",
+            "source_segment": 0
+          },
+          {
+            "order": 36,
+            "text": "using partial fraction",
+            "source_segment": 0
+          },
+          {
+            "order": 37,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 38,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 39,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 40,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 41,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 42,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 43,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 44,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 45,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 46,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 47,
+            "text": "= −",
+            "source_segment": 0
+          },
+          {
+            "order": 48,
+            "text": "2log |",
+            "source_segment": 0
+          },
+          {
+            "order": 49,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 50,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 51,
+            "text": "1|",
+            "source_segment": 0
+          },
+          {
+            "order": 52,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 53,
+            "text": "4log |",
+            "source_segment": 0
+          },
+          {
+            "order": 54,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 55,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 56,
+            "text": "2 |",
+            "source_segment": 0
+          },
+          {
+            "order": 57,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 58,
+            "text": "C",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              362.32,
+              556.56,
+              375.6
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.84,
+              421.15,
+              556.78,
+              432.19
+            ]
+          },
+          {
+            "raw_text": "1½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              544.08,
+              447.91,
+              559.54,
+              458.95
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.8,
+              488.23,
+              555.82,
+              499.27
+            ]
+          },
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              501.54,
+              556.56,
+              514.82
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q10",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 10,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch10",
+        "chapter_ids": [
+          "ch10"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch10",
+            "score": 7,
+            "matches": [
+              {
+                "term": "position vector",
+                "in": "answer"
+              },
+              {
+                "term": "vector",
+                "in": "question"
+              },
+              {
+                "term": "collinear",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "10. A( 1, 1, 2), B(2, b, 5) and\nUsing vectors, find the value of ‘b’ ifthe points —-— —\nC(3, 11, 6) are collinear . Also, determine the ratio in which the\npoint B divides the line-segment AC internally. 3\nas\nSECTION C\nQuestions number 11 to 14 carry 4 marks each.",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              679.52,
+              583.32,
+              775.42
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "10. A( 1, 1, 2), B(2, b, 5) and\nUsing vectors, find the value of ‘b’ ifthe points —-— —\nC(3, 11, 6) are collinear . Also, determine the ratio in which the\npoint B divides the line-segment AC internally. 3",
+            "image": {
+              "path": "assets/3d/3d8c88e51b3ef699fe719e3fde80eb76a9adbec673f3cad6cf4d84e813e6f803.webp",
+              "sha256": "3d8c88e51b3ef699fe719e3fde80eb76a9adbec673f3cad6cf4d84e813e6f803",
+              "width": 1143,
+              "height": 192,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              131.2
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "as\nSECTION C\nQuestions number 11 to 14 carry 4 marks each.",
+            "image": {
+              "path": "assets/49/4978d624c2708c30149c117bf07ee1d56ab604711ef4c126040fbc2cc4140ecd.webp",
+              "sha256": "4978d624c2708c30149c117bf07ee1d56ab604711ef4c126040fbc2cc4140ecd",
+              "width": 1143,
+              "height": 243,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "10. Using vectors, find the value of ‘b’ if the points A(—1, -1, 2), B(2, b, 5) and\nC(8, 11, 6) are collinear . Also, determine the ratio in which the 3\npoint B divides the line-segment AC internally.\nLet 𝑎⃗, 𝑏⃗⃗, 𝑐⃗ be the position vectors of points A, B, C respectively\nSol.\n𝑎⃗= −𝑖̂ −𝑗̂ + 2𝑘̂\n𝑏⃗⃗= 2𝑖̂ + 𝑏𝑗̂ + 5𝑘̂\n𝑐⃗= 3𝑖̂ + 11𝑗̂ + 6𝑘̂\n𝐴𝐵⃗⃗⃗⃗⃗⃗= 𝑏⃗⃗−𝑎⃗= 3𝑖̂ + (𝑏+ 1)𝑗̂ + 3𝑘̂\n½\n𝐴𝐶⃗⃗⃗⃗⃗⃗= 𝑐⃗−𝑎⃗= 4𝑖̂ + 12𝑗̂ + 4𝑘̂\n½\nAs A, B, C are collinear\n3 b + 1 3\n= =\n4 12 4\n b = 8\n½\n|𝐴𝐵⃗⃗⃗⃗⃗⃗| = √9 + 81 + 9 = √99\n½\n= 3√11\n|𝐴𝐶⃗⃗⃗⃗⃗⃗| = √16 + 144 + 16\n= √176 = 4√11 ½\n½\nHere, B divides AC in the ratio 3 : 1\n3\nSECTION – C",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              513.32,
+              583.32,
+              791.44
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "10. Using vectors, find the value of ‘b’ if the points A(—1, -1, 2), B(2, b, 5) and\nC(8, 11, 6) are collinear . Also, determine the ratio in which the 3\npoint B divides the line-segment AC internally.",
+            "image": {
+              "path": "assets/34/34474d0790242d99a9b6606009888fbf25015de97ddefcdb5613f31434361cab.webp",
+              "sha256": "34474d0790242d99a9b6606009888fbf25015de97ddefcdb5613f31434361cab",
+              "width": 1143,
+              "height": 557,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 8,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              417.4
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "Let 𝑎⃗, 𝑏⃗⃗, 𝑐⃗ be the position vectors of points A, B, C respectively\nSol.\n𝑎⃗= −𝑖̂ −𝑗̂ + 2𝑘̂\n𝑏⃗⃗= 2𝑖̂ + 𝑏𝑗̂ + 5𝑘̂\n𝑐⃗= 3𝑖̂ + 11𝑗̂ + 6𝑘̂\n𝐴𝐵⃗⃗⃗⃗⃗⃗= 𝑏⃗⃗−𝑎⃗= 3𝑖̂ + (𝑏+ 1)𝑗̂ + 3𝑘̂\n½\n𝐴𝐶⃗⃗⃗⃗⃗⃗= 𝑐⃗−𝑎⃗= 4𝑖̂ + 12𝑗̂ + 4𝑘̂\n½\nAs A, B, C are collinear\n3 b + 1 3\n= =\n4 12 4\n b = 8\n½\n|𝐴𝐵⃗⃗⃗⃗⃗⃗| = √9 + 81 + 9 = √99\n½\n= 3√11\n|𝐴𝐶⃗⃗⃗⃗⃗⃗| = √16 + 144 + 16\n= √176 = 4√11 ½\n½\nHere, B divides AC in the ratio 3 : 1\n3\nSECTION – C",
+            "image": {
+              "path": "assets/56/56e073f5aeec4669bed43173a4dbb1fbd1864b116e0932baf3e02383f542c5e5.webp",
+              "sha256": "56e073f5aeec4669bed43173a4dbb1fbd1864b116e0932baf3e02383f542c5e5",
+              "width": 1143,
+              "height": 815,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Let 𝑎⃗, 𝑏⃗⃗, 𝑐⃗ be the position vectors of points A, B, C respectively",
+            "source_segment": 1
+          },
+          {
+            "order": 2,
+            "text": "Sol.",
+            "source_segment": 1
+          },
+          {
+            "order": 3,
+            "text": "𝑎⃗= −𝑖̂ −𝑗̂ + 2𝑘̂",
+            "source_segment": 1
+          },
+          {
+            "order": 4,
+            "text": "𝑏⃗⃗= 2𝑖̂ + 𝑏𝑗̂ + 5𝑘̂",
+            "source_segment": 1
+          },
+          {
+            "order": 5,
+            "text": "𝑐⃗= 3𝑖̂ + 11𝑗̂ + 6𝑘̂",
+            "source_segment": 1
+          },
+          {
+            "order": 6,
+            "text": "𝐴𝐵⃗⃗⃗⃗⃗⃗= 𝑏⃗⃗−𝑎⃗= 3𝑖̂ + (𝑏+ 1)𝑗̂ + 3𝑘̂",
+            "source_segment": 1
+          },
+          {
+            "order": 7,
+            "text": "𝐴𝐶⃗⃗⃗⃗⃗⃗= 𝑐⃗−𝑎⃗= 4𝑖̂ + 12𝑗̂ + 4𝑘̂",
+            "source_segment": 1
+          },
+          {
+            "order": 8,
+            "text": "As A, B, C are collinear",
+            "source_segment": 1
+          },
+          {
+            "order": 9,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 10,
+            "text": "b +",
+            "source_segment": 1
+          },
+          {
+            "order": 11,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 12,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 13,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 14,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 15,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 16,
+            "text": "12",
+            "source_segment": 1
+          },
+          {
+            "order": 17,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 18,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 19,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 20,
+            "text": "b",
+            "source_segment": 1
+          },
+          {
+            "order": 21,
+            "text": "8",
+            "source_segment": 1
+          },
+          {
+            "order": 22,
+            "text": "|𝐴𝐵⃗⃗⃗⃗⃗⃗| = √9 + 81 + 9 = √99",
+            "source_segment": 1
+          },
+          {
+            "order": 23,
+            "text": "= 3√11",
+            "source_segment": 1
+          },
+          {
+            "order": 24,
+            "text": "|𝐴𝐶⃗⃗⃗⃗⃗⃗| = √16 + 144 + 16",
+            "source_segment": 1
+          },
+          {
+            "order": 25,
+            "text": "= √176 = 4√11",
+            "source_segment": 1
+          },
+          {
+            "order": 26,
+            "text": "Here, B divides AC in the ratio 3 : 1",
+            "source_segment": 1
+          },
+          {
+            "order": 27,
+            "text": "SECTION – C",
+            "source_segment": 1
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              543.69,
+              556.32,
+              556.97
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.84,
+              168.62,
+              556.78,
+              179.66
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.84,
+              188.78,
+              556.78,
+              199.82
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.84,
+              262.73,
+              556.78,
+              273.77
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.84,
+              289.49,
+              556.78,
+              300.53
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.84,
+              343.25,
+              556.78,
+              354.29
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.84,
+              356.69,
+              556.78,
+              367.73
+            ]
+          },
+          {
+            "raw_text": "3",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              379.24,
+              556.56,
+              392.52
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q11",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 11,
+      "section": "C",
+      "marks": 4,
+      "mark_category": "4_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "long_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch08",
+        "chapter_ids": [
+          "ch08"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch08",
+            "score": 12,
+            "matches": [
+              {
+                "term": "area of the region",
+                "in": "question"
+              },
+              {
+                "term": "bounded by",
+                "in": "question"
+              },
+              {
+                "term": "region enclosed",
+                "in": "question"
+              },
+              {
+                "term": "region bounded",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch07",
+            "score": 5,
+            "matches": [
+              {
+                "term": "∫",
+                "in": "answer"
+              },
+              {
+                "term": "dx",
+                "in": "answer"
+              },
+              {
+                "term": "integration",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "11. (a) Using integration, find the area of the smaller region enclosed by\nthe curve  4x2 + 4y2 = 9  and the line  2x + 2y = 3.\n4\nOR\nIf the area of the region bounded by the curve  y2 = 4ax  and the\n(b)\n256 sq. units, then using integration, find the value\nline  x = 4a  is\n3\nof a, where a  > 0. 4",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              123.2,
+              583.32,
+              275.68
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "11. (a) Using integration, find the area of the smaller region enclosed by\nthe curve  4x2 + 4y2 = 9  and the line  2x + 2y = 3.\n4\nOR\nIf the area of the region bounded by the curve  y2 = 4ax  and the\n(b)\n256 sq. units, then using integration, find the value\nline  x = 4a  is\n3\nof a, where a  > 0. 4",
+            "image": {
+              "path": "assets/c9/c9c33f913f86eedf67ecdc495dc9539becaec7701f8acfcffc18a59d63554cf1.webp",
+              "sha256": "c9c33f913f86eedf67ecdc495dc9539becaec7701f8acfcffc18a59d63554cf1",
+              "width": 1143,
+              "height": 306,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "11.(a)\nUsing integration, find the area of the smaller region enclosed by\nthe curve 4x2 + Ay? =9 andthe line 2x + 2y =3. 4\nSol.\nClearly point of intersection are\nY\n    3/2 ½\n3 3\n , 0 & 0,   \n 2   2 \nX’ X\nO\n3\n2\nY’\n1\nCorrect Figure\n3/2 9 3/2  3 \n − 2 −  − 1\nRequired area = x dx  x dx \n0 4 0  2 \n- 3. , 3/2\n“3ya-* 7g =|> x f9 5.9, 42xf (2 7)\n1\n0\n9  9 ½\n= −\n16 8\n4\nOr\n11.(b)\nIf the area of the region bounded by the curve y” = 4ax and the\nline x = 4a is = sq. units, then using integration, find the value Oy\nof a, where a > 0.\n4\nSol.\nY y = ax 2 4\nGiven area = 256\n3\nX’\nX\nY’\nx = a 4\n1\nCorrect Figure\n4 a 1\nArea of Shaded region = \n2 4 ax dx\n0\n4 a\nv 3/2 |\nx\n= 8 a\n1\n3\n0\n2\n64 a ½\n=\n3\n64𝑎2 256\n= 3\n3\n2 =\n⟹ a 4 gives a = 2 (as a > 0) ½\n4",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 8,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              409.4,
+              583.32,
+              791.44
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "11.(a)\nUsing integration, find the area of the smaller region enclosed by\nthe curve 4x2 + Ay? =9 andthe line 2x + 2y =3. 4\nSol.\nClearly point of intersection are\nY\n    3/2 ½\n3 3\n , 0 & 0,   \n 2   2 \nX’ X\nO\n3\n2\nY’\n1\nCorrect Figure\n3/2 9 3/2  3 \n − 2 −  − 1\nRequired area = x dx  x dx \n0 4 0  2 \n- 3. , 3/2\n“3ya-* 7g =|> x f9 5.9, 42xf (2 7)\n1\n0",
+            "image": {
+              "path": "assets/5e/5ebbca879e0c30cb2e98d02282ebc19141eaba56418cab45e478e55f78593400.webp",
+              "sha256": "5ebbca879e0c30cb2e98d02282ebc19141eaba56418cab45e478e55f78593400",
+              "width": 1143,
+              "height": 765,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 9,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              593.35
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "9  9 ½\n= −\n16 8\n4\nOr\n11.(b)\nIf the area of the region bounded by the curve y” = 4ax and the\nline x = 4a is = sq. units, then using integration, find the value Oy\nof a, where a > 0.\n4\nSol.\nY y = ax 2 4\nGiven area = 256\n3\nX’\nX\nY’\nx = a 4\n1\nCorrect Figure\n4 a 1\nArea of Shaded region = \n2 4 ax dx\n0\n4 a\nv 3/2 |\nx\n= 8 a\n1\n3\n0\n2\n64 a ½\n=\n3\n64𝑎2 256\n= 3\n3\n2 =\n⟹ a 4 gives a = 2 (as a > 0) ½\n4",
+            "image": {
+              "path": "assets/e3/e3daec453bc669e028f5fd87efb5baa54b5b439396383532f1f2560449b02710.webp",
+              "sha256": "e3daec453bc669e028f5fd87efb5baa54b5b439396383532f1f2560449b02710",
+              "width": 1143,
+              "height": 1167,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "Clearly point of intersection are",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "Y",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "3/2",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": ", 0 & 0,",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "X",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "X’",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "O",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "Y’",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "Correct Figure",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "3/2",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "9",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "3/2",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 36,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 37,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 38,
+            "text": "Required area =",
+            "source_segment": 0
+          },
+          {
+            "order": 39,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 40,
+            "text": "x dx",
+            "source_segment": 0
+          },
+          {
+            "order": 41,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 42,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 43,
+            "text": "x dx",
+            "source_segment": 0
+          },
+          {
+            "order": 44,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 45,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 46,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 47,
+            "text": "4",
+            "source_segment": 0
+          },
+          {
+            "order": 48,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 49,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 50,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 51,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 52,
+            "text": "-",
+            "source_segment": 0
+          },
+          {
+            "order": 53,
+            "text": "3. , 3/2",
+            "source_segment": 0
+          },
+          {
+            "order": 54,
+            "text": "“3ya-* 7g =|>",
+            "source_segment": 0
+          },
+          {
+            "order": 55,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 56,
+            "text": "f9",
+            "source_segment": 0
+          },
+          {
+            "order": 57,
+            "text": "5.9, 42xf",
+            "source_segment": 0
+          },
+          {
+            "order": 58,
+            "text": "(2",
+            "source_segment": 0
+          },
+          {
+            "order": 59,
+            "text": "7)",
+            "source_segment": 0
+          },
+          {
+            "order": 60,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 61,
+            "text": "9",
+            "source_segment": 1
+          },
+          {
+            "order": 62,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 63,
+            "text": "9",
+            "source_segment": 1
+          },
+          {
+            "order": 64,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 65,
+            "text": "−",
+            "source_segment": 1
+          },
+          {
+            "order": 66,
+            "text": "16",
+            "source_segment": 1
+          },
+          {
+            "order": 67,
+            "text": "8",
+            "source_segment": 1
+          },
+          {
+            "order": 68,
+            "text": "Or",
+            "source_segment": 1
+          },
+          {
+            "order": 69,
+            "text": "11.(b)",
+            "source_segment": 1
+          },
+          {
+            "order": 70,
+            "text": "If the area of the region bounded by the curve y” = 4ax and the",
+            "source_segment": 1
+          },
+          {
+            "order": 71,
+            "text": "line x = 4a is = sq. units, then using integration, find the value",
+            "source_segment": 1
+          },
+          {
+            "order": 72,
+            "text": "Oy",
+            "source_segment": 1
+          },
+          {
+            "order": 73,
+            "text": "of a, where a > 0.",
+            "source_segment": 1
+          },
+          {
+            "order": 74,
+            "text": "Sol.",
+            "source_segment": 1
+          },
+          {
+            "order": 75,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 76,
+            "text": "Y",
+            "source_segment": 1
+          },
+          {
+            "order": 77,
+            "text": "y = ax",
+            "source_segment": 1
+          },
+          {
+            "order": 78,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 79,
+            "text": "Given area = 256",
+            "source_segment": 1
+          },
+          {
+            "order": 80,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 81,
+            "text": "X’",
+            "source_segment": 1
+          },
+          {
+            "order": 82,
+            "text": "X",
+            "source_segment": 1
+          },
+          {
+            "order": 83,
+            "text": "Y’",
+            "source_segment": 1
+          },
+          {
+            "order": 84,
+            "text": "x = a",
+            "source_segment": 1
+          },
+          {
+            "order": 85,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 86,
+            "text": "Correct Figure",
+            "source_segment": 1
+          },
+          {
+            "order": 87,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 88,
+            "text": "a",
+            "source_segment": 1
+          },
+          {
+            "order": 89,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 90,
+            "text": "Area of Shaded region =",
+            "source_segment": 1
+          },
+          {
+            "order": 91,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 92,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 93,
+            "text": "ax dx",
+            "source_segment": 1
+          },
+          {
+            "order": 94,
+            "text": "0",
+            "source_segment": 1
+          },
+          {
+            "order": 95,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 96,
+            "text": "a",
+            "source_segment": 1
+          },
+          {
+            "order": 97,
+            "text": "v",
+            "source_segment": 1
+          },
+          {
+            "order": 98,
+            "text": "3/2",
+            "source_segment": 1
+          },
+          {
+            "order": 99,
+            "text": "|",
+            "source_segment": 1
+          },
+          {
+            "order": 100,
+            "text": "x",
+            "source_segment": 1
+          },
+          {
+            "order": 101,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 102,
+            "text": "8",
+            "source_segment": 1
+          },
+          {
+            "order": 103,
+            "text": "a",
+            "source_segment": 1
+          },
+          {
+            "order": 104,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 105,
+            "text": "0",
+            "source_segment": 1
+          },
+          {
+            "order": 106,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 107,
+            "text": "64",
+            "source_segment": 1
+          },
+          {
+            "order": 108,
+            "text": "a",
+            "source_segment": 1
+          },
+          {
+            "order": 109,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 110,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 111,
+            "text": "64𝑎2",
+            "source_segment": 1
+          },
+          {
+            "order": 112,
+            "text": "256",
+            "source_segment": 1
+          },
+          {
+            "order": 113,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 114,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 115,
+            "text": "3",
+            "source_segment": 1
+          },
+          {
+            "order": 116,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 117,
+            "text": "⟹",
+            "source_segment": 1
+          },
+          {
+            "order": 118,
+            "text": "a",
+            "source_segment": 1
+          },
+          {
+            "order": 119,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 120,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 121,
+            "text": "gives a = 2 (as a > 0)",
+            "source_segment": 1
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "4",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              436.74,
+              556.56,
+              450.02
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.0,
+              483.18,
+              558.0,
+              496.46
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              596.01,
+              556.56,
+              609.29
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              633.57,
+              556.56,
+              646.85
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              708.83,
+              556.56,
+              722.11
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.0,
+              72.97,
+              558.0,
+              86.25
+            ]
+          },
+          {
+            "raw_text": "4",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              108.49,
+              556.56,
+              121.77
+            ]
+          },
+          {
+            "raw_text": "4",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              198.13,
+              556.56,
+              211.41
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.8,
+              353.45,
+              555.82,
+              364.49
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.8,
+              380.33,
+              555.82,
+              391.37
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.8,
+              433.99,
+              555.82,
+              445.03
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.84,
+              474.31,
+              556.78,
+              485.35
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              546.84,
+              554.86,
+              556.78,
+              565.9
+            ]
+          },
+          {
+            "raw_text": "4",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              574.53,
+              556.56,
+              587.81
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q12",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 12,
+      "section": "C",
+      "marks": 4,
+      "mark_category": "4_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "long_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch11",
+        "chapter_ids": [
+          "ch11"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch11",
+            "score": 3,
+            "matches": [
+              {
+                "term": "plane",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "12. Find the distance of the point ( 1, 5, 10) from the point of\nx 2 y 1 z 2\nintersection of the line + and the plane x  y + z = 5. 4\n— _\n3 _ 4 _ 12 _",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              267.68,
+              583.32,
+              334.96
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "12. Find the distance of the point ( 1, 5, 10) from the point of\nx 2 y 1 z 2\nintersection of the line + and the plane x  y + z = 5. 4\n— _\n3 _ 4 _ 12 _",
+            "image": {
+              "path": "assets/1d/1df38683e1b7dbd6203eb4b0ba1e0fedf894bbbc09127d30e0adc82dcf0f1e21.webp",
+              "sha256": "1df38683e1b7dbd6203eb4b0ba1e0fedf894bbbc09127d30e0adc82dcf0f1e21",
+              "width": 1143,
+              "height": 135,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "12.\nFind the distance of the point (-1, —5, —10) from the point of\nintersection ofthe line <= =“s =— and the plane x—y+z=5. 4\nSol.\nGeneral point of the line is\n(3 + 2, 4 − 1, 12 + 2)\n1\nThis will be the point of intersection with the plane, if\n(3 + 2) − (4 − 1) + (12 + 2) = 5\n 11 + 5 = 5, = 0\n1\nThus, the point of intersection is (2, –1, 2) 1\n+ 2 + −+ 2 + + 2\nDistance = (2 1) ( 1 5) (2 10)\nPo\n= 9 16 144 + +\n1\n= 169 = 13\n4",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 9,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              585.35,
+              583.32,
+              791.44
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "12.\nFind the distance of the point (-1, —5, —10) from the point of\nintersection ofthe line <= =“s =— and the plane x—y+z=5. 4\nSol.\nGeneral point of the line is\n(3 + 2, 4 − 1, 12 + 2)\n1\nThis will be the point of intersection with the plane, if\n(3 + 2) − (4 − 1) + (12 + 2) = 5",
+            "image": {
+              "path": "assets/22/220c5bef5a0727079de4da904ddf691d2832e05dd96cb4daec4a6041e5735a3c.webp",
+              "sha256": "220c5bef5a0727079de4da904ddf691d2832e05dd96cb4daec4a6041e5735a3c",
+              "width": 1143,
+              "height": 413,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 10,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              230.78
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": " 11 + 5 = 5, = 0\n1\nThus, the point of intersection is (2, –1, 2) 1\n+ 2 + −+ 2 + + 2\nDistance = (2 1) ( 1 5) (2 10)\nPo\n= 9 16 144 + +\n1\n= 169 = 13\n4",
+            "image": {
+              "path": "assets/0e/0e575688ae1bfc02266cd91de7f2221a19ed42df6c8997863f774b5f70668c8c.webp",
+              "sha256": "0e575688ae1bfc02266cd91de7f2221a19ed42df6c8997863f774b5f70668c8c",
+              "width": 1143,
+              "height": 442,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "General point of the line is",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "(3",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "2, 4",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "1, 12",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "2)",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "This will be the point of intersection with the plane, if",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "(3",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "2)",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "(4",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "1)",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "(12",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "2)",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "5",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 25,
+            "text": "11",
+            "source_segment": 1
+          },
+          {
+            "order": 26,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 27,
+            "text": "5",
+            "source_segment": 1
+          },
+          {
+            "order": 28,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 29,
+            "text": "5,",
+            "source_segment": 1
+          },
+          {
+            "order": 30,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 31,
+            "text": "0",
+            "source_segment": 1
+          },
+          {
+            "order": 32,
+            "text": "Thus, the point of intersection is (2, –1, 2)",
+            "source_segment": 1
+          },
+          {
+            "order": 33,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 34,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 35,
+            "text": "+ −+",
+            "source_segment": 1
+          },
+          {
+            "order": 36,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 37,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 38,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 39,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 40,
+            "text": "Distance =",
+            "source_segment": 1
+          },
+          {
+            "order": 41,
+            "text": "(2 1)",
+            "source_segment": 1
+          },
+          {
+            "order": 42,
+            "text": "( 1 5)",
+            "source_segment": 1
+          },
+          {
+            "order": 43,
+            "text": "(2 10)",
+            "source_segment": 1
+          },
+          {
+            "order": 44,
+            "text": "Po",
+            "source_segment": 1
+          },
+          {
+            "order": 45,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 46,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 47,
+            "text": "+",
+            "source_segment": 1
+          },
+          {
+            "order": 48,
+            "text": "9 16 144",
+            "source_segment": 1
+          },
+          {
+            "order": 49,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 50,
+            "text": "169",
+            "source_segment": 1
+          },
+          {
+            "order": 51,
+            "text": "=",
+            "source_segment": 1
+          },
+          {
+            "order": 52,
+            "text": "13",
+            "source_segment": 1
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "4",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              612.69,
+              556.56,
+              625.97
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              685.17,
+              556.56,
+              698.45
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              79.93,
+              556.56,
+              93.21
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              105.73,
+              556.56,
+              119.01
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              169.21,
+              556.56,
+              182.49
+            ]
+          },
+          {
+            "raw_text": "4",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              547.56,
+              207.85,
+              556.56,
+              221.13
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q13",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 13,
+      "section": "C",
+      "marks": 4,
+      "mark_category": "4_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "long_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch07",
+        "chapter_ids": [
+          "ch07"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch07",
+            "score": 2,
+            "matches": [
+              {
+                "term": "∫",
+                "in": "answer"
+              },
+              {
+                "term": "dx",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "13. Evaluate : 4\n/ 2\n1\n| —— x\ndx\nsin x cos x\n0\nCase-Study Based Question",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              326.96,
+              583.32,
+              456.39
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "13. Evaluate : 4\n/ 2\n1\n| —— x\ndx\nsin x cos x\n0\nCase-Study Based Question",
+            "image": {
+              "path": "assets/65/65c25078272ab9fd6ec92b7e5ecb5024ab5918bbe855eff8e238314dcbe21ef6.webp",
+              "sha256": "65c25078272ab9fd6ec92b7e5ecb5024ab5918bbe855eff8e238314dcbe21ef6",
+              "width": 1143,
+              "height": 260,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "13.\nEvaluate :\nm/2 4\nJ Xx gx\nsin x + cos x\n0\nSol.\n /2 x\n= \nI dx\n0 sin x + cos x\n  \n− x\n \n /2  2  1\n= \ndx\n0      \nsin − x + cos − x\n   \n 2   2 \n−\nx\n /2\n 2\n= dx\n0 cos x + sin x\n𝜋 𝜋/2 1 1\n2𝐼= 2 ∫ 𝑑𝑥\n0 𝑠𝑖𝑛𝑥+𝑐𝑜𝑠𝑥\n𝜋2\n𝜋 1 ⁄ 1\n= √2 ∫ 𝑑𝑥 ½\n2 0 𝑐𝑜𝑠𝑥1 √2+𝑠𝑖𝑛𝑥1\n√2\n  /2   \n=  −\nsec  x  dx ½\nra 0  7 4 \n2 2\n𝜋\n𝜋 𝜋 𝜋 2 ½\n𝐼= 4√2 𝑙𝑜𝑔|𝑠𝑒𝑐(𝑥− 4) + 𝑡𝑎𝑛(𝑥− 2)|\n0\n𝜋 ½\n= 4√2 [𝑙𝑜𝑔(√2 + 1) −𝑙𝑜𝑔(√2 −1)]\nve   + \n2 1\nOr I = log  \n \n4 2 ToT 2 − 1\n \n4\n",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 10,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              222.78,
+              583.32,
+              791.44
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "13.\nEvaluate :\nm/2 4\nJ Xx gx\nsin x + cos x\n0\nSol.\n /2 x\n= \nI dx\n0 sin x + cos x\n  \n− x\n \n /2  2  1\n= \ndx\n0      \nsin − x + cos − x\n   \n 2   2 \n−\nx\n /2\n 2\n= dx\n0 cos x + sin x\n𝜋 𝜋/2 1 1\n2𝐼= 2 ∫ 𝑑𝑥\n0 𝑠𝑖𝑛𝑥+𝑐𝑜𝑠𝑥\n𝜋2\n𝜋 1 ⁄ 1\n= √2 ∫ 𝑑𝑥 ½\n2 0 𝑐𝑜𝑠𝑥1 √2+𝑠𝑖𝑛𝑥1\n√2\n  /2   \n=  −\nsec  x  dx ½\nra 0  7 4 \n2 2\n𝜋\n𝜋 𝜋 𝜋 2 ½\n𝐼= 4√2 𝑙𝑜𝑔|𝑠𝑒𝑐(𝑥− 4) + 𝑡𝑎𝑛(𝑥− 2)|\n0\n𝜋 ½\n= 4√2 [𝑙𝑜𝑔(√2 + 1) −𝑙𝑜𝑔(√2 −1)]\nve   + \n2 1\nOr I = log  \n \n4 2 ToT 2 − 1\n \n4",
+            "image": {
+              "path": "assets/09/09e89b90276362cbcb507d178b5189e1e82acccc294b66384d172e9939851890.webp",
+              "sha256": "09e89b90276362cbcb507d178b5189e1e82acccc294b66384d172e9939851890",
+              "width": 1143,
+              "height": 1138,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 11,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              81.51
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "",
+            "image": {
+              "path": "assets/c1/c123a3bfeffde0e79d7df44eb3a2ff66f6be414d0ba5732fa1ca46cffab78760.webp",
+              "sha256": "c123a3bfeffde0e79d7df44eb3a2ff66f6be414d0ba5732fa1ca46cffab78760",
+              "width": 1143,
+              "height": 144,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "/2",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "I",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "dx",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "sin",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "cos",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "/2",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "dx",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 36,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 37,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 38,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 39,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 40,
+            "text": "sin",
+            "source_segment": 0
+          },
+          {
+            "order": 41,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 42,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 43,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 44,
+            "text": "cos",
+            "source_segment": 0
+          },
+          {
+            "order": 45,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 46,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 47,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 48,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 49,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 50,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 51,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 52,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 53,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 54,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 55,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 56,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 57,
+            "text": "/2",
+            "source_segment": 0
+          },
+          {
+            "order": 58,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 59,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 60,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 61,
+            "text": "dx",
+            "source_segment": 0
+          },
+          {
+            "order": 62,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 63,
+            "text": "cos",
+            "source_segment": 0
+          },
+          {
+            "order": 64,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 65,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 66,
+            "text": "sin",
+            "source_segment": 0
+          },
+          {
+            "order": 67,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 68,
+            "text": "𝜋",
+            "source_segment": 0
+          },
+          {
+            "order": 69,
+            "text": "𝜋/2",
+            "source_segment": 0
+          },
+          {
+            "order": 70,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 71,
+            "text": "2𝐼=",
+            "source_segment": 0
+          },
+          {
+            "order": 72,
+            "text": "2 ∫",
+            "source_segment": 0
+          },
+          {
+            "order": 73,
+            "text": "𝑑𝑥",
+            "source_segment": 0
+          },
+          {
+            "order": 74,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 75,
+            "text": "𝑠𝑖𝑛𝑥+𝑐𝑜𝑠𝑥",
+            "source_segment": 0
+          },
+          {
+            "order": 76,
+            "text": "𝜋2",
+            "source_segment": 0
+          },
+          {
+            "order": 77,
+            "text": "𝜋",
+            "source_segment": 0
+          },
+          {
+            "order": 78,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 79,
+            "text": "⁄",
+            "source_segment": 0
+          },
+          {
+            "order": 80,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 81,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 82,
+            "text": "√2 ∫",
+            "source_segment": 0
+          },
+          {
+            "order": 83,
+            "text": "𝑑𝑥",
+            "source_segment": 0
+          },
+          {
+            "order": 84,
+            "text": "𝑐𝑜𝑠𝑥1",
+            "source_segment": 0
+          },
+          {
+            "order": 85,
+            "text": "√2+𝑠𝑖𝑛𝑥1",
+            "source_segment": 0
+          },
+          {
+            "order": 86,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 87,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 88,
+            "text": "√2",
+            "source_segment": 0
+          },
+          {
+            "order": 89,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 90,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 91,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 92,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 93,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 94,
+            "text": "/2",
+            "source_segment": 0
+          },
+          {
+            "order": 95,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 96,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 97,
+            "text": "sec",
+            "source_segment": 0
+          },
+          {
+            "order": 98,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 99,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 100,
+            "text": "dx",
+            "source_segment": 0
+          },
+          {
+            "order": 101,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 102,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 103,
+            "text": "ra",
+            "source_segment": 0
+          },
+          {
+            "order": 104,
+            "text": "7",
+            "source_segment": 0
+          },
+          {
+            "order": 105,
+            "text": "2 2",
+            "source_segment": 0
+          },
+          {
+            "order": 106,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 107,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 108,
+            "text": "4",
+            "source_segment": 0
+          },
+          {
+            "order": 109,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 110,
+            "text": "𝜋",
+            "source_segment": 0
+          },
+          {
+            "order": 111,
+            "text": "𝜋",
+            "source_segment": 0
+          },
+          {
+            "order": 112,
+            "text": "𝜋",
+            "source_segment": 0
+          },
+          {
+            "order": 113,
+            "text": "𝜋",
+            "source_segment": 0
+          },
+          {
+            "order": 114,
+            "text": "𝐼=",
+            "source_segment": 0
+          },
+          {
+            "order": 115,
+            "text": "4√2 𝑙𝑜𝑔|𝑠𝑒𝑐(𝑥−",
+            "source_segment": 0
+          },
+          {
+            "order": 116,
+            "text": "4) + 𝑡𝑎𝑛(𝑥−",
+            "source_segment": 0
+          },
+          {
+            "order": 117,
+            "text": "2)|",
+            "source_segment": 0
+          },
+          {
+            "order": 118,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 119,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 120,
+            "text": "𝜋",
+            "source_segment": 0
+          },
+          {
+            "order": 121,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 122,
+            "text": "4√2 [𝑙𝑜𝑔(√2 + 1) −𝑙𝑜𝑔(√2 −1)]",
+            "source_segment": 0
+          },
+          {
+            "order": 123,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 124,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 125,
+            "text": "+",
+            "source_segment": 0
+          },
+          {
+            "order": 126,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 127,
+            "text": "ve",
+            "source_segment": 0
+          },
+          {
+            "order": 128,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 129,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 130,
+            "text": "I",
+            "source_segment": 0
+          },
+          {
+            "order": 131,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 132,
+            "text": "log",
+            "source_segment": 0
+          },
+          {
+            "order": 133,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 134,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 135,
+            "text": "Or",
+            "source_segment": 0
+          },
+          {
+            "order": 136,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 137,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 138,
+            "text": "ToT",
+            "source_segment": 0
+          },
+          {
+            "order": 139,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 140,
+            "text": "4 2",
+            "source_segment": 0
+          },
+          {
+            "order": 141,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 142,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 143,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 144,
+            "text": "",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "4",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              247.0,
+              556.56,
+              260.28
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              363.4,
+              556.56,
+              376.68
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              474.06,
+              556.56,
+              487.34
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.84,
+              507.31,
+              556.78,
+              518.35
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.84,
+              547.66,
+              556.78,
+              558.7
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.84,
+              587.86,
+              556.78,
+              598.9
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.84,
+              614.74,
+              556.78,
+              625.78
+            ]
+          },
+          {
+            "raw_text": "4",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              677.25,
+              556.56,
+              690.53
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "math-2022-65-2-2-q14",
+      "paper_id": "2022-65-2-2",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "65/2/2",
+      "series_group": 2,
+      "set": 2,
+      "question_number": 14,
+      "section": "C",
+      "marks": 4,
+      "mark_category": "4_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "case_based",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch13",
+        "chapter_ids": [
+          "ch13"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch13",
+            "score": 9,
+            "matches": [
+              {
+                "term": "distribution",
+                "in": "question"
+              },
+              {
+                "term": "probability",
+                "in": "question"
+              },
+              {
+                "term": "coin",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "14. At the start of a cricket match, a coin is tossed and the team winning the\ntoss has the opportunity to choose to bat or bowl. Such a coin is unbiased\nwith equal probabilities of getting head and tail.\nBased on the above information, answer the following questions :\n(a) If such a coin is tossed 2 times, then find the probability\ndistribution of number of tails. 2\n(b) Find the probability of getting at least one head in three tosses of\nsuch a coin. 2",
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-questions",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              448.39,
+              583.32,
+              775.42
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "14. At the start of a cricket match, a coin is tossed and the team winning the\ntoss has the opportunity to choose to bat or bowl. Such a coin is unbiased\nwith equal probabilities of getting head and tail.\nBased on the above information, answer the following questions :\n(a) If such a coin is tossed 2 times, then find the probability\ndistribution of number of tails. 2\n(b) Find the probability of getting at least one head in three tosses of\nsuch a coin. 2",
+            "image": {
+              "path": "assets/3d/3d5fb6ea25bbc7ff9f597c6c5217adc852c8d1ae0b2927d233b596c0645d32ac.webp",
+              "sha256": "3d5fb6ea25bbc7ff9f597c6c5217adc852c8d1ae0b2927d233b596c0645d32ac",
+              "width": 1143,
+              "height": 655,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "14.\nCase-Study Based Question\nAt the start of a cricket match, a coin is tossed and the team winning the\ntoss has the opportunity to choose to bat or bowl. Such a coin is unbiased\nwith equal probabilities of getting head and tail.\n(S\neq ted bel ei ,\nBased on the above information, answer the following questions :\n(a) If such a coin is tossed 2 times, then find the probability\ndistribution of number of tails. 2\n(b) Find the probability of getting at least one head in three tosses of\nsuch a coin. 2\nSol. (a) Let X denote the number of tails:\nX 0 1 2 ½\n1 1 1\nP(X)\n1½\n4 2 4\n(b) S = {HHH, HHT, HTH, HTT, THH, THT, TTH, TTT}\nP (at least one head) = 1–P (no head) 1\n1\n= 1 −\n8\n7\n=\n8 1\n2+2\n* * *",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-65-2-2-answers",
+            "page": 11,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              72.51,
+              583.32,
+              791.44
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "14.\nCase-Study Based Question\nAt the start of a cricket match, a coin is tossed and the team winning the\ntoss has the opportunity to choose to bat or bowl. Such a coin is unbiased\nwith equal probabilities of getting head and tail.\n(S\neq ted bel ei ,\nBased on the above information, answer the following questions :\n(a) If such a coin is tossed 2 times, then find the probability\ndistribution of number of tails. 2\n(b) Find the probability of getting at least one head in three tosses of\nsuch a coin. 2\nSol. (a) Let X denote the number of tails:\nX 0 1 2 ½\n1 1 1\nP(X)\n1½\n4 2 4\n(b) S = {HHH, HHT, HTH, HTT, THH, THT, TTH, TTT}\nP (at least one head) = 1–P (no head) 1\n1\n= 1 −\n8\n7\n=\n8 1\n2+2\n* * *",
+            "image": {
+              "path": "assets/0a/0a1125483e7d0ebf72750b05e81c84ba13a138b97dc82a34acc5c0866f64814f.webp",
+              "sha256": "0a1125483e7d0ebf72750b05e81c84ba13a138b97dc82a34acc5c0866f64814f",
+              "width": 1143,
+              "height": 1438,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Sol.",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "(a)",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "Let X denote the number of tails:",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "X",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "P(X)",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "4",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "4",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "(b) S = {HHH, HHT, HTH, HTT, THH, THT, TTH, TTT}",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "P (at least one head) = 1–P (no head)",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "−",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "8",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "7",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "=",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "8",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "* * *",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.8,
+              301.13,
+              556.08,
+              313.35
+            ]
+          },
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.8,
+              331.72,
+              556.32,
+              345.17
+            ]
+          },
+          {
+            "raw_text": "½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              546.0,
+              389.58,
+              558.0,
+              402.86
+            ]
+          },
+          {
+            "raw_text": "1½",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              543.0,
+              421.38,
+              561.0,
+              434.66
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              486.3,
+              556.56,
+              499.58
+            ]
+          },
+          {
+            "raw_text": "1",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              547.56,
+              563.37,
+              556.56,
+              576.65
+            ]
+          },
+          {
+            "raw_text": "2+2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              541.18,
+              590.61,
+              562.92,
+              603.89
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    }
+  ]
+}

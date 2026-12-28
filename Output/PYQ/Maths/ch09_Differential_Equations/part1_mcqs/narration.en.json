@@ -1,0 +1,1152 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 15 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E', 'N C E R T').",
+      "Read derivatives, powers, and integrals naturally in spoken form ('d y by d x', 'd squared y by d x squared', 'e to the minus log x', '1 by root x').",
+      "Cue the student to scan options during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; never use Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', 'dx', 'dy') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench. Class Twelve Maths, Chapter Nine: Differential Equations. In Part One, we cover all sixty one unique board MCQs from twenty twenty three to twenty twenty six, spanning one hundred and four paper occurrences, visual, fast, and exam ready.",
+      "voice_note": "Upbeat, confident opener."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: sixty single correct board MCQs, covering one hundred and one paper occurrences across order and degree, variable separable, homogeneous equations, and integrating factors. Lock your choice during the three second timer."
+    },
+    "math-q-36dc2fe3f77c07da70d3.prompt": {
+      "text": "Question one, twenty twenty three paper, all three sets. Find the sum of the order and the degree of d squared y by d x squared plus d y by d x whole cubed equals sin y. Three seconds."
+    },
+    "math-q-36dc2fe3f77c07da70d3.reveal": {
+      "text": "Answer: Option C, 3."
+    },
+    "math-q-36dc2fe3f77c07da70d3.beat.0": {
+      "text": "First, the highest derivative is d squared y by d x squared, so the order is 2."
+    },
+    "math-q-36dc2fe3f77c07da70d3.beat.1": {
+      "text": "Second, sin y wraps y, not any derivative, so the equation is still a polynomial in derivatives."
+    },
+    "math-q-36dc2fe3f77c07da70d3.beat.2": {
+      "text": "Third, the power of d squared y by d x squared is 1, so degree is 1, and 2 plus 1 equals 3, Option C."
+    },
+    "math-q-36dc2fe3f77c07da70d3.beat.3": {
+      "text": "Exam trap, don't pick 5 by using the cube on d y by d x, and don't confuse sin y with sin of d y by d x."
+    },
+    "math-q-5f0ab82183f862a9280c.prompt": {
+      "text": "Question two, twenty twenty three paper, all three sets. Find the degree of the differential equation sin x plus cos of d y by d x equals y squared. Three seconds."
+    },
+    "math-q-5f0ab82183f862a9280c.reveal": {
+      "text": "Answer: Option C, not defined."
+    },
+    "math-q-5f0ab82183f862a9280c.beat.0": {
+      "text": "Notice that d y by d x sits directly inside the cosine function."
+    },
+    "math-q-5f0ab82183f862a9280c.beat.1": {
+      "text": "Expanding cosine gives an infinite series in d y by d x, and isolating it gives cos inverse, which is still not a polynomial."
+    },
+    "math-q-5f0ab82183f862a9280c.beat.2": {
+      "text": "Because the equation is not a polynomial in its derivatives, the degree is not defined, Option C."
+    },
+    "math-q-5f0ab82183f862a9280c.beat.3": {
+      "text": "Exam trick, whenever a derivative is locked inside trig, log, or exponential, the degree is immediately not defined."
+    },
+    "math-q-0225015be7c123bf34ca.prompt": {
+      "text": "Question three, twenty twenty three paper, all three sets. Find the product of the order and degree of d squared y by d x squared sin y plus d y by d x whole cubed cos y equals root y. Three seconds."
+    },
+    "math-q-0225015be7c123bf34ca.reveal": {
+      "text": "Answer: Option B, 2."
+    },
+    "math-q-0225015be7c123bf34ca.beat.0": {
+      "text": "First, sin y, cos y, and root y only involve y, not any derivative, so the equation is polynomial in derivatives."
+    },
+    "math-q-0225015be7c123bf34ca.beat.1": {
+      "text": "Second, the highest derivative is d squared y by d x squared, giving order 2."
+    },
+    "math-q-0225015be7c123bf34ca.beat.2": {
+      "text": "Third, its exponent is 1, so degree is 1. Multiplying order times degree gives 2 times 1 equals 2, Option B."
+    },
+    "math-q-0225015be7c123bf34ca.beat.3": {
+      "text": "Exam trap, check whether the question asks for product or sum, and remember root y does not block the degree."
+    },
+    "math-q-5e5e2ca61346815f43ea.prompt": {
+      "text": "Question four, twenty twenty three paper. Find the order and degree of d squared y by d x squared whole squared plus d y by d x whole cubed equals x sin of d y by d x. Three seconds."
+    },
+    "math-q-5e5e2ca61346815f43ea.reveal": {
+      "text": "Answer: Option D, 2, degree not defined."
+    },
+    "math-q-5e5e2ca61346815f43ea.beat.0": {
+      "text": "The highest derivative present is d squared y by d x squared, so the order is 2."
+    },
+    "math-q-5e5e2ca61346815f43ea.beat.1": {
+      "text": "However, the right side has sin of d y by d x, trapping a derivative inside sine."
+    },
+    "math-q-5e5e2ca61346815f43ea.beat.2": {
+      "text": "Because the equation is not a polynomial in derivatives, the degree is not defined, giving Option D."
+    },
+    "math-q-5e5e2ca61346815f43ea.beat.3": {
+      "text": "Exam trap, do not look at the square on the second derivative and pick 2, 2. Always scan the whole equation for trig or log of a derivative."
+    },
+    "math-q-6d0f7fec658a1a156b0d.prompt": {
+      "text": "Question five, twenty twenty three paper. Find the order and degree of 1 plus 3 d y by d x whole squared equals 4 d cubed y by d x cubed. Three seconds."
+    },
+    "math-q-6d0f7fec658a1a156b0d.reveal": {
+      "text": "Answer: Option B, 3, 1."
+    },
+    "math-q-6d0f7fec658a1a156b0d.beat.0": {
+      "text": "First, the equation is already a polynomial in derivatives with no fractional powers."
+    },
+    "math-q-6d0f7fec658a1a156b0d.beat.1": {
+      "text": "The highest order derivative is d cubed y by d x cubed, so the order is 3."
+    },
+    "math-q-6d0f7fec658a1a156b0d.beat.2": {
+      "text": "Its power is 1, so the degree is 1, giving 3 comma 1, Option B."
+    },
+    "math-q-6d0f7fec658a1a156b0d.beat.3": {
+      "text": "Exam trick, always lock in the highest derivative first, and read only its exponent for the degree."
+    },
+    "math-q-5e4d37e1f8b0429b56a8.prompt": {
+      "text": "Question six, twenty twenty three paper, sets one and two. Find the sum of the order and degree of d by d x of d y by d x whole cubed. Notice something missing? Three seconds."
+    },
+    "math-q-5e4d37e1f8b0429b56a8.reveal": {
+      "text": "Official C B S E Concession: one bonus mark awarded to every student who attempted this question."
+    },
+    "math-q-5e4d37e1f8b0429b56a8.beat.0": {
+      "text": "Look closely at the printed question. There is no equals sign, so it is an expression, not a differential equation."
+    },
+    "math-q-5e4d37e1f8b0429b56a8.beat.1": {
+      "text": "If you equate it to zero as C B S E fixed in twenty twenty five, differentiating gives 3 d y by d x squared times d squared y by d x squared equals zero, so order 2 plus degree 1 equals 3, Option B."
+    },
+    "math-q-5e4d37e1f8b0429b56a8.beat.2": {
+      "text": "Because of this printing error, the official C B S E marking scheme awarded one full mark to every student who attempted the question."
+    },
+    "math-q-5e4d37e1f8b0429b56a8.beat.3": {
+      "text": "Exam tip, always differentiate outer d by d x operators first, and never leave a flawed board question unattempted."
+    },
+    "math-q-9feb0f8284e755865dc0.prompt": {
+      "text": "Question seven, twenty twenty three paper, all three sets. Find the general solution of x d y minus 1 plus x squared d x equals d x. Three seconds."
+    },
+    "math-q-9feb0f8284e755865dc0.reveal": {
+      "text": "Answer: Option D, y equals 2 log x plus x squared by 2 plus C."
+    },
+    "math-q-9feb0f8284e755865dc0.beat.0": {
+      "text": "First, move the d x term to the right side and combine: x d y equals 2 plus x squared times d x."
+    },
+    "math-q-9feb0f8284e755865dc0.beat.1": {
+      "text": "Divide both sides by x to separate variables: d y equals 2 by x plus x, whole times d x."
+    },
+    "math-q-9feb0f8284e755865dc0.beat.2": {
+      "text": "Integrating gives y equals 2 log x plus x squared by 2 plus C, Option D."
+    },
+    "math-q-9feb0f8284e755865dc0.beat.3": {
+      "text": "Exam trap, never miss that extra d x on the right side. It doubles the constant from 1 to 2, giving 2 log x."
+    },
+    "math-q-a4880c0bc35b9b8e4861.prompt": {
+      "text": "Question eight, twenty twenty three paper, all three sets. Find the integrating factor of 1 minus y squared times d x by d y plus y x equals a y, for y between minus 1 and 1. Three seconds."
+    },
+    "math-q-a4880c0bc35b9b8e4861.reveal": {
+      "text": "Answer: Option D, 1 by root 1 minus y squared."
+    },
+    "math-q-a4880c0bc35b9b8e4861.beat.0": {
+      "text": "First, divide by 1 minus y squared to get standard linear form in x, with P of y equals y by 1 minus y squared."
+    },
+    "math-q-a4880c0bc35b9b8e4861.beat.1": {
+      "text": "Integrating P of y gives minus one half log of 1 minus y squared, because the derivative of 1 minus y squared is minus 2 y."
+    },
+    "math-q-a4880c0bc35b9b8e4861.beat.2": {
+      "text": "Exponentiating gives 1 minus y squared to the minus one half, which is 1 by root 1 minus y squared, Option D."
+    },
+    "math-q-a4880c0bc35b9b8e4861.beat.3": {
+      "text": "Exam trick, the domain minus 1 to 1 guarantees 1 minus y squared is positive, immediately ruling out Option B."
+    },
+    "math-q-cbb98ea4434e5bdf45ca.prompt": {
+      "text": "Question nine, twenty twenty three paper. Find the solution of d x by x plus d y by y equals zero. Three seconds."
+    },
+    "math-q-cbb98ea4434e5bdf45ca.reveal": {
+      "text": "Answer: Option C, x y equals C."
+    },
+    "math-q-cbb98ea4434e5bdf45ca.beat.0": {
+      "text": "Variables are already separated. Integrating gives log x plus log y equals constant."
+    },
+    "math-q-cbb98ea4434e5bdf45ca.beat.1": {
+      "text": "Using the log product rule, log x plus log y combines to log of x y."
+    },
+    "math-q-cbb98ea4434e5bdf45ca.beat.2": {
+      "text": "Taking exponentials gives x y equals C, Option C."
+    },
+    "math-q-cbb98ea4434e5bdf45ca.beat.3": {
+      "text": "Exam trick, multiplying by x y turns it into y d x plus x d y equals zero, which is d of x y equals zero, giving x y equals C in two seconds."
+    },
+    "math-q-868796308bfc9c8c5bc7.prompt": {
+      "text": "Question ten, twenty twenty three paper. Find the number of solutions of d y by d x equals y plus 1 by x minus 1 when y of 1 equals 2. Three seconds."
+    },
+    "math-q-868796308bfc9c8c5bc7.reveal": {
+      "text": "Answer: Option B, one."
+    },
+    "math-q-868796308bfc9c8c5bc7.beat.0": {
+      "text": "Separating variables gives d y by y plus 1 equals d x by x minus 1."
+    },
+    "math-q-868796308bfc9c8c5bc7.beat.1": {
+      "text": "Integrating and rewriting gives x minus 1 equals k times y plus 1, a family of lines with one constant k."
+    },
+    "math-q-868796308bfc9c8c5bc7.beat.2": {
+      "text": "Plugging in x equals 1 and y equals 2 gives 0 equals 3 k, fixing k equals 0 uniquely, matching the official C B S E key Option B, one."
+    },
+    "math-q-868796308bfc9c8c5bc7.beat.3": {
+      "text": "Exam note, remember this classic N C E R T question where x minus 1 equals k times y plus 1 yields the unique vertical line x equals 1."
+    },
+    "math-q-a0121f636e0f872c8774.prompt": {
+      "text": "Question eleven, twenty twenty three paper, all three sets. Find the integrating factor of x d y by d x minus y equals 2 x squared. Three seconds."
+    },
+    "math-q-a0121f636e0f872c8774.reveal": {
+      "text": "Answer: Option D, 1 by x."
+    },
+    "math-q-a0121f636e0f872c8774.beat.0": {
+      "text": "First, divide by x so the coefficient of d y by d x is 1, giving P of x equals minus 1 by x."
+    },
+    "math-q-a0121f636e0f872c8774.beat.1": {
+      "text": "Keep the minus sign carefully. Integrating minus 1 by x gives minus log x, which equals log of x inverse."
+    },
+    "math-q-a0121f636e0f872c8774.beat.2": {
+      "text": "Exponentiating cancels e and log, giving 1 by x, Option D."
+    },
+    "math-q-a0121f636e0f872c8774.beat.3": {
+      "text": "Exam trick, always push any negative coefficient inside log as a power before cancelling e and log."
+    },
+    "math-q-6e9fdbb80c1ba13852ea.prompt": {
+      "text": "Question twelve, twenty twenty four paper. Find the order and degree of 1 plus d y by d x squared whole cubed equals d squared y by d x squared. Three seconds."
+    },
+    "math-q-6e9fdbb80c1ba13852ea.reveal": {
+      "text": "Answer: Option C, 2, 1."
+    },
+    "math-q-6e9fdbb80c1ba13852ea.beat.0": {
+      "text": "Look closely at the outer exponent. It is the integer 3, not 3 by 2, so the equation is already free of radicals."
+    },
+    "math-q-6e9fdbb80c1ba13852ea.beat.1": {
+      "text": "The highest derivative is d squared y by d x squared, giving order 2."
+    },
+    "math-q-6e9fdbb80c1ba13852ea.beat.2": {
+      "text": "Its power on the right side is 1, so the degree is 1, giving 2 comma 1, Option C."
+    },
+    "math-q-6e9fdbb80c1ba13852ea.beat.3": {
+      "text": "Exam trap, students who memorized the textbook 3 by 2 version blindly write degree 2. Always check the printed exponent."
+    },
+    "math-q-1dc57671169629eb9151.prompt": {
+      "text": "Question thirteen, twenty twenty four paper. Find the degree and order, in that order, of y double prime squared plus log of y prime equals x to the fifth. Three seconds."
+    },
+    "math-q-1dc57671169629eb9151.reveal": {
+      "text": "Answer: Option B, not defined, 2."
+    },
+    "math-q-1dc57671169629eb9151.beat.0": {
+      "text": "First, notice the reversed question wording. It asks for degree first, and order second."
+    },
+    "math-q-1dc57671169629eb9151.beat.1": {
+      "text": "Because y prime sits inside log of y prime, the equation is not a polynomial in derivatives, so degree is not defined."
+    },
+    "math-q-1dc57671169629eb9151.beat.2": {
+      "text": "The highest derivative is y double prime, so order is 2, giving not defined comma 2, Option B."
+    },
+    "math-q-1dc57671169629eb9151.beat.3": {
+      "text": "Exam trap, do not mistake x to the fifth for order 5, and always verify whether order or degree is asked first."
+    },
+    "math-q-296e5bf6c228a4cc9a8d.prompt": {
+      "text": "Question fourteen, twenty twenty four paper. Find the degree of y double prime squared plus y prime cubed equals x sin of y prime. Three seconds."
+    },
+    "math-q-296e5bf6c228a4cc9a8d.reveal": {
+      "text": "Answer: Option D, not defined."
+    },
+    "math-q-296e5bf6c228a4cc9a8d.beat.0": {
+      "text": "Look at the right side, x sin of y prime. The first derivative y prime is inside sine."
+    },
+    "math-q-296e5bf6c228a4cc9a8d.beat.1": {
+      "text": "Because one derivative term is non-polynomial, the entire differential equation fails the polynomial requirement."
+    },
+    "math-q-296e5bf6c228a4cc9a8d.beat.2": {
+      "text": "Therefore, its degree is not defined, Option D."
+    },
+    "math-q-296e5bf6c228a4cc9a8d.beat.3": {
+      "text": "Exam trick, even when the highest derivative y double prime has a clean square, a single sin y prime anywhere makes degree not defined."
+    },
+    "math-q-b7abdd05fb65ab73b113.prompt": {
+      "text": "Question fifteen, twenty twenty four paper. Find the order of d fourth y by d x fourth minus sin of d squared y by d x squared equals 5. Three seconds."
+    },
+    "math-q-b7abdd05fb65ab73b113.reveal": {
+      "text": "Answer: Option A, 4."
+    },
+    "math-q-b7abdd05fb65ab73b113.beat.0": {
+      "text": "First, notice the question asks only for the order, not the degree."
+    },
+    "math-q-b7abdd05fb65ab73b113.beat.1": {
+      "text": "The derivatives present are the fourth derivative and the second derivative."
+    },
+    "math-q-b7abdd05fb65ab73b113.beat.2": {
+      "text": "So the highest order is 4, giving Option A."
+    },
+    "math-q-b7abdd05fb65ab73b113.beat.3": {
+      "text": "Exam trap, sin of a derivative makes degree not defined, never order. Order is always defined."
+    },
+    "math-q-819e1dc349771cf8a5cf.prompt": {
+      "text": "Question sixteen, twenty twenty four paper. Find the order of d cubed y by d x cubed plus x times d y by d x to the fifth equals 4 log of d fourth y by d x fourth. Three seconds."
+    },
+    "math-q-819e1dc349771cf8a5cf.reveal": {
+      "text": "Answer: Option C, 4."
+    },
+    "math-q-819e1dc349771cf8a5cf.beat.0": {
+      "text": "Scan every derivative in the equation, including inside the logarithm on the right side."
+    },
+    "math-q-819e1dc349771cf8a5cf.beat.1": {
+      "text": "We have order 3, order 1 raised to the fifth power, and order 4 inside log."
+    },
+    "math-q-819e1dc349771cf8a5cf.beat.2": {
+      "text": "The highest derivative order is 4, giving Option C."
+    },
+    "math-q-819e1dc349771cf8a5cf.beat.3": {
+      "text": "Exam trap, don't pick not defined, don't pick 3, and don't pick 5 from the power on d y by d x."
+    },
+    "math-q-4010e5c6bab4fe3d269b.prompt": {
+      "text": "Question seventeen, twenty twenty four paper. Find the number of arbitrary constants in the particular solution of log of d y by d x equals 3 x plus 4 y, given y of 0 equals 0. Three seconds."
+    },
+    "math-q-4010e5c6bab4fe3d269b.reveal": {
+      "text": "Answer: Option C, 0."
+    },
+    "math-q-4010e5c6bab4fe3d269b.beat.0": {
+      "text": "Read the exact phrase: particular solution. Unlike a general solution, a particular solution has all constants fixed."
+    },
+    "math-q-4010e5c6bab4fe3d269b.beat.1": {
+      "text": "Even if we solve it and plug in y of 0 equals 0, C becomes 7, leaving zero arbitrary constants."
+    },
+    "math-q-4010e5c6bab4fe3d269b.beat.2": {
+      "text": "So the answer is 0, Option C."
+    },
+    "math-q-4010e5c6bab4fe3d269b.beat.3": {
+      "text": "Exam trick, for a differential equation of any order, the particular solution always has zero arbitrary constants. Answer in two seconds without integrating."
+    },
+    "math-q-4798b228c83c9cf1b3a1.prompt": {
+      "text": "Question eighteen, twenty twenty four paper. Find the solution of d y by d x equals 1 by log y. Three seconds."
+    },
+    "math-q-4798b228c83c9cf1b3a1.reveal": {
+      "text": "Answer: Option B, y log y minus y equals x plus c."
+    },
+    "math-q-4798b228c83c9cf1b3a1.beat.0": {
+      "text": "Separate variables by cross-multiplying: log y d y equals d x."
+    },
+    "math-q-4798b228c83c9cf1b3a1.beat.1": {
+      "text": "Integrate log y by parts with 1, giving y log y minus y."
+    },
+    "math-q-4798b228c83c9cf1b3a1.beat.2": {
+      "text": "Setting this equal to x plus c gives y log y minus y equals x plus c, Option B."
+    },
+    "math-q-4798b228c83c9cf1b3a1.beat.3": {
+      "text": "Exam trick, always verify by differentiating: the derivative of y log y minus y is log y plus 1 minus 1, which equals log y."
+    },
+    "math-q-3943c690637e95c38bc7.prompt": {
+      "text": "Question nineteen, twenty twenty four paper. Find the integrating factor of 1 minus x squared d y by d x plus x y equals a x, for x between minus 1 and 1. Three seconds."
+    },
+    "math-q-3943c690637e95c38bc7.reveal": {
+      "text": "Answer: Option D, 1 by root 1 minus x squared."
+    },
+    "math-q-3943c690637e95c38bc7.beat.0": {
+      "text": "Divide by 1 minus x squared to put the equation in standard linear form, giving P of x equals x by 1 minus x squared."
+    },
+    "math-q-3943c690637e95c38bc7.beat.1": {
+      "text": "Integrating P of x gives minus one half log of 1 minus x squared."
+    },
+    "math-q-3943c690637e95c38bc7.beat.2": {
+      "text": "Exponentiating gives 1 by root 1 minus x squared, Option D."
+    },
+    "math-q-3943c690637e95c38bc7.beat.3": {
+      "text": "Exam trick, notice this is the exact y to x twin of the twenty twenty three question. The same pattern always produces 1 by root 1 minus x squared."
+    },
+    "math-q-e4ec02408cf157658da5.prompt": {
+      "text": "Question twenty, twenty twenty four paper. Find the integrating factor of x d y by d x minus y equals x to the fourth minus 3 x. Three seconds."
+    },
+    "math-q-e4ec02408cf157658da5.reveal": {
+      "text": "Answer: Option C, x inverse."
+    },
+    "math-q-e4ec02408cf157658da5.beat.0": {
+      "text": "Divide by x to get d y by d x minus 1 by x times y equals x cubed minus 3."
+    },
+    "math-q-e4ec02408cf157658da5.beat.1": {
+      "text": "So P of x is minus 1 by x, whose integral is minus log x, equal to log of x inverse."
+    },
+    "math-q-e4ec02408cf157658da5.beat.2": {
+      "text": "Taking e to that power cancels e and log, giving x inverse, Option C."
+    },
+    "math-q-e4ec02408cf157658da5.beat.3": {
+      "text": "Exam trap, never pick minus x or leave log in the answer. Always cancel e and log completely."
+    },
+    "math-q-bae6b2fdf0a6087e6e60.prompt": {
+      "text": "Question twenty one, twenty twenty four paper. The differential equation d y by d x equals F of x, y will not be homogeneous for which F of x, y? Three seconds."
+    },
+    "math-q-bae6b2fdf0a6087e6e60.reveal": {
+      "text": "Answer: Option A, cos x minus sin of y by x."
+    },
+    "math-q-bae6b2fdf0a6087e6e60.beat.0": {
+      "text": "For d y by d x equals F of x, y to be homogeneous, F must have degree zero, so replacing x and y by lambda x and lambda y leaves F unchanged."
+    },
+    "math-q-bae6b2fdf0a6087e6e60.beat.1": {
+      "text": "In Options B, C, and D, all lambdas cancel cleanly because every term is a ratio of x and y."
+    },
+    "math-q-bae6b2fdf0a6087e6e60.beat.2": {
+      "text": "In Option A, cos of lambda x keeps lambda trapped inside cosine, so it is not homogeneous, Option A."
+    },
+    "math-q-bae6b2fdf0a6087e6e60.beat.3": {
+      "text": "Exam trick, scan for any standalone x or y inside trig, log, or exponential. If it isn't a ratio y by x or x by y, it fails immediately."
+    },
+    "math-q-0c8d89047b3b75c94b41.prompt": {
+      "text": "Question twenty two, twenty twenty four paper. Find the number of solutions of d y by d x minus y equals 1, given y of 0 equals 1. Three seconds."
+    },
+    "math-q-0c8d89047b3b75c94b41.reveal": {
+      "text": "Answer: Option B, 1."
+    },
+    "math-q-0c8d89047b3b75c94b41.beat.0": {
+      "text": "Separating variables gives d y by y plus 1 equals d x, whose general solution is y equals C e to the x minus 1."
+    },
+    "math-q-0c8d89047b3b75c94b41.beat.1": {
+      "text": "Plugging in y of 0 equals 1 fixes C equals 2 uniquely, giving y equals 2 e to the x minus 1."
+    },
+    "math-q-0c8d89047b3b75c94b41.beat.2": {
+      "text": "Hence there is exactly one solution, Option B."
+    },
+    "math-q-0c8d89047b3b75c94b41.beat.3": {
+      "text": "Exam trick, a smooth linear first order equation with an initial condition always has one unique solution."
+    },
+    "math-q-10bc943e891bedef58b3.prompt": {
+      "text": "Question twenty three, twenty twenty four paper, all three sets. x log x d y by d x plus y equals 2 log x is an example of which type of differential equation? Three seconds."
+    },
+    "math-q-10bc943e891bedef58b3.reveal": {
+      "text": "Answer: Option C, first order linear differential equation."
+    },
+    "math-q-10bc943e891bedef58b3.beat.0": {
+      "text": "Divide both sides by x log x to get d y by d x plus 1 by x log x times y equals 2 by x."
+    },
+    "math-q-10bc943e891bedef58b3.beat.1": {
+      "text": "This matches the standard linear template d y by d x plus P of x times y equals Q of x."
+    },
+    "math-q-10bc943e891bedef58b3.beat.2": {
+      "text": "It is not separable, not homogeneous, and its degree is 1, so Option C is right."
+    },
+    "math-q-10bc943e891bedef58b3.beat.3": {
+      "text": "Exam trick, P and Q can contain log x or trig in x. As long as y and d y by d x appear to power 1, it is linear."
+    },
+    "math-q-a61f99360a2fe3902bd9.prompt": {
+      "text": "Question twenty four, twenty twenty four paper, all three sets. Find the integrating factor of x plus 2 y squared d y by d x equals y, for y positive. Three seconds."
+    },
+    "math-q-a61f99360a2fe3902bd9.reveal": {
+      "text": "Answer: Option D, 1 by y."
+    },
+    "math-q-a61f99360a2fe3902bd9.beat.0": {
+      "text": "Notice y squared prevents this from being linear in y, while x appears only once. So flip to d x by d y."
+    },
+    "math-q-a61f99360a2fe3902bd9.beat.1": {
+      "text": "Dividing by y gives d x by d y minus 1 by y times x equals 2 y, so P of y is minus 1 by y."
+    },
+    "math-q-a61f99360a2fe3902bd9.beat.2": {
+      "text": "Integrating minus 1 by y gives log of 1 by y, so the integrating factor is 1 by y, Option D."
+    },
+    "math-q-a61f99360a2fe3902bd9.beat.3": {
+      "text": "Exam trick, whenever one variable appears only to power 1, flip the derivative to solve linearly in that variable."
+    },
+    "math-q-7878c91c475466a2f6c7.prompt": {
+      "text": "Question twenty five, twenty twenty four paper. Find the general solution of x d y plus y d x equals zero. Three seconds."
+    },
+    "math-q-7878c91c475466a2f6c7.reveal": {
+      "text": "Answer: Option A, x y equals c."
+    },
+    "math-q-7878c91c475466a2f6c7.beat.0": {
+      "text": "Recognize the left side immediately as the product rule derivative of x times y."
+    },
+    "math-q-7878c91c475466a2f6c7.beat.1": {
+      "text": "So d of x y equals zero, and integrating both sides gives x y equals c."
+    },
+    "math-q-7878c91c475466a2f6c7.beat.2": {
+      "text": "That matches Option A directly."
+    },
+    "math-q-7878c91c475466a2f6c7.beat.3": {
+      "text": "Exam trick, x d y plus y d x equals zero always means x y equals c, whereas x d x plus y d y equals zero gives circles."
+    },
+    "math-q-44e9ad5d870bfb80ddd8.prompt": {
+      "text": "Question twenty six, twenty twenty four paper. Find the integrating factor of d y by d x plus 2 by x times y equals zero, x non-zero. Three seconds."
+    },
+    "math-q-44e9ad5d870bfb80ddd8.reveal": {
+      "text": "Answer: Option B, x squared."
+    },
+    "math-q-44e9ad5d870bfb80ddd8.beat.0": {
+      "text": "The equation is already in standard linear form with P of x equal to 2 by x."
+    },
+    "math-q-44e9ad5d870bfb80ddd8.beat.1": {
+      "text": "Integrating 2 by x gives 2 log x, which by log rules equals log of x squared."
+    },
+    "math-q-44e9ad5d870bfb80ddd8.beat.2": {
+      "text": "Exponentiating gives e to the log of x squared equals x squared, Option B."
+    },
+    "math-q-44e9ad5d870bfb80ddd8.beat.3": {
+      "text": "Exam trap, 2 log x is log of x squared, never log of 2 x. Option D is placed there purely as a log trap."
+    },
+    "math-q-58762f91d80767fc9d83.prompt": {
+      "text": "Question twenty seven, twenty twenty four paper. Find the general solution of d y by d x equals e to the power x plus y. Three seconds."
+    },
+    "math-q-58762f91d80767fc9d83.reveal": {
+      "text": "Answer: Option A, e to the x plus e to the minus y equals c."
+    },
+    "math-q-58762f91d80767fc9d83.beat.0": {
+      "text": "First, split e to the x plus y into e to the x times e to the y."
+    },
+    "math-q-58762f91d80767fc9d83.beat.1": {
+      "text": "Separating variables gives e to the minus y d y equals e to the x d x."
+    },
+    "math-q-58762f91d80767fc9d83.beat.2": {
+      "text": "Integrating gives minus e to the minus y equals e to the x plus constant, which rearranges to e to the x plus e to the minus y equals c, Option A."
+    },
+    "math-q-58762f91d80767fc9d83.beat.3": {
+      "text": "Exam trick, keep this exact formula in mind for twenty twenty six Assertion-Reason, because e to the x plus e to the minus y is always positive."
+    },
+    "math-q-bcb8bfd6d68047d4a4ce.prompt": {
+      "text": "Question twenty eight, twenty twenty five paper. Find the order and degree of 1 plus d y by d x squared whole to the fifth equals d squared y by d x squared. Three seconds."
+    },
+    "math-q-bcb8bfd6d68047d4a4ce.reveal": {
+      "text": "Answer: Option C, order 2, degree 1."
+    },
+    "math-q-bcb8bfd6d68047d4a4ce.beat.0": {
+      "text": "Because the outer exponent 5 is a whole number, the equation is already a polynomial in derivatives."
+    },
+    "math-q-bcb8bfd6d68047d4a4ce.beat.1": {
+      "text": "The highest derivative is d squared y by d x squared, so order is 2, and its power is 1, so degree is 1."
+    },
+    "math-q-bcb8bfd6d68047d4a4ce.beat.2": {
+      "text": "That gives Option C, order 2, degree 1."
+    },
+    "math-q-bcb8bfd6d68047d4a4ce.beat.3": {
+      "text": "Exam trick, just like the twenty twenty four cube variant, any whole-number power on the left leaves the degree of the second derivative equal to 1."
+    },
+    "math-q-619a45df6744628cb850.prompt": {
+      "text": "Question twenty nine, twenty twenty five paper, all three sets. If p and q are the order and degree of d by d x of d y by d x whole cubed equals zero, find p minus q. Three seconds."
+    },
+    "math-q-619a45df6744628cb850.reveal": {
+      "text": "Answer: Option B, 1."
+    },
+    "math-q-619a45df6744628cb850.beat.0": {
+      "text": "Never read order and degree before differentiating. Apply d by d x by chain rule to get 3 d y by d x squared times d squared y by d x squared equals zero."
+    },
+    "math-q-619a45df6744628cb850.beat.1": {
+      "text": "Now the highest derivative is d squared y by d x squared, so order p is 2 and its power q is 1."
+    },
+    "math-q-619a45df6744628cb850.beat.2": {
+      "text": "Subtracting gives p minus q equals 2 minus 1 equals 1, Option B."
+    },
+    "math-q-619a45df6744628cb850.beat.3": {
+      "text": "Exam trap, if you skipped differentiating, you would falsely think p is 1 and q is 3. Always execute outer d by d x operators first."
+    },
+    "math-q-3c5baf02ed1f522bff7c.prompt": {
+      "text": "Question thirty, twenty twenty five paper. Find the order and degree of d squared y by d x squared whole squared plus d y by d x squared equals x sin of d y by d x. Three seconds."
+    },
+    "math-q-3c5baf02ed1f522bff7c.reveal": {
+      "text": "Answer: Option C, order 2, degree not defined."
+    },
+    "math-q-3c5baf02ed1f522bff7c.beat.0": {
+      "text": "First, the highest derivative is d squared y by d x squared, so the order is 2."
+    },
+    "math-q-3c5baf02ed1f522bff7c.beat.1": {
+      "text": "Next, notice sin of d y by d x on the right side, which fails the polynomial condition."
+    },
+    "math-q-3c5baf02ed1f522bff7c.beat.2": {
+      "text": "So order is 2 and degree is not defined, Option C."
+    },
+    "math-q-3c5baf02ed1f522bff7c.beat.3": {
+      "text": "Exam trick, don't let the square on the second derivative tempt you into Option A. One trig function of a derivative kills the degree."
+    },
+    "math-q-13ad15ca86887f4d7bd3.prompt": {
+      "text": "Question thirty one, twenty twenty five paper, all three sets. Find the sum of the order and degree of 1 plus d y by d x squared whole cubed equals d squared y by d x squared. Three seconds."
+    },
+    "math-q-13ad15ca86887f4d7bd3.reveal": {
+      "text": "Answer: Option C, 3."
+    },
+    "math-q-13ad15ca86887f4d7bd3.beat.0": {
+      "text": "The outer exponent 3 is an integer, so the equation is already polynomial in its derivatives."
+    },
+    "math-q-13ad15ca86887f4d7bd3.beat.1": {
+      "text": "The highest derivative is d squared y by d x squared with power 1, so order is 2 and degree is 1."
+    },
+    "math-q-13ad15ca86887f4d7bd3.beat.2": {
+      "text": "Adding them gives 2 plus 1 equals 3, Option C."
+    },
+    "math-q-13ad15ca86887f4d7bd3.beat.3": {
+      "text": "Exam trap, Option D, 4, only applies if the exponent were 3 by 2. With exponent 3, the sum is 3."
+    },
+    "math-q-6d9734dcd9ada31dc16a.prompt": {
+      "text": "Question thirty two, twenty twenty five paper. Find the order and degree of d squared y by d x squared minus 1 whole squared equals d y by d x. Three seconds."
+    },
+    "math-q-6d9734dcd9ada31dc16a.reveal": {
+      "text": "Answer: Option A, 2, 2."
+    },
+    "math-q-6d9734dcd9ada31dc16a.beat.0": {
+      "text": "Expanding the left side gives d squared y by d x squared whole squared minus 2 d squared y by d x squared plus 1 equals d y by d x."
+    },
+    "math-q-6d9734dcd9ada31dc16a.beat.1": {
+      "text": "The highest derivative is the second derivative, so order is 2, and its highest power is 2, so degree is 2."
+    },
+    "math-q-6d9734dcd9ada31dc16a.beat.2": {
+      "text": "That gives 2 comma 2, Option A."
+    },
+    "math-q-6d9734dcd9ada31dc16a.beat.3": {
+      "text": "Exam trick, brackets squared just give a clean polynomial. Always expand mentally to read the highest power of the highest derivative."
+    },
+    "math-q-80bae72c89dc11f0bfb3.prompt": {
+      "text": "Question thirty three, twenty twenty five paper. Find the order and degree of d squared y by d x squared plus 4 d y by d x equals x log of d squared y by d x squared. Three seconds."
+    },
+    "math-q-80bae72c89dc11f0bfb3.reveal": {
+      "text": "Answer: Option C, 2, not defined."
+    },
+    "math-q-80bae72c89dc11f0bfb3.beat.0": {
+      "text": "The highest derivative present is the second derivative, so order is 2."
+    },
+    "math-q-80bae72c89dc11f0bfb3.beat.1": {
+      "text": "Because the second derivative appears inside a logarithm on the right side, the equation is not a polynomial in derivatives."
+    },
+    "math-q-80bae72c89dc11f0bfb3.beat.2": {
+      "text": "So order is 2 and degree is not defined, Option C."
+    },
+    "math-q-80bae72c89dc11f0bfb3.beat.3": {
+      "text": "Exam trick, any derivative inside a logarithm immediately makes the degree not defined."
+    },
+    "math-q-8c18e1ee2f2c92001f06.prompt": {
+      "text": "Question thirty four, twenty twenty five paper. Find the order and degree of minus d fourth y by d x fourth plus 2 e to the power d y by d x plus y squared equals zero. Three seconds."
+    },
+    "math-q-8c18e1ee2f2c92001f06.reveal": {
+      "text": "Answer: Option B, 4, not defined."
+    },
+    "math-q-8c18e1ee2f2c92001f06.beat.0": {
+      "text": "The highest derivative is the fourth derivative, so the order is positive 4. Minus 1 is just a coefficient."
+    },
+    "math-q-8c18e1ee2f2c92001f06.beat.1": {
+      "text": "Because d y by d x sits in the exponent of e, the equation is not a polynomial in derivatives."
+    },
+    "math-q-8c18e1ee2f2c92001f06.beat.2": {
+      "text": "Therefore, order is 4 and degree is not defined, Option B."
+    },
+    "math-q-8c18e1ee2f2c92001f06.beat.3": {
+      "text": "Exam trap, order is always a positive integer, never minus 4, and e to the power d y by d x always makes degree not defined."
+    },
+    "math-q-4b2fe61dfb993481a444.prompt": {
+      "text": "Question thirty five, twenty twenty five paper. Find the integrating factor of d y by d x plus y equals 1 plus y, all divided by x. Three seconds."
+    },
+    "math-q-4b2fe61dfb993481a444.reveal": {
+      "text": "Answer: Option B, e to the x by x."
+    },
+    "math-q-4b2fe61dfb993481a444.beat.0": {
+      "text": "Notice y is hiding on the right side. Split 1 plus y by x into 1 by x plus y by x, and bring y by x to the left."
+    },
+    "math-q-4b2fe61dfb993481a444.beat.1": {
+      "text": "Now P of x is 1 minus 1 by x, whose integral is x minus log x."
+    },
+    "math-q-4b2fe61dfb993481a444.beat.2": {
+      "text": "Exponentiating gives e to the x times e to the minus log x, which equals e to the x divided by x, Option B."
+    },
+    "math-q-4b2fe61dfb993481a444.beat.3": {
+      "text": "Exam trap, if you forgot the y on the right side, you would mistakenly get P equals 1 and pick Option A, e to the x."
+    },
+    "math-q-a256a9eb07b1c56ae847.prompt": {
+      "text": "Question thirty six, twenty twenty five paper. Find the integrating factor of x plus 2 y cubed times d y by d x equals 2 y. Three seconds."
+    },
+    "math-q-a256a9eb07b1c56ae847.reveal": {
+      "text": "Answer: Option B, 1 by root y."
+    },
+    "math-q-a256a9eb07b1c56ae847.beat.0": {
+      "text": "Since x appears only to the first power, flip to d x by d y equals x plus 2 y cubed divided by 2 y."
+    },
+    "math-q-a256a9eb07b1c56ae847.beat.1": {
+      "text": "Rearranging gives d x by d y minus 1 by 2 y times x equals y squared, so P of y is minus 1 by 2 y."
+    },
+    "math-q-a256a9eb07b1c56ae847.beat.2": {
+      "text": "Integrating gives minus one half log y, which is log of y to the minus one half, giving 1 by root y, Option B."
+    },
+    "math-q-a256a9eb07b1c56ae847.beat.3": {
+      "text": "Exam trick, compare this with twenty twenty four's 1 by y question. The factor 2 in 2 y creates the half power, turning 1 by y into 1 by root y."
+    },
+    "math-q-07fd600fa230d802b33a.prompt": {
+      "text": "Question thirty seven, twenty twenty five paper, all three sets. Which of the following is not a homogeneous function of x and y? Three seconds."
+    },
+    "math-q-07fd600fa230d802b33a.reveal": {
+      "text": "Answer: Option D, tan x minus sec y."
+    },
+    "math-q-07fd600fa230d802b33a.beat.0": {
+      "text": "A function is homogeneous of degree n if replacing x and y with lambda x and lambda y factors out lambda to the n."
+    },
+    "math-q-07fd600fa230d802b33a.beat.1": {
+      "text": "Option A factors out lambda squared, Option B factors out lambda, and Option C has degree zero."
+    },
+    "math-q-07fd600fa230d802b33a.beat.2": {
+      "text": "In Option D, tan of lambda x minus sec of lambda y cannot pull out any power of lambda, so Option D is not homogeneous."
+    },
+    "math-q-07fd600fa230d802b33a.beat.3": {
+      "text": "Exam trick, a homogeneous function can have any degree n, whereas a homogeneous differential equation d y by d x equals F requires degree zero."
+    },
+    "math-q-f3ba738892092d23688d.prompt": {
+      "text": "Question thirty eight, twenty twenty five paper. Find the integrating factor of d y by d x plus y tan x minus sec x equals zero. Three seconds."
+    },
+    "math-q-f3ba738892092d23688d.reveal": {
+      "text": "Answer: Option B, sec x."
+    },
+    "math-q-f3ba738892092d23688d.beat.0": {
+      "text": "Move sec x to the right side to get standard linear form with P of x equal to tan x."
+    },
+    "math-q-f3ba738892092d23688d.beat.1": {
+      "text": "The integral of tan x is log sec x, positive."
+    },
+    "math-q-f3ba738892092d23688d.beat.2": {
+      "text": "Taking e to the power log sec x cancels e and log, giving sec x, Option B."
+    },
+    "math-q-f3ba738892092d23688d.beat.3": {
+      "text": "Exam trap, Option C forgets the exponential, and Option D forgets the log. Always cancel e and log cleanly."
+    },
+    "math-q-8a147613f70cf1043288.prompt": {
+      "text": "Question thirty nine, twenty twenty five paper. The solution of d y by d x equals minus x by y represents a family of which curves? Three seconds."
+    },
+    "math-q-8a147613f70cf1043288.reveal": {
+      "text": "Answer: Option B, circles."
+    },
+    "math-q-8a147613f70cf1043288.beat.0": {
+      "text": "Cross-multiplying separates variables cleanly into x d x plus y d y equals zero."
+    },
+    "math-q-8a147613f70cf1043288.beat.1": {
+      "text": "Integrating gives x squared plus y squared equals a constant C."
+    },
+    "math-q-8a147613f70cf1043288.beat.2": {
+      "text": "Since x squared and y squared have equal positive coefficients, this is a family of concentric circles, Option B."
+    },
+    "math-q-8a147613f70cf1043288.beat.3": {
+      "text": "Exam trick, minus x by y gives circles x squared plus y squared equals C, while plus x by y gives hyperbolas x squared minus y squared equals C."
+    },
+    "math-q-9a80713848c1f4f453e2.prompt": {
+      "text": "Question forty, twenty twenty five paper. Find the integrating factor of d x by d y equals x log x divided by 2 by x log x minus y. Three seconds."
+    },
+    "math-q-9a80713848c1f4f453e2.reveal": {
+      "text": "Answer: Option D, log x."
+    },
+    "math-q-9a80713848c1f4f453e2.beat.0": {
+      "text": "Notice y appears only once in the denominator, so invert both sides to get d y by d x."
+    },
+    "math-q-9a80713848c1f4f453e2.beat.1": {
+      "text": "Splitting the fraction gives d y by d x plus 1 by x log x times y equals 2 by x squared."
+    },
+    "math-q-9a80713848c1f4f453e2.beat.2": {
+      "text": "Integrating 1 by x log x gives log of log x, and exponentiating leaves log x, Option D."
+    },
+    "math-q-9a80713848c1f4f453e2.beat.3": {
+      "text": "Exam trap, never assume an equation starting with d x by d y must stay in d x by d y. Always check which variable appears linearly."
+    },
+    "math-q-e6aeca390d30b217c50b.prompt": {
+      "text": "Question forty one, twenty twenty five paper. Find the integrating factor of d x by d y equals minus 1 plus sin x over x plus y cos x. Three seconds."
+    },
+    "math-q-e6aeca390d30b217c50b.reveal": {
+      "text": "Answer: Option B, 1 plus sin x."
+    },
+    "math-q-e6aeca390d30b217c50b.beat.0": {
+      "text": "Again, y appears only linearly in the denominator, so invert the equation to d y by d x."
+    },
+    "math-q-e6aeca390d30b217c50b.beat.1": {
+      "text": "Rearranging gives d y by d x plus cos x by 1 plus sin x times y equals minus x by 1 plus sin x."
+    },
+    "math-q-e6aeca390d30b217c50b.beat.2": {
+      "text": "Since cos x is the derivative of 1 plus sin x, integrating P of x gives log of 1 plus sin x, so the integrating factor is 1 plus sin x, Option B."
+    },
+    "math-q-e6aeca390d30b217c50b.beat.3": {
+      "text": "Exam trick, whenever P of x has the form f prime by f, the integrating factor is simply f of x itself."
+    },
+    "math-q-f1b12be895a7ec2ea480.prompt": {
+      "text": "Question forty two, twenty twenty five paper. Find the integrating factor of e to the minus 2 root x by root x minus y by root x, times d x by d y equals 1. Three seconds."
+    },
+    "math-q-f1b12be895a7ec2ea480.reveal": {
+      "text": "Answer: Option C, e to the power 2 root x."
+    },
+    "math-q-f1b12be895a7ec2ea480.beat.0": {
+      "text": "Divide by d x by d y to rewrite in standard d y by d x form: d y by d x plus 1 by root x times y equals e to the minus 2 root x by root x."
+    },
+    "math-q-f1b12be895a7ec2ea480.beat.1": {
+      "text": "Now P of x is 1 by root x, whose integral is 2 root x."
+    },
+    "math-q-f1b12be895a7ec2ea480.beat.2": {
+      "text": "Exponentiating gives e to the power 2 root x, Option C."
+    },
+    "math-q-f1b12be895a7ec2ea480.beat.3": {
+      "text": "Exam trick, notice the right side already has e to the minus 2 root x. Its integrating factor must be e to the plus 2 root x so they cancel during integration."
+    },
+    "math-q-153bd907e86f66952928.prompt": {
+      "text": "Question forty three, twenty twenty five paper, all three sets. Find the solution of log of d y by d x equals 3 x plus 4 y. Three seconds."
+    },
+    "math-q-153bd907e86f66952928.reveal": {
+      "text": "Answer: Option D, 3 e to the minus 4 y plus 4 e to the 3 x plus 12 C equals zero."
+    },
+    "math-q-153bd907e86f66952928.beat.0": {
+      "text": "First, remove the logarithm by exponentiating: d y by d x equals e to the 3 x times e to the 4 y."
+    },
+    "math-q-153bd907e86f66952928.beat.1": {
+      "text": "Separating variables gives e to the minus 4 y d y equals e to the 3 x d x."
+    },
+    "math-q-153bd907e86f66952928.beat.2": {
+      "text": "Integrating and multiplying through by 12 gives 3 e to the minus 4 y plus 4 e to the 3 x plus 12 C equals zero, Option D."
+    },
+    "math-q-153bd907e86f66952928.beat.3": {
+      "text": "Exam trick, check the exponents: minus 4 on y and plus 3 on x. Only Option D matches both signs and coefficients."
+    },
+    "math-q-342557ce79273697e29c.prompt": {
+      "text": "Question forty four, twenty twenty six paper. Find the order and degree of d by d x of sin y equals y squared. Three seconds."
+    },
+    "math-q-342557ce79273697e29c.reveal": {
+      "text": "Answer: Option A, 1, 1."
+    },
+    "math-q-342557ce79273697e29c.beat.0": {
+      "text": "Apply the chain rule to differentiate sin y with respect to x, giving cos y times d y by d x equals y squared."
+    },
+    "math-q-342557ce79273697e29c.beat.1": {
+      "text": "Since cos y and y squared depend only on y, the equation is linear in d y by d x."
+    },
+    "math-q-342557ce79273697e29c.beat.2": {
+      "text": "So order is 1 and degree is 1, Option A."
+    },
+    "math-q-342557ce79273697e29c.beat.3": {
+      "text": "Exam trap, don't read degree 2 from y squared. Degree comes only from the power of the highest derivative."
+    },
+    "math-q-7bd9a250791d53af50e9.prompt": {
+      "text": "Question forty five, twenty twenty six paper. Find the order and degree of d by d x of e to the y equals zero. Three seconds."
+    },
+    "math-q-7bd9a250791d53af50e9.reveal": {
+      "text": "Answer: Option B, 1, 1."
+    },
+    "math-q-7bd9a250791d53af50e9.beat.0": {
+      "text": "First apply the chain rule: d by d x of e to the y equals e to the y times d y by d x equals zero."
+    },
+    "math-q-7bd9a250791d53af50e9.beat.1": {
+      "text": "Because e to the y has no derivative in the exponent, the equation is a clean polynomial in d y by d x."
+    },
+    "math-q-7bd9a250791d53af50e9.beat.2": {
+      "text": "Thus order is 1 and degree is 1, Option B."
+    },
+    "math-q-7bd9a250791d53af50e9.beat.3": {
+      "text": "Exam trap, don't pick 0 comma 1 by forgetting the chain rule, and don't confuse e to the y with e to the power d y by d x."
+    },
+    "math-q-e10ebdf139164571730a.prompt": {
+      "text": "Question forty six, twenty twenty six paper. Find the order and degree of d by d x of y prime cubed plus y prime cubed equals 1. Three seconds."
+    },
+    "math-q-e10ebdf139164571730a.reveal": {
+      "text": "Answer: Option B, 2, 1."
+    },
+    "math-q-e10ebdf139164571730a.beat.0": {
+      "text": "Differentiate y prime cubed by chain rule to get 3 y prime squared times y double prime."
+    },
+    "math-q-e10ebdf139164571730a.beat.1": {
+      "text": "The full equation is 3 y prime squared y double prime plus y prime cubed equals 1."
+    },
+    "math-q-e10ebdf139164571730a.beat.2": {
+      "text": "The highest derivative is y double prime with power 1, so order is 2 and degree is 1, Option B."
+    },
+    "math-q-e10ebdf139164571730a.beat.3": {
+      "text": "Exam trap, differentiating y prime once raises order to 2, not 3, and the cube on y prime does not affect the degree."
+    },
+    "math-q-d9a7ec43f9b724c47885.prompt": {
+      "text": "Question forty seven, twenty twenty six paper. Find the product of the order and degree of 1 plus d y by d x whole cubed equals lambda d cubed y by d x cubed whole squared. Three seconds."
+    },
+    "math-q-d9a7ec43f9b724c47885.reveal": {
+      "text": "Answer: Option B, 6."
+    },
+    "math-q-d9a7ec43f9b724c47885.beat.0": {
+      "text": "The equation is already a polynomial in its derivatives."
+    },
+    "math-q-d9a7ec43f9b724c47885.beat.1": {
+      "text": "The highest derivative is d cubed y by d x cubed, so order is 3, and its exponent is 2, so degree is 2."
+    },
+    "math-q-d9a7ec43f9b724c47885.beat.2": {
+      "text": "Multiplying order times degree gives 3 times 2 equals 6, Option B."
+    },
+    "math-q-d9a7ec43f9b724c47885.beat.3": {
+      "text": "Exam trap, Option A, 5, is the sum 3 plus 2. Always double check whether product or sum is requested."
+    },
+    "math-q-758f629b4f9779bd0b57.prompt": {
+      "text": "Question forty eight, twenty twenty six paper. Find the sum of the order and degree of y equals x d y by d x plus 3 times 2 minus d y by d x whole squared. Three seconds."
+    },
+    "math-q-758f629b4f9779bd0b57.reveal": {
+      "text": "Answer: Option B, 3."
+    },
+    "math-q-758f629b4f9779bd0b57.beat.0": {
+      "text": "Expand the bracket to get y equals x d y by d x plus 6 minus 3 times d y by d x squared."
+    },
+    "math-q-758f629b4f9779bd0b57.beat.1": {
+      "text": "The only derivative is d y by d x, so order is 1, and its highest power is 2, so degree is 2."
+    },
+    "math-q-758f629b4f9779bd0b57.beat.2": {
+      "text": "Adding order and degree gives 1 plus 2 equals 3, Option B."
+    },
+    "math-q-758f629b4f9779bd0b57.beat.3": {
+      "text": "Exam trick, square brackets are just grouping symbols, not radicals, so the equation is polynomial with degree 2."
+    },
+    "math-q-c5bd697bdf5b202bd3cc.prompt": {
+      "text": "Question forty nine, twenty twenty six paper. Find the sum of the order and degree of 4 d squared y by d x squared whole squared plus 3 times 1 plus d y by d x squared minus y equals zero. Three seconds."
+    },
+    "math-q-c5bd697bdf5b202bd3cc.reveal": {
+      "text": "Answer: Option D, 4."
+    },
+    "math-q-c5bd697bdf5b202bd3cc.beat.0": {
+      "text": "All derivatives have clean integer exponents, so the equation is already a polynomial."
+    },
+    "math-q-c5bd697bdf5b202bd3cc.beat.1": {
+      "text": "The highest derivative is d squared y by d x squared, giving order 2, and its exponent is 2, giving degree 2."
+    },
+    "math-q-c5bd697bdf5b202bd3cc.beat.2": {
+      "text": "Their sum is 2 plus 2 equals 4, Option D."
+    },
+    "math-q-c5bd697bdf5b202bd3cc.beat.3": {
+      "text": "Exam trick, with no radicals or transcendental terms, just read the order and exponent of the highest derivative directly."
+    },
+    "math-q-b580c772f703a582a92a.prompt": {
+      "text": "Question fifty, twenty twenty six paper. Find the order and degree of d squared y by d x squared equals 1 minus d cubed y by d x cubed whole squared. Three seconds."
+    },
+    "math-q-b580c772f703a582a92a.reveal": {
+      "text": "Answer: Option C, Order equals 3, Degree equals 2."
+    },
+    "math-q-b580c772f703a582a92a.beat.0": {
+      "text": "Scan both sides carefully. The left side has order 2, while the right side has the third derivative."
+    },
+    "math-q-b580c772f703a582a92a.beat.1": {
+      "text": "So the highest derivative is d cubed y by d x cubed, giving order 3, and its exponent is 2, giving degree 2."
+    },
+    "math-q-b580c772f703a582a92a.beat.2": {
+      "text": "That matches Option C, Order equals 3, Degree equals 2."
+    },
+    "math-q-b580c772f703a582a92a.beat.3": {
+      "text": "Exam trap, never stop reading at the left hand side. Option D, order 2 degree 1, is there to catch anyone who ignores the right side."
+    },
+    "math-q-c811cbfa8bc13855a1bb.prompt": {
+      "text": "Question fifty one, twenty twenty six paper. Find the order and degree of y equals d squared y by d x squared whole squared minus lambda d y by d x. Three seconds."
+    },
+    "math-q-c811cbfa8bc13855a1bb.reveal": {
+      "text": "Answer: Option A, Order equals 2, Degree equals 2."
+    },
+    "math-q-c811cbfa8bc13855a1bb.beat.0": {
+      "text": "The equation is already a polynomial in derivatives with no fractional powers."
+    },
+    "math-q-c811cbfa8bc13855a1bb.beat.1": {
+      "text": "The highest derivative is d squared y by d x squared, so order is 2."
+    },
+    "math-q-c811cbfa8bc13855a1bb.beat.2": {
+      "text": "Its exponent is 2, so degree is 2, giving Option A."
+    },
+    "math-q-c811cbfa8bc13855a1bb.beat.3": {
+      "text": "Exam trick, constants like lambda do not affect order or degree at all."
+    },
+    "math-q-b7b848345957f9fbffc9.prompt": {
+      "text": "Question fifty two, twenty twenty six paper. Find the order and degree of 1 plus d cubed y by d x cubed whole cubed equals lambda d squared y by d x squared. Three seconds."
+    },
+    "math-q-b7b848345957f9fbffc9.reveal": {
+      "text": "Answer: Option A, Order equals 3, Degree equals 3."
+    },
+    "math-q-b7b848345957f9fbffc9.beat.0": {
+      "text": "Compare both sides: d cubed y by d x cubed on the left outranks d squared y by d x squared on the right, so order is 3."
+    },
+    "math-q-b7b848345957f9fbffc9.beat.1": {
+      "text": "The exponent on d cubed y by d x cubed is 3, so degree is also 3."
+    },
+    "math-q-b7b848345957f9fbffc9.beat.2": {
+      "text": "That gives Order equals 3, Degree equals 3, Option A."
+    },
+    "math-q-b7b848345957f9fbffc9.beat.3": {
+      "text": "Exam trap, never mix the order of the third derivative with the power of the second derivative like in Option C."
+    },
+    "math-q-aaa606b6b3a21a32785f.prompt": {
+      "text": "Question fifty three, twenty twenty six paper, all three sets. Find the integrating factor of R d x by d y plus P x equals Q, where P, Q, and R are functions of y. Three seconds."
+    },
+    "math-q-aaa606b6b3a21a32785f.reveal": {
+      "text": "Answer: Option C, e to the integral P by R d y."
+    },
+    "math-q-aaa606b6b3a21a32785f.beat.0": {
+      "text": "First divide through by R so the coefficient of d x by d y becomes 1, giving P by R as the coefficient of x."
+    },
+    "math-q-aaa606b6b3a21a32785f.beat.1": {
+      "text": "Because the derivative is d x by d y and P and R are functions of y, we must integrate with respect to y."
+    },
+    "math-q-aaa606b6b3a21a32785f.beat.2": {
+      "text": "That gives e to the integral of P by R d y, Option C."
+    },
+    "math-q-aaa606b6b3a21a32785f.beat.3": {
+      "text": "Exam trap, Option B forgot to divide by R, and Option D used d x instead of d y. Always normalize the leading term and match the denominator variable."
+    },
+    "math-q-66b15ed0f751fae5d2d5.prompt": {
+      "text": "Question fifty four, twenty twenty six paper, all three sets. Find the integrating factor of 2 x d y by d x minus y equals 3. Three seconds."
+    },
+    "math-q-66b15ed0f751fae5d2d5.reveal": {
+      "text": "Answer: Option B, 1 by root x."
+    },
+    "math-q-66b15ed0f751fae5d2d5.beat.0": {
+      "text": "Divide every term by 2 x to get d y by d x minus 1 by 2 x times y equals 3 by 2 x."
+    },
+    "math-q-66b15ed0f751fae5d2d5.beat.1": {
+      "text": "Integrating P of x equals minus 1 by 2 x gives minus one half log x, or log of x to the minus one half."
+    },
+    "math-q-66b15ed0f751fae5d2d5.beat.2": {
+      "text": "Exponentiating gives 1 by root x, Option B."
+    },
+    "math-q-66b15ed0f751fae5d2d5.beat.3": {
+      "text": "Exam trap, dropping the minus sign gives Option A, root x. Always verify the sign before integrating."
+    },
+    "math-q-b6afebe98e0af541b977.prompt": {
+      "text": "Question fifty five, twenty twenty six paper. Find the general solution of x squared d y plus y squared d x equals zero. Three seconds."
+    },
+    "math-q-b6afebe98e0af541b977.reveal": {
+      "text": "Answer: Option C, 1 by y plus 1 by x equals k."
+    },
+    "math-q-b6afebe98e0af541b977.beat.0": {
+      "text": "Divide both sides by x squared y squared to get d y by y squared plus d x by x squared equals zero."
+    },
+    "math-q-b6afebe98e0af541b977.beat.1": {
+      "text": "Integrating by the power rule gives minus 1 by y minus 1 by x equals constant c."
+    },
+    "math-q-b6afebe98e0af541b977.beat.2": {
+      "text": "Multiplying through by minus 1 gives 1 by y plus 1 by x equals k, Option C."
+    },
+    "math-q-b6afebe98e0af541b977.beat.3": {
+      "text": "Exam trap, since both terms started with a plus sign, both keep the same sign in the final answer, ruling out Option B."
+    },
+    "math-q-c11d3b3472adaaa17be8.prompt": {
+      "text": "Question fifty six, twenty twenty six paper. Find the general solution of x d y minus y d x equals zero. Three seconds."
+    },
+    "math-q-c11d3b3472adaaa17be8.reveal": {
+      "text": "Answer: Option C, x equals k y."
+    },
+    "math-q-c11d3b3472adaaa17be8.beat.0": {
+      "text": "Move y d x to the right and separate variables: d x by x equals d y by y."
+    },
+    "math-q-c11d3b3472adaaa17be8.beat.1": {
+      "text": "Integrating gives log x equals log y plus log k, which combines to log of k y."
+    },
+    "math-q-c11d3b3472adaaa17be8.beat.2": {
+      "text": "Taking exponentials gives x equals k y, a family of lines through the origin, Option C."
+    },
+    "math-q-c11d3b3472adaaa17be8.beat.3": {
+      "text": "Exam trap, don't confuse this with x d y plus y d x equals zero. Plus gives x y equals k, while minus gives x equals k y."
+    },
+    "math-q-e8e62fe160ba5b993c9d.prompt": {
+      "text": "Question fifty seven, twenty twenty six paper. Find the general solution of d y by d x equals root y by root x. Three seconds."
+    },
+    "math-q-e8e62fe160ba5b993c9d.reveal": {
+      "text": "Answer: Option C, root y minus root x equals C."
+    },
+    "math-q-e8e62fe160ba5b993c9d.beat.0": {
+      "text": "Separate variables to get y to the minus one half d y equals x to the minus one half d x."
+    },
+    "math-q-e8e62fe160ba5b993c9d.beat.1": {
+      "text": "Integrating by the power rule gives 2 root y equals 2 root x plus constant."
+    },
+    "math-q-e8e62fe160ba5b993c9d.beat.2": {
+      "text": "Dividing by 2 and moving root x to the left gives root y minus root x equals C, Option C."
+    },
+    "math-q-e8e62fe160ba5b993c9d.beat.3": {
+      "text": "Exam trap, never use log for 1 by root x. Its integral is 2 root x, and subtracting leaves a minus sign, not a plus."
+    },
+    "math-q-478673631eee16339e12.prompt": {
+      "text": "Question fifty eight, twenty twenty six paper, all three sets. For which of these four functions is d y by d x equals F of x, y a homogeneous differential equation? Three seconds."
+    },
+    "math-q-478673631eee16339e12.reveal": {
+      "text": "Answer: Option D, 2 and 3."
+    },
+    "math-q-478673631eee16339e12.beat.0": {
+      "text": "For d y by d x equals F of x, y to be a homogeneous differential equation, F must be homogeneous of degree zero, depending only on y by x."
+    },
+    "math-q-478673631eee16339e12.beat.1": {
+      "text": "Statements one and four have degree one, not zero, so both fail."
+    },
+    "math-q-478673631eee16339e12.beat.2": {
+      "text": "In statement two, log y minus log x simplifies to log of y by x, so both two and three have degree zero, giving Option D."
+    },
+    "math-q-478673631eee16339e12.beat.3": {
+      "text": "Exam trap, log y minus log x looks non-homogeneous at first glance, while 3 x plus 2 y is degree 1, not degree zero."
+    },
+    "math-q-97dbdf96fae972e36ad5.prompt": {
+      "text": "Question fifty nine, twenty twenty six paper, all three sets. Which of the following is not a linear differential equation? Three seconds."
+    },
+    "math-q-97dbdf96fae972e36ad5.reveal": {
+      "text": "Answer: Option C, x times 1 plus y squared d x minus y times 1 plus x squared d y equals zero."
+    },
+    "math-q-97dbdf96fae972e36ad5.beat.0": {
+      "text": "Options A and B are both linear in y after dividing by d x and expanding d by d x of x y."
+    },
+    "math-q-97dbdf96fae972e36ad5.beat.1": {
+      "text": "Option D looks nonlinear because of 3 y squared, but dividing by y d y makes it d x by d y minus 1 by y times x equals 3 y, which is linear in x."
+    },
+    "math-q-97dbdf96fae972e36ad5.beat.2": {
+      "text": "Option C has products of y squared with d x and y with d y, so it is nonlinear in both x and y, Option C."
+    },
+    "math-q-97dbdf96fae972e36ad5.beat.3": {
+      "text": "Exam trap, always check both forms, linear in y and linear in x, before calling an equation nonlinear."
+    },
+    "math-q-7bb1688bd756dd6a10bb.prompt": {
+      "text": "Question sixty, twenty twenty six paper, all three sets. Find the general solution of d y by d x equals e to the 3 x minus y. Three seconds."
+    },
+    "math-q-7bb1688bd756dd6a10bb.reveal": {
+      "text": "Answer: Option A, 3 e to the y equals e to the 3 x plus C."
+    },
+    "math-q-7bb1688bd756dd6a10bb.beat.0": {
+      "text": "Split the exponent into e to the 3 x times e to the minus y, and separate variables to get e to the y d y equals e to the 3 x d x."
+    },
+    "math-q-7bb1688bd756dd6a10bb.beat.1": {
+      "text": "Integrating both sides gives e to the y equals e to the 3 x divided by 3 plus constant."
+    },
+    "math-q-7bb1688bd756dd6a10bb.beat.2": {
+      "text": "Multiplying through by 3 gives 3 e to the y equals e to the 3 x plus C, Option A."
+    },
+    "math-q-7bb1688bd756dd6a10bb.beat.3": {
+      "text": "Exam trap, Option D puts the 3 on e to the 3 x by multiplying instead of dividing during integration."
+    },
+    "sec_ar.narration": {
+      "text": "Section B: Assertion Reason. One unique board question across three twenty twenty six paper sets. Test both statements carefully before locking Option A, B, C, or D."
+    },
+    "math-q-18bb5ac995ab993503e1.prompt": {
+      "text": "Assertion Reason Question one, twenty twenty six paper, all three sets. Assertion A: one particular solution of d y by d x equals e to the x plus y can be e to the x plus e to the minus y equals minus 2. Reason R: e to the x plus e to the minus y equals C is the general solution. Three seconds."
+    },
+    "math-q-18bb5ac995ab993503e1.reveal": {
+      "text": "Answer: Option D, Assertion A is false, but Reason R is true."
+    },
+    "math-q-18bb5ac995ab993503e1.beat.0": {
+      "text": "First verify Reason R. Separating variables gives e to the minus y d y equals e to the x d x, integrating to e to the x plus e to the minus y equals C. So Reason R is true."
+    },
+    "math-q-18bb5ac995ab993503e1.beat.1": {
+      "text": "Now check Assertion A. For all real x and y, both e to the x and e to the minus y are strictly positive, so their sum is strictly greater than zero."
+    },
+    "math-q-18bb5ac995ab993503e1.beat.2": {
+      "text": "Therefore e to the x plus e to the minus y can never equal minus 2. Assertion A is false and Reason R is true, Option D."
+    },
+    "math-q-18bb5ac995ab993503e1.beat.3": {
+      "text": "Exam trap, a valid particular solution must actually hold for real values of x and y, so you cannot pick C equals minus 2 for a strictly positive expression."
+    },
+    "outro": {
+      "text": "That wraps up all sixty one unique Differential Equations MCQs across one hundred and four board paper occurrences from twenty twenty three to twenty twenty six. Remember to expand outer derivatives first, check domain signs inside integrating factors, and flip to d x by d y whenever x appears linearly. Subscribe to The Last Bench, and see you in Part Two for two-mark questions."
+    }
+  }
+}

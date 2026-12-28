@@ -1,0 +1,143 @@
+{
+  "notes": [
+    "English regions are necessary because the official 2026 65/3/3 paper interleaves Hindi and English within individual physical pages.",
+    "Region coordinates use the original PDF points. Original source files remain unchanged."
+  ],
+  "english_page_regions": {
+    "2026-65-3-1-questions": [
+      {"page": 3, "top": 0, "bottom": 660},
+      {"page": 5, "top": 0, "bottom": 660},
+      {"page": 7, "top": 0, "bottom": 660},
+      {"page": 9, "top": 0, "bottom": 660},
+      {"page": 10, "top": 0, "bottom": 110},
+      {"page": 11, "top": 137, "bottom": 660},
+      {"page": 12, "top": 0, "bottom": 145},
+      {"page": 13, "top": 200, "bottom": 660},
+      {"page": 14, "top": 0, "bottom": 225},
+      {"page": 15, "top": 309, "bottom": 660},
+      {"page": 16, "top": 0, "bottom": 315},
+      {"page": 17, "top": 385, "bottom": 660},
+      {"page": 18, "top": 0, "bottom": 385},
+      {"page": 19, "top": 389, "bottom": 660},
+      {"page": 20, "top": 0, "bottom": 400},
+      {"page": 21, "top": 440, "bottom": 660},
+      {"page": 22, "top": 0, "bottom": 455},
+      {"page": 23, "top": 433, "bottom": 660},
+      {"page": 24, "top": 0, "bottom": 660}
+    ],
+    "2026-65-3-2-questions": [
+      {"page": 3, "top": 0, "bottom": 660},
+      {"page": 5, "top": 0, "bottom": 660},
+      {"page": 7, "top": 0, "bottom": 660},
+      {"page": 9, "top": 109, "bottom": 660},
+      {"page": 10, "top": 0, "bottom": 109},
+      {"page": 11, "top": 120, "bottom": 660},
+      {"page": 12, "top": 0, "bottom": 130},
+      {"page": 13, "top": 117, "bottom": 660},
+      {"page": 14, "top": 0, "bottom": 80},
+      {"page": 15, "top": 120, "bottom": 660},
+      {"page": 16, "top": 0, "bottom": 116},
+      {"page": 17, "top": 138, "bottom": 660},
+      {"page": 18, "top": 0, "bottom": 138},
+      {"page": 19, "top": 117, "bottom": 660},
+      {"page": 20, "top": 0, "bottom": 125},
+      {"page": 21, "top": 129, "bottom": 660},
+      {"page": 22, "top": 0, "bottom": 154},
+      {"page": 23, "top": 146, "bottom": 660},
+      {"page": 24, "top": 0, "bottom": 660}
+    ],
+    "2026-65-3-3-questions": [
+      {"page": 3, "top": 0, "bottom": 660},
+      {"page": 5, "top": 0, "bottom": 660},
+      {"page": 7, "top": 0, "bottom": 660},
+      {"page": 8, "top": 0, "bottom": 150},
+      {"page": 9, "top": 160, "bottom": 660},
+      {"page": 10, "top": 0, "bottom": 158},
+      {"page": 11, "top": 186, "bottom": 660},
+      {"page": 12, "top": 0, "bottom": 188},
+      {"page": 13, "top": 181, "bottom": 660},
+      {"page": 14, "top": 0, "bottom": 207},
+      {"page": 15, "top": 205, "bottom": 660},
+      {"page": 16, "top": 0, "bottom": 202},
+      {"page": 17, "top": 290, "bottom": 660},
+      {"page": 18, "top": 0, "bottom": 301},
+      {"page": 19, "top": 288, "bottom": 660},
+      {"page": 20, "top": 0, "bottom": 285},
+      {"page": 22, "top": 0, "bottom": 660},
+      {"page": 24, "top": 0, "bottom": 660}
+    ]
+  },
+  "question_recoveries": {
+    "math-2023-65-2-2-q38": {
+      "method": "same_paper_official_marking_key_reprinted_prompt",
+      "reason": "The byte-identical official question PDF has an unreadable compressed stream on English page 23. Its own marking key reprints the complete English question and diagram before the Ans label."
+    }
+  },
+  "anchor_overrides": {
+    "2022-65-5-1-questions": [
+      {"number": 1, "page": 3, "x": 50.37, "y": 376.82, "label": "1. (OCR read i; source reviewed)"}
+    ],
+    "2023-65-2-3-questions": [
+      {"number": 33, "page": 17, "x": 72.98, "y": 262.47, "label": "33. (OCR read 38; source reviewed)"}
+    ],
+    "2024-65-5-1-questions": [
+      {"number": 11, "page": 7, "x": 47.1, "y": 623.12, "label": "11 (OCR lost punctuation)"}
+    ],
+    "2025-65-1-1-questions": [
+      {"number": 32, "page": 17, "x": 64.8, "y": 540.65, "label": "32. (OCR read 382; source reviewed)"}
+    ],
+    "2025-65-1-1-answers": [
+      {"number": 28, "page": 11, "x": 42.84, "y": 568.5, "label": "28 (source prints Ans in question-label cell; matching integral prompts reviewed)"}
+    ],
+    "2025-65-1-2-questions": [
+      {"number": 37, "page": 21, "x": 64.8, "y": 313, "label": "37. (source number and diagram reviewed)"}
+    ],
+    "2025-65-1-2-answers": [
+      {"number": 5, "page": 4, "x": 43.68, "y": 54.5, "label": "Q5. (source table reviewed)"},
+      {"number": 6, "page": 4, "x": 43.68, "y": 551, "label": "Q6. (source table reviewed)"}
+    ],
+    "2025-65-1-3-answers": [
+      {"number": 4, "page": 4, "x": 43.68, "y": 57.5, "label": "Q4. (source table reviewed)"},
+      {"number": 5, "page": 4, "x": 43.68, "y": 232, "label": "Q5. (source table reviewed)"},
+      {"number": 6, "page": 4, "x": 43.68, "y": 503, "label": "Q6. (source table reviewed)"},
+      {"number": 14, "page": 6, "x": 41.21, "y": 176.63, "label": "Q14. (OCR read Ql4; source reviewed)"}
+    ],
+    "2025-65-2-2-questions": [
+      {"number": 3, "page": 5, "x": 64.8, "y": 441, "label": "3. (source number reviewed)"},
+      {"number": 37, "page": 21, "x": 64.8, "y": 442, "label": "37. (source number and diagram reviewed)"}
+    ],
+    "2025-65-2-3-questions": [
+      {"number": 38, "page": 23, "x": 64.8, "y": 98, "label": "38. (source number and diagram reviewed)"}
+    ],
+    "2025-65-5-1-questions": [
+      {"number": 7, "page": 5, "x": 35.67, "y": 531.49, "label": "7. (source reviewed)"}
+    ],
+    "2025-65-6-1-questions": [
+      {"number": 37, "page": 21, "x": 35.67, "y": 404, "label": "37. (source number and diagram reviewed)"}
+    ],
+    "2025-65-6-1-answers": [
+      {"number": 14, "page": 6, "x": 43.18, "y": 79, "label": "14. (OCR lost leading 1)"}
+    ],
+    "2025-65-7-1-questions": [
+      {"number": 13, "page": 7, "x": 36, "y": 445.75, "label": "13. (OCR read 18; source reviewed)"}
+    ]
+  },
+  "chapter_overrides": {},
+  "sanity_samples": [
+    {
+      "question_id": "math-2026-65-1-1-q07",
+      "expected_correct_options": ["A"],
+      "check": "For f=x^3-12x on [0,3], compare f(0)=0, f(2)=-16 and f(3)=-9. The minimum -16 matches official option A."
+    },
+    {
+      "question_id": "math-2026-65-1-1-q10",
+      "expected_correct_options": ["C"],
+      "check": "The geometric area for y=x|x| from -1 to 1 is integral(|x|^2)=2/3, not the zero signed integral. This matches official option C."
+    },
+    {
+      "question_id": "math-2026-65-1-1-q11",
+      "expected_correct_options": ["C"],
+      "check": "Divide R dx/dy+Px=Q by R. The linear-equation integrating factor is exp(integral(P/R)dy), matching official option C."
+    }
+  ]
+}

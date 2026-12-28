@@ -1,0 +1,1404 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 15 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E', 'N C E R T').",
+      "Read calculus notation naturally in spoken form ('integral of', 'd x', 'e to the x', 'sin inverse', 'log of x').",
+      "Cue the student to scan options during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; never use Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', 'dx', 'log x') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench. Class Twelve Maths, Chapter Seven: Integrals. In Part One, we solve all seventy five unique board MCQs and Assertion Reason questions from twenty twenty three to twenty twenty six, covering all one hundred and nine paper occurrences, fast, visual, and exam ready.",
+      "voice_note": "Upbeat, confident opener."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: 74 single correct board MCQs, covering 106 paper occurrences. We move step by step from standard forms and substitutions, through trigonometric identities and definite integrals, to King's property, modulus traps, and four cross chapter items from the board bank. Lock your answer on the three second timer."
+    },
+    "math-q-0fa1092acb5257a7e506.prompt": {
+      "text": "Question one, twenty twenty three paper. If d by d x of f of x equals log x, then what is f of x? Three seconds."
+    },
+    "math-q-0fa1092acb5257a7e506.reveal": {
+      "text": "Answer: Option B, x times log x minus 1 plus C."
+    },
+    "math-q-0fa1092acb5257a7e506.beat.0": {
+      "text": "Integrating both sides gives f of x equals integral of log x times 1 d x."
+    },
+    "math-q-0fa1092acb5257a7e506.beat.1": {
+      "text": "By parts, choose u as log x and d v as d x, leaving integral of x times 1 by x."
+    },
+    "math-q-0fa1092acb5257a7e506.beat.2": {
+      "text": "That simplifies to x log x minus x plus C, or x times log x minus 1 plus C, Option B."
+    },
+    "math-q-0fa1092acb5257a7e506.beat.3": {
+      "text": "Exam trap, Option D, 1 by x, is the derivative of log x. The integral of log x is always x times log x minus 1."
+    },
+    "math-q-55efab48f84f830e5c32.prompt": {
+      "text": "Question two, twenty twenty three paper, two sets. If d by d x of f of x equals a x plus b and f of 0 is 0, find f of x. Three seconds."
+    },
+    "math-q-55efab48f84f830e5c32.reveal": {
+      "text": "Answer: Option B, a x squared by 2 plus b x."
+    },
+    "math-q-55efab48f84f830e5c32.beat.0": {
+      "text": "Integrate a x plus b to get a x squared by 2 plus b x plus constant c."
+    },
+    "math-q-55efab48f84f830e5c32.beat.1": {
+      "text": "Plug in x equals 0. Since f of 0 is 0, the constant c becomes 0."
+    },
+    "math-q-55efab48f84f830e5c32.beat.2": {
+      "text": "So f of x equals a x squared by 2 plus b x, Option B."
+    },
+    "math-q-55efab48f84f830e5c32.beat.3": {
+      "text": "Exam trap, Option C still carries plus c. Always use the given f of 0 equals 0 condition to eliminate c."
+    },
+    "math-q-de65331cb2a4b4a43f60.prompt": {
+      "text": "Question three, twenty twenty five paper, two sets. Given f prime of x equals 3 times x squared plus 2 x minus 4 by x cubed plus 5, with f of 1 equals 0, find f of x. Three seconds."
+    },
+    "math-q-de65331cb2a4b4a43f60.reveal": {
+      "text": "Answer: Option B, x cubed plus 3 x squared plus 2 by x squared plus 5 x minus 11."
+    },
+    "math-q-de65331cb2a4b4a43f60.beat.0": {
+      "text": "Expand f prime of x as 3 x squared plus 6 x minus 4 x to the minus 3 plus 5."
+    },
+    "math-q-de65331cb2a4b4a43f60.beat.1": {
+      "text": "Integrating term by term gives x cubed plus 3 x squared plus 2 by x squared plus 5 x plus C."
+    },
+    "math-q-de65331cb2a4b4a43f60.beat.2": {
+      "text": "At x equals 1, 1 plus 3 plus 2 plus 5 plus C is 0, so C is minus 11, Option B."
+    },
+    "math-q-de65331cb2a4b4a43f60.beat.3": {
+      "text": "Exam trick, watch the double negative on minus 4 x to the minus 3. Dividing by minus 2 makes it plus 2 by x squared, not minus."
+    },
+    "math-q-7ed8abbd8500cb5709f0.prompt": {
+      "text": "Question four, twenty twenty three paper, all three sets. Evaluate integral of 2 to the power x plus 2 d x. Three seconds."
+    },
+    "math-q-7ed8abbd8500cb5709f0.reveal": {
+      "text": "Answer: Option C, 2 to the power x plus 2 over log 2 plus C."
+    },
+    "math-q-7ed8abbd8500cb5709f0.beat.0": {
+      "text": "Recall the standard formula: integral of a to the u d u is a to the u divided by log a plus C."
+    },
+    "math-q-7ed8abbd8500cb5709f0.beat.1": {
+      "text": "Put u equals x plus 2 and a equals 2. Since d u equals d x, we get 2 to the x plus 2 over log 2 plus C."
+    },
+    "math-q-7ed8abbd8500cb5709f0.beat.2": {
+      "text": "Option D only has 2 times 2 to the x, which is 2 to the x plus 1. So Option C is exact."
+    },
+    "math-q-7ed8abbd8500cb5709f0.beat.3": {
+      "text": "Exam trap, differentiation multiplies by log 2, while integration divides by log 2. And 2 times 2 to the x is 2 to the x plus 1, not x plus 2."
+    },
+    "math-q-e3af958cd0fcfb812552.prompt": {
+      "text": "Question five, twenty twenty three paper, all three sets. Evaluate integral of e to the power 5 log x d x. Three seconds."
+    },
+    "math-q-e3af958cd0fcfb812552.reveal": {
+      "text": "Answer: Option B, x to the 6 by 6 plus C."
+    },
+    "math-q-e3af958cd0fcfb812552.beat.0": {
+      "text": "Use the log power rule: 5 log x is log of x to the fifth, so e to the 5 log x simplifies to x to the fifth."
+    },
+    "math-q-e3af958cd0fcfb812552.beat.1": {
+      "text": "Now integrate x to the fifth using the power rule to get x to the sixth by 6 plus C."
+    },
+    "math-q-e3af958cd0fcfb812552.beat.2": {
+      "text": "That directly matches Option B."
+    },
+    "math-q-e3af958cd0fcfb812552.beat.3": {
+      "text": "Exam trick, always turn e to the k log x into x to the k immediately. Don't pick Option C, 5 x to the fourth is the derivative of x to the fifth."
+    },
+    "math-q-2dbfb350e2d4257ebf2e.prompt": {
+      "text": "Question six, twenty twenty five paper, all three sets. Integrate e to the 9 log x minus e to the 8 log x over e to the 6 log x minus e to the 5 log x. Three seconds."
+    },
+    "math-q-2dbfb350e2d4257ebf2e.reveal": {
+      "text": "Answer: Option C, x to the fourth by 4 plus C."
+    },
+    "math-q-2dbfb350e2d4257ebf2e.beat.0": {
+      "text": "Convert each e to the k log x into x to the k, giving x to the 9 minus x to the 8 over x to the 6 minus x to the 5."
+    },
+    "math-q-2dbfb350e2d4257ebf2e.beat.1": {
+      "text": "Factor x to the 8 on top and x to the 5 below. The x minus 1 cancels cleanly, leaving x cubed."
+    },
+    "math-q-2dbfb350e2d4257ebf2e.beat.2": {
+      "text": "Integrate x cubed to get x to the fourth by 4 plus C, Option C."
+    },
+    "math-q-2dbfb350e2d4257ebf2e.beat.3": {
+      "text": "Exam trick, once you see matching gaps of 1 in top and bottom, subtract the leading exponents, 9 minus 6 gives x cubed, whose integral is x to the 4 by 4."
+    },
+    "math-q-8ab522b6843492096bd7.prompt": {
+      "text": "Question seven, twenty twenty five paper. If integral of e to the minus 3 log x d x equals f of x plus C, find f of x. Three seconds."
+    },
+    "math-q-8ab522b6843492096bd7.reveal": {
+      "text": "Answer: Option C, minus 1 over 2 x squared."
+    },
+    "math-q-8ab522b6843492096bd7.beat.0": {
+      "text": "Rewrite e to the minus 3 log x as x to the minus 3."
+    },
+    "math-q-8ab522b6843492096bd7.beat.1": {
+      "text": "Add 1 to the exponent minus 3 to get x to the minus 2 divided by minus 2."
+    },
+    "math-q-8ab522b6843492096bd7.beat.2": {
+      "text": "That gives f of x equals minus 1 over 2 x squared, Option C."
+    },
+    "math-q-8ab522b6843492096bd7.beat.3": {
+      "text": "Exam trap, for negative exponents, minus 3 plus 1 is minus 2, not minus 4. Option D is the derivative-direction mistake."
+    },
+    "math-q-3e1dd77a09c8624d76a9.prompt": {
+      "text": "Question eight, twenty twenty five paper, all three sets. Evaluate integral of x plus 5 over x plus 6 squared times e to the x d x. Three seconds."
+    },
+    "math-q-3e1dd77a09c8624d76a9.reveal": {
+      "text": "Answer: Option C, e to the x over x plus 6 plus C."
+    },
+    "math-q-3e1dd77a09c8624d76a9.beat.0": {
+      "text": "Rewrite x plus 5 as x plus 6 minus 1, splitting the fraction into 1 by x plus 6 minus 1 by x plus 6 squared."
+    },
+    "math-q-3e1dd77a09c8624d76a9.beat.1": {
+      "text": "Let f of x be 1 over x plus 6. Its derivative f prime is minus 1 over x plus 6 squared, an exact match."
+    },
+    "math-q-3e1dd77a09c8624d76a9.beat.2": {
+      "text": "By the e to the x times f plus f prime rule, the integral is e to the x over x plus 6 plus C, Option C."
+    },
+    "math-q-3e1dd77a09c8624d76a9.beat.3": {
+      "text": "Exam trick, whenever you see e to the x times x plus a minus 1 over x plus a squared, the answer is instantly e to the x over x plus a."
+    },
+    "math-q-0eba56fd02a638b2a160.prompt": {
+      "text": "Question nine, twenty twenty five paper. Evaluate integral of e to the x times cos x minus sin x d x. Three seconds."
+    },
+    "math-q-0eba56fd02a638b2a160.reveal": {
+      "text": "Answer: Option D, e to the x cos x plus C."
+    },
+    "math-q-0eba56fd02a638b2a160.beat.0": {
+      "text": "Set f of x equal to cos x. Then f prime of x is minus sin x."
+    },
+    "math-q-0eba56fd02a638b2a160.beat.1": {
+      "text": "So e to the x times cos x minus sin x matches e to the x times f plus f prime."
+    },
+    "math-q-0eba56fd02a638b2a160.beat.2": {
+      "text": "Therefore the integral is e to the x cos x plus C, Option D."
+    },
+    "math-q-0eba56fd02a638b2a160.beat.3": {
+      "text": "Exam trap, many students pick e to the x sin x, but its derivative has a plus sign. The term with the plus sign in front is f of x, which is cos x."
+    },
+    "math-q-918428e9cb0fbc3b132b.prompt": {
+      "text": "Question ten, twenty twenty three paper. Evaluate integral of e to the minus x times x plus 1 over x squared d x. Three seconds."
+    },
+    "math-q-918428e9cb0fbc3b132b.reveal": {
+      "text": "Answer: Option D, minus e to the minus x over x plus C."
+    },
+    "math-q-918428e9cb0fbc3b132b.beat.0": {
+      "text": "Split the fraction as 1 by x plus 1 by x squared, multiplied by e to the minus x."
+    },
+    "math-q-918428e9cb0fbc3b132b.beat.1": {
+      "text": "Substitute t equals minus x. Because d x is minus d t and 1 by x is minus 1 by t, the expression becomes e to the t times 1 by t minus 1 by t squared."
+    },
+    "math-q-918428e9cb0fbc3b132b.beat.2": {
+      "text": "That integrates to e to the t over t, which back-substitutes to minus e to the minus x over x plus C, Option D."
+    },
+    "math-q-918428e9cb0fbc3b132b.beat.3": {
+      "text": "Exam trap, for e to the minus x, always differentiate Option A versus Option D to check the sign. Only minus e to the minus x over x gives plus signs inside."
+    },
+    "math-q-89dc055f1502821b6bd9.prompt": {
+      "text": "Question eleven, twenty twenty five paper, all three sets. If integral of 2 to the power 1 by x over x squared d x equals k times 2 to the 1 by x plus C, find k. Three seconds."
+    },
+    "math-q-89dc055f1502821b6bd9.reveal": {
+      "text": "Answer: Option A, minus 1 over log 2."
+    },
+    "math-q-89dc055f1502821b6bd9.beat.0": {
+      "text": "Substitute t equals 1 by x. Then d t is minus 1 by x squared d x, so d x by x squared becomes minus d t."
+    },
+    "math-q-89dc055f1502821b6bd9.beat.1": {
+      "text": "Integrate minus 2 to the t to get minus 2 to the t over log 2, which is minus 1 by log 2 times 2 to the 1 by x."
+    },
+    "math-q-89dc055f1502821b6bd9.beat.2": {
+      "text": "Comparing coefficients gives k equals minus 1 over log 2, Option A."
+    },
+    "math-q-89dc055f1502821b6bd9.beat.3": {
+      "text": "Exam trick, combine two quick checks: derivative of 1 by x gives a minus sign, and integrating base 2 divides by log 2, giving minus 1 over log 2."
+    },
+    "math-q-1bca5e60980bb45ebdaf.prompt": {
+      "text": "Question twelve, twenty twenty six paper, all three sets. If integral of 3 a x over b squared plus c squared x squared d x equals A log of b squared plus c squared x squared plus K, find A. Three seconds."
+    },
+    "math-q-1bca5e60980bb45ebdaf.reveal": {
+      "text": "Answer: Option D, 3 a over 2 c squared."
+    },
+    "math-q-1bca5e60980bb45ebdaf.beat.0": {
+      "text": "Substitute t equals b squared plus c squared x squared. Differentiating gives d t equals 2 c squared x d x."
+    },
+    "math-q-1bca5e60980bb45ebdaf.beat.1": {
+      "text": "The integral becomes 3 a over 2 c squared times integral of d t by t, which gives 3 a over 2 c squared log of t."
+    },
+    "math-q-1bca5e60980bb45ebdaf.beat.2": {
+      "text": "Comparing with the given form, A equals 3 a over 2 c squared, Option D."
+    },
+    "math-q-1bca5e60980bb45ebdaf.beat.3": {
+      "text": "Exam trick, the constant b squared disappears when differentiating the denominator, so A cannot contain b squared at all, instantly eliminating B and C."
+    },
+    "math-q-f36d7c78fc4d6f18c3cf.prompt": {
+      "text": "Question thirteen, twenty twenty four paper. Evaluate integral of 1 over x times log x whole squared d x. Three seconds."
+    },
+    "math-q-f36d7c78fc4d6f18c3cf.reveal": {
+      "text": "Answer: Option B, minus 1 over log x plus c."
+    },
+    "math-q-f36d7c78fc4d6f18c3cf.beat.0": {
+      "text": "Let t equal log x. Then d t is 1 by x d x."
+    },
+    "math-q-f36d7c78fc4d6f18c3cf.beat.1": {
+      "text": "The integral becomes integral of t to the minus 2 d t, which is minus 1 over t plus c."
+    },
+    "math-q-f36d7c78fc4d6f18c3cf.beat.2": {
+      "text": "Back-substitute t equals log x to get minus 1 over log x plus c, Option B."
+    },
+    "math-q-f36d7c78fc4d6f18c3cf.beat.3": {
+      "text": "Exam trap, only 1 by t integrates to log t. For 1 by t squared, use the power rule to get minus 1 by t, so Option B."
+    },
+    "math-q-3d7436f4738ce9eb8831.prompt": {
+      "text": "Question fourteen, twenty twenty five paper. Evaluate integral of a to the x over square root of 1 minus a to the 2 x d x. Three seconds."
+    },
+    "math-q-3d7436f4738ce9eb8831.reveal": {
+      "text": "Answer: Option A, sin inverse of a to the x divided by log a plus C."
+    },
+    "math-q-3d7436f4738ce9eb8831.beat.0": {
+      "text": "Write a to the 2 x as a to the x whole squared, and let t equal a to the x."
+    },
+    "math-q-3d7436f4738ce9eb8831.beat.1": {
+      "text": "Then d t equals a to the x log a d x, so a to the x d x equals d t over log a."
+    },
+    "math-q-3d7436f4738ce9eb8831.beat.2": {
+      "text": "Integrating 1 over root 1 minus t squared gives sin inverse t, so sin inverse of a to the x over log a plus C, Option A."
+    },
+    "math-q-3d7436f4738ce9eb8831.beat.3": {
+      "text": "Exam trick, since the integrand is positive, the answer is plus sin inverse a to the x over log a, not plus cos inverse."
+    },
+    "math-q-250736225cc808abf55b.prompt": {
+      "text": "Question fifteen, twenty twenty five paper. Evaluate integral of e to the x over square root of 4 minus e to the 2 x d x. Three seconds."
+    },
+    "math-q-250736225cc808abf55b.reveal": {
+      "text": "Answer: Option D, sin inverse of e to the x by 2 plus C."
+    },
+    "math-q-250736225cc808abf55b.beat.0": {
+      "text": "Let t equal e to the x, so d t equals e to the x d x and e to the 2 x is t squared."
+    },
+    "math-q-250736225cc808abf55b.beat.1": {
+      "text": "With a equals 2, integral of d t over root a squared minus t squared is sin inverse of t by a, with no 1 by a factor outside."
+    },
+    "math-q-250736225cc808abf55b.beat.2": {
+      "text": "Substitute t back to get sin inverse of e to the x by 2 plus C, Option D."
+    },
+    "math-q-250736225cc808abf55b.beat.3": {
+      "text": "Exam trap, tan inverse has a 1 by a in front, whereas sin inverse of x by a has no 1 by a in front. That eliminates Option B immediately."
+    },
+    "math-q-b48fb2af0dff05abc89d.prompt": {
+      "text": "Question sixteen, twenty twenty four paper. Evaluate integral of d x over square root of 9 minus 4 x squared. Three seconds."
+    },
+    "math-q-b48fb2af0dff05abc89d.reveal": {
+      "text": "Answer: Option B, one half sin inverse of 2 x by 3 plus c."
+    },
+    "math-q-b48fb2af0dff05abc89d.beat.0": {
+      "text": "Factor 4 out of the square root as 2, leaving root 9 by 4 minus x squared."
+    },
+    "math-q-b48fb2af0dff05abc89d.beat.1": {
+      "text": "Using a equals 3 by 2 gives one half sin inverse of x over 3 by 2 plus c."
+    },
+    "math-q-b48fb2af0dff05abc89d.beat.2": {
+      "text": "Simplifying the fraction inside gives one half sin inverse of 2 x by 3 plus c, Option B."
+    },
+    "math-q-b48fb2af0dff05abc89d.beat.3": {
+      "text": "Exam trick, inside sin inverse of 2 x by 3, only divide outside by 2, the coefficient of x. Never multiply by 3 to get 1 by 6."
+    },
+    "math-q-61357cf6894daf340186.prompt": {
+      "text": "Question seventeen, twenty twenty six paper, all three sets. Evaluate integral of d x over square root of 25 minus 16 x squared. Three seconds."
+    },
+    "math-q-61357cf6894daf340186.reveal": {
+      "text": "Answer: Option C, one fourth sin inverse of 4 x by 5 plus C."
+    },
+    "math-q-61357cf6894daf340186.beat.0": {
+      "text": "Rewrite 25 minus 16 x squared as 5 squared minus 4 x whole squared."
+    },
+    "math-q-61357cf6894daf340186.beat.1": {
+      "text": "With t equals 4 x, d x is d t by 4, giving one fourth sin inverse of t by 5 plus C."
+    },
+    "math-q-61357cf6894daf340186.beat.2": {
+      "text": "Substitute back t equals 4 x to get one fourth sin inverse of 4 x by 5 plus C, Option C."
+    },
+    "math-q-61357cf6894daf340186.beat.3": {
+      "text": "Exam trap, Option D puts 1 by 16 outside instead of taking the square root of 16. Always pull out square root of 16, which is 4."
+    },
+    "math-q-605fc658e6690cec75f5.prompt": {
+      "text": "Question eighteen, twenty twenty six paper. Evaluate integral of d x over square root of e to the minus 2 x minus 1. Three seconds."
+    },
+    "math-q-605fc658e6690cec75f5.reveal": {
+      "text": "Answer: Option C, sin inverse of e to the x plus C."
+    },
+    "math-q-605fc658e6690cec75f5.beat.0": {
+      "text": "Factor e to the minus 2 x out of the square root to get e to the minus x times root 1 minus e to the 2 x."
+    },
+    "math-q-605fc658e6690cec75f5.beat.1": {
+      "text": "Moving e to the minus x to the numerator makes it e to the x d x over root 1 minus e to the x squared."
+    },
+    "math-q-605fc658e6690cec75f5.beat.2": {
+      "text": "Put t equals e to the x to get sin inverse of e to the x plus C, Option C."
+    },
+    "math-q-605fc658e6690cec75f5.beat.3": {
+      "text": "Exam trap, Option B treats e to the minus x as if its derivative were 1. Always multiply top and bottom by e to the x first."
+    },
+    "math-q-d516a2619c4e8181ad84.prompt": {
+      "text": "Question nineteen, twenty twenty six paper. Evaluate integral of d x over 2 to the x plus 2 to the minus x. Three seconds."
+    },
+    "math-q-d516a2619c4e8181ad84.reveal": {
+      "text": "Answer: Option C, tan inverse of 2 to the x divided by log 2 plus C."
+    },
+    "math-q-d516a2619c4e8181ad84.beat.0": {
+      "text": "Multiply numerator and denominator by 2 to the x, turning the denominator into 2 to the x squared plus 1."
+    },
+    "math-q-d516a2619c4e8181ad84.beat.1": {
+      "text": "Let t equal 2 to the x, so 2 to the x d x becomes d t divided by log 2."
+    },
+    "math-q-d516a2619c4e8181ad84.beat.2": {
+      "text": "Integrating 1 over t squared plus 1 gives tan inverse of 2 to the x over log 2 plus C, Option C."
+    },
+    "math-q-d516a2619c4e8181ad84.beat.3": {
+      "text": "Exam trick, just like e to the x gives tan inverse of e to the x, base 2 gives tan inverse of 2 to the x, divided by log 2."
+    },
+    "math-q-d5a38b6ffc74ff134de6.prompt": {
+      "text": "Question twenty, twenty twenty five paper. Evaluate integral of e to the minus x over 16 plus 9 e to the minus 2 x d x. Three seconds."
+    },
+    "math-q-d5a38b6ffc74ff134de6.reveal": {
+      "text": "Answer: Option B, minus 1 by 12 tan inverse of 3 e to the minus x by 4 plus C."
+    },
+    "math-q-d5a38b6ffc74ff134de6.beat.0": {
+      "text": "Rewrite 16 plus 9 e to the minus 2 x as 4 squared plus 3 e to the minus x whole squared."
+    },
+    "math-q-d5a38b6ffc74ff134de6.beat.1": {
+      "text": "Let t equal 3 e to the minus x, so e to the minus x d x is minus d t by 3."
+    },
+    "math-q-d5a38b6ffc74ff134de6.beat.2": {
+      "text": "Multiply minus 1 by 3 by 1 by 4 from the tan inverse formula to get minus 1 by 12 tan inverse of 3 e to the minus x by 4, Option B."
+    },
+    "math-q-d5a38b6ffc74ff134de6.beat.3": {
+      "text": "Exam trap, Option C has the exact same 1 by 12 and angle, just missing the minus sign from differentiating e to the minus x."
+    },
+    "math-q-2f6f2488ae76a297390b.prompt": {
+      "text": "Question twenty one, twenty twenty six paper. Evaluate integral of cos x over square root of sin squared x plus 1 d x. Three seconds."
+    },
+    "math-q-2f6f2488ae76a297390b.reveal": {
+      "text": "Answer: Option C, log of sin x plus square root of 1 plus sin squared x plus C."
+    },
+    "math-q-2f6f2488ae76a297390b.beat.0": {
+      "text": "Substitute t equals sin x, so cos x d x becomes d t."
+    },
+    "math-q-2f6f2488ae76a297390b.beat.1": {
+      "text": "This gives the standard integral of d t over root t squared plus 1, which is log of t plus root t squared plus 1."
+    },
+    "math-q-2f6f2488ae76a297390b.beat.2": {
+      "text": "Back-substitute t equals sin x to get log of sin x plus root 1 plus sin squared x plus C, Option C."
+    },
+    "math-q-2f6f2488ae76a297390b.beat.3": {
+      "text": "Exam trap, Option A is for 1 plus t squared without a square root. With the square root on t squared plus 1, it is always log of t plus the root."
+    },
+    "math-q-bdb77ecb62f650403119.prompt": {
+      "text": "Question twenty two, twenty twenty three paper. Find the primitive of 2 over 1 plus cos 2 x. Three seconds."
+    },
+    "math-q-bdb77ecb62f650403119.reveal": {
+      "text": "Answer: Option C, tan x."
+    },
+    "math-q-bdb77ecb62f650403119.beat.0": {
+      "text": "Use the half-angle identity: 1 plus cos 2 x equals 2 cos squared x."
+    },
+    "math-q-bdb77ecb62f650403119.beat.1": {
+      "text": "Cancelling the twos leaves 1 over cos squared x, which is sec squared x."
+    },
+    "math-q-bdb77ecb62f650403119.beat.2": {
+      "text": "Since the integral of sec squared x is tan x, the primitive is tan x, Option C."
+    },
+    "math-q-bdb77ecb62f650403119.beat.3": {
+      "text": "Exam trap, sec squared x in Option A is just the simplified function, and Option B is its derivative. Primitive always means antiderivative, so integrate to tan x."
+    },
+    "math-q-bc2830f40307cc247215.prompt": {
+      "text": "Question twenty three, twenty twenty three paper. Evaluate integral of 1 plus tan x over 1 minus tan x d x. Three seconds."
+    },
+    "math-q-bc2830f40307cc247215.reveal": {
+      "text": "Answer: Option C, log of sec pi by 4 plus x plus C."
+    },
+    "math-q-bc2830f40307cc247215.beat.0": {
+      "text": "Recognize 1 plus tan x over 1 minus tan x as the tangent addition formula tan of pi by 4 plus x."
+    },
+    "math-q-bc2830f40307cc247215.beat.1": {
+      "text": "Recall integral of tan u is log of sec u plus C."
+    },
+    "math-q-bc2830f40307cc247215.beat.2": {
+      "text": "So the answer is log of sec pi by 4 plus x plus C, Option C."
+    },
+    "math-q-bc2830f40307cc247215.beat.3": {
+      "text": "Exam trick, the sign in the numerator tells you the angle: plus on top means pi by 4 plus x, and integrating tan gives log sec."
+    },
+    "math-q-9a84139b8e06c1ae00bf.prompt": {
+      "text": "Question twenty four, twenty twenty three paper, all three sets. Evaluate integral of sec x over sec x minus tan x d x. Three seconds."
+    },
+    "math-q-9a84139b8e06c1ae00bf.reveal": {
+      "text": "Answer: Option B, sec x plus tan x plus c."
+    },
+    "math-q-9a84139b8e06c1ae00bf.beat.0": {
+      "text": "Multiply numerator and denominator by sec x plus tan x. Since sec squared minus tan squared is 1, the denominator vanishes."
+    },
+    "math-q-9a84139b8e06c1ae00bf.beat.1": {
+      "text": "We are left with integral of sec squared x plus sec x tan x."
+    },
+    "math-q-9a84139b8e06c1ae00bf.beat.2": {
+      "text": "That integrates directly to tan x plus sec x plus c, Option B."
+    },
+    "math-q-9a84139b8e06c1ae00bf.beat.3": {
+      "text": "Exam trick, multiplying by the conjugate sec x plus tan x clears the denominator to 1, and both resulting terms integrate straight back to sec x plus tan x."
+    },
+    "math-q-cc49c21600f8e45b0124.prompt": {
+      "text": "Question twenty five, twenty twenty six paper. Evaluate integral of d x over sec x plus tan x. Three seconds."
+    },
+    "math-q-cc49c21600f8e45b0124.reveal": {
+      "text": "Answer: Option D, log of 1 plus sin x plus C."
+    },
+    "math-q-cc49c21600f8e45b0124.beat.0": {
+      "text": "Convert sec x and tan x into sines and cosines. That flips the integrand straight into cos x over 1 plus sin x."
+    },
+    "math-q-cc49c21600f8e45b0124.beat.1": {
+      "text": "Notice cos x is the exact derivative of 1 plus sin x."
+    },
+    "math-q-cc49c21600f8e45b0124.beat.2": {
+      "text": "So the integral is log of 1 plus sin x plus C, Option D."
+    },
+    "math-q-cc49c21600f8e45b0124.beat.3": {
+      "text": "Exam trap, Option A is just the integral of sec x alone. Rewriting in sin and cos gives cos x over 1 plus sin x in two seconds, revealing Option D."
+    },
+    "math-q-48f52fff5b9ff0a754ec.prompt": {
+      "text": "Question twenty six, twenty twenty six paper. Evaluate integral of d x over 1 plus cos x. Three seconds."
+    },
+    "math-q-48f52fff5b9ff0a754ec.reveal": {
+      "text": "Answer: Option D, tan of x by 2 plus C."
+    },
+    "math-q-48f52fff5b9ff0a754ec.beat.0": {
+      "text": "Use the half-angle identity: 1 plus cos x equals 2 cos squared of x by 2."
+    },
+    "math-q-48f52fff5b9ff0a754ec.beat.1": {
+      "text": "So the integral becomes one half integral of sec squared of x by 2 d x."
+    },
+    "math-q-48f52fff5b9ff0a754ec.beat.2": {
+      "text": "Integrating sec squared of x by 2 divides by one half, which cancels the outer one half and leaves tan of x by 2 plus C, Option D."
+    },
+    "math-q-48f52fff5b9ff0a754ec.beat.3": {
+      "text": "Exam trap, Option A keeps an extra one half in front. Remember differentiating tan of x by 2 already produces one half sec squared x by 2."
+    },
+    "math-q-713ac0a12fe5c194b4a2.prompt": {
+      "text": "Question twenty seven, twenty twenty six paper. Evaluate integral of 1 over square root of 1 plus cos 2 x d x. Three seconds."
+    },
+    "math-q-713ac0a12fe5c194b4a2.reveal": {
+      "text": "Answer: Option B, 1 by root 2 log of sec x plus tan x plus C."
+    },
+    "math-q-713ac0a12fe5c194b4a2.beat.0": {
+      "text": "Replace 1 plus cos 2 x with 2 cos squared x, so the square root becomes root 2 cos x."
+    },
+    "math-q-713ac0a12fe5c194b4a2.beat.1": {
+      "text": "Pull 1 by root 2 out, leaving integral of sec x d x."
+    },
+    "math-q-713ac0a12fe5c194b4a2.beat.2": {
+      "text": "Integral of sec x is log of sec x plus tan x, giving Option B."
+    },
+    "math-q-713ac0a12fe5c194b4a2.beat.3": {
+      "text": "Exam trick, integral of sec x always has a plus sign between sec x and tan x, immediately picking Option B over Option C."
+    },
+    "math-q-d0608bab145aa1df3769.prompt": {
+      "text": "Question twenty eight, twenty twenty six paper. Evaluate integral of square root of 1 minus cos 2 x over 1 plus cos 2 x d x. Three seconds."
+    },
+    "math-q-d0608bab145aa1df3769.reveal": {
+      "text": "Answer: Option D, log of sec x plus C."
+    },
+    "math-q-d0608bab145aa1df3769.beat.0": {
+      "text": "Use 1 minus cos 2 x equals 2 sin squared x and 1 plus cos 2 x equals 2 cos squared x, which simplifies to tan squared x."
+    },
+    "math-q-d0608bab145aa1df3769.beat.1": {
+      "text": "Taking the square root gives integral of tan x d x."
+    },
+    "math-q-d0608bab145aa1df3769.beat.2": {
+      "text": "Integral of tan x is log of sec x plus C, Option D."
+    },
+    "math-q-d0608bab145aa1df3769.beat.3": {
+      "text": "Exam trap, Option B says plus log cos x, missing the minus sign. Since minus log cos x equals plus log sec x, Option D is the only valid answer."
+    },
+    "math-q-cc2e26753518858e7004.prompt": {
+      "text": "Question twenty nine, twenty twenty six paper. Evaluate integral of square root of 1 plus cos x over 1 minus cos x d x. Three seconds."
+    },
+    "math-q-cc2e26753518858e7004.reveal": {
+      "text": "Answer: Option A, 2 log of sin x by 2 plus C."
+    },
+    "math-q-cc2e26753518858e7004.beat.0": {
+      "text": "Rewrite 1 plus cos x over 1 minus cos x as 2 cos squared x by 2 over 2 sin squared x by 2, which is cot squared of x by 2."
+    },
+    "math-q-cc2e26753518858e7004.beat.1": {
+      "text": "Taking the square root gives integral of cot of x by 2 d x."
+    },
+    "math-q-cc2e26753518858e7004.beat.2": {
+      "text": "Integral of cot u is log sin u, and dividing by the x coefficient one half multiplies by 2, giving Option A."
+    },
+    "math-q-cc2e26753518858e7004.beat.3": {
+      "text": "Exam trick, integrating a function of x by 2 always multiplies outside by 2. Differentiating 2 log sin x by 2 gives cot x by 2 immediately."
+    },
+    "math-q-61d753d2cbd6d3142b92.prompt": {
+      "text": "Question thirty, twenty twenty five paper. Evaluate integral of square root of 1 plus sin x d x. Three seconds."
+    },
+    "math-q-61d753d2cbd6d3142b92.reveal": {
+      "text": "Answer: Option B, 2 times sin x by 2 minus cos x by 2 plus C."
+    },
+    "math-q-61d753d2cbd6d3142b92.beat.0": {
+      "text": "Write 1 as sin squared plus cos squared of x by 2, and sin x as 2 sin x by 2 cos x by 2, forming cos x by 2 plus sin x by 2 whole squared."
+    },
+    "math-q-61d753d2cbd6d3142b92.beat.1": {
+      "text": "Taking the square root gives integral of cos x by 2 plus sin x by 2."
+    },
+    "math-q-61d753d2cbd6d3142b92.beat.2": {
+      "text": "Integrating gives 2 sin x by 2 minus 2 cos x by 2 plus C, which matches Option B."
+    },
+    "math-q-61d753d2cbd6d3142b92.beat.3": {
+      "text": "Exam trick, differentiate Option B mentally: you get cos x by 2 plus sin x by 2, whose square is 1 plus sin x. Options C and D square to 1 minus sin x."
+    },
+    "math-q-a39480a80d5878439fc4.prompt": {
+      "text": "Question thirty one, twenty twenty three paper. Evaluate integral of 2 cos 2 x minus 1 over 1 plus 2 sin x d x. Three seconds."
+    },
+    "math-q-a39480a80d5878439fc4.reveal": {
+      "text": "Answer: Option B, x plus 2 cos x plus C."
+    },
+    "math-q-a39480a80d5878439fc4.beat.0": {
+      "text": "Replace cos 2 x with 1 minus 2 sin squared x, so the numerator simplifies to 1 minus 4 sin squared x."
+    },
+    "math-q-a39480a80d5878439fc4.beat.1": {
+      "text": "Factor 1 minus 4 sin squared x as 1 minus 2 sin x times 1 plus 2 sin x, and cancel the denominator."
+    },
+    "math-q-a39480a80d5878439fc4.beat.2": {
+      "text": "Integrate 1 minus 2 sin x. Since integral of minus sin x is plus cos x, we get x plus 2 cos x plus C, Option B."
+    },
+    "math-q-a39480a80d5878439fc4.beat.3": {
+      "text": "Exam trap, integrating minus 2 sin x gives plus 2 cos x, not minus 2 cos x. Check Option B's derivative: 1 minus 2 sin x."
+    },
+    "math-q-3bbea284d4d4223fafc0.prompt": {
+      "text": "Question thirty two, twenty twenty five paper. Evaluate integral of 1 minus 2 sin x over cos squared x d x. Three seconds."
+    },
+    "math-q-3bbea284d4d4223fafc0.reveal": {
+      "text": "Answer: Option A, tan x minus 2 sec x plus C."
+    },
+    "math-q-3bbea284d4d4223fafc0.beat.0": {
+      "text": "Split the fraction into 1 by cos squared x minus 2 sin x by cos squared x, which is sec squared x minus 2 sec x tan x."
+    },
+    "math-q-3bbea284d4d4223fafc0.beat.1": {
+      "text": "Now integrate sec squared x and sec x tan x directly."
+    },
+    "math-q-3bbea284d4d4223fafc0.beat.2": {
+      "text": "That gives tan x minus 2 sec x plus C, Option A."
+    },
+    "math-q-3bbea284d4d4223fafc0.beat.3": {
+      "text": "Exam trick, integral of sec x tan x is positive sec x, so the minus 2 stays minus 2, giving Option A directly."
+    },
+    "math-q-55e3659fbbfcda079f67.prompt": {
+      "text": "Question thirty three, twenty twenty five paper. Evaluate integral of d x over sin squared x cos squared x. Three seconds."
+    },
+    "math-q-55e3659fbbfcda079f67.reveal": {
+      "text": "Answer: Option C, tan x minus cot x plus C."
+    },
+    "math-q-55e3659fbbfcda079f67.beat.0": {
+      "text": "Replace 1 in the numerator with sin squared x plus cos squared x, and split into two fractions."
+    },
+    "math-q-55e3659fbbfcda079f67.beat.1": {
+      "text": "That simplifies to integral of sec squared x plus cosec squared x d x."
+    },
+    "math-q-55e3659fbbfcda079f67.beat.2": {
+      "text": "Integral of sec squared x is tan x, and integral of cosec squared x is minus cot x, giving tan x minus cot x plus C, Option C."
+    },
+    "math-q-55e3659fbbfcda079f67.beat.3": {
+      "text": "Exam trap, Option A has a plus sign, forgetting that the integral of cosec squared x is minus cot x. Always check the derivative!"
+    },
+    "math-q-f0952d0edde7228fd881.prompt": {
+      "text": "Question thirty four, twenty twenty five paper. Evaluate integral of cos 2 x over sin squared x cos squared x d x. Three seconds."
+    },
+    "math-q-f0952d0edde7228fd881.reveal": {
+      "text": "Answer: Option B, minus of cot x plus tan x plus C."
+    },
+    "math-q-f0952d0edde7228fd881.beat.0": {
+      "text": "Replace cos 2 x with cos squared x minus sin squared x, and split the fraction."
+    },
+    "math-q-f0952d0edde7228fd881.beat.1": {
+      "text": "That becomes integral of cosec squared x minus sec squared x d x."
+    },
+    "math-q-f0952d0edde7228fd881.beat.2": {
+      "text": "Integrating gives minus cot x minus tan x plus C, or minus of cot x plus tan x plus C, Option B."
+    },
+    "math-q-f0952d0edde7228fd881.beat.3": {
+      "text": "Exam trick, with 1 on top you get tan x minus cot x, but with cos 2 x on top both signs are negative, giving minus of cot x plus tan x."
+    },
+    "math-q-5f53a86ee6dbe0f443d5.prompt": {
+      "text": "Question thirty five, twenty twenty five paper. Evaluate integral of cos 2 x minus cos 2 alpha over cos x minus cos alpha d x. Three seconds."
+    },
+    "math-q-5f53a86ee6dbe0f443d5.reveal": {
+      "text": "Answer: Option A, 2 times sin x plus x cos alpha plus C."
+    },
+    "math-q-5f53a86ee6dbe0f443d5.beat.0": {
+      "text": "Replace cos 2 x and cos 2 alpha using 2 cos squared minus 1. The constants cancel, leaving 2 times cos squared x minus cos squared alpha."
+    },
+    "math-q-5f53a86ee6dbe0f443d5.beat.1": {
+      "text": "Factor the difference of squares and cancel cos x minus cos alpha, leaving 2 times cos x plus cos alpha."
+    },
+    "math-q-5f53a86ee6dbe0f443d5.beat.2": {
+      "text": "Now integrate with respect to x. Since cos alpha is a constant, its integral is x cos alpha, giving 2 times sin x plus x cos alpha plus C, Option A."
+    },
+    "math-q-5f53a86ee6dbe0f443d5.beat.3": {
+      "text": "Exam trap, Option D integrates cos alpha to sin alpha. Because the differential is d x, cos alpha is a constant and integrates to x cos alpha."
+    },
+    "math-q-a65f221a81221805dbce.prompt": {
+      "text": "Question thirty six, twenty twenty five paper. Evaluate integral of cos 2 x minus cos 2 theta over cos x minus cos theta d x. Three seconds."
+    },
+    "math-q-a65f221a81221805dbce.reveal": {
+      "text": "Answer: Option A, 2 times sin x plus x cos theta plus C."
+    },
+    "math-q-a65f221a81221805dbce.beat.0": {
+      "text": "Convert cos 2 x minus cos 2 theta into 2 times cos squared x minus cos squared theta."
+    },
+    "math-q-a65f221a81221805dbce.beat.1": {
+      "text": "Cancel cos x minus cos theta to get 2 times cos x plus cos theta."
+    },
+    "math-q-a65f221a81221805dbce.beat.2": {
+      "text": "Integrate with respect to x, treating cos theta as constant, to get 2 times sin x plus x cos theta plus C, Option A."
+    },
+    "math-q-a65f221a81221805dbce.beat.3": {
+      "text": "Exam trick, cancelling the minus factor leaves a plus between cos x and cos theta, ruling out Options B and D, while Option C wrongly integrates the constant."
+    },
+    "math-q-76e7cd588d75a76db11a.prompt": {
+      "text": "Question thirty seven, twenty twenty three paper. Evaluate definite integral from 0 to 4 of e to the 2 x plus x d x. Three seconds."
+    },
+    "math-q-76e7cd588d75a76db11a.reveal": {
+      "text": "Answer: Option A, 15 plus e to the 8 all over 2."
+    },
+    "math-q-76e7cd588d75a76db11a.beat.0": {
+      "text": "Find the antiderivative: e to the 2 x divided by 2 plus x squared divided by 2."
+    },
+    "math-q-76e7cd588d75a76db11a.beat.1": {
+      "text": "At x equals 4 we get e to the 8 by 2 plus 16 by 2. At x equals 0 we get e to the 0 by 2, which is one half."
+    },
+    "math-q-76e7cd588d75a76db11a.beat.2": {
+      "text": "Subtracting one half from 16 halves gives 15 plus e to the 8 all over 2, Option A."
+    },
+    "math-q-76e7cd588d75a76db11a.beat.3": {
+      "text": "Exam trap, since the integrand is positive on 0 to 4, the integral is strictly greater than 8. And e to the 0 is 1, so 16 minus 1 is plus 15, Option A."
+    },
+    "math-q-df3776b6a9dbebf214ce.prompt": {
+      "text": "Question thirty eight, twenty twenty three paper, two sets. If integral from 0 to a of 3 x squared d x equals 8, find the value of a. Three seconds."
+    },
+    "math-q-df3776b6a9dbebf214ce.reveal": {
+      "text": "Answer: Option A, 2."
+    },
+    "math-q-df3776b6a9dbebf214ce.beat.0": {
+      "text": "Integrate 3 x squared to get x cubed from 0 to a."
+    },
+    "math-q-df3776b6a9dbebf214ce.beat.1": {
+      "text": "Plugging in the limits gives a cubed equals 8."
+    },
+    "math-q-df3776b6a9dbebf214ce.beat.2": {
+      "text": "Taking the cube root gives a equals 2, Option A."
+    },
+    "math-q-df3776b6a9dbebf214ce.beat.3": {
+      "text": "Exam trick, the 3 cancels immediately with the cube power rule, leaving a cubed equals 8, so a is 2."
+    },
+    "math-q-ef9ab1eb1d754a6ff43e.prompt": {
+      "text": "Question thirty nine, twenty twenty five paper. If integral from 0 to a of x d x is less than or equal to a by 2 plus 6, find the interval for a. Three seconds."
+    },
+    "math-q-ef9ab1eb1d754a6ff43e.reveal": {
+      "text": "Answer: Option C, minus 3 less than or equal to a less than or equal to 4."
+    },
+    "math-q-ef9ab1eb1d754a6ff43e.beat.0": {
+      "text": "Integrate x from 0 to a to get a squared by 2."
+    },
+    "math-q-ef9ab1eb1d754a6ff43e.beat.1": {
+      "text": "Multiply by 2 and rearrange to get a squared minus a minus 12 less than or equal to 0."
+    },
+    "math-q-ef9ab1eb1d754a6ff43e.beat.2": {
+      "text": "Factor as a minus 4 times a plus 3 less than or equal to 0, which holds between minus 3 and 4, Option C."
+    },
+    "math-q-ef9ab1eb1d754a6ff43e.beat.3": {
+      "text": "Exam trick, plug in a equals 4 and a equals minus 3: both hit exact equality. And a equals 0 gives 0 less than 6, picking Option C."
+    },
+    "math-q-f8c898cd755f02ac9db6.prompt": {
+      "text": "Question forty, twenty twenty six paper. If integral from 0 to 1 of 6 x squared minus 4 x plus k d x equals 0, find k. Three seconds."
+    },
+    "math-q-f8c898cd755f02ac9db6.reveal": {
+      "text": "Answer: Option B, 0."
+    },
+    "math-q-f8c898cd755f02ac9db6.beat.0": {
+      "text": "Integrate term by term to get 2 x cubed minus 2 x squared plus k x from 0 to 1."
+    },
+    "math-q-f8c898cd755f02ac9db6.beat.1": {
+      "text": "At x equals 1, 2 minus 2 cancels to 0, leaving just k."
+    },
+    "math-q-f8c898cd755f02ac9db6.beat.2": {
+      "text": "Setting the integral equal to 0 gives k equals 0, Option B."
+    },
+    "math-q-f8c898cd755f02ac9db6.beat.3": {
+      "text": "Exam trick, on 0 to 1, integral of x to the n is just 1 over n plus 1, so 6 by 3 minus 4 by 2 plus k equals 0, giving k equals 0 immediately."
+    },
+    "math-q-0ce3b246b3a931fa2ecb.prompt": {
+      "text": "Question forty one, twenty twenty four paper. If integral from 0 to 2 of 2 e to the 2 x d x equals integral from 0 to a of e to the x d x, find a. Three seconds."
+    },
+    "math-q-0ce3b246b3a931fa2ecb.reveal": {
+      "text": "Answer: Option C, 4."
+    },
+    "math-q-0ce3b246b3a931fa2ecb.beat.0": {
+      "text": "On the left, 2 e to the 2 x integrates directly to e to the 2 x, giving e to the 4 minus 1."
+    },
+    "math-q-0ce3b246b3a931fa2ecb.beat.1": {
+      "text": "On the right, integral of e to the x from 0 to a gives e to the a minus 1."
+    },
+    "math-q-0ce3b246b3a931fa2ecb.beat.2": {
+      "text": "Equating both sides cancels minus 1, leaving e to the a equals e to the 4, so a is 4, Option C."
+    },
+    "math-q-0ce3b246b3a931fa2ecb.beat.3": {
+      "text": "Exam trick, substitute t equals 2 x on the left: 2 d x becomes d t and upper limit 2 doubles to 4, matching integral from 0 to a directly, so a is 4."
+    },
+    "math-q-7bdced2ece2c2a4d4428.prompt": {
+      "text": "Question forty two, twenty twenty six paper. Evaluate definite integral from minus 5 to minus 1 of 1 by x d x. Three seconds."
+    },
+    "math-q-7bdced2ece2c2a4d4428.reveal": {
+      "text": "Answer: Option A, minus log 5."
+    },
+    "math-q-7bdced2ece2c2a4d4428.beat.0": {
+      "text": "Integrate 1 by x to get log of absolute value of x, evaluated from minus 5 to minus 1."
+    },
+    "math-q-7bdced2ece2c2a4d4428.beat.1": {
+      "text": "Plug in the limits: log of 1 minus log of 5."
+    },
+    "math-q-7bdced2ece2c2a4d4428.beat.2": {
+      "text": "Since log 1 is 0, we get minus log 5, Option A."
+    },
+    "math-q-7bdced2ece2c2a4d4428.beat.3": {
+      "text": "Exam trap, Option C writes log of minus 5, which is undefined for real numbers. And since 1 by x is negative on minus 5 to minus 1, the answer must be minus log 5."
+    },
+    "math-q-72a83079a9fdfca0afbb.prompt": {
+      "text": "Question forty three, twenty twenty six paper. Evaluate integral from 0 to 1 of 1 over 3 x minus 4 d x. Three seconds."
+    },
+    "math-q-72a83079a9fdfca0afbb.reveal": {
+      "text": "Answer: Option B, minus 1 by 3 log 4."
+    },
+    "math-q-72a83079a9fdfca0afbb.beat.0": {
+      "text": "Integrate 1 over 3 x minus 4 to get 1 by 3 log of absolute value of 3 x minus 4."
+    },
+    "math-q-72a83079a9fdfca0afbb.beat.1": {
+      "text": "Evaluate at 1 and 0: that gives 1 by 3 times log of 1 minus log of 4."
+    },
+    "math-q-72a83079a9fdfca0afbb.beat.2": {
+      "text": "Since log 1 is 0, we get minus 1 by 3 log 4, Option B."
+    },
+    "math-q-72a83079a9fdfca0afbb.beat.3": {
+      "text": "Exam trick, on 0 to 1, 3 x minus 4 is strictly negative, so the integral must be negative. That instantly leaves Option B, minus 1 by 3 log 4."
+    },
+    "math-q-823fb88d9f96944aaddf.prompt": {
+      "text": "Question forty four, twenty twenty four paper. Evaluate definite integral from 1 to e of log x d x. Three seconds."
+    },
+    "math-q-823fb88d9f96944aaddf.reveal": {
+      "text": "Answer: Option B, 1."
+    },
+    "math-q-823fb88d9f96944aaddf.beat.0": {
+      "text": "Use the antiderivative of log x: x log x minus x."
+    },
+    "math-q-823fb88d9f96944aaddf.beat.1": {
+      "text": "At x equals e, e log e minus e equals 0. At x equals 1, 1 log 1 minus 1 equals minus 1."
+    },
+    "math-q-823fb88d9f96944aaddf.beat.2": {
+      "text": "Subtracting gives 0 minus minus 1, which equals 1, Option B."
+    },
+    "math-q-823fb88d9f96944aaddf.beat.3": {
+      "text": "Exam trap, at the upper limit e, x log x minus x equals 0, tempting students to pick Option A. Don't forget minus F of 1, which gives plus 1."
+    },
+    "math-q-a6bc58bfc2188b03a86b.prompt": {
+      "text": "Question forty five, twenty twenty five paper. If integral from 0 to 1 of e to the x over 1 plus x d x equals a, find integral from 0 to 1 of e to the x over 1 plus x squared d x. Three seconds."
+    },
+    "math-q-a6bc58bfc2188b03a86b.reveal": {
+      "text": "Answer: Option B, a plus 1 minus e by 2."
+    },
+    "math-q-a6bc58bfc2188b03a86b.beat.0": {
+      "text": "Integrate the given integral a by parts with u equals 1 over 1 plus x and d v equals e to the x d x."
+    },
+    "math-q-a6bc58bfc2188b03a86b.beat.1": {
+      "text": "That gives a equals e to the x over 1 plus x from 0 to 1, plus the target integral I."
+    },
+    "math-q-a6bc58bfc2188b03a86b.beat.2": {
+      "text": "Evaluating the bracket gives e by 2 minus 1, so rearranging gives I equals a plus 1 minus e by 2, Option B."
+    },
+    "math-q-a6bc58bfc2188b03a86b.beat.3": {
+      "text": "Exam trick, on 0 to 1, 1 over 1 plus x squared is smaller than 1 over 1 plus x, so the target integral must be less than a. Only Option B is less than a!"
+    },
+    "math-q-6a0d154d716ee152af91.prompt": {
+      "text": "Question forty six, twenty twenty five paper. Evaluate integral from 0 to 1 of 2 x over 5 x squared plus 1 d x. Three seconds."
+    },
+    "math-q-6a0d154d716ee152af91.reveal": {
+      "text": "Answer: Option A, 1 by 5 log 6."
+    },
+    "math-q-6a0d154d716ee152af91.beat.0": {
+      "text": "Let t equal 5 x squared plus 1. Then d t is 10 x d x, so 2 x d x is d t by 5."
+    },
+    "math-q-6a0d154d716ee152af91.beat.1": {
+      "text": "At x equals 0, t is 1; at x equals 1, t is 6."
+    },
+    "math-q-6a0d154d716ee152af91.beat.2": {
+      "text": "Integrating 1 by t from 1 to 6 gives 1 by 5 log 6 minus log 1, which is 1 by 5 log 6, Option A."
+    },
+    "math-q-6a0d154d716ee152af91.beat.3": {
+      "text": "Exam trick, at x equals 1 the denominator is 6, ruling out log 5, and the x squared coefficient is 5, giving 1 by 5 outside, Option A."
+    },
+    "math-q-949e95ebf9f6114454dc.prompt": {
+      "text": "Question forty seven, twenty twenty five paper. Evaluate integral from 0 to pi by 2 of cos x times e to the sin x d x. Three seconds."
+    },
+    "math-q-949e95ebf9f6114454dc.reveal": {
+      "text": "Answer: Option C, e minus 1."
+    },
+    "math-q-949e95ebf9f6114454dc.beat.0": {
+      "text": "Substitute t equals sin x, so cos x d x becomes d t."
+    },
+    "math-q-949e95ebf9f6114454dc.beat.1": {
+      "text": "At x equals 0, t is 0; at x equals pi by 2, t is 1."
+    },
+    "math-q-949e95ebf9f6114454dc.beat.2": {
+      "text": "Integral of e to the t from 0 to 1 is e minus 1, Option C."
+    },
+    "math-q-949e95ebf9f6114454dc.beat.3": {
+      "text": "Exam trap, the integrand is non-negative on 0 to pi by 2, ruling out 1 minus e and 0, and subtracting e to the 0 equals 1 gives e minus 1, Option C."
+    },
+    "math-q-fac1977072741b4b3448.prompt": {
+      "text": "Question forty eight, twenty twenty three paper, all three sets. Evaluate integral from 0 to pi by 6 of sec squared of x minus pi by 6 d x. Three seconds."
+    },
+    "math-q-fac1977072741b4b3448.reveal": {
+      "text": "Answer: Option A, 1 by root 3."
+    },
+    "math-q-fac1977072741b4b3448.beat.0": {
+      "text": "Integrate sec squared of x minus pi by 6 to get tan of x minus pi by 6."
+    },
+    "math-q-fac1977072741b4b3448.beat.1": {
+      "text": "At the upper limit we get tan 0, and at the lower limit we subtract tan of minus pi by 6."
+    },
+    "math-q-fac1977072741b4b3448.beat.2": {
+      "text": "Since tan of minus pi by 6 is minus 1 by root 3, the two negatives cancel to plus 1 by root 3, Option A."
+    },
+    "math-q-fac1977072741b4b3448.beat.3": {
+      "text": "Exam trick, sec squared is always positive, so the integral on 0 to pi by 6 cannot be negative, ruling out B and D. And tan pi by 6 is 1 by root 3, Option A."
+    },
+    "math-q-643d3c39116ec0e4514f.prompt": {
+      "text": "Question forty nine, twenty twenty three paper. Evaluate definite integral from 0 to pi by 4 of sin 2 x d x. Three seconds."
+    },
+    "math-q-643d3c39116ec0e4514f.reveal": {
+      "text": "Answer: Option C, one half."
+    },
+    "math-q-643d3c39116ec0e4514f.beat.0": {
+      "text": "Integrate sin 2 x to get minus cos 2 x divided by 2 from 0 to pi by 4."
+    },
+    "math-q-643d3c39116ec0e4514f.beat.1": {
+      "text": "At pi by 4, 2 x is pi by 2 whose cosine is 0, and at 0 cosine is 1."
+    },
+    "math-q-643d3c39116ec0e4514f.beat.2": {
+      "text": "Multiply minus one half by minus 1 to get plus one half, Option C."
+    },
+    "math-q-643d3c39116ec0e4514f.beat.3": {
+      "text": "Exam trap, sin 2 x is positive on 0 to pi by 4, ruling out minus one half and 0. And with upper limit pi by 4, the area is one half, Option C."
+    },
+    "math-q-1dc9e1fbd17b862a9231.prompt": {
+      "text": "Question fifty, twenty twenty four paper. Evaluate definite integral from 0 to pi of tan squared of theta by 3 d theta. Three seconds."
+    },
+    "math-q-1dc9e1fbd17b862a9231.reveal": {
+      "text": "Answer: Option B, 3 root 3 minus pi."
+    },
+    "math-q-1dc9e1fbd17b862a9231.beat.0": {
+      "text": "Rewrite tan squared of theta by 3 as sec squared of theta by 3 minus 1."
+    },
+    "math-q-1dc9e1fbd17b862a9231.beat.1": {
+      "text": "Integrating sec squared theta by 3 multiplies by 3 to give 3 tan theta by 3 minus theta."
+    },
+    "math-q-1dc9e1fbd17b862a9231.beat.2": {
+      "text": "At theta equals pi, 3 tan pi by 3 is 3 root 3, giving 3 root 3 minus pi, Option B."
+    },
+    "math-q-1dc9e1fbd17b862a9231.beat.3": {
+      "text": "Exam trick, since tan squared is positive, the integral must be positive, ruling out root 3 minus pi. And integrating theta by 3 brings a factor of 3 in front of root 3, Option B."
+    },
+    "math-q-df446934667a6b30e4df.prompt": {
+      "text": "Question fifty one, twenty twenty four paper. Evaluate definite integral from pi by 4 to pi by 2 of cot theta cosec squared theta d theta. Three seconds."
+    },
+    "math-q-df446934667a6b30e4df.reveal": {
+      "text": "Answer: Option A, one half."
+    },
+    "math-q-df446934667a6b30e4df.beat.0": {
+      "text": "Substitute t equals cot theta, so d t is minus cosec squared theta d theta."
+    },
+    "math-q-df446934667a6b30e4df.beat.1": {
+      "text": "At pi by 4, t is 1; at pi by 2, cot pi by 2 is 0."
+    },
+    "math-q-df446934667a6b30e4df.beat.2": {
+      "text": "The minus sign flips the limits from 1 to 0 back to 0 to 1, giving integral of t d t equals one half, Option A."
+    },
+    "math-q-df446934667a6b30e4df.beat.3": {
+      "text": "Exam trick, both cot theta and cosec squared theta are positive on pi by 4 to pi by 2, so the integral must be strictly positive. Only Option A is positive!"
+    },
+    "math-q-b027d8b604e828572c12.prompt": {
+      "text": "Question fifty two, twenty twenty three paper. Evaluate definite integral from 0 to 2 of square root of 4 minus x squared d x. Three seconds."
+    },
+    "math-q-b027d8b604e828572c12.reveal": {
+      "text": "Answer: Option D, pi."
+    },
+    "math-q-b027d8b604e828572c12.beat.0": {
+      "text": "Notice y equals root 4 minus x squared describes the upper circle x squared plus y squared equals 4, restricted to 0 to 2."
+    },
+    "math-q-b027d8b604e828572c12.beat.1": {
+      "text": "The area of a quarter circle of radius 2 is one fourth pi times 2 squared, which equals pi, Option D."
+    },
+    "math-q-b027d8b604e828572c12.beat.2": {
+      "text": "Double checking with the standard root a squared minus x squared formula gives 2 times pi by 2, confirming pi."
+    },
+    "math-q-b027d8b604e828572c12.beat.3": {
+      "text": "Exam trick, integral from 0 to a of root a squared minus x squared is always the quarter circle area pi a squared by 4. For a equals 2, that is instantly pi."
+    },
+    "math-q-c348f6fbea782e1ec0fd.prompt": {
+      "text": "Question fifty three, twenty twenty four paper. Evaluate definite integral from 0 to 3 of d x over square root of 9 minus x squared. Three seconds."
+    },
+    "math-q-c348f6fbea782e1ec0fd.reveal": {
+      "text": "Answer: Option C, pi by 2."
+    },
+    "math-q-c348f6fbea782e1ec0fd.beat.0": {
+      "text": "With a equals 3, the integral of d x over root 9 minus x squared is sin inverse of x by 3 from 0 to 3."
+    },
+    "math-q-c348f6fbea782e1ec0fd.beat.1": {
+      "text": "Plugging in 3 and 0 gives sin inverse of 1 minus sin inverse of 0."
+    },
+    "math-q-c348f6fbea782e1ec0fd.beat.2": {
+      "text": "So the value is pi by 2, Option C."
+    },
+    "math-q-c348f6fbea782e1ec0fd.beat.3": {
+      "text": "Exam trick, integral from 0 to a of d x over root a squared minus x squared is always pi by 2, independent of a. Never divide by 3!"
+    },
+    "math-q-f0f3d2fadff4f6ffc3a2.prompt": {
+      "text": "Question fifty four, twenty twenty four paper. If integral from 0 to a of 1 over 4 plus x squared d x equals pi by 6, find a. Three seconds."
+    },
+    "math-q-f0f3d2fadff4f6ffc3a2.reveal": {
+      "text": "Answer: Option B, 2 root 3."
+    },
+    "math-q-f0f3d2fadff4f6ffc3a2.beat.0": {
+      "text": "Integrate 1 over 4 plus x squared to get one half tan inverse of x by 2 from 0 to a."
+    },
+    "math-q-f0f3d2fadff4f6ffc3a2.beat.1": {
+      "text": "Setting that equal to pi by 6 and multiplying by 2 gives tan inverse of a by 2 equals pi by 3."
+    },
+    "math-q-f0f3d2fadff4f6ffc3a2.beat.2": {
+      "text": "Since tan pi by 3 is root 3, a by 2 equals root 3, so a equals 2 root 3, Option B."
+    },
+    "math-q-f0f3d2fadff4f6ffc3a2.beat.3": {
+      "text": "Exam trap, remembering the one half in front of tan inverse doubles pi by 6 to pi by 3, turning the tangent into root 3 and doubling again to 2 root 3."
+    },
+    "math-q-21dec637bbc46588f371.prompt": {
+      "text": "Question fifty five, twenty twenty five paper. If integral from 0 to a of 1 over 1 plus 4 x squared d x equals pi by 8, find a. Three seconds."
+    },
+    "math-q-21dec637bbc46588f371.reveal": {
+      "text": "Answer: Option B, one half."
+    },
+    "math-q-21dec637bbc46588f371.beat.0": {
+      "text": "Rewrite 1 plus 4 x squared as 1 plus 2 x whole squared, which integrates to one half tan inverse of 2 x."
+    },
+    "math-q-21dec637bbc46588f371.beat.1": {
+      "text": "Equating to pi by 8 and multiplying by 2 gives tan inverse of 2 a equals pi by 4."
+    },
+    "math-q-21dec637bbc46588f371.beat.2": {
+      "text": "So 2 a equals tan pi by 4, which is 1, giving a equals one half, Option B."
+    },
+    "math-q-21dec637bbc46588f371.beat.3": {
+      "text": "Exam trick, substituting t equals 2 x moves the upper limit to 2 a and brings one half outside, so tan inverse of 2 a is pi by 4, giving a equals one half."
+    },
+    "math-q-c6b3246c68a892e76761.prompt": {
+      "text": "Question fifty six, twenty twenty six paper. If integral from 0 to 2 a of 1 over 1 plus 4 x squared d x equals pi by 6, find a. Three seconds."
+    },
+    "math-q-c6b3246c68a892e76761.reveal": {
+      "text": "Answer: Option A, root 3 by 4."
+    },
+    "math-q-c6b3246c68a892e76761.beat.0": {
+      "text": "Integrating 1 over 1 plus 4 x squared gives one half tan inverse of 2 x. At the upper limit 2 a, the argument becomes 4 a."
+    },
+    "math-q-c6b3246c68a892e76761.beat.1": {
+      "text": "Set equal to pi by 6 and multiply by 2 to get tan inverse of 4 a equals pi by 3."
+    },
+    "math-q-c6b3246c68a892e76761.beat.2": {
+      "text": "So 4 a equals root 3, which gives a equals root 3 by 4, Option A."
+    },
+    "math-q-c6b3246c68a892e76761.beat.3": {
+      "text": "Exam trap, there are two factors of 2 here: one from 4 x squared and one from the upper limit 2 a, making 4 a inside tan inverse, so a is root 3 by 4."
+    },
+    "math-q-0b98bbcc854727997850.prompt": {
+      "text": "Question fifty seven, twenty twenty five paper, all three sets. Evaluate definite integral from 0 to 1 of d x over e to the x plus e to the minus x. Three seconds."
+    },
+    "math-q-0b98bbcc854727997850.reveal": {
+      "text": "Answer: Option C, tan inverse e minus pi by 4."
+    },
+    "math-q-0b98bbcc854727997850.beat.0": {
+      "text": "Multiply numerator and denominator by e to the x to get e to the x d x over e to the x squared plus 1."
+    },
+    "math-q-0b98bbcc854727997850.beat.1": {
+      "text": "Let t equal e to the x. As x goes from 0 to 1, t goes from 1 to e."
+    },
+    "math-q-0b98bbcc854727997850.beat.2": {
+      "text": "Integrating gives tan inverse e minus tan inverse 1, which is tan inverse e minus pi by 4, Option C."
+    },
+    "math-q-0b98bbcc854727997850.beat.3": {
+      "text": "Exam trap, Option D forgets the lower limit x equals 0 maps to t equals e to the 0 equals 1, which subtracts tan inverse 1 equals pi by 4."
+    },
+    "math-q-b934c3b876631519d4a7.prompt": {
+      "text": "Question fifty eight, twenty twenty six paper, all three sets. If integral from 0 to 1 of d x over e to the x plus e to the minus x equals tan inverse e plus k, find k. Three seconds."
+    },
+    "math-q-b934c3b876631519d4a7.reveal": {
+      "text": "Answer: Option D, minus pi by 4."
+    },
+    "math-q-b934c3b876631519d4a7.beat.0": {
+      "text": "Just as before, multiply by e to the x and put t equals e to the x, changing limits to 1 to e."
+    },
+    "math-q-b934c3b876631519d4a7.beat.1": {
+      "text": "Evaluating gives tan inverse e minus pi by 4."
+    },
+    "math-q-b934c3b876631519d4a7.beat.2": {
+      "text": "Comparing with tan inverse e plus k gives k equals minus pi by 4, Option D."
+    },
+    "math-q-b934c3b876631519d4a7.beat.3": {
+      "text": "Exam trap, because we subtract the lower limit value tan inverse 1, k is negative pi by 4, never positive pi by 4."
+    },
+    "math-q-b8799d3d5860e463e658.prompt": {
+      "text": "Question fifty nine, twenty twenty four paper. Integral from a to b of f of x d x is equal to which of the following? Three seconds."
+    },
+    "math-q-b8799d3d5860e463e658.reveal": {
+      "text": "Answer: Option B, integral from a to b of f of a plus b minus x d x."
+    },
+    "math-q-b8799d3d5860e463e658.beat.0": {
+      "text": "Let t equal a plus b minus x, so d t is minus d x."
+    },
+    "math-q-b8799d3d5860e463e658.beat.1": {
+      "text": "At x equals a, t is b, and at x equals b, t is a. The minus sign flips the limits back to a to b."
+    },
+    "math-q-b8799d3d5860e463e658.beat.2": {
+      "text": "Changing dummy variable t back to x gives integral from a to b of f of a plus b minus x d x, Option B."
+    },
+    "math-q-b8799d3d5860e463e658.beat.3": {
+      "text": "Exam trick, King's property reflects x across the midpoint of a and b, which is a plus b minus x. Option A only works when one limit is 0."
+    },
+    "math-q-83b8c9738fa44aceed02.prompt": {
+      "text": "Question sixty, twenty twenty five paper, all three sets. For a function f of x, which definite integral property holds true? Three seconds."
+    },
+    "math-q-83b8c9738fa44aceed02.reveal": {
+      "text": "Answer: Option A, integral from a to b of f of x d x equals integral from a to b of f of a plus b minus x d x."
+    },
+    "math-q-83b8c9738fa44aceed02.beat.0": {
+      "text": "Option A is King's property P 4, which always holds for any integrable function on a to b."
+    },
+    "math-q-83b8c9738fa44aceed02.beat.1": {
+      "text": "Option B is false because integral from minus a to a is 0 for odd functions, not even. Option C is false because f of 2 a minus x equals minus f of x makes the integral 0."
+    },
+    "math-q-83b8c9738fa44aceed02.beat.2": {
+      "text": "Option D is false because the upper limit reflection is a minus x, not a plus x. So Option A is the only true statement."
+    },
+    "math-q-83b8c9738fa44aceed02.beat.3": {
+      "text": "Exam trick, distractors B and C simply invert the odd and even conditions, while D writes a plus x instead of a minus x. Only Option A holds."
+    },
+    "math-q-e4bdfa281147bee0e3e7.prompt": {
+      "text": "Question sixty one, twenty twenty three paper. Find the value of integral from 0 to pi by 2 of log tan x d x. Three seconds."
+    },
+    "math-q-e4bdfa281147bee0e3e7.reveal": {
+      "text": "Answer: Option B, 0."
+    },
+    "math-q-e4bdfa281147bee0e3e7.beat.0": {
+      "text": "Call the integral I, and apply King's property replacing x with pi by 2 minus x."
+    },
+    "math-q-e4bdfa281147bee0e3e7.beat.1": {
+      "text": "Since tan of pi by 2 minus x is cot x, which is 1 by tan x, log cot x becomes minus log tan x, giving I equals minus I."
+    },
+    "math-q-e4bdfa281147bee0e3e7.beat.2": {
+      "text": "Adding both equations gives integral of log 1, which is 0, so I equals 0, Option B."
+    },
+    "math-q-e4bdfa281147bee0e3e7.beat.3": {
+      "text": "Exam trick, on 0 to pi by 4 log tan x is negative, and on pi by 4 to pi by 2 it cancels identically with positive values, giving 0."
+    },
+    "math-q-2a256116a08d9cd31588.prompt": {
+      "text": "Question sixty two, twenty twenty four paper. Evaluate definite integral from 0 to pi by 2 of sin x minus cos x over 1 plus sin x cos x d x. Three seconds."
+    },
+    "math-q-2a256116a08d9cd31588.reveal": {
+      "text": "Answer: Option B, zero."
+    },
+    "math-q-2a256116a08d9cd31588.beat.0": {
+      "text": "Apply King's property replacing x with pi by 2 minus x, which swaps sin x and cos x everywhere."
+    },
+    "math-q-2a256116a08d9cd31588.beat.1": {
+      "text": "The denominator stays identical, while the numerator becomes cos x minus sin x, which is minus the original integrand, so I equals minus I."
+    },
+    "math-q-2a256116a08d9cd31588.beat.2": {
+      "text": "Therefore 2 I equals 0, so I is 0, Option B."
+    },
+    "math-q-2a256116a08d9cd31588.beat.3": {
+      "text": "Exam trick, whenever replacing x by pi by 2 minus x negates the integrand on 0 to pi by 2, the integral is automatically 0 without any integration."
+    },
+    "math-q-03fe98879310e3a147e3.prompt": {
+      "text": "Question sixty three, twenty twenty three paper. If integral from 0 to 2 pi of cos squared x d x equals k times integral from 0 to pi by 2 of cos squared x d x, find k. Three seconds."
+    },
+    "math-q-03fe98879310e3a147e3.reveal": {
+      "text": "Answer: Option A, 4."
+    },
+    "math-q-03fe98879310e3a147e3.beat.0": {
+      "text": "Since cos squared of 2 pi minus x equals cos squared x, property P 6 turns the 0 to 2 pi integral into 2 times 0 to pi."
+    },
+    "math-q-03fe98879310e3a147e3.beat.1": {
+      "text": "Apply P 6 once more on 0 to pi: cos of pi minus x is minus cos x, whose square is still cos squared x, doubling again to 4 times 0 to pi by 2."
+    },
+    "math-q-03fe98879310e3a147e3.beat.2": {
+      "text": "Comparing both sides gives k equals 4, Option A."
+    },
+    "math-q-03fe98879310e3a147e3.beat.3": {
+      "text": "Exam trick, all four quadrants of cos squared x have identical area, so the integral over 0 to 2 pi is simply 4 times the first quadrant."
+    },
+    "math-q-6cc476898f5f272df9a1.prompt": {
+      "text": "Question sixty four, twenty twenty five paper. If f of 2 a minus x equals f of x, then integral from 0 to 2 a of f of x d x equals what? Three seconds."
+    },
+    "math-q-6cc476898f5f272df9a1.reveal": {
+      "text": "Answer: Option D, 2 times integral from 0 to a of f of x d x."
+    },
+    "math-q-6cc476898f5f272df9a1.beat.0": {
+      "text": "Split the integral from 0 to 2 a at the midpoint a into 0 to a plus a to 2 a."
+    },
+    "math-q-6cc476898f5f272df9a1.beat.1": {
+      "text": "In the second integral, put t equals 2 a minus x. Using f of 2 a minus t equals f of t, it becomes integral from 0 to a of f of t d t."
+    },
+    "math-q-6cc476898f5f272df9a1.beat.2": {
+      "text": "Adding both equal pieces gives 2 times integral from 0 to a of f of x d x, Option D."
+    },
+    "math-q-6cc476898f5f272df9a1.beat.3": {
+      "text": "Exam trap, Option C has the exact same factor 2, but reverses the limits from a to 0, which flips the sign. Always check lower limit 0 to upper limit a."
+    },
+    "math-q-1b0afc91aebf3705dab3.prompt": {
+      "text": "Question sixty five, twenty twenty four paper, two sets. Integral from minus a to a of f of x d x equals 0 under which condition? Three seconds."
+    },
+    "math-q-1b0afc91aebf3705dab3.reveal": {
+      "text": "Answer: Option B, f of minus x equals minus f of x."
+    },
+    "math-q-1b0afc91aebf3705dab3.beat.0": {
+      "text": "Split the symmetric integral from minus a to a at 0."
+    },
+    "math-q-1b0afc91aebf3705dab3.beat.1": {
+      "text": "Putting t equals minus x in the negative half gives integral from 0 to a of f of minus t d t."
+    },
+    "math-q-1b0afc91aebf3705dab3.beat.2": {
+      "text": "So the integral vanishes when f of minus x equals minus f of x, Option B."
+    },
+    "math-q-1b0afc91aebf3705dab3.beat.3": {
+      "text": "Exam trick, symmetric limits minus a to a always reflect through minus x, not a minus x, immediately pointing to Option B."
+    },
+    "math-q-eb47d4613b05e0b86cb5.prompt": {
+      "text": "Question sixty six, twenty twenty four paper. If f of x is an odd function, find integral from minus pi by 2 to pi by 2 of f of x cos cubed x d x. Three seconds."
+    },
+    "math-q-eb47d4613b05e0b86cb5.reveal": {
+      "text": "Answer: Option B, 0."
+    },
+    "math-q-eb47d4613b05e0b86cb5.beat.0": {
+      "text": "Let g of x be f of x cos cubed x, and evaluate g of minus x."
+    },
+    "math-q-eb47d4613b05e0b86cb5.beat.1": {
+      "text": "Since f is odd and cosine is even, g of minus x equals minus g of x, so the product is an odd function."
+    },
+    "math-q-eb47d4613b05e0b86cb5.beat.2": {
+      "text": "Integrating an odd function over the symmetric interval minus pi by 2 to pi by 2 gives 0, Option B."
+    },
+    "math-q-eb47d4613b05e0b86cb5.beat.3": {
+      "text": "Exam trick, cosine to any power is even, and odd times even is always odd, so any odd f of x times cos cubed x on a symmetric interval is instantly 0."
+    },
+    "math-q-0e04c5dba725a0254f50.prompt": {
+      "text": "Question sixty seven, twenty twenty four paper. If integral from minus 2 to 3 of x squared d x equals k times integral from 0 to 2 plus integral from 2 to 3, find k. Three seconds."
+    },
+    "math-q-0e04c5dba725a0254f50.reveal": {
+      "text": "Answer: Option A, 2."
+    },
+    "math-q-0e04c5dba725a0254f50.beat.0": {
+      "text": "Split the integral from minus 2 to 3 at x equals 2 into minus 2 to 2 plus 2 to 3."
+    },
+    "math-q-0e04c5dba725a0254f50.beat.1": {
+      "text": "Because x squared is even, the symmetric integral from minus 2 to 2 equals 2 times the integral from 0 to 2."
+    },
+    "math-q-0e04c5dba725a0254f50.beat.2": {
+      "text": "Comparing coefficients gives k equals 2, Option A."
+    },
+    "math-q-0e04c5dba725a0254f50.beat.3": {
+      "text": "Exam trick, y equals x squared is symmetric about the y-axis, so the area from minus 2 to 2 is immediately twice the area from 0 to 2, giving k equals 2."
+    },
+    "math-q-4e88e65b70bc7759fd09.prompt": {
+      "text": "Question sixty eight, twenty twenty five paper. Evaluate integral from minus 1 to 1 of mod x over x d x. Three seconds."
+    },
+    "math-q-4e88e65b70bc7759fd09.reveal": {
+      "text": "Answer: Option B, 0."
+    },
+    "math-q-4e88e65b70bc7759fd09.beat.0": {
+      "text": "Split the integral at x equals 0. On minus 1 to 0, absolute x by x is minus 1; on 0 to 1, it is plus 1."
+    },
+    "math-q-4e88e65b70bc7759fd09.beat.1": {
+      "text": "The negative piece gives minus 1 and the positive piece gives plus 1."
+    },
+    "math-q-4e88e65b70bc7759fd09.beat.2": {
+      "text": "They cancel completely to 0, Option B."
+    },
+    "math-q-4e88e65b70bc7759fd09.beat.3": {
+      "text": "Exam trick, signum of x is an odd function on symmetric minus 1 to 1, so the integral is instantly 0."
+    },
+    "math-q-2ea7ed6c927ec1350122.prompt": {
+      "text": "Question sixty nine, twenty twenty three paper, two sets. Evaluate integral from minus 1 to 1 of mod x minus 2 over x minus 2 d x. Three seconds."
+    },
+    "math-q-2ea7ed6c927ec1350122.reveal": {
+      "text": "Answer: Option D, minus 2."
+    },
+    "math-q-2ea7ed6c927ec1350122.beat.0": {
+      "text": "On minus 1 to 1, x is always less than 2, so x minus 2 is strictly negative."
+    },
+    "math-q-2ea7ed6c927ec1350122.beat.1": {
+      "text": "Therefore absolute x minus 2 equals minus of x minus 2, so the ratio simplifies to constant minus 1."
+    },
+    "math-q-2ea7ed6c927ec1350122.beat.2": {
+      "text": "Integrating minus 1 over length 2 gives minus 2, Option D."
+    },
+    "math-q-2ea7ed6c927ec1350122.beat.3": {
+      "text": "Exam trap, unlike mod x over x, here the sign flip is at x equals 2, outside the interval. So minus 1 times interval length 2 gives minus 2, Option D."
+    },
+    "math-q-5eb904a5b1da375192f2.prompt": {
+      "text": "Question seventy, twenty twenty six paper, all three sets. Integral from minus 1 to 1 of 1 minus mod x d x equals which expression? Three seconds."
+    },
+    "math-q-5eb904a5b1da375192f2.reveal": {
+      "text": "Answer: Option B, 2 times integral from minus 1 to 0 of 1 plus x d x."
+    },
+    "math-q-5eb904a5b1da375192f2.beat.0": {
+      "text": "Since 1 minus mod x is an even function, its integral from minus 1 to 1 equals twice its integral on minus 1 to 0."
+    },
+    "math-q-5eb904a5b1da375192f2.beat.1": {
+      "text": "On minus 1 to 0, mod x equals minus x, so 1 minus mod x becomes 1 plus x."
+    },
+    "math-q-5eb904a5b1da375192f2.beat.2": {
+      "text": "That matches 2 times integral from minus 1 to 0 of 1 plus x d x, Option B."
+    },
+    "math-q-5eb904a5b1da375192f2.beat.3": {
+      "text": "Exam trick, y equals 1 minus mod x forms a triangle of base 2 and height 1, so its exact area is 1. Only Option B evaluates to 1!"
+    },
+    "math-q-05504d3ebed846e53dc8.prompt": {
+      "text": "Question seventy one, twenty twenty three paper, a differentiation crossover in the chapter seven bank. If tan of x plus y over x minus y equals k, find d y by d x. Three seconds."
+    },
+    "math-q-05504d3ebed846e53dc8.reveal": {
+      "text": "Answer: Option B, y by x."
+    },
+    "math-q-05504d3ebed846e53dc8.beat.0": {
+      "text": "Take tan inverse of both sides: x plus y over x minus y equals a constant c."
+    },
+    "math-q-05504d3ebed846e53dc8.beat.1": {
+      "text": "Solving for y in terms of x shows y over x is a constant m, meaning y equals m x."
+    },
+    "math-q-05504d3ebed846e53dc8.beat.2": {
+      "text": "Differentiating y equals m x gives d y by d x equals m, which equals y by x, Option B."
+    },
+    "math-q-05504d3ebed846e53dc8.beat.3": {
+      "text": "Exam trick, any equation purely in y by x forces y by x to be constant, so d y by d x is immediately y by x."
+    },
+    "math-q-3d466343445c961350fb.prompt": {
+      "text": "Question seventy two, twenty twenty three paper, two sets, a second-order derivative crossover in this bank. If x equals A cos 4 t plus B sin 4 t, find d 2 x by d t squared. Three seconds."
+    },
+    "math-q-3d466343445c961350fb.reveal": {
+      "text": "Answer: Option D, minus 16 x."
+    },
+    "math-q-3d466343445c961350fb.beat.0": {
+      "text": "Differentiate x once with respect to t using chain rule: minus 4 A sin 4 t plus 4 B cos 4 t."
+    },
+    "math-q-3d466343445c961350fb.beat.1": {
+      "text": "Differentiate a second time to get minus 16 A cos 4 t minus 16 B sin 4 t."
+    },
+    "math-q-3d466343445c961350fb.beat.2": {
+      "text": "Factor out minus 16 to recover minus 16 x, Option D."
+    },
+    "math-q-3d466343445c961350fb.beat.3": {
+      "text": "Exam trick, for A cos omega t plus B sin omega t, the second derivative is always minus omega squared x. With omega equals 4, that is instantly minus 16 x."
+    },
+    "math-q-d60529a2c77b00cfe017.prompt": {
+      "text": "Question seventy three, twenty twenty four paper, a chain-rule crossover in this bank. Find d by d x of cos of log x plus e to the x at x equals 1. Three seconds."
+    },
+    "math-q-d60529a2c77b00cfe017.reveal": {
+      "text": "Answer: Option C, minus 1 plus e times sin e."
+    },
+    "math-q-d60529a2c77b00cfe017.beat.0": {
+      "text": "Differentiate cosine to minus sine of log x plus e to the x, times the inner derivative 1 by x plus e to the x."
+    },
+    "math-q-d60529a2c77b00cfe017.beat.1": {
+      "text": "Plug in x equals 1. Since log 1 is 0 and e to the 1 is e, the inner argument is e."
+    },
+    "math-q-d60529a2c77b00cfe017.beat.2": {
+      "text": "That simplifies to minus of 1 plus e times sin e, Option C."
+    },
+    "math-q-d60529a2c77b00cfe017.beat.3": {
+      "text": "Exam trap, Option D drops the minus sign from cosine's derivative, and Option A forgets the chain rule factor 1 plus e. Only Option C has both."
+    },
+    "math-q-57f3473193f33b08bb4b.prompt": {
+      "text": "Question seventy four, twenty twenty six paper, a determinants crossover in this bank. If A adj A equals 3 I 3, find determinant of 2 A. Three seconds."
+    },
+    "math-q-57f3473193f33b08bb4b.reveal": {
+      "text": "Answer: Option D, 24."
+    },
+    "math-q-57f3473193f33b08bb4b.beat.0": {
+      "text": "By the adjoint identity A adj A equals determinant A times I 3, we immediately read determinant A equals 3."
+    },
+    "math-q-57f3473193f33b08bb4b.beat.1": {
+      "text": "For a 3 by 3 matrix, scaling by 2 pulls out 2 cubed equals 8."
+    },
+    "math-q-57f3473193f33b08bb4b.beat.2": {
+      "text": "Multiplying 8 by 3 gives 24, Option D."
+    },
+    "math-q-57f3473193f33b08bb4b.beat.3": {
+      "text": "Exam trap, Option A multiplies by 2 instead of 2 cubed equals 8, while Option B cubes the determinant. Always raise the scalar to the matrix order n."
+    },
+    "math-q-5728ca371a980e8af93b.prompt": {
+      "text": "Assertion Reason question one, twenty twenty three paper, all three sets. Assertion A: integral from 2 to 8 of root 10 minus x over root x plus root 10 minus x d x equals 3. Reason R: integral from a to b of f of x d x equals integral from a to b of f of a plus b minus x d x. Three seconds."
+    },
+    "math-q-5728ca371a980e8af93b.reveal": {
+      "text": "Answer: Option A, both Assertion A and Reason R are true, and Reason R is the correct explanation of Assertion A."
+    },
+    "math-q-5728ca371a980e8af93b.beat.0": {
+      "text": "First check Reason R: integral from a to b of f of x equals integral of f of a plus b minus x. That is King's property, so R is true."
+    },
+    "math-q-5728ca371a980e8af93b.beat.1": {
+      "text": "Now apply R with a plus b equals 10: replacing x with 10 minus x turns the numerator into root x while keeping the denominator identical."
+    },
+    "math-q-5728ca371a980e8af93b.beat.2": {
+      "text": "Adding both integrals gives 2 I equals integral from 2 to 8 of 1 d x, which is 6, so I equals 3. Thus A is true and R explains A, Option A."
+    },
+    "math-q-5728ca371a980e8af93b.beat.3": {
+      "text": "Exam trick, any King's symmetric fraction integral from a to b is instantly b minus a over 2, here 8 minus 2 over 2 equals 3."
+    },
+    "sec_ar.narration": {
+      "text": "Section B: 1 Assertion Reason board question, appearing across all three sets of twenty twenty three, testing King's definite integral property."
+    },
+    "outro": {
+      "text": "That wraps up all 75 unique 1 mark Integrals PYQs and all 109 paper occurrences from twenty twenty three to twenty twenty six. Review the four golden rules on screen, subscribe for Part Two's two mark questions, and keep practicing with The Last Bench."
+    }
+  }
+}

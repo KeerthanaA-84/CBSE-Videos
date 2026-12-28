@@ -1,0 +1,39 @@
+{
+  "issues": [],
+  "targeted_answer_checks": [
+    {
+      "question_id": "phys-2026-55-4-1-q06",
+      "expected_correct_options": [
+        "C"
+      ],
+      "check": "For v=14 sin(314t), the full-cycle mean is zero and Vrms=14/sqrt(2), approximately 10 V. This matches the key's option C, 0 and 10.",
+      "extracted_correct_options": [
+        "C"
+      ],
+      "status": "passed"
+    },
+    {
+      "question_id": "phys-2026-55-4-1-q07",
+      "expected_correct_options": [
+        "B"
+      ],
+      "check": "The ratio E0/B0 is wave speed. For refractive index 1.5 it is c/1.5=2x10^8 m/s, matching official option B.",
+      "extracted_correct_options": [
+        "B"
+      ],
+      "status": "passed"
+    },
+    {
+      "question_id": "phys-2026-55-4-1-q11",
+      "expected_correct_options": [
+        "A"
+      ],
+      "check": "Paschen transitions terminate at n=3 and lie in the infrared region, matching official option A.",
+      "extracted_correct_options": [
+        "A"
+      ],
+      "status": "passed"
+    }
+  ],
+  "scope": "Structural/source pairing checks plus explicitly listed manual samples; not exhaustive certification."
+}

@@ -1,0 +1,2006 @@
+{
+  "schema_version": "2.0.0",
+  "subject": "Chemistry",
+  "subject_code": "043",
+  "mode": "textbook",
+  "chapter_id": "book_mindmap",
+  "chapter_number": 0,
+  "chapter_title": "Class 12 Chemistry: The Big Picture",
+  "subtitle": "CBSE Class XII Chemistry • Cinematic 10-Unit Mind Map & Fundamentals Journey",
+  "merged_filename": "Class12_Chemistry_Mindmap_en.mp4",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "theme": {
+    "preset": "blackboard"
+  },
+  "intro": {
+    "clip_id": "intro",
+    "narration_key": "intro",
+    "badge": "THE LAST BENCH • CBSE CLASS XII CHEMISTRY",
+    "chapter_tag": "10 UNITS • 3 WORLDS • 1 CONNECTED STORY",
+    "title": "Chemistry Big Picture",
+    "tagline": "From Salt & Batteries to Transition Metals, Medicines & Life Itself"
+  },
+  "items": [
+    {
+      "id": "big_picture_hook",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "BIG PICTURE",
+      "topic_tag": "WHAT CLASS 12 CHEMISTRY TEACHES",
+      "summary_badge": "3 WORLDS • 10 UNITS",
+      "diagram": {
+        "kind": "chemistry_cinema",
+        "preset": "three_world_overview",
+        "title": "THE THREE WORLDS OF CLASS 12 CHEMISTRY",
+        "equation": "Physical + Inorganic + Organic = 1 Story",
+        "prereq": "Mole Concept • Periodic Trends • Basic Bonding",
+        "real_life": "Batteries • Steel • Medicines • DNA",
+        "real_life_images": [
+          {
+            "src": "assets/rl_ev_battery.jpg",
+            "label": "Energy & Batteries"
+          },
+          {
+            "src": "assets/rl_steel_gears.jpg",
+            "label": "Transition Metals & Alloys"
+          },
+          {
+            "src": "assets/rl_dna_helix.jpg",
+            "label": "Carbon Molecules & DNA"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "big_picture_hook.beat.0",
+          "tag": "THE CORE IDEA",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Physical (How & Why)  +  Inorganic (Elements)  +  Organic (Carbon & Life)"
+            }
+          ],
+          "sub": "Class 12 Chemistry is not 10 isolated chapters — it is one connected story of matter, energy, and life."
+        },
+        {
+          "narration_key": "big_picture_hook.beat.1",
+          "tag": "CENTRAL MIND MAP",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Units 1–3 (Physical)  →  Units 4–5 (Inorganic)  →  Units 6–10 (Organic)"
+            }
+          ],
+          "sub": "Every pillar feeds the next: energy & ions drive metals, and metals & functional groups build biomolecules.",
+          "diagram": {
+            "kind": "mindmap_journey",
+            "title": "CLASS 12 CHEMISTRY • MASTER MIND MAP",
+            "initial_camera": {
+              "focus": "all",
+              "zoom": 1.0
+            },
+            "nodes": [
+              {
+                "id": "hub",
+                "kind": "hub",
+                "x": 0.5,
+                "y": 0.085,
+                "w": 0.6,
+                "h": 0.1,
+                "accent": "teal",
+                "title": "CLASS 12 CHEMISTRY",
+                "subtitle": "Understanding Matter, Energy, Elements & Molecular Life"
+              },
+              {
+                "id": "p_phys_bg",
+                "kind": "pillar_bg",
+                "x": 0.175,
+                "y": 0.565,
+                "w": 0.3,
+                "h": 0.78,
+                "accent": "teal"
+              },
+              {
+                "id": "p_inorg_bg",
+                "kind": "pillar_bg",
+                "x": 0.5,
+                "y": 0.565,
+                "w": 0.29,
+                "h": 0.78,
+                "accent": "emerald"
+              },
+              {
+                "id": "p_org_bg",
+                "kind": "pillar_bg",
+                "x": 0.825,
+                "y": 0.565,
+                "w": 0.3,
+                "h": 0.78,
+                "accent": "gold"
+              },
+              {
+                "id": "p_phys",
+                "kind": "pillar",
+                "pillar": "p_phys_bg",
+                "x": 0.175,
+                "y": 0.235,
+                "w": 0.27,
+                "h": 0.092,
+                "accent": "teal",
+                "icon": "bolt",
+                "title": "1. PHYSICAL",
+                "subtitle": "Quantities, energy & speed"
+              },
+              {
+                "id": "p_inorg",
+                "kind": "pillar",
+                "pillar": "p_inorg_bg",
+                "x": 0.5,
+                "y": 0.235,
+                "w": 0.26,
+                "h": 0.092,
+                "accent": "emerald",
+                "icon": "atom",
+                "title": "2. INORGANIC",
+                "subtitle": "Elements & 3D complexes"
+              },
+              {
+                "id": "p_org",
+                "kind": "pillar",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.235,
+                "w": 0.27,
+                "h": 0.092,
+                "accent": "gold",
+                "icon": "flask",
+                "title": "3. ORGANIC",
+                "subtitle": "Carbon molecules & life"
+              },
+              {
+                "id": "u1",
+                "kind": "unit",
+                "pillar": "p_phys_bg",
+                "x": 0.175,
+                "y": 0.4,
+                "w": 0.27,
+                "h": 0.145,
+                "accent": "teal",
+                "badge": "UNIT 1",
+                "icon": "ring",
+                "title": "Solutions",
+                "prereq": "Mole concept & H-bonds",
+                "real_life": "RO water, IV drips, scuba"
+              },
+              {
+                "id": "u2",
+                "kind": "unit",
+                "pillar": "p_phys_bg",
+                "x": 0.175,
+                "y": 0.6,
+                "w": 0.27,
+                "h": 0.145,
+                "accent": "teal",
+                "badge": "UNIT 2",
+                "icon": "battery",
+                "title": "Electrochemistry",
+                "prereq": "Redox & Gibbs ΔG",
+                "real_life": "EV batteries, fuel cells, rust"
+              },
+              {
+                "id": "u3",
+                "kind": "unit",
+                "pillar": "p_phys_bg",
+                "x": 0.175,
+                "y": 0.8,
+                "w": 0.27,
+                "h": 0.145,
+                "accent": "teal",
+                "badge": "UNIT 3",
+                "icon": "bolt",
+                "title": "Chemical Kinetics",
+                "prereq": "Rate laws, Ea & logs",
+                "real_life": "Fridge food, car catalysts"
+              },
+              {
+                "id": "u4",
+                "kind": "unit",
+                "pillar": "p_inorg_bg",
+                "x": 0.5,
+                "y": 0.46,
+                "w": 0.26,
+                "h": 0.175,
+                "accent": "emerald",
+                "badge": "UNIT 4",
+                "icon": "atom",
+                "title": "d- and f-Block Elements",
+                "prereq": "d/f orbitals & redox",
+                "real_life": "Steel, MRI, catalysts, gems"
+              },
+              {
+                "id": "u5",
+                "kind": "unit",
+                "pillar": "p_inorg_bg",
+                "x": 0.5,
+                "y": 0.72,
+                "w": 0.26,
+                "h": 0.175,
+                "accent": "emerald",
+                "badge": "UNIT 5",
+                "icon": "ring",
+                "title": "Coordination Compounds",
+                "prereq": "Lewis pairs & CFT (Δ₀)",
+                "real_life": "Haemoglobin, Chlorophyll, Cisplatin"
+              },
+              {
+                "id": "u6",
+                "kind": "unit",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.355,
+                "w": 0.27,
+                "h": 0.102,
+                "accent": "gold",
+                "badge": "UNIT 6",
+                "icon": "flask",
+                "title": "Haloalkanes & Haloarenes",
+                "prereq": "Polar C–X & nucleophiles",
+                "real_life": "Anaesthetics & medicines"
+              },
+              {
+                "id": "u7",
+                "kind": "unit",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.485,
+                "w": 0.27,
+                "h": 0.102,
+                "accent": "gold",
+                "badge": "UNIT 7",
+                "icon": "flask",
+                "title": "Alcohols, Phenols & Ethers",
+                "prereq": "H-bonding & resonance",
+                "real_life": "Sanitizers & aspirin"
+              },
+              {
+                "id": "u8",
+                "kind": "unit",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.615,
+                "w": 0.27,
+                "h": 0.102,
+                "accent": "gold",
+                "badge": "UNIT 8",
+                "icon": "flask",
+                "title": "Aldehydes, Ketones & Acids",
+                "prereq": "Polar C=O & oxidation",
+                "real_life": "Vanilla, vinegar, polymers"
+              },
+              {
+                "id": "u9",
+                "kind": "unit",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.745,
+                "w": 0.27,
+                "h": 0.102,
+                "accent": "gold",
+                "badge": "UNIT 9",
+                "icon": "ring",
+                "title": "Amines",
+                "prereq": "N lone pair & basicity",
+                "real_life": "Azo dyes & adrenaline"
+              },
+              {
+                "id": "u10",
+                "kind": "unit",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.875,
+                "w": 0.27,
+                "h": 0.102,
+                "accent": "coral",
+                "badge": "UNIT 10",
+                "icon": "dna",
+                "title": "Biomolecules",
+                "prereq": "Units 7–9 + peptide links",
+                "real_life": "DNA, enzymes, blood glucose"
+              }
+            ],
+            "edges": [
+              {
+                "from": "hub",
+                "to": "p_phys",
+                "accent": "teal"
+              },
+              {
+                "from": "hub",
+                "to": "p_inorg",
+                "accent": "emerald"
+              },
+              {
+                "from": "hub",
+                "to": "p_org",
+                "accent": "gold"
+              },
+              {
+                "from": "u1",
+                "to": "u2",
+                "accent": "teal"
+              },
+              {
+                "from": "u2",
+                "to": "u3",
+                "accent": "teal"
+              },
+              {
+                "from": "u4",
+                "to": "u5",
+                "accent": "emerald"
+              },
+              {
+                "from": "u6",
+                "to": "u7",
+                "accent": "gold"
+              },
+              {
+                "from": "u7",
+                "to": "u8",
+                "accent": "gold"
+              },
+              {
+                "from": "u8",
+                "to": "u9",
+                "accent": "gold"
+              },
+              {
+                "from": "u9",
+                "to": "u10",
+                "accent": "coral"
+              },
+              {
+                "from": "u2",
+                "to": "u4",
+                "style": "bridge",
+                "accent": "emerald",
+                "label": "Redox Bridge"
+              },
+              {
+                "from": "u3",
+                "to": "u4",
+                "style": "bridge",
+                "accent": "emerald",
+                "label": "Catalysis"
+              },
+              {
+                "from": "u5",
+                "to": "u6",
+                "style": "bridge",
+                "accent": "gold",
+                "label": "Reagents"
+              },
+              {
+                "from": "u5",
+                "to": "u10",
+                "style": "bridge",
+                "accent": "coral",
+                "label": "Fe²⁺ / Mg²⁺ in Life"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "world1_physical",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "WORLD 1 • UNITS 1–3",
+      "topic_tag": "PHYSICAL CHEMISTRY",
+      "summary_badge": "SALT → BATTERY → SPEED",
+      "diagram": {
+        "kind": "mindmap_journey",
+        "title": "WORLD 1 • PHYSICAL CHEMISTRY PILLAR",
+        "initial_camera": {
+          "focus": "all",
+          "zoom": 1.0
+        },
+        "nodes": [
+          {
+            "id": "hub",
+            "kind": "hub",
+            "x": 0.5,
+            "y": 0.085,
+            "w": 0.6,
+            "h": 0.1,
+            "accent": "teal",
+            "title": "CLASS 12 CHEMISTRY",
+            "subtitle": "Understanding Matter, Energy, Elements & Molecular Life"
+          },
+          {
+            "id": "p_phys_bg",
+            "kind": "pillar_bg",
+            "x": 0.175,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "teal"
+          },
+          {
+            "id": "p_inorg_bg",
+            "kind": "pillar_bg",
+            "x": 0.5,
+            "y": 0.565,
+            "w": 0.29,
+            "h": 0.78,
+            "accent": "emerald"
+          },
+          {
+            "id": "p_org_bg",
+            "kind": "pillar_bg",
+            "x": 0.825,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "gold"
+          },
+          {
+            "id": "p_phys",
+            "kind": "pillar",
+            "pillar": "p_phys_bg",
+            "x": 0.175,
+            "y": 0.235,
+            "w": 0.27,
+            "h": 0.092,
+            "accent": "teal",
+            "icon": "bolt",
+            "title": "1. PHYSICAL",
+            "subtitle": "Quantities, energy & speed"
+          },
+          {
+            "id": "p_inorg",
+            "kind": "pillar",
+            "pillar": "p_inorg_bg",
+            "x": 0.5,
+            "y": 0.235,
+            "w": 0.26,
+            "h": 0.092,
+            "accent": "emerald",
+            "icon": "atom",
+            "title": "2. INORGANIC",
+            "subtitle": "Elements & 3D complexes"
+          },
+          {
+            "id": "p_org",
+            "kind": "pillar",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.235,
+            "w": 0.27,
+            "h": 0.092,
+            "accent": "gold",
+            "icon": "flask",
+            "title": "3. ORGANIC",
+            "subtitle": "Carbon molecules & life"
+          },
+          {
+            "id": "u1",
+            "kind": "unit",
+            "pillar": "p_phys_bg",
+            "x": 0.175,
+            "y": 0.4,
+            "w": 0.27,
+            "h": 0.145,
+            "accent": "teal",
+            "badge": "UNIT 1",
+            "icon": "ring",
+            "title": "Solutions",
+            "prereq": "Mole concept & H-bonds",
+            "real_life": "RO water, IV drips, scuba"
+          },
+          {
+            "id": "u2",
+            "kind": "unit",
+            "pillar": "p_phys_bg",
+            "x": 0.175,
+            "y": 0.6,
+            "w": 0.27,
+            "h": 0.145,
+            "accent": "teal",
+            "badge": "UNIT 2",
+            "icon": "battery",
+            "title": "Electrochemistry",
+            "prereq": "Redox & Gibbs ΔG",
+            "real_life": "EV batteries, fuel cells, rust"
+          },
+          {
+            "id": "u3",
+            "kind": "unit",
+            "pillar": "p_phys_bg",
+            "x": 0.175,
+            "y": 0.8,
+            "w": 0.27,
+            "h": 0.145,
+            "accent": "teal",
+            "badge": "UNIT 3",
+            "icon": "bolt",
+            "title": "Chemical Kinetics",
+            "prereq": "Rate laws, Ea & logs",
+            "real_life": "Fridge food, car catalysts"
+          },
+          {
+            "id": "u4",
+            "kind": "unit",
+            "pillar": "p_inorg_bg",
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.26,
+            "h": 0.175,
+            "accent": "emerald",
+            "badge": "UNIT 4",
+            "icon": "atom",
+            "title": "d- and f-Block Elements",
+            "prereq": "d/f orbitals & redox",
+            "real_life": "Steel, MRI, catalysts, gems"
+          },
+          {
+            "id": "u5",
+            "kind": "unit",
+            "pillar": "p_inorg_bg",
+            "x": 0.5,
+            "y": 0.72,
+            "w": 0.26,
+            "h": 0.175,
+            "accent": "emerald",
+            "badge": "UNIT 5",
+            "icon": "ring",
+            "title": "Coordination Compounds",
+            "prereq": "Lewis pairs & CFT (Δ₀)",
+            "real_life": "Haemoglobin, Chlorophyll, Cisplatin"
+          },
+          {
+            "id": "u6",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.355,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 6",
+            "icon": "flask",
+            "title": "Haloalkanes & Haloarenes",
+            "prereq": "Polar C–X & nucleophiles",
+            "real_life": "Anaesthetics & medicines"
+          },
+          {
+            "id": "u7",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.485,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 7",
+            "icon": "flask",
+            "title": "Alcohols, Phenols & Ethers",
+            "prereq": "H-bonding & resonance",
+            "real_life": "Sanitizers & aspirin"
+          },
+          {
+            "id": "u8",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.615,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 8",
+            "icon": "flask",
+            "title": "Aldehydes, Ketones & Acids",
+            "prereq": "Polar C=O & oxidation",
+            "real_life": "Vanilla, vinegar, polymers"
+          },
+          {
+            "id": "u9",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.745,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 9",
+            "icon": "ring",
+            "title": "Amines",
+            "prereq": "N lone pair & basicity",
+            "real_life": "Azo dyes & adrenaline"
+          },
+          {
+            "id": "u10",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.875,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "coral",
+            "badge": "UNIT 10",
+            "icon": "dna",
+            "title": "Biomolecules",
+            "prereq": "Units 7–9 + peptide links",
+            "real_life": "DNA, enzymes, blood glucose"
+          }
+        ],
+        "edges": [
+          {
+            "from": "hub",
+            "to": "p_phys",
+            "accent": "teal"
+          },
+          {
+            "from": "u1",
+            "to": "u2",
+            "accent": "teal"
+          },
+          {
+            "from": "u2",
+            "to": "u3",
+            "accent": "teal"
+          },
+          {
+            "from": "u2",
+            "to": "u4",
+            "style": "bridge",
+            "accent": "emerald",
+            "label": "Redox Bridge"
+          },
+          {
+            "from": "u3",
+            "to": "u4",
+            "style": "bridge",
+            "accent": "emerald",
+            "label": "Catalysis"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "world1_physical.beat.0",
+          "tag": "WORLD 1 • PHYSICAL",
+          "accent": "teal",
+          "camera": {
+            "focus": "p_phys_bg",
+            "x": 0.2,
+            "y": 0.55,
+            "zoom": 1.38
+          },
+          "highlight_nodes": [
+            "p_phys",
+            "u1",
+            "u2",
+            "u3"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Quantities (Unit 1)  →  Electricity (Unit 2)  →  Reaction Speed (Unit 3)"
+            }
+          ],
+          "sub": "Physical Chemistry is the math & physics engine behind every reaction in the book."
+        },
+        {
+          "narration_key": "world1_physical.beat.1",
+          "tag": "UNIT 1 • SOLUTIONS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "M, m, χ   •   p = p° · χ   •   π = iCRT"
+            }
+          ],
+          "sub": "Salt dissolves into hydrated ions. Fundamentally, concentration & intermolecular forces explain boiling, freezing & osmosis.",
+          "diagram": {
+            "kind": "chemistry_cinema",
+            "preset": "salt_dissolution",
+            "title": "UNIT 1: SOLUTIONS — CONCENTRATION & COLLIGATIVE PROPERTIES",
+            "equation": "NaCl(s) + H₂O → Na⁺(aq) + Cl⁻(aq)",
+            "prereq": "Mole Concept, Concentration (M, m, χ), H-Bonding",
+            "real_life": "IV Saline Drips • Scuba Bends • RO Water • Antifreeze",
+            "real_life_images": [
+              {
+                "src": "assets/rl_iv_drip.jpg",
+                "label": "Hospital IV Saline (Osmosis)"
+              },
+              {
+                "src": "assets/rl_scuba_soda.jpg",
+                "label": "Scuba Diving (Henry's Law)"
+              },
+              {
+                "src": "assets/rl_soda_bubbles.jpg",
+                "label": "Fizzy Drinks (Gas in Liquid)"
+              }
+            ]
+          }
+        },
+        {
+          "narration_key": "world1_physical.beat.2",
+          "tag": "UNIT 2 • ELECTROCHEMISTRY",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "E_cell = E° − (0.059/n) log Q   •   ΔG° = −nFE°"
+            }
+          ],
+          "sub": "Those ions in solution carry charge! Redox reactions turn chemical energy into electricity and back.",
+          "diagram": {
+            "kind": "chemistry_cinema",
+            "preset": "galvanic_cell",
+            "title": "UNIT 2: ELECTROCHEMISTRY — CHEMICAL TO ELECTRICAL ENERGY",
+            "equation": "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)   [+1.10 V]",
+            "prereq": "Redox & Oxidation Numbers • Gibbs ΔG • Solution Conductance",
+            "real_life": "Smartphone & EV Batteries • Fuel Cells • Preventing Rust",
+            "real_life_images": [
+              {
+                "src": "assets/rl_ev_battery.jpg",
+                "label": "EV Lithium Batteries"
+              },
+              {
+                "src": "assets/rl_phone_charging.jpg",
+                "label": "Smartphone Li-Ion Cells"
+              },
+              {
+                "src": "assets/rl_rust_iron.jpg",
+                "label": "Electrochemical Rusting"
+              }
+            ]
+          }
+        },
+        {
+          "narration_key": "world1_physical.beat.3",
+          "tag": "UNIT 3 • CHEMICAL KINETICS",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Rate = k[A]ˣ[B]ʸ   •   k = A · e^(−Ea / RT)"
+            }
+          ],
+          "sub": "Batteries & reactions also have a speed limit! Collision orientation & Activation Energy (Ea) control how fast change happens.",
+          "diagram": {
+            "kind": "chemistry_cinema",
+            "preset": "molecular_collision",
+            "title": "UNIT 3: CHEMICAL KINETICS — REACTION SPEED & CATALYSIS",
+            "equation": "Ea (Catalyst) < Ea (Uncatalyzed)  ⇒  Faster Rate",
+            "prereq": "Concentration • Activation Energy • Logarithms & Graph Slopes",
+            "real_life": "Fridges Slow Spoilage • Pressure Cookers • Car Catalytic Converters",
+            "real_life_images": [
+              {
+                "src": "assets/rl_fridge_kinetics.jpg",
+                "label": "Fridge Slows Spoilage"
+              },
+              {
+                "src": "assets/rl_pressure_cooker.jpg",
+                "label": "Faster Cooking (Reaction Rate)"
+              },
+              {
+                "src": "assets/rl_car_exhaust.jpg",
+                "label": "Car Catalytic Converters"
+              }
+            ]
+          }
+        },
+        {
+          "narration_key": "world1_physical.beat.4",
+          "tag": "BRIDGE → INORGANIC",
+          "accent": "emerald",
+          "camera": {
+            "focus": "u4",
+            "x": 0.36,
+            "y": 0.56,
+            "zoom": 1.48
+          },
+          "highlight_nodes": [
+            "u2",
+            "u3",
+            "u4"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Redox Stability (Unit 2) + Catalysis (Unit 3)  →  Transition Metals (Unit 4)"
+            }
+          ],
+          "sub": "Now follow the bridge: how do special metals actually lower activation energy and switch oxidation states?"
+        }
+      ]
+    },
+    {
+      "id": "world2_inorganic",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "WORLD 2 • UNITS 4–5",
+      "topic_tag": "INORGANIC CHEMISTRY",
+      "summary_badge": "ELEMENTS → 3D COMPLEXES",
+      "diagram": {
+        "kind": "chemistry_cinema",
+        "preset": "d_orbital_crystal",
+        "mode": "d_block",
+        "title": "UNIT 4: d- AND f-BLOCK ELEMENTS — TRANSITION POWER",
+        "equation": "Electronic Config: (n−1)d¹⁻¹⁰ ns¹⁻²",
+        "prereq": "Quantum Orbitals (d & f) • Ionization Enthalpy • Redox",
+        "real_life": "Stainless Steel • Catalytic Converters • MRI Contrast • Gemstones",
+        "real_life_images": [
+          {
+            "src": "assets/rl_steel_gears.jpg",
+            "label": "Steel & Alloys"
+          },
+          {
+            "src": "assets/rl_mri_scanner.jpg",
+            "label": "MRI Contrast Agents"
+          },
+          {
+            "src": "assets/rl_gemstones.jpg",
+            "label": "Coloured Transition Gemstones"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "world2_inorganic.beat.0",
+          "tag": "UNIT 4 • d & f BLOCK",
+          "accent": "emerald",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Unfilled d-Orbitals  ⇒  Variable Oxidation States + Colours + Magnetism + Catalysts"
+            }
+          ],
+          "sub": "Transition metals sit in the middle of the periodic table and act as chemistry's colour makers and industrial catalysts."
+        },
+        {
+          "narration_key": "world2_inorganic.beat.1",
+          "tag": "UNIT 5 • COORDINATION",
+          "accent": "emerald",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Mⁿ⁺ (Lewis Acid)  +  Ligands (Lewis Base)  →  [ML₆]ⁿ⁺"
+            }
+          ],
+          "sub": "When transition metals surround themselves with electron-donating ligands, Crystal Field Splitting (Δ₀) creates 3D complexes.",
+          "diagram": {
+            "kind": "chemistry_cinema",
+            "preset": "d_orbital_crystal",
+            "mode": "coordination",
+            "title": "UNIT 5: COORDINATION COMPOUNDS — 3D METAL-LIGAND COMPLEXES",
+            "equation": "Crystal Field Splitting: t₂g  ← Δ₀ →  eg",
+            "prereq": "d-Orbitals (Unit 4) • Lewis Pairs • Hybridization & Isomerism",
+            "real_life": "Haemoglobin (Fe²⁺) • Chlorophyll (Mg²⁺) • Cisplatin Cancer Drug (Pt)",
+            "real_life_images": [
+              {
+                "src": "assets/rl_blood_cells.jpg",
+                "label": "Haemoglobin (Fe²⁺ in Blood)"
+              },
+              {
+                "src": "assets/rl_green_leaf.jpg",
+                "label": "Chlorophyll (Mg²⁺)"
+              },
+              {
+                "src": "assets/rl_medicines.jpg",
+                "label": "Cisplatin (Pt Drug)"
+              }
+            ]
+          }
+        },
+        {
+          "narration_key": "world2_inorganic.beat.2",
+          "tag": "BRIDGE → ORGANIC & LIFE",
+          "accent": "gold",
+          "camera": {
+            "focus": "u5",
+            "x": 0.65,
+            "y": 0.6,
+            "zoom": 1.38
+          },
+          "highlight_nodes": [
+            "u4",
+            "u5",
+            "u6",
+            "u10"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Metal Catalysts drive Organic Synthesis (Units 6–9)  &  Power Biomolecules (Unit 10)"
+            }
+          ],
+          "sub": "From industrial catalysts to the iron in your blood, Inorganic Chemistry connects straight into the world of Carbon.",
+          "diagram": {
+            "kind": "mindmap_journey",
+            "title": "INORGANIC → ORGANIC & LIFE BRIDGE",
+            "initial_camera": {
+              "focus": "u4",
+              "zoom": 1.45
+            },
+            "nodes": [
+              {
+                "id": "hub",
+                "kind": "hub",
+                "x": 0.5,
+                "y": 0.085,
+                "w": 0.6,
+                "h": 0.1,
+                "accent": "teal",
+                "title": "CLASS 12 CHEMISTRY",
+                "subtitle": "Understanding Matter, Energy, Elements & Molecular Life"
+              },
+              {
+                "id": "p_phys_bg",
+                "kind": "pillar_bg",
+                "x": 0.175,
+                "y": 0.565,
+                "w": 0.3,
+                "h": 0.78,
+                "accent": "teal"
+              },
+              {
+                "id": "p_inorg_bg",
+                "kind": "pillar_bg",
+                "x": 0.5,
+                "y": 0.565,
+                "w": 0.29,
+                "h": 0.78,
+                "accent": "emerald"
+              },
+              {
+                "id": "p_org_bg",
+                "kind": "pillar_bg",
+                "x": 0.825,
+                "y": 0.565,
+                "w": 0.3,
+                "h": 0.78,
+                "accent": "gold"
+              },
+              {
+                "id": "p_phys",
+                "kind": "pillar",
+                "pillar": "p_phys_bg",
+                "x": 0.175,
+                "y": 0.235,
+                "w": 0.27,
+                "h": 0.092,
+                "accent": "teal",
+                "icon": "bolt",
+                "title": "1. PHYSICAL",
+                "subtitle": "Quantities, energy & speed"
+              },
+              {
+                "id": "p_inorg",
+                "kind": "pillar",
+                "pillar": "p_inorg_bg",
+                "x": 0.5,
+                "y": 0.235,
+                "w": 0.26,
+                "h": 0.092,
+                "accent": "emerald",
+                "icon": "atom",
+                "title": "2. INORGANIC",
+                "subtitle": "Elements & 3D complexes"
+              },
+              {
+                "id": "p_org",
+                "kind": "pillar",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.235,
+                "w": 0.27,
+                "h": 0.092,
+                "accent": "gold",
+                "icon": "flask",
+                "title": "3. ORGANIC",
+                "subtitle": "Carbon molecules & life"
+              },
+              {
+                "id": "u1",
+                "kind": "unit",
+                "pillar": "p_phys_bg",
+                "x": 0.175,
+                "y": 0.4,
+                "w": 0.27,
+                "h": 0.145,
+                "accent": "teal",
+                "badge": "UNIT 1",
+                "icon": "ring",
+                "title": "Solutions",
+                "prereq": "Mole concept & H-bonds",
+                "real_life": "RO water, IV drips, scuba"
+              },
+              {
+                "id": "u2",
+                "kind": "unit",
+                "pillar": "p_phys_bg",
+                "x": 0.175,
+                "y": 0.6,
+                "w": 0.27,
+                "h": 0.145,
+                "accent": "teal",
+                "badge": "UNIT 2",
+                "icon": "battery",
+                "title": "Electrochemistry",
+                "prereq": "Redox & Gibbs ΔG",
+                "real_life": "EV batteries, fuel cells, rust"
+              },
+              {
+                "id": "u3",
+                "kind": "unit",
+                "pillar": "p_phys_bg",
+                "x": 0.175,
+                "y": 0.8,
+                "w": 0.27,
+                "h": 0.145,
+                "accent": "teal",
+                "badge": "UNIT 3",
+                "icon": "bolt",
+                "title": "Chemical Kinetics",
+                "prereq": "Rate laws, Ea & logs",
+                "real_life": "Fridge food, car catalysts"
+              },
+              {
+                "id": "u4",
+                "kind": "unit",
+                "pillar": "p_inorg_bg",
+                "x": 0.5,
+                "y": 0.46,
+                "w": 0.26,
+                "h": 0.175,
+                "accent": "emerald",
+                "badge": "UNIT 4",
+                "icon": "atom",
+                "title": "d- and f-Block Elements",
+                "prereq": "d/f orbitals & redox",
+                "real_life": "Steel, MRI, catalysts, gems"
+              },
+              {
+                "id": "u5",
+                "kind": "unit",
+                "pillar": "p_inorg_bg",
+                "x": 0.5,
+                "y": 0.72,
+                "w": 0.26,
+                "h": 0.175,
+                "accent": "emerald",
+                "badge": "UNIT 5",
+                "icon": "ring",
+                "title": "Coordination Compounds",
+                "prereq": "Lewis pairs & CFT (Δ₀)",
+                "real_life": "Haemoglobin, Chlorophyll, Cisplatin"
+              },
+              {
+                "id": "u6",
+                "kind": "unit",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.355,
+                "w": 0.27,
+                "h": 0.102,
+                "accent": "gold",
+                "badge": "UNIT 6",
+                "icon": "flask",
+                "title": "Haloalkanes & Haloarenes",
+                "prereq": "Polar C–X & nucleophiles",
+                "real_life": "Anaesthetics & medicines"
+              },
+              {
+                "id": "u7",
+                "kind": "unit",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.485,
+                "w": 0.27,
+                "h": 0.102,
+                "accent": "gold",
+                "badge": "UNIT 7",
+                "icon": "flask",
+                "title": "Alcohols, Phenols & Ethers",
+                "prereq": "H-bonding & resonance",
+                "real_life": "Sanitizers & aspirin"
+              },
+              {
+                "id": "u8",
+                "kind": "unit",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.615,
+                "w": 0.27,
+                "h": 0.102,
+                "accent": "gold",
+                "badge": "UNIT 8",
+                "icon": "flask",
+                "title": "Aldehydes, Ketones & Acids",
+                "prereq": "Polar C=O & oxidation",
+                "real_life": "Vanilla, vinegar, polymers"
+              },
+              {
+                "id": "u9",
+                "kind": "unit",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.745,
+                "w": 0.27,
+                "h": 0.102,
+                "accent": "gold",
+                "badge": "UNIT 9",
+                "icon": "ring",
+                "title": "Amines",
+                "prereq": "N lone pair & basicity",
+                "real_life": "Azo dyes & adrenaline"
+              },
+              {
+                "id": "u10",
+                "kind": "unit",
+                "pillar": "p_org_bg",
+                "x": 0.825,
+                "y": 0.875,
+                "w": 0.27,
+                "h": 0.102,
+                "accent": "coral",
+                "badge": "UNIT 10",
+                "icon": "dna",
+                "title": "Biomolecules",
+                "prereq": "Units 7–9 + peptide links",
+                "real_life": "DNA, enzymes, blood glucose"
+              }
+            ],
+            "edges": [
+              {
+                "from": "u4",
+                "to": "u5",
+                "accent": "emerald"
+              },
+              {
+                "from": "u5",
+                "to": "u6",
+                "style": "bridge",
+                "accent": "gold",
+                "label": "Catalysts & Reagents"
+              },
+              {
+                "from": "u5",
+                "to": "u10",
+                "style": "bridge",
+                "accent": "coral",
+                "label": "Fe²⁺ / Mg²⁺ in Life"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "world3_organic_foundations",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "WORLD 3A • UNITS 6–7",
+      "topic_tag": "ORGANIC CHEMISTRY: THE ENTRY GATE",
+      "summary_badge": "C–X  →  C–OH  &  C–O–C",
+      "diagram": {
+        "kind": "mindmap_journey",
+        "title": "WORLD 3 • ORGANIC FUNCTIONAL GROUP HIGHWAY",
+        "initial_camera": {
+          "focus": "u6",
+          "x": 0.8,
+          "y": 0.42,
+          "zoom": 1.65
+        },
+        "nodes": [
+          {
+            "id": "hub",
+            "kind": "hub",
+            "x": 0.5,
+            "y": 0.085,
+            "w": 0.6,
+            "h": 0.1,
+            "accent": "teal",
+            "title": "CLASS 12 CHEMISTRY",
+            "subtitle": "Understanding Matter, Energy, Elements & Molecular Life"
+          },
+          {
+            "id": "p_phys_bg",
+            "kind": "pillar_bg",
+            "x": 0.175,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "teal"
+          },
+          {
+            "id": "p_inorg_bg",
+            "kind": "pillar_bg",
+            "x": 0.5,
+            "y": 0.565,
+            "w": 0.29,
+            "h": 0.78,
+            "accent": "emerald"
+          },
+          {
+            "id": "p_org_bg",
+            "kind": "pillar_bg",
+            "x": 0.825,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "gold"
+          },
+          {
+            "id": "p_org",
+            "kind": "pillar",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.235,
+            "w": 0.27,
+            "h": 0.092,
+            "accent": "gold",
+            "icon": "flask",
+            "title": "3. ORGANIC",
+            "subtitle": "Carbon molecules & life"
+          },
+          {
+            "id": "u6",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.355,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 6",
+            "icon": "flask",
+            "title": "Haloalkanes & Haloarenes",
+            "prereq": "Polar C–X & nucleophiles",
+            "real_life": "Anaesthetics & medicines"
+          },
+          {
+            "id": "u7",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.485,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 7",
+            "icon": "flask",
+            "title": "Alcohols, Phenols & Ethers",
+            "prereq": "H-bonding & resonance",
+            "real_life": "Sanitizers & aspirin"
+          },
+          {
+            "id": "u8",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.615,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 8",
+            "icon": "flask",
+            "title": "Aldehydes, Ketones & Acids",
+            "prereq": "Polar C=O & oxidation",
+            "real_life": "Vanilla, vinegar, polymers"
+          },
+          {
+            "id": "u9",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.745,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 9",
+            "icon": "ring",
+            "title": "Amines",
+            "prereq": "N lone pair & basicity",
+            "real_life": "Azo dyes & adrenaline"
+          },
+          {
+            "id": "u10",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.875,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "coral",
+            "badge": "UNIT 10",
+            "icon": "dna",
+            "title": "Biomolecules",
+            "prereq": "Units 7–9 + peptide links",
+            "real_life": "DNA, enzymes, blood glucose"
+          }
+        ],
+        "edges": [
+          {
+            "from": "u6",
+            "to": "u7",
+            "accent": "gold"
+          },
+          {
+            "from": "u7",
+            "to": "u8",
+            "accent": "gold"
+          },
+          {
+            "from": "u8",
+            "to": "u9",
+            "accent": "gold"
+          },
+          {
+            "from": "u9",
+            "to": "u10",
+            "accent": "coral"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "world3_organic_foundations.beat.0",
+          "tag": "ORGANIC HIGHWAY",
+          "accent": "gold",
+          "camera": {
+            "focus": "p_org_bg",
+            "x": 0.8,
+            "y": 0.56,
+            "zoom": 1.38
+          },
+          "highlight_nodes": [
+            "p_org",
+            "u6",
+            "u7",
+            "u8",
+            "u9",
+            "u10"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "C–X (Unit 6)  →  C–OH (Unit 7)  →  C=O (Unit 8)  →  –NH₂ (Unit 9)  →  Life (Unit 10)"
+            }
+          ],
+          "sub": "Organic Chemistry in Class 12 is one continuous ladder: each functional group transforms directly into the next!"
+        },
+        {
+          "narration_key": "world3_organic_foundations.beat.1",
+          "tag": "UNIT 6 • HALOALKANES",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "R–Cδ⁺–Xδ⁻  +  HO⁻  →  R–OH  +  X⁻   (SN1 / SN2)"
+            }
+          ],
+          "sub": "A polar carbon–halogen bond is the master entry gate: nucleophiles swap X⁻ out to build almost any molecule.",
+          "diagram": {
+            "kind": "chemistry_cinema",
+            "preset": "haloalkane_substitution",
+            "mode": "haloalkane",
+            "title": "UNIT 6: HALOALKANES & HALOARENES — THE C–X ENTRY GATE",
+            "equation": "HO⁻ + R–X → HO–R + X⁻  (SN2 Inversion)",
+            "prereq": "Electronegativity • Nucleophiles & Electrophiles • Carbocations",
+            "real_life": "Anaesthetics • Pharmaceuticals • Fire Extinguishers",
+            "real_life_images": [
+              {
+                "src": "assets/rl_medicines.jpg",
+                "label": "Pharmaceuticals & Medicines"
+              },
+              {
+                "src": "assets/rl_anaesthesia.jpg",
+                "label": "Medical Anaesthetics"
+              },
+              {
+                "src": "assets/rl_fire_extinguisher.jpg",
+                "label": "Halon Fire Extinguishers"
+              }
+            ]
+          }
+        },
+        {
+          "narration_key": "world3_organic_foundations.beat.2",
+          "tag": "UNIT 7 • ALCOHOLS & PHENOLS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "O−H ··· O Hydrogen Bonds (High b.p.)   •   Phenoxide Resonance (Acidic)"
+            }
+          ],
+          "sub": "Swap halogen for −OH and you unlock Alcohols, Phenols & Ethers — ready to oxidize upward!",
+          "diagram": {
+            "kind": "chemistry_cinema",
+            "preset": "haloalkane_substitution",
+            "mode": "alcohol_phenol",
+            "title": "UNIT 7: ALCOHOLS, PHENOLS & ETHERS — HYDROGEN BONDS & RESONANCE",
+            "equation": "R–OH (H-bonds)  •  C₆H₅OH ⇌ C₆H₅O⁻ + H⁺",
+            "prereq": "Hydrogen Bonding • Resonance Stabilization • SN Reactions (Unit 6)",
+            "real_life": "Hand Sanitizers • Antiseptics • Aspirin Synthesis",
+            "real_life_images": [
+              {
+                "src": "assets/rl_hand_sanitizer.jpg",
+                "label": "Alcohol Hand Sanitizers"
+              },
+              {
+                "src": "assets/rl_antiseptic.jpg",
+                "label": "Phenol Antiseptics"
+              },
+              {
+                "src": "assets/rl_medicines.jpg",
+                "label": "Aspirin Synthesis"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "world3_organic_synthesis_life",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "WORLD 3B • UNITS 8–10",
+      "topic_tag": "CARBONYLS, AMINES & MOLECULES OF LIFE",
+      "summary_badge": "C=O  →  –NH₂  →  BIOMOLECULES",
+      "diagram": {
+        "kind": "chemistry_cinema",
+        "preset": "carbonyl_reaction",
+        "mode": "carbonyl",
+        "title": "UNIT 8: ALDEHYDES, KETONES & CARBOXYLIC ACIDS — THE C=O HUB",
+        "equation": "R–CH₂OH  →  R–CHO  →  R–COOH",
+        "prereq": "Carbonyl Polarity (Cδ⁺=Oδ⁻) • Nucleophilic Addition • Unit 7",
+        "real_life": "Vanilla & Cinnamon Flavours • Vinegar • Polymers & Drugs",
+        "real_life_images": [
+          {
+            "src": "assets/rl_vanilla_spices.jpg",
+            "label": "Cinnamon & Spice Aldehydes"
+          },
+          {
+            "src": "assets/rl_vinegar_bottle.jpg",
+            "label": "Vinegar (Acetic Acid)"
+          },
+          {
+            "src": "assets/rl_polymers_lab.jpg",
+            "label": "Organic Synthesis & Polymers"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "world3_organic_synthesis_life.beat.0",
+          "tag": "UNIT 8 • CARBONYLS",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Polar Cδ⁺=Oδ⁻  ⇒  Nucleophilic Addition  +  Alcohol → Aldehyde → Carboxylic Acid"
+            }
+          ],
+          "sub": "Oxidize an alcohol and you hit the C=O carbonyl hub — the centre of flavours, vinegar, and organic synthesis."
+        },
+        {
+          "narration_key": "world3_organic_synthesis_life.beat.1",
+          "tag": "UNIT 9 • AMINES",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "R–NH₂ (: lone pair = Base)   •   Ar–NH₂  →  Ar–N₂⁺Cl⁻  →  Azo Dyes"
+            }
+          ],
+          "sub": "Bring in Nitrogen! Amines bring basicity, life-saving medicines, and bright diazonium dyes.",
+          "diagram": {
+            "kind": "chemistry_cinema",
+            "preset": "carbonyl_reaction",
+            "mode": "amines",
+            "title": "UNIT 9: AMINES — NITROGEN BASES, MEDICINES & AZO DYES",
+            "equation": "Ar–NH₂ + NaNO₂ + HCl (0–5°C) → Ar–N₂⁺Cl⁻",
+            "prereq": "Nitrogen Lone Pair • Inductive & Resonance Basicity • Units 6–8",
+            "real_life": "Vibrant Textile Dyes • Adrenaline • Antihistamines",
+            "real_life_images": [
+              {
+                "src": "assets/rl_textile_dyes.jpg",
+                "label": "Azo Textile Dyes"
+              },
+              {
+                "src": "assets/rl_medicines.jpg",
+                "label": "Adrenaline & Antihistamines"
+              },
+              {
+                "src": "assets/rl_coffee_alkaloid.jpg",
+                "label": "Alkaloids & Amine Aromas"
+              }
+            ]
+          }
+        },
+        {
+          "narration_key": "world3_organic_synthesis_life.beat.2",
+          "tag": "UNIT 10 • BIOMOLECULES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "−OH + −CHO (Sugars)  •  −NH₂ + −COOH (Proteins)  •  DNA & Enzymes"
+            }
+          ],
+          "sub": "Grand finale: every functional group from Units 6–9 combines with metal ions from Unit 5 to build living cells!",
+          "diagram": {
+            "kind": "chemistry_cinema",
+            "preset": "biomolecules_life",
+            "title": "UNIT 10: BIOMOLECULES — WHERE ALL CHEMISTRY BECOMES LIFE",
+            "equation": "Amino Acids (−NH₂ + −COOH) → Peptide Bonds → Enzymes & Life",
+            "prereq": "All Organic Functional Groups (Units 6–9) • H-Bonds • Metal Cofactors",
+            "real_life": "Blood Sugar (Glucose) • Enzyme Digestion • DNA Genetic Code",
+            "real_life_images": [
+              {
+                "src": "assets/rl_fruits_glucose.jpg",
+                "label": "Carbohydrates & Glucose"
+              },
+              {
+                "src": "assets/rl_dna_helix.jpg",
+                "label": "DNA Genetic Code"
+              },
+              {
+                "src": "assets/rl_fridge_kinetics.jpg",
+                "label": "Food Energy & Enzymes"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "master_camera_journey",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "COMPLETE MAP",
+      "topic_tag": "CONTINUOUS CAMERA JOURNEY • STUDY BLUEPRINT",
+      "summary_badge": "ALL 10 UNITS CONNECTED",
+      "diagram": {
+        "kind": "mindmap_journey",
+        "title": "HOW EVERYTHING FITS TOGETHER • STUDY ROADMAP",
+        "initial_camera": {
+          "focus": "all",
+          "zoom": 1.0
+        },
+        "nodes": [
+          {
+            "id": "hub",
+            "kind": "hub",
+            "x": 0.5,
+            "y": 0.085,
+            "w": 0.6,
+            "h": 0.1,
+            "accent": "teal",
+            "title": "CLASS 12 CHEMISTRY",
+            "subtitle": "Understanding Matter, Energy, Elements & Molecular Life"
+          },
+          {
+            "id": "p_phys_bg",
+            "kind": "pillar_bg",
+            "x": 0.175,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "teal"
+          },
+          {
+            "id": "p_inorg_bg",
+            "kind": "pillar_bg",
+            "x": 0.5,
+            "y": 0.565,
+            "w": 0.29,
+            "h": 0.78,
+            "accent": "emerald"
+          },
+          {
+            "id": "p_org_bg",
+            "kind": "pillar_bg",
+            "x": 0.825,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "gold"
+          },
+          {
+            "id": "p_phys",
+            "kind": "pillar",
+            "pillar": "p_phys_bg",
+            "x": 0.175,
+            "y": 0.235,
+            "w": 0.27,
+            "h": 0.092,
+            "accent": "teal",
+            "icon": "bolt",
+            "title": "1. PHYSICAL",
+            "subtitle": "Quantities, energy & speed"
+          },
+          {
+            "id": "p_inorg",
+            "kind": "pillar",
+            "pillar": "p_inorg_bg",
+            "x": 0.5,
+            "y": 0.235,
+            "w": 0.26,
+            "h": 0.092,
+            "accent": "emerald",
+            "icon": "atom",
+            "title": "2. INORGANIC",
+            "subtitle": "Elements & 3D complexes"
+          },
+          {
+            "id": "p_org",
+            "kind": "pillar",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.235,
+            "w": 0.27,
+            "h": 0.092,
+            "accent": "gold",
+            "icon": "flask",
+            "title": "3. ORGANIC",
+            "subtitle": "Carbon molecules & life"
+          },
+          {
+            "id": "u1",
+            "kind": "unit",
+            "pillar": "p_phys_bg",
+            "x": 0.175,
+            "y": 0.4,
+            "w": 0.27,
+            "h": 0.145,
+            "accent": "teal",
+            "badge": "UNIT 1",
+            "icon": "ring",
+            "title": "Solutions",
+            "prereq": "Mole concept & H-bonds",
+            "real_life": "RO water, IV drips, scuba"
+          },
+          {
+            "id": "u2",
+            "kind": "unit",
+            "pillar": "p_phys_bg",
+            "x": 0.175,
+            "y": 0.6,
+            "w": 0.27,
+            "h": 0.145,
+            "accent": "teal",
+            "badge": "UNIT 2",
+            "icon": "battery",
+            "title": "Electrochemistry",
+            "prereq": "Redox & Gibbs ΔG",
+            "real_life": "EV batteries, fuel cells, rust"
+          },
+          {
+            "id": "u3",
+            "kind": "unit",
+            "pillar": "p_phys_bg",
+            "x": 0.175,
+            "y": 0.8,
+            "w": 0.27,
+            "h": 0.145,
+            "accent": "teal",
+            "badge": "UNIT 3",
+            "icon": "bolt",
+            "title": "Chemical Kinetics",
+            "prereq": "Rate laws, Ea & logs",
+            "real_life": "Fridge food, car catalysts"
+          },
+          {
+            "id": "u4",
+            "kind": "unit",
+            "pillar": "p_inorg_bg",
+            "x": 0.5,
+            "y": 0.46,
+            "w": 0.26,
+            "h": 0.175,
+            "accent": "emerald",
+            "badge": "UNIT 4",
+            "icon": "atom",
+            "title": "d- and f-Block Elements",
+            "prereq": "d/f orbitals & redox",
+            "real_life": "Steel, MRI, catalysts, gems"
+          },
+          {
+            "id": "u5",
+            "kind": "unit",
+            "pillar": "p_inorg_bg",
+            "x": 0.5,
+            "y": 0.72,
+            "w": 0.26,
+            "h": 0.175,
+            "accent": "emerald",
+            "badge": "UNIT 5",
+            "icon": "ring",
+            "title": "Coordination Compounds",
+            "prereq": "Lewis pairs & CFT (Δ₀)",
+            "real_life": "Haemoglobin, Chlorophyll, Cisplatin"
+          },
+          {
+            "id": "u6",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.355,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 6",
+            "icon": "flask",
+            "title": "Haloalkanes & Haloarenes",
+            "prereq": "Polar C–X & nucleophiles",
+            "real_life": "Anaesthetics & medicines"
+          },
+          {
+            "id": "u7",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.485,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 7",
+            "icon": "flask",
+            "title": "Alcohols, Phenols & Ethers",
+            "prereq": "H-bonding & resonance",
+            "real_life": "Sanitizers & aspirin"
+          },
+          {
+            "id": "u8",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.615,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 8",
+            "icon": "flask",
+            "title": "Aldehydes, Ketones & Acids",
+            "prereq": "Polar C=O & oxidation",
+            "real_life": "Vanilla, vinegar, polymers"
+          },
+          {
+            "id": "u9",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.745,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "UNIT 9",
+            "icon": "ring",
+            "title": "Amines",
+            "prereq": "N lone pair & basicity",
+            "real_life": "Azo dyes & adrenaline"
+          },
+          {
+            "id": "u10",
+            "kind": "unit",
+            "pillar": "p_org_bg",
+            "x": 0.825,
+            "y": 0.875,
+            "w": 0.27,
+            "h": 0.102,
+            "accent": "coral",
+            "badge": "UNIT 10",
+            "icon": "dna",
+            "title": "Biomolecules",
+            "prereq": "Units 7–9 + peptide links",
+            "real_life": "DNA, enzymes, blood glucose"
+          }
+        ],
+        "edges": [
+          {
+            "from": "hub",
+            "to": "p_phys",
+            "accent": "teal"
+          },
+          {
+            "from": "hub",
+            "to": "p_inorg",
+            "accent": "emerald"
+          },
+          {
+            "from": "hub",
+            "to": "p_org",
+            "accent": "gold"
+          },
+          {
+            "from": "u1",
+            "to": "u2",
+            "accent": "teal"
+          },
+          {
+            "from": "u2",
+            "to": "u3",
+            "accent": "teal"
+          },
+          {
+            "from": "u4",
+            "to": "u5",
+            "accent": "emerald"
+          },
+          {
+            "from": "u6",
+            "to": "u7",
+            "accent": "gold"
+          },
+          {
+            "from": "u7",
+            "to": "u8",
+            "accent": "gold"
+          },
+          {
+            "from": "u8",
+            "to": "u9",
+            "accent": "gold"
+          },
+          {
+            "from": "u9",
+            "to": "u10",
+            "accent": "coral"
+          },
+          {
+            "from": "u2",
+            "to": "u4",
+            "style": "bridge",
+            "accent": "emerald",
+            "label": "Redox Bridge"
+          },
+          {
+            "from": "u3",
+            "to": "u4",
+            "style": "bridge",
+            "accent": "emerald",
+            "label": "Catalysis"
+          },
+          {
+            "from": "u5",
+            "to": "u6",
+            "style": "bridge",
+            "accent": "gold",
+            "label": "Reagents"
+          },
+          {
+            "from": "u5",
+            "to": "u10",
+            "style": "bridge",
+            "accent": "coral",
+            "label": "Fe²⁺ / Mg²⁺ in Life"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "master_camera_journey.beat.0",
+          "tag": "STEP 1 • PHYSICAL",
+          "accent": "teal",
+          "camera": {
+            "focus": "p_phys_bg",
+            "x": 0.19,
+            "y": 0.56,
+            "zoom": 1.48
+          },
+          "highlight_nodes": [
+            "p_phys",
+            "u1",
+            "u2",
+            "u3"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Master Fundamentals First:  Moles (Ch 1)  →  Redox (Ch 2)  →  Logs & Ea (Ch 3)"
+            }
+          ],
+          "sub": "Study Units 1 to 3 in order — every numerical builds directly on the previous chapter's laws."
+        },
+        {
+          "narration_key": "master_camera_journey.beat.1",
+          "tag": "STEP 2 • INORGANIC",
+          "accent": "emerald",
+          "camera": {
+            "focus": "p_inorg_bg",
+            "x": 0.5,
+            "y": 0.58,
+            "zoom": 1.48
+          },
+          "highlight_nodes": [
+            "p_inorg",
+            "u4",
+            "u5"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "See the Logic, Not Rote Facts:  d/f Orbitals (Ch 4)  →  3D Ligand Geometry (Ch 5)"
+            }
+          ],
+          "sub": "Understand electron configurations once, and colours, magnetism, and complex stability all fall into place."
+        },
+        {
+          "narration_key": "master_camera_journey.beat.2",
+          "tag": "STEP 3 • ORGANIC",
+          "accent": "gold",
+          "camera": {
+            "focus": "p_org_bg",
+            "x": 0.81,
+            "y": 0.58,
+            "zoom": 1.48
+          },
+          "highlight_nodes": [
+            "p_org",
+            "u6",
+            "u7",
+            "u8",
+            "u9",
+            "u10"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Follow Polarity & Mechanisms:  C–X  →  C–OH  →  C=O  →  –NH₂  →  Biomolecules"
+            }
+          ],
+          "sub": "Track where electrons flow (nucleophile to electrophile) and Units 6 to 10 read like one continuous story."
+        },
+        {
+          "narration_key": "master_camera_journey.beat.3",
+          "tag": "ONE BIG PICTURE",
+          "accent": "teal",
+          "is_trick": true,
+          "camera": {
+            "focus": "all",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1.0
+          },
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Class 12 Chemistry =  Matter + Energy + Elements + Life"
+            }
+          ],
+          "sub": "Zoom out and see the whole book: every chapter is a stepping stone from atoms to living systems."
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "clip_id": "outro",
+    "narration_key": "outro",
+    "badge": "THE LAST BENCH • YOUR CLASS 12 ROADMAP",
+    "title": "You Now See the Whole Book!",
+    "summary": [
+      "1. Physical (Units 1–3): Concentration, Electrochemistry & Reaction Speed",
+      "2. Inorganic (Units 4–5): d/f-Block Elements & 3D Coordination Complexes",
+      "3. Organic (Units 6–9): C–X → C–OH → C=O → –NH₂ Synthesis Highway",
+      "4. Biomolecules (Unit 10): Where Organic & Inorganic Chemistry Create Life"
+    ]
+  }
+}

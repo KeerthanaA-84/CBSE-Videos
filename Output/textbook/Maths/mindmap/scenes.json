@@ -1,0 +1,1111 @@
+{
+  "schema_version": "2.0.0",
+  "subject": "Mathematics",
+  "subject_code": "041",
+  "mode": "textbook",
+  "chapter_id": "book_mindmap",
+  "chapter_number": 0,
+  "chapter_title": "Class 12 Mathematics: The Big Picture",
+  "subtitle": "CBSE Class XII Mathematics • Cinematic 13-Chapter Mind Map & Fundamentals Journey",
+  "merged_filename": "Class12_Maths_Mindmap_en.mp4",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "theme": {
+    "preset": "blackboard"
+  },
+  "intro": {
+    "clip_id": "intro",
+    "narration_key": "intro",
+    "badge": "THE LAST BENCH • CBSE CLASS XII MATHEMATICS",
+    "chapter_tag": "13 CHAPTERS • 3 WORLDS • 1 UNIFIED STORY",
+    "title": "Maths Big Picture",
+    "tagline": "From Functions & Matrices to Calculus, 3D Space & Real-World Decisions"
+  },
+  "items": [
+    {
+      "id": "maths_big_picture",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "BIG PICTURE",
+      "topic_tag": "WHAT CLASS 12 MATHS TEACHES",
+      "summary_badge": "3 WORLDS • 13 CHAPTERS",
+      "diagram": {
+        "kind": "mindmap_journey",
+        "title": "CLASS 12 MATHEMATICS • MASTER MIND MAP",
+        "initial_camera": {
+          "focus": "all",
+          "zoom": 1.0
+        },
+        "nodes": [
+          {
+            "id": "hub",
+            "kind": "hub",
+            "x": 0.5,
+            "y": 0.085,
+            "w": 0.6,
+            "h": 0.1,
+            "accent": "teal",
+            "title": "CLASS 12 MATHEMATICS",
+            "subtitle": "Maps & Matrices • Calculus of Change • 3D Space & Decisions"
+          },
+          {
+            "id": "p_alg_bg",
+            "kind": "pillar_bg",
+            "x": 0.175,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "teal"
+          },
+          {
+            "id": "p_cal_bg",
+            "kind": "pillar_bg",
+            "x": 0.5,
+            "y": 0.565,
+            "w": 0.29,
+            "h": 0.78,
+            "accent": "gold"
+          },
+          {
+            "id": "p_app_bg",
+            "kind": "pillar_bg",
+            "x": 0.825,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "emerald"
+          },
+          {
+            "id": "p_alg",
+            "kind": "pillar",
+            "pillar": "p_alg_bg",
+            "x": 0.175,
+            "y": 0.23,
+            "w": 0.27,
+            "h": 0.088,
+            "accent": "teal",
+            "icon": "ring",
+            "title": "1. ALGEBRA & MAPS",
+            "subtitle": "Relations, trig & systems"
+          },
+          {
+            "id": "p_cal",
+            "kind": "pillar",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.23,
+            "w": 0.26,
+            "h": 0.088,
+            "accent": "gold",
+            "icon": "bolt",
+            "title": "2. CALCULUS",
+            "subtitle": "Change, area & growth laws"
+          },
+          {
+            "id": "p_app",
+            "kind": "pillar",
+            "pillar": "p_app_bg",
+            "x": 0.825,
+            "y": 0.23,
+            "w": 0.27,
+            "h": 0.088,
+            "accent": "emerald",
+            "icon": "atom",
+            "title": "3. SPACE & CHANCE",
+            "subtitle": "3D vectors, LPP & Bayes"
+          },
+          {
+            "id": "c1",
+            "kind": "unit",
+            "pillar": "p_alg_bg",
+            "x": 0.175,
+            "y": 0.365,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 1",
+            "title": "Relations & Functions",
+            "prereq": "Sets & ordered pairs",
+            "real_life": "Encryption & databases"
+          },
+          {
+            "id": "c2",
+            "kind": "unit",
+            "pillar": "p_alg_bg",
+            "x": 0.175,
+            "y": 0.525,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 2",
+            "title": "Inverse Trig Functions",
+            "prereq": "Trig & domain cuts",
+            "real_life": "Radar & robotics angles"
+          },
+          {
+            "id": "c3",
+            "kind": "unit",
+            "pillar": "p_alg_bg",
+            "x": 0.175,
+            "y": 0.685,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 3",
+            "title": "Matrices",
+            "prereq": "Linear equations",
+            "real_life": "3D graphics & AI"
+          },
+          {
+            "id": "c4",
+            "kind": "unit",
+            "pillar": "p_alg_bg",
+            "x": 0.175,
+            "y": 0.845,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 4",
+            "title": "Determinants",
+            "prereq": "Matrices & area",
+            "real_life": "Solving AX = B systems"
+          },
+          {
+            "id": "c5",
+            "kind": "unit",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.355,
+            "w": 0.26,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "CH 5",
+            "title": "Continuity & Diff.",
+            "prereq": "Limits & slopes",
+            "real_life": "Smooth signals & speed"
+          },
+          {
+            "id": "c6",
+            "kind": "unit",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.485,
+            "w": 0.26,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "CH 6",
+            "title": "App. of Derivatives",
+            "prereq": "Ch 5 + sign charts",
+            "real_life": "Max profit & rockets"
+          },
+          {
+            "id": "c7",
+            "kind": "unit",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.615,
+            "w": 0.26,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "CH 7",
+            "title": "Integrals",
+            "prereq": "Antiderivatives & trig",
+            "real_life": "Total distance & energy"
+          },
+          {
+            "id": "c8",
+            "kind": "unit",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.745,
+            "w": 0.26,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "CH 8",
+            "title": "App. of Integrals",
+            "prereq": "Definite ∫ & graphs",
+            "real_life": "Bridge arches & areas"
+          },
+          {
+            "id": "c9",
+            "kind": "unit",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.875,
+            "w": 0.26,
+            "h": 0.102,
+            "accent": "coral",
+            "badge": "CH 9",
+            "title": "Differential Equations",
+            "prereq": "Ch 5 + Ch 7",
+            "real_life": "Cooling & growth laws"
+          },
+          {
+            "id": "c10",
+            "kind": "unit",
+            "pillar": "p_app_bg",
+            "x": 0.825,
+            "y": 0.365,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 10",
+            "title": "Vector Algebra",
+            "prereq": "Coordinates & trig",
+            "real_life": "Forces & flight velocity"
+          },
+          {
+            "id": "c11",
+            "kind": "unit",
+            "pillar": "p_app_bg",
+            "x": 0.825,
+            "y": 0.525,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 11",
+            "title": "3D Geometry",
+            "prereq": "Vectors & dot/cross",
+            "real_life": "Aviation & 3D CAD"
+          },
+          {
+            "id": "c12",
+            "kind": "unit",
+            "pillar": "p_app_bg",
+            "x": 0.825,
+            "y": 0.685,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 12",
+            "title": "Linear Programming",
+            "prereq": "Linear inequalities",
+            "real_life": "Supply chain logistics"
+          },
+          {
+            "id": "c13",
+            "kind": "unit",
+            "pillar": "p_app_bg",
+            "x": 0.825,
+            "y": 0.845,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 13",
+            "title": "Probability & Bayes",
+            "prereq": "Combinations & ratios",
+            "real_life": "Medical tests & AI"
+          }
+        ],
+        "edges": [
+          {
+            "from": "hub",
+            "to": "p_alg",
+            "accent": "teal"
+          },
+          {
+            "from": "hub",
+            "to": "p_cal",
+            "accent": "gold"
+          },
+          {
+            "from": "hub",
+            "to": "p_app",
+            "accent": "emerald"
+          },
+          {
+            "from": "c1",
+            "to": "c2",
+            "accent": "teal"
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "accent": "teal"
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "accent": "gold"
+          },
+          {
+            "from": "c6",
+            "to": "c7",
+            "accent": "gold"
+          },
+          {
+            "from": "c7",
+            "to": "c8",
+            "accent": "gold"
+          },
+          {
+            "from": "c8",
+            "to": "c9",
+            "accent": "coral"
+          },
+          {
+            "from": "c10",
+            "to": "c11",
+            "accent": "emerald"
+          },
+          {
+            "from": "c2",
+            "to": "c5",
+            "style": "bridge",
+            "accent": "gold",
+            "label": "Calculus of Trig"
+          },
+          {
+            "from": "c4",
+            "to": "c10",
+            "style": "bridge",
+            "accent": "emerald",
+            "label": "Cross Product Det"
+          },
+          {
+            "from": "c7",
+            "to": "c13",
+            "style": "bridge",
+            "accent": "emerald",
+            "label": "Distributions"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "maths_big_picture.beat.0",
+          "tag": "THE CORE IDEA",
+          "accent": "teal",
+          "camera": {
+            "focus": "all",
+            "zoom": 1.0
+          },
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Algebra & Maps (Ch 1–4)  →  Calculus (Ch 5–9)  →  Space, Optimization & Chance (Ch 10–13)"
+            }
+          ],
+          "sub": "Every chapter in Class 12 Maths is a tool for one goal: modeling how the real world transforms, moves, and decides."
+        },
+        {
+          "narration_key": "maths_big_picture.beat.1",
+          "tag": "WORLD 1 • ALGEBRA",
+          "accent": "teal",
+          "camera": {
+            "focus": "p_alg_bg",
+            "x": 0.19,
+            "y": 0.56,
+            "zoom": 1.44
+          },
+          "highlight_nodes": [
+            "p_alg",
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Invertible Maps (Ch 1–2)  +  Linear Grids & Systems (Ch 3–4)"
+            }
+          ],
+          "sub": "First, learn how rules reverse cleanly and how grids of numbers solve thousands of unknowns at once."
+        }
+      ]
+    },
+    {
+      "id": "maths_world1_algebra",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "WORLD 1 • CH 1–4",
+      "topic_tag": "FUNCTIONS, INVERSE TRIG, MATRICES & DETERMINANTS",
+      "summary_badge": "MAPS → LINEAR SYSTEMS",
+      "diagram": {
+        "kind": "cinema_stage",
+        "preset": "relations_waves",
+        "title": "CH 1 & CH 2: RELATIONS, FUNCTIONS & INVERSE TRIGONOMETRY",
+        "equation": "f: A → B (One-One & Onto)  ⇔  f⁻¹ Exists",
+        "prereq": "Set Theory • Trig Identities • Domain & Range",
+        "real_life": "Radar Tracking • GPS Navigation • Signal Encryption",
+        "real_life_images": [
+          {
+            "src": "assets/rl_radar_waves.jpg",
+            "label": "Radar & Signal Angles"
+          },
+          {
+            "src": "assets/rl_gps_navigation.jpg",
+            "label": "GPS Satellite Navigation"
+          },
+          {
+            "src": "assets/rl_cyber_encryption.jpg",
+            "label": "Digital Encryption (1–1 Maps)"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "maths_world1_algebra.beat.0",
+          "tag": "CH 1–2 • FUNCTIONS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Equivalence Classes (Ch 1)  +  Bijections Unlock Inverse Trig (Ch 2)"
+            }
+          ],
+          "sub": "By restricting trig domains to principal branches, waves become reversible — powering radar, acoustics, and navigation."
+        },
+        {
+          "narration_key": "maths_world1_algebra.beat.1",
+          "tag": "CH 3–4 • MATRICES & DET",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "A · X = B   ⇒   X = A⁻¹B   (|A| ≠ 0)"
+            }
+          ],
+          "sub": "Matrices transform space; Determinants measure scaling factor and tell us whether a system has a unique solution.",
+          "diagram": {
+            "kind": "cinema_stage",
+            "preset": "matrix_transform",
+            "title": "CH 3 & CH 4: MATRICES & DETERMINANTS — SPACE TRANSFORMS",
+            "equation": "A⁻¹ = adj(A) / |A|",
+            "prereq": "Simultaneous Equations • Row Operations • Coordinate Area",
+            "real_life": "3D Game Graphics • Robotics Arms • AI Neural Networks",
+            "real_life_images": [
+              {
+                "src": "assets/rl_robotics_matrix.jpg",
+                "label": "Robotic Matrix Transforms"
+              },
+              {
+                "src": "assets/rl_3d_graphics.jpg",
+                "label": "3D Graphics & Rendering"
+              },
+              {
+                "src": "assets/rl_ai_network.jpg",
+                "label": "AI & Neural Computing"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "maths_world2_calculus",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "WORLD 2 • CH 5–9",
+      "topic_tag": "CALCULUS — THE ENGINE OF CHANGE",
+      "summary_badge": "SLOPE → AREA → GROWTH LAWS",
+      "diagram": {
+        "kind": "cinema_stage",
+        "preset": "calculus_motion",
+        "title": "CH 5 & CH 6: CONTINUITY, DIFFERENTIABILITY & APPLICATIONS",
+        "equation": "dy/dx (Instant Rate)   •   f'(x) = 0 (Maxima & Minima)",
+        "prereq": "Class 11 Limits & Derivatives • Trig Identities • Graph Sketching",
+        "real_life": "Rocket Launches • Motion Speedometers • Optimal Curves",
+        "real_life_images": [
+          {
+            "src": "assets/rl_rocket_calc.jpg",
+            "label": "Rocket Motion (Rates)"
+          },
+          {
+            "src": "assets/rl_speedometer_rates.jpg",
+            "label": "Instantaneous Speed (dy/dx)"
+          },
+          {
+            "src": "assets/rl_roller_coaster.jpg",
+            "label": "Maxima & Minima Curves"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "maths_world2_calculus.beat.0",
+          "tag": "CH 5–6 • DERIVATIVES",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 0  ⇒  Maxima & Minima   •   Rate of Change"
+            }
+          ],
+          "sub": "Continuity & Differentiability (Ch 5) measure instant change; Ch 6 finds peaks, valleys, and optimal designs."
+        },
+        {
+          "narration_key": "maths_world2_calculus.beat.1",
+          "tag": "CH 7–9 • INTEGRALS & DE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "∫ₐᵇ f(x) dx = Area   •   dy/dx = ky  ⇒  Growth & Decay"
+            }
+          ],
+          "sub": "Integrals (Ch 7–8) add tiny slices back into area; Differential Equations (Ch 9) combine both to model nature's laws!",
+          "diagram": {
+            "kind": "cinema_stage",
+            "preset": "calculus_motion",
+            "title": "CH 7 TO CH 9: INTEGRALS, AREA & DIFFERENTIAL EQUATIONS",
+            "equation": "∫ₐᵇ f(x) dx (Area)   •   dy/dx = ky (Growth & Cooling)",
+            "prereq": "Derivatives (Ch 5–6) • Antiderivatives • Graph Sketching",
+            "real_life": "Bridge Arches • Hydroelectric Reservoirs • Flight Trajectories",
+            "real_life_images": [
+              {
+                "src": "assets/rl_bridge_area.jpg",
+                "label": "Bridge Arches (Area ∫)"
+              },
+              {
+                "src": "assets/rl_hydro_dam.jpg",
+                "label": "Reservoir Accumulation (∫)"
+              },
+              {
+                "src": "assets/rl_rocket_calc.jpg",
+                "label": "Motion Laws (Diff. Eqns)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "maths_world3_space_chance",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "WORLD 3 • CH 10–13",
+      "topic_tag": "VECTORS, 3D GEOMETRY, LPP & PROBABILITY",
+      "summary_badge": "3D SPACE → OPTIMUM → BAYES",
+      "diagram": {
+        "kind": "cinema_stage",
+        "preset": "vectors_3d",
+        "title": "CH 10 & CH 11: VECTORS & THREE-DIMENSIONAL GEOMETRY",
+        "equation": "r⃗ = a⃗ + λb⃗   •   d = |(a₂ − a₁) · (b₁ × b₂)| / |b₁ × b₂|",
+        "prereq": "3D Coordinates • Dot & Cross Products • Determinants (Ch 4)",
+        "real_life": "Aviation Flight Corridors • 3D Architecture • Drone Motion",
+        "real_life_images": [
+          {
+            "src": "assets/rl_aircraft_3d.jpg",
+            "label": "3D Flight Paths & Vectors"
+          },
+          {
+            "src": "assets/rl_architecture_3d.jpg",
+            "label": "3D Architecture & Lines"
+          },
+          {
+            "src": "assets/rl_drone_vectors.jpg",
+            "label": "Drone Velocity Vectors"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "maths_world3_space_chance.beat.0",
+          "tag": "CH 10–11 • 3D SPACE",
+          "accent": "emerald",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Vectors give direction + magnitude  →  3D Lines & Shortest Distances"
+            }
+          ],
+          "sub": "Determinants from Ch 4 power cross products in Ch 10, helping Ch 11 keep airplanes safely apart in 3D sky."
+        },
+        {
+          "narration_key": "maths_world3_space_chance.beat.1",
+          "tag": "CH 12 • OPTIMIZATION",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Maximize Profit Z = ax + by  at Corner Points of Feasible Polygon"
+            }
+          ],
+          "sub": "Linear Programming turns real-world resource limits into a shaded polygon whose corners hold the best decision.",
+          "diagram": {
+            "kind": "cinema_stage",
+            "preset": "lpp_opt",
+            "title": "CH 12: LINEAR PROGRAMMING — REAL-WORLD OPTIMIZATION",
+            "equation": "Optimum Z always occurs at a Feasible Corner Point",
+            "prereq": "Linear Inequalities • Graphing Straight Lines",
+            "real_life": "Warehouse Logistics • Freight Scheduling • Manufacturing",
+            "real_life_images": [
+              {
+                "src": "assets/rl_warehouse_lpp.jpg",
+                "label": "Supply Chain Optimization"
+              },
+              {
+                "src": "assets/rl_factory_lpp.jpg",
+                "label": "Manufacturing Optimization"
+              },
+              {
+                "src": "assets/rl_cargo_shipping.jpg",
+                "label": "Freight & Route Scheduling"
+              }
+            ]
+          }
+        },
+        {
+          "narration_key": "maths_world3_space_chance.beat.2",
+          "tag": "CH 13 • PROBABILITY",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ) / Σ P(Eₖ)P(A|Eₖ)   (Bayes' Theorem)"
+            }
+          ],
+          "sub": "Probability models uncertainty: Conditional probability and Bayes' Theorem update our odds when new evidence arrives.",
+          "diagram": {
+            "kind": "cinema_stage",
+            "preset": "prob_bayes",
+            "title": "CH 13: PROBABILITY — CONDITIONAL CHANCE & BAYES' THEOREM",
+            "equation": "P(A | B) = P(A ∩ B) / P(B)",
+            "prereq": "Counting Principles • Fractions • Tree Diagrams",
+            "real_life": "Medical Test Accuracy • Weather Forecasts • AI Spam Filters",
+            "real_life_images": [
+              {
+                "src": "assets/rl_medical_test.jpg",
+                "label": "Medical Test Accuracy (Bayes)"
+              },
+              {
+                "src": "assets/rl_radar_waves.jpg",
+                "label": "Weather & Signal Prediction"
+              },
+              {
+                "src": "assets/rl_spam_ai.jpg",
+                "label": "AI & Digital Probability"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "maths_master_journey",
+      "kind": "concept",
+      "layout": "cinematic",
+      "skip_prompt_card": true,
+      "number_label": "STUDY BLUEPRINT",
+      "topic_tag": "CONTINUOUS CAMERA JOURNEY • ALL 13 CHAPTERS",
+      "summary_badge": "13 CHAPTERS • 1 SYSTEM",
+      "diagram": {
+        "kind": "mindmap_journey",
+        "title": "CLASS 12 MATHS • STUDY SEQUENCE & CONNECTIONS",
+        "initial_camera": {
+          "focus": "all",
+          "zoom": 1.0
+        },
+        "nodes": [
+          {
+            "id": "hub",
+            "kind": "hub",
+            "x": 0.5,
+            "y": 0.085,
+            "w": 0.6,
+            "h": 0.1,
+            "accent": "teal",
+            "title": "CLASS 12 MATHEMATICS",
+            "subtitle": "Maps & Matrices • Calculus of Change • 3D Space & Decisions"
+          },
+          {
+            "id": "p_alg_bg",
+            "kind": "pillar_bg",
+            "x": 0.175,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "teal"
+          },
+          {
+            "id": "p_cal_bg",
+            "kind": "pillar_bg",
+            "x": 0.5,
+            "y": 0.565,
+            "w": 0.29,
+            "h": 0.78,
+            "accent": "gold"
+          },
+          {
+            "id": "p_app_bg",
+            "kind": "pillar_bg",
+            "x": 0.825,
+            "y": 0.565,
+            "w": 0.3,
+            "h": 0.78,
+            "accent": "emerald"
+          },
+          {
+            "id": "p_alg",
+            "kind": "pillar",
+            "pillar": "p_alg_bg",
+            "x": 0.175,
+            "y": 0.23,
+            "w": 0.27,
+            "h": 0.088,
+            "accent": "teal",
+            "icon": "ring",
+            "title": "1. ALGEBRA & MAPS",
+            "subtitle": "Relations, trig & systems"
+          },
+          {
+            "id": "p_cal",
+            "kind": "pillar",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.23,
+            "w": 0.26,
+            "h": 0.088,
+            "accent": "gold",
+            "icon": "bolt",
+            "title": "2. CALCULUS",
+            "subtitle": "Change, area & growth laws"
+          },
+          {
+            "id": "p_app",
+            "kind": "pillar",
+            "pillar": "p_app_bg",
+            "x": 0.825,
+            "y": 0.23,
+            "w": 0.27,
+            "h": 0.088,
+            "accent": "emerald",
+            "icon": "atom",
+            "title": "3. SPACE & CHANCE",
+            "subtitle": "3D vectors, LPP & Bayes"
+          },
+          {
+            "id": "c1",
+            "kind": "unit",
+            "pillar": "p_alg_bg",
+            "x": 0.175,
+            "y": 0.365,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 1",
+            "title": "Relations & Functions",
+            "prereq": "Sets & ordered pairs",
+            "real_life": "Encryption & databases"
+          },
+          {
+            "id": "c2",
+            "kind": "unit",
+            "pillar": "p_alg_bg",
+            "x": 0.175,
+            "y": 0.525,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 2",
+            "title": "Inverse Trig Functions",
+            "prereq": "Trig & domain cuts",
+            "real_life": "Radar & robotics angles"
+          },
+          {
+            "id": "c3",
+            "kind": "unit",
+            "pillar": "p_alg_bg",
+            "x": 0.175,
+            "y": 0.685,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 3",
+            "title": "Matrices",
+            "prereq": "Linear equations",
+            "real_life": "3D graphics & AI"
+          },
+          {
+            "id": "c4",
+            "kind": "unit",
+            "pillar": "p_alg_bg",
+            "x": 0.175,
+            "y": 0.845,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "teal",
+            "badge": "CH 4",
+            "title": "Determinants",
+            "prereq": "Matrices & area",
+            "real_life": "Solving AX = B systems"
+          },
+          {
+            "id": "c5",
+            "kind": "unit",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.355,
+            "w": 0.26,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "CH 5",
+            "title": "Continuity & Diff.",
+            "prereq": "Limits & slopes",
+            "real_life": "Smooth signals & speed"
+          },
+          {
+            "id": "c6",
+            "kind": "unit",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.485,
+            "w": 0.26,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "CH 6",
+            "title": "App. of Derivatives",
+            "prereq": "Ch 5 + sign charts",
+            "real_life": "Max profit & rockets"
+          },
+          {
+            "id": "c7",
+            "kind": "unit",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.615,
+            "w": 0.26,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "CH 7",
+            "title": "Integrals",
+            "prereq": "Antiderivatives & trig",
+            "real_life": "Total distance & energy"
+          },
+          {
+            "id": "c8",
+            "kind": "unit",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.745,
+            "w": 0.26,
+            "h": 0.102,
+            "accent": "gold",
+            "badge": "CH 8",
+            "title": "App. of Integrals",
+            "prereq": "Definite ∫ & graphs",
+            "real_life": "Bridge arches & areas"
+          },
+          {
+            "id": "c9",
+            "kind": "unit",
+            "pillar": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.875,
+            "w": 0.26,
+            "h": 0.102,
+            "accent": "coral",
+            "badge": "CH 9",
+            "title": "Differential Equations",
+            "prereq": "Ch 5 + Ch 7",
+            "real_life": "Cooling & growth laws"
+          },
+          {
+            "id": "c10",
+            "kind": "unit",
+            "pillar": "p_app_bg",
+            "x": 0.825,
+            "y": 0.365,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 10",
+            "title": "Vector Algebra",
+            "prereq": "Coordinates & trig",
+            "real_life": "Forces & flight velocity"
+          },
+          {
+            "id": "c11",
+            "kind": "unit",
+            "pillar": "p_app_bg",
+            "x": 0.825,
+            "y": 0.525,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 11",
+            "title": "3D Geometry",
+            "prereq": "Vectors & dot/cross",
+            "real_life": "Aviation & 3D CAD"
+          },
+          {
+            "id": "c12",
+            "kind": "unit",
+            "pillar": "p_app_bg",
+            "x": 0.825,
+            "y": 0.685,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 12",
+            "title": "Linear Programming",
+            "prereq": "Linear inequalities",
+            "real_life": "Supply chain logistics"
+          },
+          {
+            "id": "c13",
+            "kind": "unit",
+            "pillar": "p_app_bg",
+            "x": 0.825,
+            "y": 0.845,
+            "w": 0.27,
+            "h": 0.118,
+            "accent": "emerald",
+            "badge": "CH 13",
+            "title": "Probability & Bayes",
+            "prereq": "Combinations & ratios",
+            "real_life": "Medical tests & AI"
+          }
+        ],
+        "edges": [
+          {
+            "from": "c1",
+            "to": "c2",
+            "accent": "teal"
+          },
+          {
+            "from": "c3",
+            "to": "c4",
+            "accent": "teal"
+          },
+          {
+            "from": "c5",
+            "to": "c6",
+            "accent": "gold"
+          },
+          {
+            "from": "c6",
+            "to": "c7",
+            "accent": "gold"
+          },
+          {
+            "from": "c7",
+            "to": "c8",
+            "accent": "gold"
+          },
+          {
+            "from": "c8",
+            "to": "c9",
+            "accent": "coral"
+          },
+          {
+            "from": "c10",
+            "to": "c11",
+            "accent": "emerald"
+          },
+          {
+            "from": "c2",
+            "to": "c5",
+            "style": "bridge",
+            "accent": "gold",
+            "label": "Calculus of Trig"
+          },
+          {
+            "from": "c4",
+            "to": "c10",
+            "style": "bridge",
+            "accent": "emerald",
+            "label": "Cross Product Det"
+          }
+        ]
+      },
+      "explanation_beats": [
+        {
+          "narration_key": "maths_master_journey.beat.0",
+          "tag": "PHASE 1 • ALGEBRA",
+          "accent": "teal",
+          "camera": {
+            "focus": "p_alg_bg",
+            "x": 0.19,
+            "y": 0.56,
+            "zoom": 1.48
+          },
+          "highlight_nodes": [
+            "p_alg",
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Build Speed First:  Sets & Trig (Ch 1–2)  +  Matrices & Determinants (Ch 3–4)"
+            }
+          ],
+          "sub": "Start with Chapters 1 to 4 — they sharpen your algebra and unlock determinants used later in 3D geometry."
+        },
+        {
+          "narration_key": "maths_master_journey.beat.1",
+          "tag": "PHASE 2 • CALCULUS",
+          "accent": "gold",
+          "camera": {
+            "focus": "p_cal_bg",
+            "x": 0.5,
+            "y": 0.58,
+            "zoom": 1.48
+          },
+          "highlight_nodes": [
+            "p_cal",
+            "c5",
+            "c6",
+            "c7",
+            "c8",
+            "c9"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "The 35-Mark Heart:  Derivatives (Ch 5–6)  →  Integrals (Ch 7–8)  →  DE (Ch 9)"
+            }
+          ],
+          "sub": "Never skip Chapter 5! Mastering differentiation rules first makes integration and differential equations twice as easy."
+        },
+        {
+          "narration_key": "maths_master_journey.beat.2",
+          "tag": "PHASE 3 • SPACE & CHANCE",
+          "accent": "emerald",
+          "camera": {
+            "focus": "all",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1.0
+          },
+          "highlight_nodes": [
+            "p_app",
+            "c10",
+            "c11",
+            "c12",
+            "c13"
+          ],
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Finish Strong:  Vectors (Ch 10)  →  3D Lines (Ch 11)  →  LPP (Ch 12)  →  Bayes (Ch 13)"
+            }
+          ],
+          "sub": "Zooming out: all 13 chapters fit into one toolkit for modeling motion, geometry, optimization, and probability."
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "clip_id": "outro",
+    "narration_key": "outro",
+    "badge": "THE LAST BENCH • YOUR CLASS 12 MATHS ROADMAP",
+    "title": "You Now See All 13 Chapters!",
+    "summary": [
+      "1. Algebra & Maps (Ch 1–4): Invertible Functions, Trig Branches & Matrix Systems",
+      "2. Calculus (Ch 5–9): Instant Rates, Optimization, Area & Differential Equations",
+      "3. Space & Optimization (Ch 10–12): 3D Vectors, Line Geometry & Linear Programming",
+      "4. Probability (Ch 13): Conditional Reasoning & Bayes' Theorem for Real Decisions"
+    ]
+  }
+}

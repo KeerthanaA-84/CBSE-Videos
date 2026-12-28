@@ -1,0 +1,72 @@
+{
+  "notes": [
+    "The 2026 55/4/1 key lacks the authored navigation found in other 2026 keys. Its blurred number-column OCR is corrected using its visible table rows.",
+    "Overrides are PDF-point source coordinates, not reconstructed answers."
+  ],
+  "anchor_overrides": {
+    "2026-55-4-1-answers": [
+      {"number": 1, "page": 3, "x": 110, "y": 180, "label": "1. (reviewed source table row)"},
+      {"number": 2, "page": 3, "x": 110, "y": 208, "label": "2. (reviewed source table row)"},
+      {"number": 3, "page": 3, "x": 110, "y": 236.5, "label": "3. (reviewed source table row)"},
+      {"number": 4, "page": 3, "x": 110, "y": 265, "label": "4. (reviewed source table row)"},
+      {"number": 5, "page": 3, "x": 110, "y": 293, "label": "5. (reviewed source table row)"},
+      {"number": 6, "page": 3, "x": 110, "y": 321, "label": "6. (reviewed source table row)"},
+      {"number": 7, "page": 3, "x": 110, "y": 349, "label": "7. (reviewed source table row)"},
+      {"number": 8, "page": 3, "x": 110, "y": 377.5, "label": "8. (reviewed source table row)"},
+      {"number": 9, "page": 3, "x": 110, "y": 405.5, "label": "9. (reviewed source table row)"},
+      {"number": 10, "page": 3, "x": 110, "y": 434, "label": "10. (reviewed source table row)"},
+      {"number": 11, "page": 3, "x": 110, "y": 462, "label": "11. (reviewed source table row)"},
+      {"number": 12, "page": 3, "x": 110, "y": 490, "label": "12. (reviewed source table row)"},
+      {"number": 13, "page": 3, "x": 110, "y": 518.5, "label": "13. (reviewed source table row)"},
+      {"number": 14, "page": 3, "x": 110, "y": 546.5, "label": "14. (reviewed source table row)"},
+      {"number": 15, "page": 3, "x": 110, "y": 575, "label": "15. (reviewed source table row)"},
+      {"number": 16, "page": 4, "x": 110, "y": 69, "label": "16. (reviewed source table row)"},
+      {"number": 17, "page": 4, "x": 110, "y": 125, "label": "17. (reviewed source table row)"},
+      {"number": 18, "page": 4, "x": 110, "y": 287, "label": "18. (reviewed source table row)"},
+      {"number": 19, "page": 5, "x": 110, "y": 349, "label": "19. (reviewed source table row)"},
+      {"number": 27, "page": 11, "x": 110, "y": 70, "label": "27. (reviewed source table row)"}
+    ],
+    "2026-55-5-2-answers": [
+      {"number": 17, "page": 5, "x": 130, "y": 74, "label": "17. (source row reviewed; omitted from official TOC)"}
+    ]
+  },
+  "answer_text_overrides": {
+    "phys-2026-55-4-1-q01": {"text": "(A)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-1-q04": {"text": "(B)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-1-q06": {"text": "(C)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-1-q07": {"text": "(B)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-1-q11": {"text": "(A)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-1-q12": {"text": "(C)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-2-q03": {"text": "(A)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-2-q08": {"text": "(C)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-2-q09": {"text": "(C)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-2-q10": {"text": "(B)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-3-q03": {"text": "(C)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-3-q04": {"text": "(C)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-3-q06": {"text": "(A)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-3-q07": {"text": "(D)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-4-3-q11": {"text": "(D)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-5-1-q01": {"text": "(B)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-5-1-q05": {"text": "(D)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-5-1-q06": {"text": "(C)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."},
+    "phys-2026-55-5-1-q08": {"text": "(B)", "reason": "Official option visually reviewed; full value point is preserved in the local crop."}
+  },
+  "chapter_overrides": {},
+  "sanity_samples": [
+    {
+      "question_id": "phys-2026-55-4-1-q06",
+      "expected_correct_options": ["C"],
+      "check": "For v=14 sin(314t), the full-cycle mean is zero and Vrms=14/sqrt(2), approximately 10 V. This matches the key's option C, 0 and 10."
+    },
+    {
+      "question_id": "phys-2026-55-4-1-q07",
+      "expected_correct_options": ["B"],
+      "check": "The ratio E0/B0 is wave speed. For refractive index 1.5 it is c/1.5=2x10^8 m/s, matching official option B."
+    },
+    {
+      "question_id": "phys-2026-55-4-1-q11",
+      "expected_correct_options": ["A"],
+      "check": "Paschen transitions terminate at n=3 and lie in the infrared region, matching official option A."
+    }
+  ]
+}

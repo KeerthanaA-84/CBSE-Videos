@@ -1,0 +1,4710 @@
+{
+  "schema_version": "2.0.0",
+  "subject": "Mathematics",
+  "subject_code": "041",
+  "mode": "pyq",
+  "chapter_id": "ch12",
+  "chapter_number": 12,
+  "chapter_title": "Linear Programming",
+  "subtitle": "CBSE Class XII Mathematics • Part 1: 1-Mark MCQs & Assertion-Reason (2023–2026)",
+  "source_chapter_file": "../../../../../docs/PYQ/Maths/database/cleaned/chapters/ch12.json",
+  "merged_filename": "ch12_part1_mcqs.mp4",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "theme": {
+    "preset": "blackboard"
+  },
+  "intro": {
+    "clip_id": "intro",
+    "narration_key": "intro",
+    "badge": "CBSE CLASS XII  •  MATHEMATICS (041)",
+    "chapter_tag": "CHAPTER 12  •  PART 1 (1-MARK PYQs)",
+    "title": "Linear Programming",
+    "tagline": "All 33 Unique Board MCQs (99 Paper Occurrences • 2023–2026)"
+  },
+  "items": [
+    {
+      "kind": "section",
+      "id": "sec_mcq_single",
+      "narration_key": "sec_mcq_single.narration",
+      "badge": "PART 1A  •  28 SINGLE-CORRECT MCQs",
+      "title": "Section A: Single-Correct Board MCQs",
+      "subtitle": "28 Unique Questions (84 Paper Occurrences)  •  Corner Points, Feasible Regions, Half-Planes & Optimal Values"
+    },
+    {
+      "id": "math-q-deab264bc8f46e3639cd",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 01 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-1-1-q17",
+          "year": 2023,
+          "paper_code": "65/1/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-1-2-q13",
+          "year": 2023,
+          "paper_code": "65/1/2",
+          "question_number": 13,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-1-3-q08",
+          "year": 2023,
+          "paper_code": "65/1/3",
+          "question_number": 8,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-deab264bc8f46e3639cd.prompt",
+        "question_line": "The corner points of the feasible region in the graphical representation of a linear programming problem are (2, 72), (15, 20) and (40, 15). If z = 18x + 9y be the objective function, then :"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "z is maximum at (2, 72), minimum at (15, 20)"
+        },
+        {
+          "label": "B",
+          "text": "z is maximum at (15, 20), minimum at (40, 15)"
+        },
+        {
+          "label": "C",
+          "text": "z is maximum at (40, 15), minimum at (15, 20)"
+        },
+        {
+          "label": "D",
+          "text": "z is maximum at (40, 15), minimum at (2, 72)"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-deab264bc8f46e3639cd.reveal",
+        "headline": "Option C — z is maximum at (40, 15), minimum at (15, 20)",
+        "subline": "z(40, 15) = 855 (maximum), z(2, 72) = 684, and z(15, 20) = 450 (minimum)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-deab264bc8f46e3639cd.beat.0",
+          "tag": "STEP 1  •  EVALUATE z AT CORNER POINT (2, 72)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "z(2, 72) = 18(2) + 9(72) = 36 + 648 = 684"
+            }
+          ],
+          "sub": "Substitute x = 2 and y = 72 into z = 18x + 9y."
+        },
+        {
+          "narration_key": "math-q-deab264bc8f46e3639cd.beat.1",
+          "tag": "STEP 2  •  EVALUATE z AT CORNER POINT (15, 20)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "z(15, 20) = 18(15) + 9(20) = 270 + 180 = 450"
+            }
+          ],
+          "sub": "Substitute x = 15 and y = 20 into z."
+        },
+        {
+          "narration_key": "math-q-deab264bc8f46e3639cd.beat.2",
+          "tag": "STEP 3  •  EVALUATE z AT CORNER POINT (40, 15)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "z(40, 15) = 18(40) + 9(15) = 720 + 135 = 855"
+            }
+          ],
+          "sub": "Substitute x = 40 and y = 15 into z."
+        },
+        {
+          "narration_key": "math-q-deab264bc8f46e3639cd.beat.3",
+          "tag": "STEP 4  •  COMPARE MAX AND MIN VALUES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Max z = 855 at (40, 15),   Min z = 450 at (15, 20)  (Option C)"
+            }
+          ],
+          "sub": "855 > 684 > 450, matching Option C."
+        },
+        {
+          "narration_key": "math-q-deab264bc8f46e3639cd.beat.4",
+          "tag": "⚡ EXAM TRICK  •  FACTOR OUT 9 TO COMPARE IN SECONDS!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Write z = 9(2x + y)! Now compare 2x + y: at (2, 72) it is 76, at (15, 20) it is 50 (min), and at (40, 15) it is 95 (max)."
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2023 65/1.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Corner Point Table: z = 18x + 9y",
+        "cards": [
+          {
+            "heading": "(2, 72)",
+            "formula": "36 + 648 = 684",
+            "note": "Middle value",
+            "accent": "teal"
+          },
+          {
+            "heading": "(15, 20)",
+            "formula": "270 + 180 = 450",
+            "note": "Minimum z ✓",
+            "accent": "coral"
+          },
+          {
+            "heading": "(40, 15)",
+            "formula": "720 + 135 = 855",
+            "note": "Maximum z ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "FACTOR TRICK",
+            "formula": "z = 9(2x + y)",
+            "note": "Compare 2x + y directly",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-48a887c5ab4de2887c04",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 02 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-1-3-q09",
+          "year": 2023,
+          "paper_code": "65/1/3",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-1-1-q18",
+          "year": 2023,
+          "paper_code": "65/1/1",
+          "question_number": 18,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-1-2-q14",
+          "year": 2023,
+          "paper_code": "65/1/2",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-48a887c5ab4de2887c04.prompt",
+        "question_line": "The number of corner points of the feasible region determined by the constraints x − y ≥ 0, 2y ≤ x + 2, x ≥ 0, y ≥ 0 is :"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "3"
+        },
+        {
+          "label": "C",
+          "text": "4"
+        },
+        {
+          "label": "D",
+          "text": "5"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-48a887c5ab4de2887c04.reveal",
+        "headline": "Option A — 2",
+        "subline": "The feasible region is unbounded in the 1st quadrant with only two corner points: (0, 0) and (2, 2)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-48a887c5ab4de2887c04.beat.0",
+          "tag": "STEP 1  •  REWRITE CONSTRAINTS IN FIRST QUADRANT",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ≥ 0,  y ≥ 0,   y ≤ x,   y ≤ (x + 2)/2"
+            }
+          ],
+          "sub": "Both x and y are non-negative, and y lies below both boundary lines."
+        },
+        {
+          "narration_key": "math-q-48a887c5ab4de2887c04.beat.1",
+          "tag": "STEP 2  •  CHECK INTERSECTION OF x − y = 0 & 2y = x + 2",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Substitute y = x into 2y = x + 2  ⇒  2x = x + 2  ⇒  x = 2, y = 2"
+            }
+          ],
+          "sub": "The two oblique boundary lines intersect at (2, 2)."
+        },
+        {
+          "narration_key": "math-q-48a887c5ab4de2887c04.beat.2",
+          "tag": "STEP 3  •  FIND ALL BOUNDARY INTERSECTIONS IN 1st QUADRANT",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "At x = 0: y ≤ 0 and y ≥ 0  ⇒  (0, 0).   At y = 0: x ≥ 0, x ≥ −2"
+            }
+          ],
+          "sub": "Line 2y = x + 2 meets the x-axis at (−2, 0), outside x ≥ 0!"
+        },
+        {
+          "narration_key": "math-q-48a887c5ab4de2887c04.beat.3",
+          "tag": "STEP 4  •  COUNT CORNER POINTS OF UNBOUNDED REGION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Feasible corners: (0, 0) and (2, 2)  ⇒  2 corner points (Option A)"
+            }
+          ],
+          "sub": "For x > 2, y ≤ (x + 2)/2 stays below y = x, so the region extends along y = 0 and 2y = x + 2."
+        },
+        {
+          "narration_key": "math-q-48a887c5ab4de2887c04.beat.4",
+          "tag": "⚡ EXAM TRAP  •  DON'T COUNT (0, 1) OR (−2, 0)!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Point (0, 1) violates x − y ≥ 0 (0 − 1 < 0), and (−2, 0) violates x ≥ 0. Always test every intersection against ALL constraints!"
+            }
+          ],
+          "sub": "Matches CBSE official key A across all 3 sets of 2023 65/1.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Feasible Region: x − y ≥ 0, 2y ≤ x + 2, x, y ≥ 0",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='180' x2='330' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='60' y1='25' x2='60' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='60,180 140,100 300,60 300,180' fill='rgba(56,189,248,0.24)' stroke='none'/><line x1='45' y1='195' x2='210' y2='30' stroke='#38bdf8' stroke-width='2.4'/><line x1='30' y1='155' x2='315' y2='52' stroke='#fbbf24' stroke-width='2.4'/><circle cx='60' cy='180' r='4.5' fill='#34d399'/><circle cx='140' cy='100' r='4.5' fill='#34d399'/><circle cx='60' cy='140' r='3.5' fill='#cbd5e1'/><text x='64' y='196' fill='#34d399' font-size='11' font-weight='bold'>(0, 0)</text><text x='145' y='92' fill='#34d399' font-size='11' font-weight='bold'>(2, 2)</text><text x='34' y='140' fill='#cbd5e1' font-size='10'>(0, 1)</text><text x='185' y='44' fill='#38bdf8' font-size='11' font-weight='bold'>x − y = 0</text><text x='235' y='88' fill='#fbbf24' font-size='11' font-weight='bold'>2y = x + 2</text><text x='220' y='150' fill='#38bdf8' font-size='11'>Unbounded</text></svg>",
+        "caption": "Only (0, 0) and (2, 2) satisfy all 4 constraints"
+      }
+    },
+    {
+      "id": "math-q-0fbbf894998d27445715",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 03 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-2-1-q18",
+          "year": 2023,
+          "paper_code": "65/2/1",
+          "question_number": 18,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-2-3-q09",
+          "year": 2023,
+          "paper_code": "65/2/3",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-2-2-q14",
+          "year": 2023,
+          "paper_code": "65/2/2",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-0fbbf894998d27445715.prompt",
+        "question_line": "The corner points of the feasible region of a linear programming problem are (0, 4), (8, 0) and (20/3, 4/3). If Z = 30x + 24y is the objective function, then (maximum value of Z − minimum value of Z) is equal to"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "40"
+        },
+        {
+          "label": "B",
+          "text": "96"
+        },
+        {
+          "label": "C",
+          "text": "120"
+        },
+        {
+          "label": "D",
+          "text": "136"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-0fbbf894998d27445715.reveal",
+        "headline": "Official CBSE Concession — 1 Bonus Mark for Any Attempt!",
+        "subline": "True value is 240 − 96 = 144 (not among options 40, 96, 120, 136); CBSE MS awarded 1 mark to all who attempted."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-0fbbf894998d27445715.beat.0",
+          "tag": "STEP 1  •  EVALUATE Z = 30x + 24y AT (0, 4)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(0, 4) = 30(0) + 24(4) = 96"
+            }
+          ],
+          "sub": "Substitute x = 0, y = 4."
+        },
+        {
+          "narration_key": "math-q-0fbbf894998d27445715.beat.1",
+          "tag": "STEP 2  •  EVALUATE Z AT (8, 0)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(8, 0) = 30(8) + 24(0) = 240"
+            }
+          ],
+          "sub": "Substitute x = 8, y = 0."
+        },
+        {
+          "narration_key": "math-q-0fbbf894998d27445715.beat.2",
+          "tag": "STEP 3  •  EVALUATE Z AT (20/3, 4/3)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(20/3, 4/3) = 30 · "
+            },
+            {
+              "kind": "frac",
+              "num": "20",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " + 24 · "
+            },
+            {
+              "kind": "frac",
+              "num": "4",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " = 200 + 32 = 232"
+            }
+          ],
+          "sub": "Both fractions cancel cleanly: 10×20 + 8×4 = 232."
+        },
+        {
+          "narration_key": "math-q-0fbbf894998d27445715.beat.3",
+          "tag": "STEP 4  •  COMPUTE MAX Z − MIN Z",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Max Z − Min Z = 240 − 96 = 144   (NOT in A, B, C, D!)"
+            }
+          ],
+          "sub": "Closest option printed was 136 (D), while the true exact difference is 144."
+        },
+        {
+          "narration_key": "math-q-0fbbf894998d27445715.beat.4",
+          "tag": "⚡ CBSE CONCESSION  •  1 MARK TO ALL ATTEMPTS!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Official 2023 CBSE Marking Scheme states: 'Give 1 Mark to those who have attempted as the correct option is not given.' Never skip a flawed board MCQ!"
+            }
+          ],
+          "sub": "Verified across all 3 sets of 2023 65/2.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "CBSE Concession: Max Z − Min Z = 144",
+        "cards": [
+          {
+            "heading": "(0, 4)",
+            "formula": "24 × 4 = 96",
+            "note": "Minimum Z",
+            "accent": "coral"
+          },
+          {
+            "heading": "(8, 0)",
+            "formula": "30 × 8 = 240",
+            "note": "Maximum Z",
+            "accent": "emerald"
+          },
+          {
+            "heading": "(20/3, 4/3)",
+            "formula": "200 + 32 = 232",
+            "note": "Intermediate value",
+            "accent": "teal"
+          },
+          {
+            "heading": "CBSE 2023 MS",
+            "formula": "240 − 96 = 144",
+            "note": "1 Bonus Mark if attempted ✓",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-1a301fc870aab850e4c1",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 04 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-2-2-q13",
+          "year": 2023,
+          "paper_code": "65/2/2",
+          "question_number": 13,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-2-1-q17",
+          "year": 2023,
+          "paper_code": "65/2/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-2-3-q08",
+          "year": 2023,
+          "paper_code": "65/2/3",
+          "question_number": 8,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-1a301fc870aab850e4c1.prompt",
+        "question_line": "The objective function Z = ax + by of an LPP has maximum value 42 at (4, 6) and minimum value 19 at (3, 2). Which of the following is true ?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "a = 9, b = 1"
+        },
+        {
+          "label": "B",
+          "text": "a = 5, b = 2"
+        },
+        {
+          "label": "C",
+          "text": "a = 3, b = 5"
+        },
+        {
+          "label": "D",
+          "text": "a = 5, b = 3"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-1a301fc870aab850e4c1.reveal",
+        "headline": "Option C — a = 3, b = 5",
+        "subline": "Solving 4a + 6b = 42 and 3a + 2b = 19 yields a = 3 and b = 5."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-1a301fc870aab850e4c1.beat.0",
+          "tag": "STEP 1  •  FORM EQUATION FROM MAXIMUM AT (4, 6)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "4a + 6b = 42   ⇒   2a + 3b = 21   (Equation 1)"
+            }
+          ],
+          "sub": "Divide by 2 for clean arithmetic."
+        },
+        {
+          "narration_key": "math-q-1a301fc870aab850e4c1.beat.1",
+          "tag": "STEP 2  •  FORM EQUATION FROM MINIMUM AT (3, 2)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "3a + 2b = 19   (Equation 2)"
+            }
+          ],
+          "sub": "Substitute (3, 2) and Z = 19."
+        },
+        {
+          "narration_key": "math-q-1a301fc870aab850e4c1.beat.2",
+          "tag": "STEP 3  •  ELIMINATE b TO FIND a",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "3(Eq 2) − 2(Eq 1):  (9a + 6b) − (4a + 6b) = 57 − 42  ⇒  5a = 15  ⇒  a = 3"
+            }
+          ],
+          "sub": "Multiplying Eq 2 by 3 and Eq 1 by 2 aligns the b-coefficients at 6b."
+        },
+        {
+          "narration_key": "math-q-1a301fc870aab850e4c1.beat.3",
+          "tag": "STEP 4  •  BACK-SUBSTITUTE FOR b",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "3(3) + 2b = 19  ⇒  2b = 10  ⇒  b = 5  ⇒  a = 3, b = 5  (Option C)"
+            }
+          ],
+          "sub": "Quick check: 4(3) + 6(5) = 12 + 30 = 42 ✓."
+        },
+        {
+          "narration_key": "math-q-1a301fc870aab850e4c1.beat.4",
+          "tag": "⚡ EXAM TRICK  •  USE PARITY OF 4a + 6b = 42 & 3a + 2b = 19!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "3a + 2b = 19 is odd, so a MUST be odd. Testing C (a = 3, b = 5) immediately satisfies 3(3) + 2(5) = 19 and 4(3) + 6(5) = 42!"
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2023 65/2.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Simultaneous System: Z = ax + by",
+        "cards": [
+          {
+            "heading": "AT (4, 6)",
+            "formula": "4a + 6b = 42",
+            "note": "Simplifies to 2a + 3b = 21",
+            "accent": "teal"
+          },
+          {
+            "heading": "AT (3, 2)",
+            "formula": "3a + 2b = 19",
+            "note": "a must be odd",
+            "accent": "teal"
+          },
+          {
+            "heading": "SOLVE",
+            "formula": "5a = 15 ⇒ a = 3, b = 5",
+            "note": "Option C ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "VERIFY",
+            "formula": "12 + 30 = 42 & 9 + 10 = 19",
+            "note": "Both conditions hold",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-4b091455c4925c270486",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 05 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-3-3-q09",
+          "year": 2023,
+          "paper_code": "65/3/3",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-3-1-q18",
+          "year": 2023,
+          "paper_code": "65/3/1",
+          "question_number": 18,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-3-2-q14",
+          "year": 2023,
+          "paper_code": "65/3/2",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4b091455c4925c270486.prompt",
+        "question_line": "The feasible region of a linear programming problem is shown in the figure below : Which of the following are the possible constraints ?",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Feasible Region",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='175' x2='330' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='70' y1='20' x2='70' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='70,55 170,135 270,175 320,175 320,25 70,25' fill='rgba(56,189,248,0.28)' stroke='none'/><line x1='55' y1='43' x2='240' y2='191' stroke='#38bdf8' stroke-width='2.3'/><line x1='50' y1='87' x2='305' y2='189' stroke='#fbbf24' stroke-width='2.3'/><circle cx='70' cy='55' r='3.5' fill='#e2e8f0'/><circle cx='70' cy='95' r='3.5' fill='#e2e8f0'/><circle cx='170' cy='135' r='4' fill='#34d399'/><circle cx='220' cy='175' r='3.5' fill='#e2e8f0'/><circle cx='270' cy='175' r='3.5' fill='#e2e8f0'/><text x='56' y='58' text-anchor='end' fill='#cbd5e1' font-size='11'>3</text><text x='56' y='98' text-anchor='end' fill='#cbd5e1' font-size='11'>2</text><text x='56' y='138' text-anchor='end' fill='#cbd5e1' font-size='11'>1</text><text x='56' y='188' text-anchor='end' fill='#cbd5e1' font-size='11'>0</text><text x='120' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>1</text><text x='170' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>2</text><text x='220' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>3</text><text x='270' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>4</text><text x='242' y='204' fill='#38bdf8' font-size='11' font-weight='bold'>x + y = 3</text><text x='282' y='165' fill='#fbbf24' font-size='11' font-weight='bold'>x + 2y = 4</text></svg>",
+          "caption": "Lines x + y = 3 and x + 2y = 4 with shaded region"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "x + 2y ≥ 4,  x + y ≤ 3,  x ≥ 0,  y ≥ 0"
+        },
+        {
+          "label": "B",
+          "text": "x + 2y ≤ 4,  x + y ≤ 3,  x ≥ 0,  y ≥ 0"
+        },
+        {
+          "label": "C",
+          "text": "x + 2y ≥ 4,  x + y ≥ 3,  x ≥ 0,  y ≥ 0"
+        },
+        {
+          "label": "D",
+          "text": "x + 2y ≥ 4,  x + y ≥ 3,  x ≤ 0,  y ≤ 0"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4b091455c4925c270486.reveal",
+        "headline": "Option C — x + 2y ≥ 4, x + y ≥ 3, x ≥ 0, y ≥ 0",
+        "subline": "The shaded region lies in the 1st quadrant (x ≥ 0, y ≥ 0) and on the side away from the origin for BOTH lines."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4b091455c4925c270486.beat.0",
+          "tag": "STEP 1  •  CHECK THE QUADRANT OF SHADING",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Shaded region lies in 1st quadrant  ⇒  x ≥ 0,  y ≥ 0"
+            }
+          ],
+          "sub": "This immediately eliminates Option (D)."
+        },
+        {
+          "narration_key": "math-q-4b091455c4925c270486.beat.1",
+          "tag": "STEP 2  •  ORIGIN TEST FOR x + 2y = 4",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Origin (0, 0) is NOT shaded; 0 + 2(0) = 0 < 4  ⇒  x + 2y ≥ 4"
+            }
+          ],
+          "sub": "Shaded region is away from the origin relative to x + 2y = 4."
+        },
+        {
+          "narration_key": "math-q-4b091455c4925c270486.beat.2",
+          "tag": "STEP 3  •  ORIGIN TEST FOR x + y = 3",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Origin (0, 0) is NOT shaded; 0 + 0 = 0 < 3  ⇒  x + y ≥ 3"
+            }
+          ],
+          "sub": "Above y = 3 on the y-axis, confirming x + y ≥ 3 (not ≤ 3)."
+        },
+        {
+          "narration_key": "math-q-4b091455c4925c270486.beat.3",
+          "tag": "STEP 4  •  MATCH ALL FOUR CONSTRAINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x + 2y ≥ 4,  x + y ≥ 3,  x ≥ 0,  y ≥ 0  ⇒  Option C"
+            }
+          ],
+          "sub": "Verified on official CBSE marking scheme."
+        },
+        {
+          "narration_key": "math-q-4b091455c4925c270486.beat.4",
+          "tag": "⚡ EXAM TRICK  •  TEST ONE POINT INSIDE SHADING: (2, 2)!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Pick (2, 2) inside the shaded region: 2 + 2(2) = 6 ≥ 4 and 2 + 2 = 4 ≥ 3, so BOTH inequalities must be ≥! Only Option C has both ≥ with x, y ≥ 0."
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2023 65/3.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Shaded Region Lies Away From (0, 0)",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='175' x2='330' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='70' y1='20' x2='70' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='70,55 170,135 270,175 320,175 320,25 70,25' fill='rgba(52,211,153,0.28)' stroke='none'/><line x1='55' y1='43' x2='240' y2='191' stroke='#38bdf8' stroke-width='2.3'/><line x1='50' y1='87' x2='305' y2='189' stroke='#fbbf24' stroke-width='2.3'/><circle cx='70' cy='55' r='3.5' fill='#e2e8f0'/><circle cx='70' cy='95' r='3.5' fill='#e2e8f0'/><circle cx='170' cy='135' r='4' fill='#34d399'/><circle cx='220' cy='175' r='3.5' fill='#e2e8f0'/><circle cx='270' cy='175' r='3.5' fill='#e2e8f0'/><text x='56' y='58' text-anchor='end' fill='#cbd5e1' font-size='11'>3</text><text x='56' y='98' text-anchor='end' fill='#cbd5e1' font-size='11'>2</text><text x='56' y='138' text-anchor='end' fill='#cbd5e1' font-size='11'>1</text><text x='56' y='188' text-anchor='end' fill='#cbd5e1' font-size='11'>0</text><text x='120' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>1</text><text x='170' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>2</text><text x='220' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>3</text><text x='270' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>4</text><text x='242' y='204' fill='#38bdf8' font-size='11' font-weight='bold'>x + y = 3</text><text x='282' y='165' fill='#fbbf24' font-size='11' font-weight='bold'>x + 2y = 4</text><text x='180' y='70' fill='#34d399' font-size='12' font-weight='bold'>Above both lines (≥)</text></svg>",
+        "caption": "Test point (2, 2) gives x + 2y ≥ 4 and x + y ≥ 3"
+      }
+    },
+    {
+      "id": "math-q-938ef451e61d043fc441",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 06 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-3-3-q08",
+          "year": 2023,
+          "paper_code": "65/3/3",
+          "question_number": 8,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-3-1-q17",
+          "year": 2023,
+          "paper_code": "65/3/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-3-2-q13",
+          "year": 2023,
+          "paper_code": "65/3/2",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-938ef451e61d043fc441.prompt",
+        "question_line": "The number of feasible solutions of the linear programming problem given as Maximize z = 15x + 30y subject to constraints : 3x + y ≤ 12, x + 2y ≤ 10, x ≥ 0, y ≥ 0 is"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "label": "D",
+          "text": "infinite"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-938ef451e61d043fc441.reveal",
+        "headline": "Option D — infinite",
+        "subline": "A non-empty feasible region with interior points (e.g., around (0, 0) to (4, 0) and (0, 5)) contains infinitely many real points (x, y)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-938ef451e61d043fc441.beat.0",
+          "tag": "STEP 1  •  CHECK IF FEASIBLE REGION IS NON-EMPTY",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "At (0, 0): 3(0) + 0 = 0 ≤ 12,  0 + 2(0) = 0 ≤ 10,  x, y ≥ 0 ✓"
+            }
+          ],
+          "sub": "The origin and a full 2D polygon around it satisfy all constraints."
+        },
+        {
+          "narration_key": "math-q-938ef451e61d043fc441.beat.1",
+          "tag": "STEP 2  •  FIND THE BOUNDING POLYGON IN ℝ²",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Vertices: (0, 0), (4, 0), (14/5, 18/5), (0, 5)"
+            }
+          ],
+          "sub": "Since x, y are continuous real variables, every point inside or on this quadrilateral is feasible."
+        },
+        {
+          "narration_key": "math-q-938ef451e61d043fc441.beat.2",
+          "tag": "STEP 3  •  DISTINGUISH FEASIBLE SOLUTIONS FROM OPTIMAL / CORNER POINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Corner points = 4,   but feasible solutions = infinite (Option D)"
+            }
+          ],
+          "sub": "Every single point (x, y) in the non-empty 2D region is a feasible solution!"
+        },
+        {
+          "narration_key": "math-q-938ef451e61d043fc441.beat.3",
+          "tag": "⚡ EXAM TRAP  •  FEASIBLE SOLUTIONS ≠ CORNER POINTS!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Don't count 4 corners or 1 optimal solution! In an LPP, any non-empty feasible region with more than one point has INFINITELY many feasible solutions."
+            }
+          ],
+          "sub": "Matches CBSE official key D across all 3 sets of 2023 65/3.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Feasible Solutions vs Corner Points",
+        "cards": [
+          {
+            "heading": "ORIGIN CHECK",
+            "formula": "(0, 0) satisfies all",
+            "note": "Non-empty 2D polygon",
+            "accent": "teal"
+          },
+          {
+            "heading": "CORNER POINTS",
+            "formula": "4 vertices",
+            "note": "(0,0), (4,0), (2.8,3.6), (0,5)",
+            "accent": "coral"
+          },
+          {
+            "heading": "FEASIBLE SOLUTIONS",
+            "formula": "All (x, y) ∈ region",
+            "note": "Continuous ℝ² ⇒ Infinite ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "KEY WORD",
+            "formula": "'feasible' vs 'optimal'",
+            "note": "Option D = infinite",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-2e3d6e7b7e6af463e80c",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 07 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-4-3-q08",
+          "year": 2023,
+          "paper_code": "65/4/3",
+          "question_number": 8,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-2-q18",
+          "year": 2023,
+          "paper_code": "65/4/2",
+          "question_number": 18,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-1-q15",
+          "year": 2023,
+          "paper_code": "65/4/1",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-2e3d6e7b7e6af463e80c.prompt",
+        "question_line": "The solution set of the inequation 3x + 5y < 7 is :"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "whole xy-plane except the points lying on the line 3x + 5y = 7."
+        },
+        {
+          "label": "B",
+          "text": "whole xy-plane along with the points lying on the line 3x + 5y = 7."
+        },
+        {
+          "label": "C",
+          "text": "open half plane containing the origin except the points of line 3x + 5y = 7."
+        },
+        {
+          "label": "D",
+          "text": "open half plane not containing the origin."
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-2e3d6e7b7e6af463e80c.reveal",
+        "headline": "Option C — open half plane containing the origin except the points of line 3x + 5y = 7",
+        "subline": "Strict inequality '<' means open half-plane (boundary excluded), and 3(0) + 5(0) = 0 < 7 means it contains the origin."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-2e3d6e7b7e6af463e80c.beat.0",
+          "tag": "STEP 1  •  CHECK STRICT vs NON-STRICT INEQUALITY",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "3x + 5y < 7  (strict '<')  ⇒  open half-plane, line 3x + 5y = 7 excluded"
+            }
+          ],
+          "sub": "Boundary points satisfy 3x + 5y = 7, which is NOT < 7."
+        },
+        {
+          "narration_key": "math-q-2e3d6e7b7e6af463e80c.beat.1",
+          "tag": "STEP 2  •  TEST ORIGIN (0, 0)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "3(0) + 5(0) = 0 < 7  (TRUE!)  ⇒  Half-plane contains (0, 0)"
+            }
+          ],
+          "sub": "So the solution side is the half-plane containing the origin."
+        },
+        {
+          "narration_key": "math-q-2e3d6e7b7e6af463e80c.beat.2",
+          "tag": "STEP 3  •  ELIMINATE DISTRACTORS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Not whole plane (A, B), not away from origin (D)  ⇒  Option C"
+            }
+          ],
+          "sub": "Only Option C states both 'open half plane' and 'containing the origin'."
+        },
+        {
+          "narration_key": "math-q-2e3d6e7b7e6af463e80c.beat.3",
+          "tag": "⚡ EXAM TIP  •  TWO-WORD CHECKLIST FOR HALF-PLANES!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Check 1: Strict (<, >) = OPEN half-plane (dotted line, boundary out). Check 2: Plug (0, 0) = True means 'containing origin', False means 'not containing origin'."
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2023 65/4.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Half-Plane Classification: 3x + 5y < 7",
+        "cards": [
+          {
+            "heading": "BOUNDARY",
+            "formula": "Strict '<' ⇒ Open",
+            "note": "Line 3x + 5y = 7 excluded",
+            "accent": "teal"
+          },
+          {
+            "heading": "ORIGIN TEST",
+            "formula": "3(0) + 5(0) = 0 < 7 ✓",
+            "note": "Contains origin (0, 0)",
+            "accent": "emerald"
+          },
+          {
+            "heading": "OPTIONS A & B",
+            "formula": "Whole xy-plane ✕",
+            "note": "A line splits ℝ² in two",
+            "accent": "coral"
+          },
+          {
+            "heading": "FINAL PICK",
+            "formula": "Option C",
+            "note": "Open half-plane with (0, 0)",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-132234fd25d58b3287f2",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 08 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-4-2-q17",
+          "year": 2023,
+          "paper_code": "65/4/2",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-3-q14",
+          "year": 2023,
+          "paper_code": "65/4/3",
+          "question_number": 14,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-1-q16",
+          "year": 2023,
+          "paper_code": "65/4/1",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-132234fd25d58b3287f2.prompt",
+        "question_line": "Which of the following points satisfies both the inequations 2x + y ≤ 10 and x + 2y ≥ 8 ?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "(−2, 4)"
+        },
+        {
+          "label": "B",
+          "text": "(3, 2)"
+        },
+        {
+          "label": "C",
+          "text": "(−5, 6)"
+        },
+        {
+          "label": "D",
+          "text": "(4, 2)"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-132234fd25d58b3287f2.reveal",
+        "headline": "Option D — (4, 2)",
+        "subline": "At (4, 2): 2(4) + 2 = 10 ≤ 10 and 4 + 2(2) = 8 ≥ 8 — both inequalities hold with equality!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-132234fd25d58b3287f2.beat.0",
+          "tag": "STEP 1  •  TEST OPTION (A) (−2, 4)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "2(−2) + 4 = 0 ≤ 10 ✓,   −2 + 2(4) = 6 ≥ 8 ✕"
+            }
+          ],
+          "sub": "Fails the second inequation (6 < 8)."
+        },
+        {
+          "narration_key": "math-q-132234fd25d58b3287f2.beat.1",
+          "tag": "STEP 2  •  TEST OPTION (B) (3, 2) AND (C) (−5, 6)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(3, 2): 3 + 4 = 7 < 8 ✕   |   (−5, 6): −5 + 12 = 7 < 8 ✕"
+            }
+          ],
+          "sub": "Both (B) and (C) fail x + 2y ≥ 8."
+        },
+        {
+          "narration_key": "math-q-132234fd25d58b3287f2.beat.2",
+          "tag": "STEP 3  •  TEST OPTION (D) (4, 2)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "2(4) + 2 = 10 ≤ 10 ✓   and   4 + 2(2) = 8 ≥ 8 ✓"
+            }
+          ],
+          "sub": "Both inequations are satisfied at (4, 2)!"
+        },
+        {
+          "narration_key": "math-q-132234fd25d58b3287f2.beat.3",
+          "tag": "⚡ EXAM TRICK  •  START WITH THE TIGHTEST BOUNDARY!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Both inequalities are non-strict (≤ and ≥), so equality points on the intersection of 2x + y = 10 and x + 2y = 8 are valid! Solving gives (4, 2) directly."
+            }
+          ],
+          "sub": "Matches CBSE official key D across all 3 sets of 2023 65/4.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Point Check: 2x + y ≤ 10 & x + 2y ≥ 8",
+        "cards": [
+          {
+            "heading": "(−2, 4)",
+            "formula": "0 ≤ 10 ✓,  6 ≥ 8 ✕",
+            "note": "Fails 2nd inequality",
+            "accent": "coral"
+          },
+          {
+            "heading": "(3, 2)",
+            "formula": "8 ≤ 10 ✓,  7 ≥ 8 ✕",
+            "note": "Fails 2nd inequality",
+            "accent": "coral"
+          },
+          {
+            "heading": "(−5, 6)",
+            "formula": "−4 ≤ 10 ✓,  7 ≥ 8 ✕",
+            "note": "Fails 2nd inequality",
+            "accent": "coral"
+          },
+          {
+            "heading": "(4, 2)",
+            "formula": "10 ≤ 10 ✓,  8 ≥ 8 ✓",
+            "note": "Option D ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-6c29ee11179bd9da0cfc",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 09 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-1-q10",
+          "year": 2024,
+          "paper_code": "65/1/1",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-2-q04",
+          "year": 2024,
+          "paper_code": "65/1/2",
+          "question_number": 4,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-3-q16",
+          "year": 2024,
+          "paper_code": "65/1/3",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-6c29ee11179bd9da0cfc.prompt",
+        "question_line": "A linear programming problem deals with the optimization of a/an :"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "logarithmic function"
+        },
+        {
+          "label": "B",
+          "text": "linear function"
+        },
+        {
+          "label": "C",
+          "text": "quadratic function"
+        },
+        {
+          "label": "D",
+          "text": "exponential function"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-6c29ee11179bd9da0cfc.reveal",
+        "headline": "Option B — linear function",
+        "subline": "By definition, both the objective function Z = ax + by and all constraints in an LPP are linear functions."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-6c29ee11179bd9da0cfc.beat.0",
+          "tag": "STEP 1  •  RECALL DEFINITION OF LPP",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Objective function:  Z = ax + by   (degree 1 in x, y)"
+            }
+          ],
+          "sub": "An LPP maximizes or minimizes a linear objective function."
+        },
+        {
+          "narration_key": "math-q-6c29ee11179bd9da0cfc.beat.1",
+          "tag": "STEP 2  •  CHECK CONSTRAINT FUNCTIONS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Constraints:  aᵢx + bᵢy ≤ (or ≥) cᵢ   (also linear)"
+            }
+          ],
+          "sub": "All decision variables appear only to the first power with no products."
+        },
+        {
+          "narration_key": "math-q-6c29ee11179bd9da0cfc.beat.2",
+          "tag": "STEP 3  •  RULE OUT NON-LINEAR OPTIONS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Logarithmic, quadratic, exponential ✕  ⇒  linear function (Option B)"
+            }
+          ],
+          "sub": "Only Option B matches Linear Programming."
+        },
+        {
+          "narration_key": "math-q-6c29ee11179bd9da0cfc.beat.3",
+          "tag": "⚡ EXAM TIP  •  THE NAME ITSELF GIVES IT AWAY!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "'Linear' Programming optimizes a LINEAR function over LINEAR inequalities—never quadratic, log, or exponential!"
+            }
+          ],
+          "sub": "Matches CBSE official key B across all 3 sets of 2024 65/1.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Definition of Linear Programming",
+        "cards": [
+          {
+            "heading": "OBJECTIVE",
+            "formula": "Z = ax + by",
+            "note": "Linear function (degree 1)",
+            "accent": "emerald"
+          },
+          {
+            "heading": "CONSTRAINTS",
+            "formula": "aᵢx + bᵢy ≤ / ≥ cᵢ",
+            "note": "Linear inequalities",
+            "accent": "teal"
+          },
+          {
+            "heading": "NON-NEGATIVE",
+            "formula": "x ≥ 0, y ≥ 0",
+            "note": "Standard domain",
+            "accent": "teal"
+          },
+          {
+            "heading": "ANSWER",
+            "formula": "Option B",
+            "note": "linear function ✓",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-28859e67be9853244c78",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 10 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-1-q17",
+          "year": 2024,
+          "paper_code": "65/1/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-2-q11",
+          "year": 2024,
+          "paper_code": "65/1/2",
+          "question_number": 11,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-3-q05",
+          "year": 2024,
+          "paper_code": "65/1/3",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-28859e67be9853244c78.prompt",
+        "question_line": "The number of corner points of the feasible region determined by constraints x ≥ 0, y ≥ 0, x + y ≥ 4 is :"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "3"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-28859e67be9853244c78.reveal",
+        "headline": "Option C — 2",
+        "subline": "The unbounded feasible region in the 1st quadrant above x + y = 4 has exactly 2 corner points: (0, 4) and (4, 0)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-28859e67be9853244c78.beat.0",
+          "tag": "STEP 1  •  PLOT BOUNDARY LINE x + y = 4 IN 1st QUADRANT",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x-intercept = (4, 0),   y-intercept = (0, 4)"
+            }
+          ],
+          "sub": "The line cuts the positive axes at (4, 0) and (0, 4)."
+        },
+        {
+          "narration_key": "math-q-28859e67be9853244c78.beat.1",
+          "tag": "STEP 2  •  APPLY ORIGIN TEST FOR x + y ≥ 4",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "0 + 0 = 0 < 4  ⇒  Shade AWAY from (0, 0)"
+            }
+          ],
+          "sub": "So the feasible region lies above and to the right of the line."
+        },
+        {
+          "narration_key": "math-q-28859e67be9853244c78.beat.2",
+          "tag": "STEP 3  •  IDENTIFY ALL CORNER POINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Vertices of unbounded region: (4, 0) and (0, 4)  ⇒  2 points (Option C)"
+            }
+          ],
+          "sub": "Origin (0, 0) is NOT in the feasible region because 0 + 0 < 4!"
+        },
+        {
+          "narration_key": "math-q-28859e67be9853244c78.beat.3",
+          "tag": "⚡ EXAM TRAP  •  DON'T COUNT (0, 0) AUTOMATICALLY!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "For x + y ≤ 4, there are 3 corner points including (0, 0). For x + y ≥ 4, the origin is excluded, leaving only 2 corner points!"
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2024 65/1.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Unbounded Region: x + y ≥ 4, x ≥ 0, y ≥ 0",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='45' y1='175' x2='320' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='75' y1='25' x2='75' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='75,65 185,175 315,175 315,30 75,30' fill='rgba(56,189,248,0.25)' stroke='none'/><line x1='60' y1='50' x2='205' y2='195' stroke='#38bdf8' stroke-width='2.5'/><circle cx='75' cy='65' r='4.5' fill='#34d399'/><circle cx='185' cy='175' r='4.5' fill='#34d399'/><text x='83' y='62' fill='#34d399' font-size='11' font-weight='bold'>(0, 4)</text><text x='185' y='194' text-anchor='middle' fill='#34d399' font-size='11' font-weight='bold'>(4, 0)</text><text x='145' y='118' fill='#38bdf8' font-size='11' font-weight='bold'>x + y = 4</text><text x='225' y='85' fill='#e2e8f0' font-size='11'>2 corner points</text></svg>",
+        "caption": "Origin (0, 0) is excluded; only (0, 4) and (4, 0) are corners"
+      }
+    },
+    {
+      "id": "math-q-707f8f53d5d60f0e8d9f",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 11 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-2-2-q04",
+          "year": 2024,
+          "paper_code": "65/2/2",
+          "question_number": 4,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-3-q16",
+          "year": 2024,
+          "paper_code": "65/2/3",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-1-q10",
+          "year": 2024,
+          "paper_code": "65/2/1",
+          "question_number": 10,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-707f8f53d5d60f0e8d9f.prompt",
+        "question_line": "The common region determined by all the constraints of a linear programming problem is called :"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "an unbounded region"
+        },
+        {
+          "label": "B",
+          "text": "an optimal region"
+        },
+        {
+          "label": "C",
+          "text": "a bounded region"
+        },
+        {
+          "label": "D",
+          "text": "a feasible region"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-707f8f53d5d60f0e8d9f.reveal",
+        "headline": "Option D — a feasible region",
+        "subline": "By standard NCERT/CBSE definition, the common region satisfying all constraints including x ≥ 0, y ≥ 0 is the feasible region."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-707f8f53d5d60f0e8d9f.beat.0",
+          "tag": "STEP 1  •  RECALL NCERT DEFINITION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Common region satisfying all constraints = Feasible Region"
+            }
+          ],
+          "sub": "Every point inside or on its boundary is a feasible solution."
+        },
+        {
+          "narration_key": "math-q-707f8f53d5d60f0e8d9f.beat.1",
+          "tag": "STEP 2  •  DISTINGUISH BOUNDED / UNBOUNDED",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "'Bounded' or 'unbounded' describes shape, not the name of the region."
+            }
+          ],
+          "sub": "A feasible region can be either bounded or unbounded!"
+        },
+        {
+          "narration_key": "math-q-707f8f53d5d60f0e8d9f.beat.2",
+          "tag": "STEP 3  •  RULE OUT 'OPTIMAL REGION'",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "'Optimal' refers to the solution/value, giving Option D: a feasible region"
+            }
+          ],
+          "sub": "Matches official CBSE key D."
+        },
+        {
+          "narration_key": "math-q-707f8f53d5d60f0e8d9f.beat.3",
+          "tag": "⚡ EXAM TIP  •  THREE CORE LPP TERMS TO LOCK IN!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Restrictions = Constraints | Common Region = Feasible Region | Linear Function Z = Objective Function."
+            }
+          ],
+          "sub": "Matches CBSE official key D across all 3 sets of 2024 65/2.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Core LPP Vocabulary",
+        "cards": [
+          {
+            "heading": "CONSTRAINTS",
+            "formula": "aᵢx + bᵢy ≤ cᵢ",
+            "note": "Restrictions on variables",
+            "accent": "teal"
+          },
+          {
+            "heading": "FEASIBLE REGION",
+            "formula": "Common intersection",
+            "note": "All points satisfying constraints ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "OBJECTIVE",
+            "formula": "Z = ax + by",
+            "note": "Function to max/min",
+            "accent": "teal"
+          },
+          {
+            "heading": "ANSWER",
+            "formula": "Option D",
+            "note": "a feasible region",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-e00b38847ee0189f503a",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 12 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-3-1-q17",
+          "year": 2024,
+          "paper_code": "65/3/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-3-2-q05",
+          "year": 2024,
+          "paper_code": "65/3/2",
+          "question_number": 5,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-3-3-q05",
+          "year": 2024,
+          "paper_code": "65/3/3",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-e00b38847ee0189f503a.prompt",
+        "question_line": "Of the following, which group of constraints represents the feasible region given below ?",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Feasible Region",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='45' y1='180' x2='325' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='70' y1='20' x2='70' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='70,40 70,129 180,158' fill='rgba(56,189,248,0.28)' stroke='none'/><line x1='55' y1='24' x2='215' y2='196' stroke='#fbbf24' stroke-width='2.3'/><line x1='45' y1='122' x2='285' y2='187' stroke='#38bdf8' stroke-width='2.3'/><text x='62' y='194' fill='#cbd5e1' font-size='11'>O</text><text x='115' y='162' fill='#38bdf8' font-size='11' font-weight='bold'>x + 2y = 76</text><text x='210' y='140' fill='#fbbf24' font-size='11' font-weight='bold'>2x + y = 104</text><text x='320' y='194' fill='#cbd5e1' font-size='11'>x</text><text x='76' y='28' fill='#cbd5e1' font-size='11'>y</text></svg>",
+          "caption": "Bounded triangle between y-axis, x + 2y = 76 and 2x + y = 104"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "x + 2y ≤ 76,  2x + y ≥ 104,  x, y ≥ 0"
+        },
+        {
+          "label": "B",
+          "text": "x + 2y ≤ 76,  2x + y ≤ 104,  x, y ≥ 0"
+        },
+        {
+          "label": "C",
+          "text": "x + 2y ≥ 76,  2x + y ≤ 104,  x, y ≥ 0"
+        },
+        {
+          "label": "D",
+          "text": "x + 2y ≥ 76,  2x + y ≥ 104,  x, y ≥ 0"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-e00b38847ee0189f503a.reveal",
+        "headline": "Option C — x + 2y ≥ 76, 2x + y ≤ 104, x, y ≥ 0",
+        "subline": "The shaded triangle lies ABOVE x + 2y = 76 (away from O) and BELOW 2x + y = 104 (towards O) in the 1st quadrant."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-e00b38847ee0189f503a.beat.0",
+          "tag": "STEP 1  •  COMPARE Y-INTERCEPTS TO IDENTIFY EACH LINE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x + 2y = 76 hits y-axis at (0, 38);   2x + y = 104 hits y-axis at (0, 104)"
+            }
+          ],
+          "sub": "The steeper upper line on the y-axis is 2x + y = 104."
+        },
+        {
+          "narration_key": "math-q-e00b38847ee0189f503a.beat.1",
+          "tag": "STEP 2  •  CHECK SHADING RELATIVE TO x + 2y = 76",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Shading is ABOVE x + 2y = 76 (away from (0, 0))  ⇒  x + 2y ≥ 76"
+            }
+          ],
+          "sub": "Since 0 + 0 < 76, the non-origin side is ≥ 76."
+        },
+        {
+          "narration_key": "math-q-e00b38847ee0189f503a.beat.2",
+          "tag": "STEP 3  •  CHECK SHADING RELATIVE TO 2x + y = 104",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Shading is BELOW 2x + y = 104 (towards (0, 0))  ⇒  2x + y ≤ 104"
+            }
+          ],
+          "sub": "Since 0 + 0 ≤ 104, the origin side is ≤ 104."
+        },
+        {
+          "narration_key": "math-q-e00b38847ee0189f503a.beat.3",
+          "tag": "STEP 4  •  COMBINE WITH 1st QUADRANT",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x + 2y ≥ 76,  2x + y ≤ 104,  x, y ≥ 0  ⇒  Option C"
+            }
+          ],
+          "sub": "Triangle vertices are (0, 38), (0, 104), and (44, 16)."
+        },
+        {
+          "narration_key": "math-q-e00b38847ee0189f503a.beat.4",
+          "tag": "⚡ EXAM TRICK  •  TEST POINT (0, 50) ON THE Y-AXIS SEGMENT!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Pick (0, 50) right inside the shaded triangle along the y-axis: 0 + 2(50) = 100 ≥ 76 and 2(0) + 50 = 50 ≤ 104. Instantly gives Option C!"
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2024 65/3.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Vertices (0, 38), (0, 104), (44, 16)",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='45' y1='180' x2='325' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='70' y1='20' x2='70' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='70,40 70,129 180,158' fill='rgba(52,211,153,0.28)' stroke='none'/><line x1='55' y1='24' x2='215' y2='196' stroke='#fbbf24' stroke-width='2.3'/><line x1='45' y1='122' x2='285' y2='187' stroke='#38bdf8' stroke-width='2.3'/><text x='62' y='194' fill='#cbd5e1' font-size='11'>O</text><text x='115' y='162' fill='#38bdf8' font-size='11' font-weight='bold'>x + 2y = 76</text><text x='210' y='140' fill='#fbbf24' font-size='11' font-weight='bold'>2x + y = 104</text><text x='320' y='194' fill='#cbd5e1' font-size='11'>x</text><text x='76' y='28' fill='#cbd5e1' font-size='11'>y</text><circle cx='70' cy='40' r='4' fill='#fbbf24'/><circle cx='70' cy='129' r='4' fill='#38bdf8'/><circle cx='180' cy='158' r='4' fill='#34d399'/><text x='78' y='44' fill='#fbbf24' font-size='10'>(0, 104)</text><text x='30' y='133' fill='#38bdf8' font-size='10'>(0, 38)</text><text x='186' y='152' fill='#34d399' font-size='10' font-weight='bold'>(44, 16)</text></svg>",
+        "caption": "Above x + 2y = 76 (≥) and below 2x + y = 104 (≤)"
+      }
+    },
+    {
+      "id": "math-q-bbd21737b1cbc581c831",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 13 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-3-1-q10",
+          "year": 2024,
+          "paper_code": "65/3/1",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-3-2-q16",
+          "year": 2024,
+          "paper_code": "65/3/2",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-3-3-q16",
+          "year": 2024,
+          "paper_code": "65/3/3",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-bbd21737b1cbc581c831.prompt",
+        "question_line": "The restrictions imposed on decision variables involved in an objective function of a linear programming problem are called :"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "feasible solutions"
+        },
+        {
+          "label": "B",
+          "text": "constraints"
+        },
+        {
+          "label": "C",
+          "text": "optimal solutions"
+        },
+        {
+          "label": "D",
+          "text": "infeasible solutions"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-bbd21737b1cbc581c831.reveal",
+        "headline": "Option B — constraints",
+        "subline": "Linear inequalities or equations restricting decision variables (like x + y ≤ 50, x, y ≥ 0) are called constraints."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-bbd21737b1cbc581c831.beat.0",
+          "tag": "STEP 1  •  IDENTIFY WHAT 'RESTRICTIONS' MEANS IN LPP",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Limits on resources / variables (e.g., aᵢx + bᵢy ≤ cᵢ, x, y ≥ 0)"
+            }
+          ],
+          "sub": "These inequalities restrict the allowed values of x and y."
+        },
+        {
+          "narration_key": "math-q-bbd21737b1cbc581c831.beat.1",
+          "tag": "STEP 2  •  DISTINGUISH FROM SOLUTIONS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Solutions = points (x, y);   Restrictions = Constraints (Option B)"
+            }
+          ],
+          "sub": "Feasible/optimal/infeasible solutions are points or outcomes, not the inequalities."
+        },
+        {
+          "narration_key": "math-q-bbd21737b1cbc581c831.beat.2",
+          "tag": "STEP 3  •  CONFIRM OFFICIAL DEFINITION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Constraints = linear inequations/equations restricting decision variables"
+            }
+          ],
+          "sub": "Matches NCERT Chapter 12 terminology directly."
+        },
+        {
+          "narration_key": "math-q-bbd21737b1cbc581c831.beat.3",
+          "tag": "⚡ EXAM TIP  •  RESTRICTIONS = CONSTRAINTS!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Whenever a question asks for 'restrictions' or 'limitations' on decision variables x and y, the answer is always CONSTRAINTS."
+            }
+          ],
+          "sub": "Matches CBSE official key B across all 3 sets of 2024 65/3.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "LPP Terminology: Restrictions",
+        "cards": [
+          {
+            "heading": "CONSTRAINTS",
+            "formula": "Restrictions on x, y",
+            "note": "Linear inequalities ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "FEASIBLE SOLN",
+            "formula": "Points (x, y) inside",
+            "note": "Satisfy all constraints",
+            "accent": "teal"
+          },
+          {
+            "heading": "OPTIMAL SOLN",
+            "formula": "Best feasible (x, y)",
+            "note": "Gives Max or Min Z",
+            "accent": "teal"
+          },
+          {
+            "heading": "ANSWER",
+            "formula": "Option B",
+            "note": "constraints ✓",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-4456b51b950ed42057f7",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 14 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-4-3-q11",
+          "year": 2024,
+          "paper_code": "65/4/3",
+          "question_number": 11,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-4-2-q02",
+          "year": 2024,
+          "paper_code": "65/4/2",
+          "question_number": 2,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-4-1-q16",
+          "year": 2024,
+          "paper_code": "65/4/1",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4456b51b950ed42057f7.prompt",
+        "question_line": "The maximum value of Z = 4x + y for a L.P.P. whose feasible region is given below is :",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Feasible Region",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='180' x2='315' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='65' y1='20' x2='65' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='65,180 65,100 145,132 185,180' fill='rgba(56,189,248,0.28)' stroke='none'/><line x1='65' y1='100' x2='265' y2='180' stroke='#38bdf8' stroke-width='2.2'/><line x1='65' y1='36' x2='185' y2='180' stroke='#fbbf24' stroke-width='2.2'/><circle cx='65' cy='100' r='3.5' fill='#e2e8f0'/><circle cx='145' cy='132' r='4' fill='#fbbf24'/><circle cx='185' cy='180' r='4' fill='#34d399'/><text x='57' y='40' text-anchor='end' fill='#cbd5e1' font-size='11'>90</text><text x='57' y='104' text-anchor='end' fill='#cbd5e1' font-size='11'>50</text><text x='57' y='193' text-anchor='end' fill='#cbd5e1' font-size='11'>0</text><text x='105' y='194' text-anchor='middle' fill='#cbd5e1' font-size='10'>10</text><text x='145' y='194' text-anchor='middle' fill='#cbd5e1' font-size='10'>20</text><text x='185' y='194' text-anchor='middle' fill='#34d399' font-size='10' font-weight='bold'>30</text><text x='225' y='194' text-anchor='middle' fill='#cbd5e1' font-size='10'>40</text><text x='265' y='194' text-anchor='middle' fill='#cbd5e1' font-size='10'>50</text><text x='74' y='96' fill='#e2e8f0' font-size='10' font-weight='bold'>A (0, 50)</text><text x='152' y='128' fill='#fbbf24' font-size='10' font-weight='bold'>B (20, 30)</text><text x='192' y='168' fill='#34d399' font-size='10' font-weight='bold'>C (30, 0)</text></svg>",
+          "caption": "Shaded quadrilateral OABC with vertices (0,0), (0,50), (20,30), (30,0)"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "50"
+        },
+        {
+          "label": "B",
+          "text": "110"
+        },
+        {
+          "label": "C",
+          "text": "120"
+        },
+        {
+          "label": "D",
+          "text": "170"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4456b51b950ed42057f7.reveal",
+        "headline": "Option C — 120",
+        "subline": "Evaluating Z = 4x + y at O(0, 0), A(0, 50), B(20, 30), and C(30, 0) gives Z_max = 120 at C(30, 0)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4456b51b950ed42057f7.beat.0",
+          "tag": "STEP 1  •  LIST ALL CORNER POINTS OF SHADED REGION OABC",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "O(0, 0),   A(0, 50),   B(20, 30),   C(30, 0)"
+            }
+          ],
+          "sub": "Read the four vertices directly from the given graph."
+        },
+        {
+          "narration_key": "math-q-4456b51b950ed42057f7.beat.1",
+          "tag": "STEP 2  •  EVALUATE Z = 4x + y AT O(0, 0) AND A(0, 50)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(0, 0) = 0,     Z(0, 50) = 4(0) + 50 = 50"
+            }
+          ],
+          "sub": "Substitute the first two corner points."
+        },
+        {
+          "narration_key": "math-q-4456b51b950ed42057f7.beat.2",
+          "tag": "STEP 3  •  EVALUATE Z AT B(20, 30) AND C(30, 0)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(20, 30) = 4(20) + 30 = 110,     Z(30, 0) = 4(30) + 0 = 120"
+            }
+          ],
+          "sub": "C(30, 0) gives 120 > 110."
+        },
+        {
+          "narration_key": "math-q-4456b51b950ed42057f7.beat.3",
+          "tag": "STEP 4  •  SELECT MAXIMUM VALUE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Max Z = 120  at  C(30, 0)   ⇒   Option C"
+            }
+          ],
+          "sub": "Do not use (50, 0) — it lies outside the shaded region!"
+        },
+        {
+          "narration_key": "math-q-4456b51b950ed42057f7.beat.4",
+          "tag": "⚡ EXAM TRAP  •  DON'T PLUG (50, 0) OR (0, 90)!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Both lines also mark (50, 0) and (0, 90) on the axes, which are OUTSIDE the shaded feasible region (and would tempt you into 170/200)! Only test vertices of the SHADED polygon OABC."
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2024 65/4.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Evaluate Z = 4x + y on OABC",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='180' x2='315' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='65' y1='20' x2='65' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='65,180 65,100 145,132 185,180' fill='rgba(56,189,248,0.28)' stroke='none'/><line x1='65' y1='100' x2='265' y2='180' stroke='#38bdf8' stroke-width='2.2'/><line x1='65' y1='36' x2='185' y2='180' stroke='#fbbf24' stroke-width='2.2'/><circle cx='65' cy='100' r='3.5' fill='#e2e8f0'/><circle cx='145' cy='132' r='4' fill='#fbbf24'/><circle cx='185' cy='180' r='4' fill='#34d399'/><text x='57' y='40' text-anchor='end' fill='#cbd5e1' font-size='11'>90</text><text x='57' y='104' text-anchor='end' fill='#cbd5e1' font-size='11'>50</text><text x='57' y='193' text-anchor='end' fill='#cbd5e1' font-size='11'>0</text><text x='105' y='194' text-anchor='middle' fill='#cbd5e1' font-size='10'>10</text><text x='145' y='194' text-anchor='middle' fill='#cbd5e1' font-size='10'>20</text><text x='185' y='194' text-anchor='middle' fill='#34d399' font-size='10' font-weight='bold'>30</text><text x='225' y='194' text-anchor='middle' fill='#cbd5e1' font-size='10'>40</text><text x='265' y='194' text-anchor='middle' fill='#cbd5e1' font-size='10'>50</text><text x='74' y='96' fill='#e2e8f0' font-size='10' font-weight='bold'>A (0, 50)</text><text x='152' y='128' fill='#fbbf24' font-size='10' font-weight='bold'>B (20, 30)</text><text x='192' y='168' fill='#34d399' font-size='10' font-weight='bold'>C (30, 0)</text><text x='230' y='70' fill='#34d399' font-size='12' font-weight='bold'>Max Z = 120 at (30, 0)</text></svg>",
+        "caption": "Z(0,50)=50, Z(20,30)=110, Z(30,0)=120 (Max)"
+      }
+    },
+    {
+      "id": "math-q-2eb92bd27e4902f922d5",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 15 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-1-2-q10",
+          "year": 2025,
+          "paper_code": "65/1/2",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-3-q01",
+          "year": 2025,
+          "paper_code": "65/1/3",
+          "question_number": 1,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-1-q16",
+          "year": 2025,
+          "paper_code": "65/1/1",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-2eb92bd27e4902f922d5.prompt",
+        "question_line": "If the feasible region of a linear programming problem with objective function Z = ax + by, is bounded, then which of the following is correct ?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "It will only have a maximum value."
+        },
+        {
+          "label": "B",
+          "text": "It will only have a minimum value."
+        },
+        {
+          "label": "C",
+          "text": "It will have both maximum and minimum values."
+        },
+        {
+          "label": "D",
+          "text": "It will have neither maximum nor minimum value."
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-2eb92bd27e4902f922d5.reveal",
+        "headline": "Option C — It will have both maximum and minimum values.",
+        "subline": "By Theorem 2 (Fundamental Theorem of LPP), a bounded non-empty feasible region ALWAYS guarantees both a maximum and a minimum for Z = ax + by."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-2eb92bd27e4902f922d5.beat.0",
+          "tag": "STEP 1  •  RECALL NCERT THEOREM 2 (BOUNDED REGION)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Feasible region is bounded (closed & finite) & Z = ax + by is continuous"
+            }
+          ],
+          "sub": "A continuous linear function on a closed bounded polygon attains extreme values."
+        },
+        {
+          "narration_key": "math-q-2eb92bd27e4902f922d5.beat.1",
+          "tag": "STEP 2  •  APPLY CORNER POINT PROPERTY",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z has BOTH an absolute maximum M and an absolute minimum m at corner points"
+            }
+          ],
+          "sub": "This fails only if the region is unbounded."
+        },
+        {
+          "narration_key": "math-q-2eb92bd27e4902f922d5.beat.2",
+          "tag": "STEP 3  •  VERIFY OPTION C",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Bounded feasible region  ⇒  BOTH maximum and minimum exist  (Option C)"
+            }
+          ],
+          "sub": "Rules out 'only max', 'only min', and 'neither'."
+        },
+        {
+          "narration_key": "math-q-2eb92bd27e4902f922d5.beat.3",
+          "tag": "⚡ EXAM TIP  •  BOUNDED = GUARANTEED BOTH MAX & MIN!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Bounded feasible region ALWAYS has both max and min (at corner points). Unbounded feasible region MAY or MAY NOT have max or min—you must check open half-planes!"
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2025 65/1.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Fundamental Theorem of LPP",
+        "cards": [
+          {
+            "heading": "BOUNDED REGION",
+            "formula": "Closed & finite polygon",
+            "note": "Both Max & Min ALWAYS exist ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "WHERE ATTAINED",
+            "formula": "At corner point(s)",
+            "note": "Theorem 1 & Theorem 2",
+            "accent": "teal"
+          },
+          {
+            "heading": "UNBOUNDED CASE",
+            "formula": "May or may not exist",
+            "note": "Check ax + by > M / < m",
+            "accent": "coral"
+          },
+          {
+            "heading": "ANSWER",
+            "formula": "Option C",
+            "note": "Both max and min values ✓",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-3c9f356020e8c351f8de",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 16 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-1-1-q14",
+          "year": 2025,
+          "paper_code": "65/1/1",
+          "question_number": 14,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-2-q17",
+          "year": 2025,
+          "paper_code": "65/1/2",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-3-q15",
+          "year": 2025,
+          "paper_code": "65/1/3",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-3c9f356020e8c351f8de.prompt",
+        "question_line": "The corner points of the feasible region in graphical representation of a L.P.P. are (2, 72), (15, 20) and (40, 15). If Z = 18x + 9y be the objective function, then"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Z is maximum at (2, 72), minimum at (15, 20)"
+        },
+        {
+          "label": "B",
+          "text": "Z is maximum at (15, 20), minimum at (40, 15)"
+        },
+        {
+          "label": "C",
+          "text": "Z is maximum at (40, 15), minimum at (15, 20)"
+        },
+        {
+          "label": "D",
+          "text": "Z is maximum at (40, 15), minimum at (2, 72)"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-3c9f356020e8c351f8de.reveal",
+        "headline": "Option C — Z is maximum at (40, 15), minimum at (15, 20)",
+        "subline": "CBSE repeated this exact 2023 question in 2025! Z(40, 15) = 855 (max), Z(2, 72) = 684, Z(15, 20) = 450 (min)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-3c9f356020e8c351f8de.beat.0",
+          "tag": "STEP 1  •  COMPUTE Z = 18x + 9y AT (2, 72)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(2, 72) = 18(2) + 9(72) = 36 + 648 = 684"
+            }
+          ],
+          "sub": "Evaluate the first corner point."
+        },
+        {
+          "narration_key": "math-q-3c9f356020e8c351f8de.beat.1",
+          "tag": "STEP 2  •  COMPUTE Z AT (15, 20)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(15, 20) = 18(15) + 9(20) = 270 + 180 = 450"
+            }
+          ],
+          "sub": "Evaluate the second corner point."
+        },
+        {
+          "narration_key": "math-q-3c9f356020e8c351f8de.beat.2",
+          "tag": "STEP 3  •  COMPUTE Z AT (40, 15)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(40, 15) = 18(40) + 9(15) = 720 + 135 = 855"
+            }
+          ],
+          "sub": "Evaluate the third corner point."
+        },
+        {
+          "narration_key": "math-q-3c9f356020e8c351f8de.beat.3",
+          "tag": "STEP 4  •  COMPARE AND MATCH OPTION C",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Max = 855 at (40, 15),   Min = 450 at (15, 20)  ⇒  Option C"
+            }
+          ],
+          "sub": "Exact repeat of 2023 65/1 in 2025 65/1!"
+        },
+        {
+          "narration_key": "math-q-3c9f356020e8c351f8de.beat.4",
+          "tag": "⚡ EXAM TIP  •  PREVIOUS YEAR PYQs REPEAT VERBATIM!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "CBSE asked this identical question in 2023 65/1 and again in 2025 65/1! Also remember Z = 9(2x + y) speeds up calculation."
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2025 65/1.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "2025 Repeat of 2023 PYQ: Z = 18x + 9y",
+        "cards": [
+          {
+            "heading": "(2, 72)",
+            "formula": "9 × 76 = 684",
+            "note": "Neither max nor min",
+            "accent": "teal"
+          },
+          {
+            "heading": "(15, 20)",
+            "formula": "9 × 50 = 450",
+            "note": "Minimum Z ✓",
+            "accent": "coral"
+          },
+          {
+            "heading": "(40, 15)",
+            "formula": "9 × 95 = 855",
+            "note": "Maximum Z ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "PYQ ALERT",
+            "formula": "2023 → 2025 Repeat",
+            "note": "Option C ✓",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-7332e77c457485755caf",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 17 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-1-q16",
+          "year": 2025,
+          "paper_code": "65/2/1",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-3-q15",
+          "year": 2025,
+          "paper_code": "65/2/3",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-2-q18",
+          "year": 2025,
+          "paper_code": "65/2/2",
+          "question_number": 18,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-7332e77c457485755caf.prompt",
+        "question_line": "A factory produces two products X and Y. The profit earned by selling X and Y is represented by the objective function Z = 5x + 7y, where x and y are the number of units of X and Y respectively sold. Which of the following statement is correct ?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "The objective function maximizes the difference of the profit earned from products X and Y."
+        },
+        {
+          "label": "B",
+          "text": "The objective function measures the total production of products X and Y."
+        },
+        {
+          "label": "C",
+          "text": "The objective function maximizes the combined profit earned from selling X and Y."
+        },
+        {
+          "label": "D",
+          "text": "The objective function ensures the company produces more of product X than product Y."
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-7332e77c457485755caf.reveal",
+        "headline": "Option C — maximizes the combined profit earned from selling X and Y",
+        "subline": "5x is profit from X, 7y is profit from Y, and their sum Z = 5x + 7y is the combined profit to be maximized."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-7332e77c457485755caf.beat.0",
+          "tag": "STEP 1  •  INTERPRET EACH TERM IN Z = 5x + 7y",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "5x = profit from x units of X;   7y = profit from y units of Y"
+            }
+          ],
+          "sub": "Profit per unit of X is 5 and per unit of Y is 7."
+        },
+        {
+          "narration_key": "math-q-7332e77c457485755caf.beat.1",
+          "tag": "STEP 2  •  INTERPRET THE SUM 5x + 7y",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z = 5x + 7y = total (combined) profit from selling X and Y"
+            }
+          ],
+          "sub": "The '+' sign adds profits—it is NOT a difference (eliminating A)."
+        },
+        {
+          "narration_key": "math-q-7332e77c457485755caf.beat.2",
+          "tag": "STEP 3  •  RULE OUT PRODUCTION & INEQUALITY CLAIMS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z measures profit (not unit count x + y, so B is false) and adds no x > y constraint (D false)"
+            }
+          ],
+          "sub": "Leaving Option C as the only correct statement."
+        },
+        {
+          "narration_key": "math-q-7332e77c457485755caf.beat.3",
+          "tag": "⚡ EXAM TIP  •  OBJECTIVE FUNCTION = QUANTITY TO MAX/MIN!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Check units: coefficients 5 and 7 are profit per unit, so Z = 5x + 7y represents combined profit, not total production or a constraint."
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2025 65/2.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Meaning of Z = 5x + 7y",
+        "cards": [
+          {
+            "heading": "5x TERM",
+            "formula": "Profit from X",
+            "note": "5 per unit × x units",
+            "accent": "teal"
+          },
+          {
+            "heading": "7y TERM",
+            "formula": "Profit from Y",
+            "note": "7 per unit × y units",
+            "accent": "teal"
+          },
+          {
+            "heading": "Z = 5x + 7y",
+            "formula": "Combined Profit",
+            "note": "Maximizes total profit ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "DISTRACTORS",
+            "formula": "Not diff / count / x>y",
+            "note": "Options A, B, D false",
+            "accent": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-333c8280f5e1cae23c12",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 18 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-3-q13",
+          "year": 2025,
+          "paper_code": "65/4/3",
+          "question_number": 13,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-2-q17",
+          "year": 2025,
+          "paper_code": "65/4/2",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-1-q18",
+          "year": 2025,
+          "paper_code": "65/4/1",
+          "question_number": 18,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-333c8280f5e1cae23c12.prompt",
+        "question_line": "The corner points of the feasible region of a Linear Programming Problem are (0, 2), (3, 0), (6, 0), (6, 8) and (0, 5). If Z = ax + by; (a, b > 0) be the objective function, and maximum value of Z is obtained at (0, 2) and (3, 0), then the relation between a and b is :"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "a = b"
+        },
+        {
+          "label": "B",
+          "text": "a = 3b"
+        },
+        {
+          "label": "C",
+          "text": "b = 6a"
+        },
+        {
+          "label": "D",
+          "text": "3a = 2b"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-333c8280f5e1cae23c12.reveal",
+        "headline": "Option D — 3a = 2b",
+        "subline": "Since Z attains the same optimal value at both (0, 2) and (3, 0): Z(0, 2) = Z(3, 0) ⇒ 2b = 3a."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-333c8280f5e1cae23c12.beat.0",
+          "tag": "STEP 1  •  EVALUATE Z = ax + by AT (0, 2)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(0, 2) = a(0) + b(2) = 2b"
+            }
+          ],
+          "sub": "Value of objective function at the first optimal corner."
+        },
+        {
+          "narration_key": "math-q-333c8280f5e1cae23c12.beat.1",
+          "tag": "STEP 2  •  EVALUATE Z = ax + by AT (3, 0)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(3, 0) = a(3) + b(0) = 3a"
+            }
+          ],
+          "sub": "Value of objective function at the second optimal corner."
+        },
+        {
+          "narration_key": "math-q-333c8280f5e1cae23c12.beat.2",
+          "tag": "STEP 3  •  EQUATE THE TWO OPTIMAL VALUES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(0, 2) = Z(3, 0)   ⇒   2b = 3a   ⇒   3a = 2b   (Option D)"
+            }
+          ],
+          "sub": "Confirmed by official 2025 CBSE Marking Scheme: (D) 3a = 2b."
+        },
+        {
+          "narration_key": "math-q-333c8280f5e1cae23c12.beat.3",
+          "tag": "⚡ EXAM NOTE  •  MIN vs MAX TYPO IN PAPER, BUT METHOD IS IDENTICAL!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Note: since a, b > 0, Z(6, 8) = 6a + 8b > 3a, so the paper meant 'minimum' at (0, 2) & (3, 0). Either way, equal optimal values at two corners ALWAYS equate Z₁ = Z₂ ⇒ 3a = 2b (Option D)!"
+            }
+          ],
+          "sub": "Matches official CBSE Marking Scheme key D across 2025 65/4.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Equal Optimal Value at Two Corners",
+        "cards": [
+          {
+            "heading": "AT (0, 2)",
+            "formula": "Z = 0·a + 2b = 2b",
+            "note": "First optimal corner",
+            "accent": "teal"
+          },
+          {
+            "heading": "AT (3, 0)",
+            "formula": "Z = 3a + 0·b = 3a",
+            "note": "Second optimal corner",
+            "accent": "teal"
+          },
+          {
+            "heading": "EQUATE Z₁ = Z₂",
+            "formula": "3a = 2b",
+            "note": "Official CBSE Key: (D) ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "NOTE (a, b > 0)",
+            "formula": "Method: Z(P₁) = Z(P₂)",
+            "note": "Always equate both corners",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-76cc4ac7988d9042568b",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 19 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-5-1-q16",
+          "year": 2025,
+          "paper_code": "65/5/1",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-2-q17",
+          "year": 2025,
+          "paper_code": "65/5/2",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-3-q15",
+          "year": 2025,
+          "paper_code": "65/5/3",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-76cc4ac7988d9042568b.prompt",
+        "question_line": "For a Linear Programming Problem (LPP), the given objective function Z = 3x + 2y is subject to constraints : x + 2y ≤ 10, 3x + y ≤ 15, x, y ≥ 0. The correct feasible region is :",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Graph of Lines AD and BE",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='180' x2='325' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='70' y1='20' x2='70' y2='200' stroke='#94a3b8' stroke-width='2'/><line x1='50' y1='130.5' x2='290' y2='184.5' stroke='#38bdf8' stroke-width='2.2'/><line x1='65' y1='31.5' x2='177' y2='189.5' stroke='#fbbf24' stroke-width='2.2'/><circle cx='70' cy='135' r='3.5' fill='#e2e8f0'/><circle cx='70' cy='45' r='3.5' fill='#e2e8f0'/><circle cx='150' cy='153' r='4' fill='#34d399'/><circle cx='170' cy='180' r='3.5' fill='#e2e8f0'/><circle cx='270' cy='180' r='3.5' fill='#e2e8f0'/><text x='62' y='49' text-anchor='end' fill='#cbd5e1' font-size='10'>B (0, 15)</text><text x='62' y='139' text-anchor='end' fill='#cbd5e1' font-size='10'>A (0, 5)</text><text x='62' y='194' text-anchor='end' fill='#cbd5e1' font-size='10'>O</text><text x='156' y='148' fill='#34d399' font-size='10' font-weight='bold'>C(4, 3)</text><text x='170' y='195' text-anchor='middle' fill='#cbd5e1' font-size='10'>E(5, 0)</text><text x='270' y='195' text-anchor='middle' fill='#cbd5e1' font-size='10'>D(10, 0)</text><text x='250' y='168' fill='#38bdf8' font-size='10'>x + 2y = 10</text><text x='190' y='110' fill='#fbbf24' font-size='10'>3x + y = 15</text></svg>",
+          "caption": "Lines x + 2y = 10 (AD) and 3x + y = 15 (BE) meeting at C(4, 3)"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "ABC"
+        },
+        {
+          "label": "B",
+          "text": "AOEC"
+        },
+        {
+          "label": "C",
+          "text": "CED"
+        },
+        {
+          "label": "D",
+          "text": "Open unbounded region BCD"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-76cc4ac7988d9042568b.reveal",
+        "headline": "Option B — AOEC",
+        "subline": "Both constraints have '≤', so the feasible region lies on the origin side of BOTH lines in the 1st quadrant: quadrilateral AOEC."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-76cc4ac7988d9042568b.beat.0",
+          "tag": "STEP 1  •  CHECK ORIGIN TEST ON x + 2y ≤ 10",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "0 + 2(0) = 0 ≤ 10 ✓  ⇒  Region lies BELOW line AD"
+            }
+          ],
+          "sub": "Line AD passes through A(0, 5) and D(10, 0)."
+        },
+        {
+          "narration_key": "math-q-76cc4ac7988d9042568b.beat.1",
+          "tag": "STEP 2  •  CHECK ORIGIN TEST ON 3x + y ≤ 15",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "3(0) + 0 = 0 ≤ 15 ✓  ⇒  Region lies BELOW line BE"
+            }
+          ],
+          "sub": "Line BE passes through B(0, 15) and E(5, 0)."
+        },
+        {
+          "narration_key": "math-q-76cc4ac7988d9042568b.beat.2",
+          "tag": "STEP 3  •  INTERSECT BOTH HALF-PLANES WITH x ≥ 0, y ≥ 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Below AD ∩ Below BE ∩ 1st Quad = Quadrilateral AOEC  (Option B)"
+            }
+          ],
+          "sub": "Notice C(4, 3) is the intersection of AD and BE."
+        },
+        {
+          "narration_key": "math-q-76cc4ac7988d9042568b.beat.3",
+          "tag": "⚡ EXAM TRICK  •  BOTH ≤ WITH POSITIVE COEFFICIENTS ALWAYS CONTAINS O!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "When every constraint is aᵢx + bᵢy ≤ cᵢ with cᵢ > 0 and x, y ≥ 0, the feasible region ALWAYS hugs the origin O! Only AOEC contains O."
+            }
+          ],
+          "sub": "Matches CBSE official key B across all 3 sets of 2025 65/5.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Feasible Region AOEC",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='40' y1='180' x2='325' y2='180' stroke='#94a3b8' stroke-width='2'/><line x1='70' y1='20' x2='70' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='70,180 70,135 150,153 170,180' fill='rgba(52,211,153,0.32)' stroke='none'/><line x1='50' y1='130.5' x2='290' y2='184.5' stroke='#38bdf8' stroke-width='2.2'/><line x1='65' y1='31.5' x2='177' y2='189.5' stroke='#fbbf24' stroke-width='2.2'/><circle cx='70' cy='135' r='3.5' fill='#e2e8f0'/><circle cx='70' cy='45' r='3.5' fill='#e2e8f0'/><circle cx='150' cy='153' r='4' fill='#34d399'/><circle cx='170' cy='180' r='3.5' fill='#e2e8f0'/><circle cx='270' cy='180' r='3.5' fill='#e2e8f0'/><text x='62' y='49' text-anchor='end' fill='#cbd5e1' font-size='10'>B (0, 15)</text><text x='62' y='139' text-anchor='end' fill='#cbd5e1' font-size='10'>A (0, 5)</text><text x='62' y='194' text-anchor='end' fill='#cbd5e1' font-size='10'>O</text><text x='156' y='148' fill='#34d399' font-size='10' font-weight='bold'>C(4, 3)</text><text x='170' y='195' text-anchor='middle' fill='#cbd5e1' font-size='10'>E(5, 0)</text><text x='270' y='195' text-anchor='middle' fill='#cbd5e1' font-size='10'>D(10, 0)</text><text x='250' y='168' fill='#38bdf8' font-size='10'>x + 2y = 10</text><text x='190' y='110' fill='#fbbf24' font-size='10'>3x + y = 15</text><text x='100' y='172' fill='#34d399' font-size='10' font-weight='bold'>AOEC</text></svg>",
+        "caption": "Both '≤' constraints keep the region toward origin O: AOEC"
+      }
+    },
+    {
+      "id": "math-q-709d69d5642e0af072fb",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 20 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-6-1-q14",
+          "year": 2025,
+          "paper_code": "65/6/1",
+          "question_number": 14,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-6-3-q11",
+          "year": 2025,
+          "paper_code": "65/6/3",
+          "question_number": 11,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-6-2-q13",
+          "year": 2025,
+          "paper_code": "65/6/2",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-709d69d5642e0af072fb.prompt",
+        "question_line": "For a Linear Programming Problem (LPP), the given objective function is Z = x + 2y. The feasible region PQRS determined by the set of constraints is shown as a shaded region in the graph. Which of the following statements is correct ?",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Feasible Region PQRS",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='185' x2='330' y2='185' stroke='#94a3b8' stroke-width='2'/><line x1='55' y1='20' x2='55' y2='202' stroke='#94a3b8' stroke-width='2'/><polygon points='70,115 152,43 282,157 222,174' fill='rgba(56,189,248,0.28)' stroke='#38bdf8' stroke-width='2.2'/><circle cx='70' cy='115' r='3.8' fill='#e2e8f0'/><circle cx='152' cy='43' r='3.8' fill='#fbbf24'/><circle cx='282' cy='157' r='3.8' fill='#e2e8f0'/><circle cx='222' cy='174' r='4.2' fill='#34d399'/><text x='78' y='118' fill='#e2e8f0' font-size='10'>P(3/13, 24/13)</text><text x='160' y='45' fill='#fbbf24' font-size='10'>Q(3/2, 15/4)</text><text x='286' y='152' fill='#e2e8f0' font-size='10'>R(7/2, 3/4)</text><text x='225' y='198' text-anchor='middle' fill='#34d399' font-size='10' font-weight='bold'>S(18/7, 2/7)</text></svg>",
+          "caption": "P(3/13, 24/13), Q(3/2, 15/4), R(7/2, 3/4), S(18/7, 2/7)"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Z is minimum at S(18/7, 2/7)"
+        },
+        {
+          "label": "B",
+          "text": "Z is maximum at R(7/2, 3/4)"
+        },
+        {
+          "label": "C",
+          "text": "(Value of Z at P) > (Value of Z at Q)"
+        },
+        {
+          "label": "D",
+          "text": "(Value of Z at Q) < (Value of Z at R)"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-709d69d5642e0af072fb.reveal",
+        "headline": "Option A — Z is minimum at S(18/7, 2/7)",
+        "subline": "Z(S) = 22/7 ≈ 3.14 (min), Z(P) = 51/13 ≈ 3.92, Z(R) = 5, and Z(Q) = 9 (max)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-709d69d5642e0af072fb.beat.0",
+          "tag": "STEP 1  •  EVALUATE Z = x + 2y AT P(3/13, 24/13) AND Q(3/2, 15/4)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(P) = "
+            },
+            {
+              "kind": "frac",
+              "num": "3",
+              "den": "13"
+            },
+            {
+              "kind": "math",
+              "text": " + "
+            },
+            {
+              "kind": "frac",
+              "num": "48",
+              "den": "13"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "51",
+              "den": "13"
+            },
+            {
+              "kind": "math",
+              "text": " ≈ 3.92;   Z(Q) = "
+            },
+            {
+              "kind": "frac",
+              "num": "3",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " + "
+            },
+            {
+              "kind": "frac",
+              "num": "15",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " = 9"
+            }
+          ],
+          "sub": "Notice 2×(15/4) = 15/2 simplifies cleanly to Z(Q) = 9."
+        },
+        {
+          "narration_key": "math-q-709d69d5642e0af072fb.beat.1",
+          "tag": "STEP 2  •  EVALUATE Z AT R(7/2, 3/4) AND S(18/7, 2/7)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(R) = "
+            },
+            {
+              "kind": "frac",
+              "num": "7",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " + "
+            },
+            {
+              "kind": "frac",
+              "num": "3",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " = 5;   Z(S) = "
+            },
+            {
+              "kind": "frac",
+              "num": "18",
+              "den": "7"
+            },
+            {
+              "kind": "math",
+              "text": " + "
+            },
+            {
+              "kind": "frac",
+              "num": "4",
+              "den": "7"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "22",
+              "den": "7"
+            },
+            {
+              "kind": "math",
+              "text": " ≈ 3.14"
+            }
+          ],
+          "sub": "Again, 2×(3/4) = 3/2 gives Z(R) = 5."
+        },
+        {
+          "narration_key": "math-q-709d69d5642e0af072fb.beat.2",
+          "tag": "STEP 3  •  COMPARE ALL FOUR VALUES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(S) = 22/7 < Z(P) = 51/13 < Z(R) = 5 < Z(Q) = 9"
+            }
+          ],
+          "sub": "Minimum is at S(18/7, 2/7), Maximum is at Q(3/2, 15/4)."
+        },
+        {
+          "narration_key": "math-q-709d69d5642e0af072fb.beat.3",
+          "tag": "STEP 4  •  CHECK ALL FOUR OPTIONS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(A) Min at S ✓,  (B) Max at R ✕ (Max at Q),  (C) 3.92 > 9 ✕,  (D) 9 < 5 ✕"
+            }
+          ],
+          "sub": "Only Option A is true!"
+        },
+        {
+          "narration_key": "math-q-709d69d5642e0af072fb.beat.4",
+          "tag": "⚡ EXAM TRICK  •  COMPARE FRACTIONS QUICKLY BY INTEGER PARTS!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "51/13 = 3 + 12/13 (almost 4), while 22/7 = 3 + 1/7 (barely above 3)! No need for decimals or common denominators 91!"
+            }
+          ],
+          "sub": "Matches CBSE official key A across all 3 sets of 2025 65/6.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Compare Z = x + 2y on PQRS",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='185' x2='330' y2='185' stroke='#94a3b8' stroke-width='2'/><line x1='55' y1='20' x2='55' y2='202' stroke='#94a3b8' stroke-width='2'/><polygon points='70,115 152,43 282,157 222,174' fill='rgba(56,189,248,0.28)' stroke='#38bdf8' stroke-width='2.2'/><circle cx='70' cy='115' r='3.8' fill='#e2e8f0'/><circle cx='152' cy='43' r='3.8' fill='#fbbf24'/><circle cx='282' cy='157' r='3.8' fill='#e2e8f0'/><circle cx='222' cy='174' r='4.2' fill='#34d399'/><text x='78' y='118' fill='#e2e8f0' font-size='10'>P(3/13, 24/13)</text><text x='160' y='45' fill='#fbbf24' font-size='10'>Q(3/2, 15/4)</text><text x='286' y='152' fill='#e2e8f0' font-size='10'>R(7/2, 3/4)</text><text x='225' y='198' text-anchor='middle' fill='#34d399' font-size='10' font-weight='bold'>S(18/7, 2/7)</text><text x='185' y='115' text-anchor='middle' fill='#34d399' font-size='11' font-weight='bold'>Min Z = 22/7 at S</text></svg>",
+        "caption": "Z(S)=22/7 (Min) < Z(P)=51/13 < Z(R)=5 < Z(Q)=9 (Max)"
+      }
+    },
+    {
+      "id": "math-q-17be92e0f8b71b94da75",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 21 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-6-1-q15",
+          "year": 2025,
+          "paper_code": "65/6/1",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-6-3-q14",
+          "year": 2025,
+          "paper_code": "65/6/3",
+          "question_number": 14,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-6-2-q17",
+          "year": 2025,
+          "paper_code": "65/6/2",
+          "question_number": 17,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-17be92e0f8b71b94da75.prompt",
+        "question_line": "In a Linear Programming Problem (LPP), the objective function Z = 2x + 5y is to be maximised under the following constraints : x + y ≤ 4, 3x + 3y ≥ 18, x, y ≥ 0. Study the graph and select the correct option. The solution of the given LPP :",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Graph: x + y = 4 & 3x + 3y = 18",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='320' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='60' y1='20' x2='60' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='60,175 60,95 140,175' fill='rgba(56,189,248,0.28)' stroke='none'/><polygon points='60,55 180,175 305,175 305,25 60,25' fill='rgba(251,191,36,0.22)' stroke='none'/><line x1='50' y1='85' x2='152' y2='187' stroke='#38bdf8' stroke-width='2.3'/><line x1='50' y1='45' x2='195' y2='190' stroke='#fbbf24' stroke-width='2.3'/><text x='52' y='98' text-anchor='end' fill='#38bdf8' font-size='10'>A(0,4)</text><text x='136' y='190' text-anchor='middle' fill='#38bdf8' font-size='10'>B(4,0)</text><text x='52' y='58' text-anchor='end' fill='#fbbf24' font-size='10'>P(0,6)</text><text x='185' y='190' text-anchor='middle' fill='#fbbf24' font-size='10'>Q(6,0)</text><text x='86' y='162' fill='#38bdf8' font-size='10'>x+y=4</text><text x='190' y='130' fill='#fbbf24' font-size='10'>3x+3y=18</text></svg>",
+          "caption": "Two shaded regions separated by parallel lines"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "lies in the shaded unbounded region."
+        },
+        {
+          "label": "B",
+          "text": "lies in Δ AOB."
+        },
+        {
+          "label": "C",
+          "text": "does not exist."
+        },
+        {
+          "label": "D",
+          "text": "lies in the combined region of Δ AOB and unbounded shaded region."
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-17be92e0f8b71b94da75.reveal",
+        "headline": "Option C — does not exist.",
+        "subline": "3x + 3y ≥ 18 simplifies to x + y ≥ 6, which cannot overlap x + y ≤ 4! Empty feasible region ⇒ no solution."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-17be92e0f8b71b94da75.beat.0",
+          "tag": "STEP 1  •  SIMPLIFY THE SECOND CONSTRAINT",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "3x + 3y ≥ 18   ÷ 3  ⇒   x + y ≥ 6"
+            }
+          ],
+          "sub": "Dividing by 3 reveals parallel boundary lines!"
+        },
+        {
+          "narration_key": "math-q-17be92e0f8b71b94da75.beat.1",
+          "tag": "STEP 2  •  COMPARE WITH FIRST CONSTRAINT",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Constraint 1:  x + y ≤ 4     &     Constraint 2:  x + y ≥ 6"
+            }
+          ],
+          "sub": "No real pair (x, y) can make x + y ≤ 4 and ≥ 6 simultaneously!"
+        },
+        {
+          "narration_key": "math-q-17be92e0f8b71b94da75.beat.2",
+          "tag": "STEP 3  •  CONCLUDE EMPTY FEASIBLE REGION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "ΔAOB ∩ Unbounded Region = ∅   ⇒   No feasible solution  (Option C)"
+            }
+          ],
+          "sub": "With an empty feasible region, the LPP has no optimal solution."
+        },
+        {
+          "narration_key": "math-q-17be92e0f8b71b94da75.beat.3",
+          "tag": "⚡ EXAM TIP  •  ALWAYS SIMPLIFY PARALLEL CONSTRAINTS!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Whenever two constraints have proportional (x, y) coefficients like x + y and 3x + 3y, simplify first! Parallel regions pointing outward leave an empty gap and no solution."
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2025 65/6.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Parallel Disjoint Regions",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='320' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='60' y1='20' x2='60' y2='200' stroke='#94a3b8' stroke-width='2'/><polygon points='60,175 60,95 140,175' fill='rgba(56,189,248,0.28)' stroke='none'/><polygon points='60,55 180,175 305,175 305,25 60,25' fill='rgba(251,191,36,0.22)' stroke='none'/><line x1='50' y1='85' x2='152' y2='187' stroke='#38bdf8' stroke-width='2.3'/><line x1='50' y1='45' x2='195' y2='190' stroke='#fbbf24' stroke-width='2.3'/><text x='52' y='98' text-anchor='end' fill='#38bdf8' font-size='10'>A(0,4)</text><text x='136' y='190' text-anchor='middle' fill='#38bdf8' font-size='10'>B(4,0)</text><text x='52' y='58' text-anchor='end' fill='#fbbf24' font-size='10'>P(0,6)</text><text x='185' y='190' text-anchor='middle' fill='#fbbf24' font-size='10'>Q(6,0)</text><text x='86' y='162' fill='#38bdf8' font-size='10'>x+y=4</text><text x='190' y='130' fill='#fbbf24' font-size='10'>3x+3y=18</text><text x='235' y='75' fill='#f87171' font-size='12' font-weight='bold'>Parallel &amp; Disjoint! ✕</text></svg>",
+        "caption": "x + y ≤ 4 and x + y ≥ 6 have NO common points"
+      }
+    },
+    {
+      "id": "math-q-0537a0f259f173bdb477",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 22 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-1-q18",
+          "year": 2026,
+          "paper_code": "65/1/1",
+          "question_number": 18,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-1-2-q11",
+          "year": 2026,
+          "paper_code": "65/1/2",
+          "question_number": 11,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-1-3-q04",
+          "year": 2026,
+          "paper_code": "65/1/3",
+          "question_number": 4,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-0537a0f259f173bdb477.prompt",
+        "question_line": "The degree of an objective function of a linear programming problem is"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "0"
+        },
+        {
+          "label": "B",
+          "text": "1"
+        },
+        {
+          "label": "C",
+          "text": "2"
+        },
+        {
+          "label": "D",
+          "text": "Any natural number"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-0537a0f259f173bdb477.reveal",
+        "headline": "Option B — 1",
+        "subline": "An objective function Z = ax + by (with not both a, b zero) is a linear polynomial of degree 1."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-0537a0f259f173bdb477.beat.0",
+          "tag": "STEP 1  •  WRITE STANDARD FORM OF OBJECTIVE FUNCTION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z = ax + by   (or  c₁x₁ + c₂x₂ + ... + cₙxₙ)"
+            }
+          ],
+          "sub": "All variables appear only in the first power, with no products xy."
+        },
+        {
+          "narration_key": "math-q-0537a0f259f173bdb477.beat.1",
+          "tag": "STEP 2  •  READ THE POLYNOMIAL DEGREE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Highest power of decision variables = 1   ⇒   Degree = 1"
+            }
+          ],
+          "sub": "Degree 0 would be a constant, and degree 2 would be quadratic."
+        },
+        {
+          "narration_key": "math-q-0537a0f259f173bdb477.beat.2",
+          "tag": "STEP 3  •  MATCH OPTION B",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Degree of a linear objective function = 1  (Option B)"
+            }
+          ],
+          "sub": "Confirmed for every LPP in CBSE Class 12."
+        },
+        {
+          "narration_key": "math-q-0537a0f259f173bdb477.beat.3",
+          "tag": "⚡ EXAM TIP  •  LINEAR = DEGREE 1!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "In Class 12 LPP, both the objective function Z = ax + by and every constraint aᵢx + bᵢy ≤ cᵢ are degree 1 polynomials."
+            }
+          ],
+          "sub": "Matches CBSE official key B across all 3 sets of 2026 65/1.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Degree of Objective Function",
+        "cards": [
+          {
+            "heading": "STANDARD FORM",
+            "formula": "Z = ax + by",
+            "note": "Linear polynomial",
+            "accent": "teal"
+          },
+          {
+            "heading": "DEGREE",
+            "formula": "Power of x, y is 1",
+            "note": "No x², y², or xy terms",
+            "accent": "emerald"
+          },
+          {
+            "heading": "DEGREE 0 OR 2",
+            "formula": "Constant / Quadratic",
+            "note": "Not linear ✕",
+            "accent": "coral"
+          },
+          {
+            "heading": "ANSWER",
+            "formula": "Option B  (1)",
+            "note": "Degree = 1 ✓",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-4d84766d12096deb4b86",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 23 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-2-q10",
+          "year": 2026,
+          "paper_code": "65/1/2",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-1-3-q03",
+          "year": 2026,
+          "paper_code": "65/1/3",
+          "question_number": 3,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-1-1-q17",
+          "year": 2026,
+          "paper_code": "65/1/1",
+          "question_number": 17,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4d84766d12096deb4b86.prompt",
+        "question_line": "The feasible region of a linear programming problem with objective function Z = 5x + 7y is shown below : The maximum value of Z − minimum value of Z is",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Feasible Region",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='320' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='60' y1='25' x2='60' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='60,175 60,119 156,63 284,175' fill='rgba(56,189,248,0.28)' stroke='#38bdf8' stroke-width='2.2'/><circle cx='60' cy='175' r='3.8' fill='#34d399'/><circle cx='60' cy='119' r='3.8' fill='#e2e8f0'/><circle cx='156' cy='63' r='4.2' fill='#fbbf24'/><circle cx='284' cy='175' r='3.8' fill='#e2e8f0'/><text x='52' y='123' text-anchor='end' fill='#cbd5e1' font-size='11'>2</text><text x='52' y='151' text-anchor='end' fill='#cbd5e1' font-size='11'>1</text><text x='52' y='190' text-anchor='end' fill='#34d399' font-size='11'>O</text><text x='156' y='52' text-anchor='middle' fill='#fbbf24' font-size='11' font-weight='bold'>(3, 4)</text><text x='156' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>3</text><text x='284' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>7</text></svg>",
+          "caption": "Quadrilateral with vertices (0, 0), (0, 2), (3, 4), (7, 0)"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "8"
+        },
+        {
+          "label": "B",
+          "text": "29"
+        },
+        {
+          "label": "C",
+          "text": "35"
+        },
+        {
+          "label": "D",
+          "text": "43"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4d84766d12096deb4b86.reveal",
+        "headline": "Option D — 43",
+        "subline": "Corner points are (0, 0), (0, 2), (3, 4), (7, 0): Z_max = Z(3, 4) = 43 and Z_min = Z(0, 0) = 0, so 43 − 0 = 43."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4d84766d12096deb4b86.beat.0",
+          "tag": "STEP 1  •  IDENTIFY ALL FOUR CORNER POINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(0, 0),   (0, 2),   (3, 4),   (7, 0)"
+            }
+          ],
+          "sub": "Read the vertex coordinates carefully from the shaded quadrilateral."
+        },
+        {
+          "narration_key": "math-q-4d84766d12096deb4b86.beat.1",
+          "tag": "STEP 2  •  EVALUATE Z = 5x + 7y AT ORIGIN & AXES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(0, 0) = 0,   Z(0, 2) = 14,   Z(7, 0) = 35"
+            }
+          ],
+          "sub": "Minimum Z is 0 at (0, 0)."
+        },
+        {
+          "narration_key": "math-q-4d84766d12096deb4b86.beat.2",
+          "tag": "STEP 3  •  EVALUATE Z AT (3, 4)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(3, 4) = 5(3) + 7(4) = 15 + 28 = 43"
+            }
+          ],
+          "sub": "Maximum Z is 43 at (3, 4)."
+        },
+        {
+          "narration_key": "math-q-4d84766d12096deb4b86.beat.3",
+          "tag": "STEP 4  •  COMPUTE MAX Z − MIN Z",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Max Z − Min Z = 43 − 0 = 43   (Option D)"
+            }
+          ],
+          "sub": "Do not subtract Z(0, 2) = 14 — the origin (0, 0) is part of the shaded region!"
+        },
+        {
+          "narration_key": "math-q-4d84766d12096deb4b86.beat.4",
+          "tag": "⚡ EXAM TRAP  •  ALWAYS INCLUDE (0, 0) IF SHADED TO ORIGIN!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "If you skip (0, 0) and use Z(0, 2) = 14 as min, 43 − 14 = 29 (Option B trap!). Since (0, 0) is a corner point, Min Z = 0 and 43 − 0 = 43."
+            }
+          ],
+          "sub": "Matches CBSE official key D across all 3 sets of 2026 65/1.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Z = 5x + 7y at (0,0), (0,2), (3,4), (7,0)",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='320' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='60' y1='25' x2='60' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='60,175 60,119 156,63 284,175' fill='rgba(56,189,248,0.28)' stroke='#38bdf8' stroke-width='2.2'/><circle cx='60' cy='175' r='3.8' fill='#34d399'/><circle cx='60' cy='119' r='3.8' fill='#e2e8f0'/><circle cx='156' cy='63' r='4.2' fill='#fbbf24'/><circle cx='284' cy='175' r='3.8' fill='#e2e8f0'/><text x='52' y='123' text-anchor='end' fill='#cbd5e1' font-size='11'>2</text><text x='52' y='151' text-anchor='end' fill='#cbd5e1' font-size='11'>1</text><text x='52' y='190' text-anchor='end' fill='#34d399' font-size='11'>O</text><text x='156' y='52' text-anchor='middle' fill='#fbbf24' font-size='11' font-weight='bold'>(3, 4)</text><text x='156' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>3</text><text x='284' y='191' text-anchor='middle' fill='#cbd5e1' font-size='11'>7</text><text x='175' y='140' text-anchor='middle' fill='#34d399' font-size='11' font-weight='bold'>Max = 43, Min = 0</text></svg>",
+        "caption": "Max Z = 43 at (3, 4), Min Z = 0 at (0, 0) ⇒ 43 − 0 = 43"
+      }
+    },
+    {
+      "id": "math-q-169eff7b1d84117c8488",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 24 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-1-q17",
+          "year": 2026,
+          "paper_code": "65/2/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-2-3-q03",
+          "year": 2026,
+          "paper_code": "65/2/3",
+          "question_number": 3,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-2-2-q10",
+          "year": 2026,
+          "paper_code": "65/2/2",
+          "question_number": 10,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-169eff7b1d84117c8488.prompt",
+        "question_line": "For the feasible region shown below, the non-trivial constraints of the linear programming problem are",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Feasible Region",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='30' y1='175' x2='330' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='50' y1='25' x2='50' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='190,175 134,123 302,175' fill='rgba(56,189,248,0.32)' stroke='none'/><line x1='50' y1='45' x2='206' y2='190' stroke='#38bdf8' stroke-width='2.2'/><line x1='40' y1='94' x2='320' y2='180' stroke='#fbbf24' stroke-width='2.2'/><circle cx='134' cy='123' r='3.8' fill='#34d399'/><text x='42' y='49' text-anchor='end' fill='#38bdf8' font-size='11'>5</text><text x='42' y='101' text-anchor='end' fill='#fbbf24' font-size='11'>3</text><text x='42' y='190' text-anchor='end' fill='#cbd5e1' font-size='11'>O</text><text x='190' y='191' text-anchor='middle' fill='#38bdf8' font-size='11'>5</text><text x='302' y='191' text-anchor='middle' fill='#fbbf24' font-size='11'>9</text></svg>",
+          "caption": "Lines through (0, 5), (5, 0) and (0, 3), (9, 0)"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "x + y ≤ 5,  x + 3y ≤ 9"
+        },
+        {
+          "label": "B",
+          "text": "x + y ≤ 5,  x + 3y ≥ 9"
+        },
+        {
+          "label": "C",
+          "text": "x + y ≥ 5,  x + 3y ≤ 9"
+        },
+        {
+          "label": "D",
+          "text": "x + y ≥ 5,  3x + y ≤ 9"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-169eff7b1d84117c8488.reveal",
+        "headline": "Option C — x + y ≥ 5, x + 3y ≤ 9",
+        "subline": "Line through (5, 0) & (0, 5) is x + y = 5 (shaded above ⇒ ≥ 5); line through (9, 0) & (0, 3) is x + 3y = 9 (shaded below ⇒ ≤ 9)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-169eff7b1d84117c8488.beat.0",
+          "tag": "STEP 1  •  FIND EQUATION OF BOTH BOUNDARY LINES FROM INTERCEPTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Line 1: (5, 0) & (0, 5) ⇒ x + y = 5;    Line 2: (9, 0) & (0, 3) ⇒ x/9 + y/3 = 1 ⇒ x + 3y = 9"
+            }
+          ],
+          "sub": "Watch the intercepts carefully: (9, 0) and (0, 3) gives x + 3y = 9, NOT 3x + y = 9!"
+        },
+        {
+          "narration_key": "math-q-169eff7b1d84117c8488.beat.1",
+          "tag": "STEP 2  •  CHECK SHADING RELATIVE TO x + y = 5",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Shaded triangle (5, 0)–(9, 0)–(3, 2) lies to the RIGHT / AWAY from O  ⇒  x + y ≥ 5"
+            }
+          ],
+          "sub": "Test (6, 0) on the shaded base: 6 + 0 = 6 ≥ 5 ✓."
+        },
+        {
+          "narration_key": "math-q-169eff7b1d84117c8488.beat.2",
+          "tag": "STEP 3  •  CHECK SHADING RELATIVE TO x + 3y = 9",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Shaded triangle lies BELOW x + 3y = 9 (origin side)  ⇒  x + 3y ≤ 9"
+            }
+          ],
+          "sub": "Test (6, 0): 6 + 0 = 6 ≤ 9 ✓."
+        },
+        {
+          "narration_key": "math-q-169eff7b1d84117c8488.beat.3",
+          "tag": "STEP 4  •  SELECT OPTION C",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x + y ≥ 5  and  x + 3y ≤ 9   ⇒   Option C"
+            }
+          ],
+          "sub": "Intersection of the two lines is (3, 2), the top vertex."
+        },
+        {
+          "narration_key": "math-q-169eff7b1d84117c8488.beat.4",
+          "tag": "⚡ EXAM TRICK  •  PLUG (6, 0) FROM THE SHADED X-AXIS SEGMENT!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Point (6, 0) lies right on the shaded base between 5 and 9! Plugging (6, 0) gives 6 + 0 ≥ 5 and 6 + 0 ≤ 9, immediately isolating Option C!"
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2026 65/2.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Intercepts & Shading for (5,0)-(9,0)-(3,2)",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='30' y1='175' x2='330' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='50' y1='25' x2='50' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='190,175 134,123 302,175' fill='rgba(56,189,248,0.32)' stroke='none'/><line x1='50' y1='45' x2='206' y2='190' stroke='#38bdf8' stroke-width='2.2'/><line x1='40' y1='94' x2='320' y2='180' stroke='#fbbf24' stroke-width='2.2'/><circle cx='134' cy='123' r='3.8' fill='#34d399'/><text x='42' y='49' text-anchor='end' fill='#38bdf8' font-size='11'>5</text><text x='42' y='101' text-anchor='end' fill='#fbbf24' font-size='11'>3</text><text x='42' y='190' text-anchor='end' fill='#cbd5e1' font-size='11'>O</text><text x='190' y='191' text-anchor='middle' fill='#38bdf8' font-size='11'>5</text><text x='302' y='191' text-anchor='middle' fill='#fbbf24' font-size='11'>9</text><text x='140' y='112' fill='#34d399' font-size='10' font-weight='bold'>(3, 2)</text><text x='115' y='78' fill='#38bdf8' font-size='10'>x + y = 5</text><text x='235' y='136' fill='#fbbf24' font-size='10'>x + 3y = 9</text></svg>",
+        "caption": "Test (6, 0) inside shading: x + y ≥ 5 and x + 3y ≤ 9"
+      }
+    },
+    {
+      "id": "math-q-46af1a93887c75a7d115",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 25 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-1-q16",
+          "year": 2026,
+          "paper_code": "65/2/1",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-2-3-q02",
+          "year": 2026,
+          "paper_code": "65/2/3",
+          "question_number": 2,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-2-2-q09",
+          "year": 2026,
+          "paper_code": "65/2/2",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-46af1a93887c75a7d115.prompt",
+        "question_line": "In a linear programming problem, the linear function which has to be maximized or minimized is called"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "a feasible function"
+        },
+        {
+          "label": "B",
+          "text": "an objective function"
+        },
+        {
+          "label": "C",
+          "text": "an optimal function"
+        },
+        {
+          "label": "D",
+          "text": "a constraint"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-46af1a93887c75a7d115.reveal",
+        "headline": "Option B — an objective function",
+        "subline": "By standard NCERT definition, Z = ax + by (which is maximized or minimized) is the objective function."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-46af1a93887c75a7d115.beat.0",
+          "tag": "STEP 1  •  IDENTIFY THE FUNCTION Z = ax + by",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Linear function Z = ax + by to be maximized or minimized"
+            }
+          ],
+          "sub": "Represents profit, cost, etc., in an LPP."
+        },
+        {
+          "narration_key": "math-q-46af1a93887c75a7d115.beat.1",
+          "tag": "STEP 2  •  RECALL NCERT DEFINITION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Name of Z = ax + by is the Objective Function  (Option B)"
+            }
+          ],
+          "sub": "Constraints are the inequalities; feasible/optimal describe solutions or regions."
+        },
+        {
+          "narration_key": "math-q-46af1a93887c75a7d115.beat.2",
+          "tag": "STEP 3  •  VERIFY DISTRACTORS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "'feasible function' / 'optimal function' are invalid terms; 'constraint' is a restriction"
+            }
+          ],
+          "sub": "Option B is exact."
+        },
+        {
+          "narration_key": "math-q-46af1a93887c75a7d115.beat.3",
+          "tag": "⚡ EXAM TIP  •  MAX/MIN FUNCTION = OBJECTIVE FUNCTION!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Your 'objective' in an LPP is what you want to maximize (profit) or minimize (cost)—that is why Z = ax + by is called the objective function!"
+            }
+          ],
+          "sub": "Matches CBSE official key B across all 3 sets of 2026 65/2.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Standard LPP Definition",
+        "cards": [
+          {
+            "heading": "OBJECTIVE FUNCTION",
+            "formula": "Z = ax + by",
+            "note": "Function to Max or Min ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "CONSTRAINTS",
+            "formula": "Inequalities",
+            "note": "Restrictions on x, y",
+            "accent": "teal"
+          },
+          {
+            "heading": "FEASIBLE REGION",
+            "formula": "Common region",
+            "note": "All valid points (x, y)",
+            "accent": "teal"
+          },
+          {
+            "heading": "ANSWER",
+            "formula": "Option B",
+            "note": "an objective function ✓",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-504ce4d167c3263cfbaf",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 26 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-1-q15",
+          "year": 2026,
+          "paper_code": "65/4/1",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-4-2-q14",
+          "year": 2026,
+          "paper_code": "65/4/2",
+          "question_number": 14,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-4-3-q13",
+          "year": 2026,
+          "paper_code": "65/4/3",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-504ce4d167c3263cfbaf.prompt",
+        "question_line": "In the graph, the feasible region representing the Linear Programming Problem for maximising objective function Z = px + qy, p, q > 0 is shaded. If all points on segment AB give max (Z), then which of the following is true ?",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Feasible Region ABCO",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='325' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='60' y1='25' x2='60' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='60,175 60,110 108,123 140,175' fill='rgba(56,189,248,0.28)' stroke='none'/><line x1='60' y1='45' x2='148' y2='188' stroke='#fbbf24' stroke-width='2.2'/><line x1='60' y1='110' x2='310' y2='178' stroke='#38bdf8' stroke-width='2.2'/><line x1='60' y1='110' x2='108' y2='123' stroke='#34d399' stroke-width='3'/><circle cx='60' cy='110' r='3.8' fill='#34d399'/><circle cx='108' cy='123' r='3.8' fill='#34d399'/><text x='52' y='49' text-anchor='end' fill='#cbd5e1' font-size='10'>(0,10)</text><text x='52' y='113' text-anchor='end' fill='#34d399' font-size='10' font-weight='bold'>A(0,5)</text><text x='114' y='116' fill='#34d399' font-size='10' font-weight='bold'>B(3,4)</text><text x='144' y='191' text-anchor='middle' fill='#cbd5e1' font-size='10'>C(5,0)</text><text x='300' y='191' text-anchor='middle' fill='#cbd5e1' font-size='10'>(15,0)</text><text x='52' y='190' text-anchor='end' fill='#cbd5e1' font-size='10'>(0,0)</text></svg>",
+          "caption": "Segment AB joins A(0, 5) and B(3, 4)"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "p = 2q"
+        },
+        {
+          "label": "B",
+          "text": "p = 3q"
+        },
+        {
+          "label": "C",
+          "text": "q = 3p"
+        },
+        {
+          "label": "D",
+          "text": "q = 2p"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-504ce4d167c3263cfbaf.reveal",
+        "headline": "Option C — q = 3p",
+        "subline": "Since all points on AB with A(0, 5) and B(3, 4) give max(Z), Z(0, 5) = Z(3, 4) ⇒ 5q = 3p + 4q ⇒ q = 3p."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-504ce4d167c3263cfbaf.beat.0",
+          "tag": "STEP 1  •  READ ENDPOINTS OF SEGMENT AB FROM GRAPH",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "A = (0, 5)   and   B = (3, 4)"
+            }
+          ],
+          "sub": "Both A and B lie on the upper boundary of the shaded region ABCO."
+        },
+        {
+          "narration_key": "math-q-504ce4d167c3263cfbaf.beat.1",
+          "tag": "STEP 2  •  EVALUATE Z = px + qy AT A AND B",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(A) = p(0) + q(5) = 5q,     Z(B) = p(3) + q(4) = 3p + 4q"
+            }
+          ],
+          "sub": "Since every point on AB gives max(Z), the two endpoints give equal Z."
+        },
+        {
+          "narration_key": "math-q-504ce4d167c3263cfbaf.beat.2",
+          "tag": "STEP 3  •  EQUATE Z(A) = Z(B) AND SOLVE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "5q = 3p + 4q   ⇒   q = 3p   (Option C)"
+            }
+          ],
+          "sub": "Subtract 4q from both sides to isolate q."
+        },
+        {
+          "narration_key": "math-q-504ce4d167c3263cfbaf.beat.3",
+          "tag": "⚡ EXAM TRICK  •  COMPARE SLOPES OF Z = c AND SEGMENT AB!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Slope of AB = (4 − 5)/(3 − 0) = −1/3. Parallel iso-profit line px + qy = c has slope −p/q = −1/3 ⇒ q = 3p in 3 seconds!"
+            }
+          ],
+          "sub": "Matches CBSE official key C across all 3 sets of 2026 65/4.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Equal Max Z on Segment AB",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='325' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='60' y1='25' x2='60' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='60,175 60,110 108,123 140,175' fill='rgba(56,189,248,0.28)' stroke='none'/><line x1='60' y1='45' x2='148' y2='188' stroke='#fbbf24' stroke-width='2.2'/><line x1='60' y1='110' x2='310' y2='178' stroke='#38bdf8' stroke-width='2.2'/><line x1='60' y1='110' x2='108' y2='123' stroke='#34d399' stroke-width='3'/><circle cx='60' cy='110' r='3.8' fill='#34d399'/><circle cx='108' cy='123' r='3.8' fill='#34d399'/><text x='52' y='49' text-anchor='end' fill='#cbd5e1' font-size='10'>(0,10)</text><text x='52' y='113' text-anchor='end' fill='#34d399' font-size='10' font-weight='bold'>A(0,5)</text><text x='114' y='116' fill='#34d399' font-size='10' font-weight='bold'>B(3,4)</text><text x='144' y='191' text-anchor='middle' fill='#cbd5e1' font-size='10'>C(5,0)</text><text x='300' y='191' text-anchor='middle' fill='#cbd5e1' font-size='10'>(15,0)</text><text x='52' y='190' text-anchor='end' fill='#cbd5e1' font-size='10'>(0,0)</text><text x='220' y='85' fill='#34d399' font-size='11' font-weight='bold'>Z(A)=5q = Z(B)=3p+4q</text></svg>",
+        "caption": "Z(0, 5) = Z(3, 4) ⇒ 5q = 3p + 4q ⇒ q = 3p"
+      }
+    },
+    {
+      "id": "math-q-59633f65b674767de797",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 27 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-1-q14",
+          "year": 2026,
+          "paper_code": "65/4/1",
+          "question_number": 14,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-4-3-q17",
+          "year": 2026,
+          "paper_code": "65/4/3",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-4-2-q16",
+          "year": 2026,
+          "paper_code": "65/4/2",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-59633f65b674767de797.prompt",
+        "question_line": "The region represented by the system of inequations 3x + y ≥ 3, 2x − y ≥ −5, x, y ≥ 0 is :"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "unbounded in 1st quadrant"
+        },
+        {
+          "label": "B",
+          "text": "bounded in 1st quadrant"
+        },
+        {
+          "label": "C",
+          "text": "unbounded in 2nd quadrant"
+        },
+        {
+          "label": "D",
+          "text": "bounded in 2nd quadrant"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-59633f65b674767de797.reveal",
+        "headline": "Option A — unbounded in 1st quadrant",
+        "subline": "x, y ≥ 0 restricts the region to the 1st quadrant, and large (x, y) like (1000, 0) satisfy both 3x + y ≥ 3 and 2x − y ≥ −5."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-59633f65b674767de797.beat.0",
+          "tag": "STEP 1  •  DETERMINE THE QUADRANT FROM x, y ≥ 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ≥ 0  and  y ≥ 0   ⇒   1st quadrant ONLY"
+            }
+          ],
+          "sub": "Immediately eliminates Options (C) and (D)."
+        },
+        {
+          "narration_key": "math-q-59633f65b674767de797.beat.1",
+          "tag": "STEP 2  •  CHECK BOUNDEDNESS BY TESTING LARGE (x, y)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "For any large x ≥ 1 and y = 0:  3x ≥ 3 ✓  and  2x ≥ −5 ✓"
+            }
+          ],
+          "sub": "Every point (x, 0) with x ≥ 1 lies in the feasible region, stretching to +∞!"
+        },
+        {
+          "narration_key": "math-q-59633f65b674767de797.beat.2",
+          "tag": "STEP 3  •  ALSO CHECK BOTH HALF-PLANES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "3x + y ≥ 3 (above (0, 3)–(1, 0))  ∩  y ≤ 2x + 5 (below y = 2x + 5)"
+            }
+          ],
+          "sub": "Corner points are (1, 0), (0, 3), and (0, 5), opening endlessly to the right."
+        },
+        {
+          "narration_key": "math-q-59633f65b674767de797.beat.3",
+          "tag": "⚡ EXAM TRICK  •  CHECK (1000, 0) IN TWO SECONDS!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "First, x, y ≥ 0 means 1st quadrant. Second, test (1000, 0): 3000 ≥ 3 ✓ and 2000 ≥ −5 ✓, so it reaches infinity ⇒ unbounded in 1st quadrant (Option A)!"
+            }
+          ],
+          "sub": "Matches CBSE official key A across all 3 sets of 2026 65/4.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Region: 3x + y ≥ 3, 2x − y ≥ −5, x, y ≥ 0",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='25' y1='175' x2='325' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='120' y1='20' x2='120' y2='198' stroke='#94a3b8' stroke-width='2'/><polygon points='120,115 155,175 310,175 310,25 145,25 120,75' fill='rgba(52,211,153,0.24)' stroke='none'/><line x1='105' y1='89' x2='165' y2='192' stroke='#38bdf8' stroke-width='2.2'/><line x1='25' y1='184' x2='148' y2='22' stroke='#fbbf24' stroke-width='2.2'/><circle cx='120' cy='115' r='3.8' fill='#38bdf8'/><circle cx='155' cy='175' r='3.8' fill='#38bdf8'/><circle cx='120' cy='75' r='3.8' fill='#fbbf24'/><text x='112' y='118' text-anchor='end' fill='#38bdf8' font-size='10'>(0,3)</text><text x='160' y='191' fill='#38bdf8' font-size='10'>(1,0)</text><text x='112' y='78' text-anchor='end' fill='#fbbf24' font-size='10'>(0,5)</text><text x='225' y='105' fill='#34d399' font-size='11' font-weight='bold'>Unbounded in 1st Quad</text></svg>",
+        "caption": "Unbounded wedge in the 1st quadrant extending to x → +∞"
+      }
+    },
+    {
+      "id": "math-q-fe349f562f45a9e394c0",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 28 / 28",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-5-1-q15",
+          "year": 2026,
+          "paper_code": "65/5/1",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-2-q16",
+          "year": 2026,
+          "paper_code": "65/5/2",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-3-q14",
+          "year": 2026,
+          "paper_code": "65/5/3",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-fe349f562f45a9e394c0.prompt",
+        "question_line": "The corner points of the feasible region determined by the system of linear constraints are (0, 0), (0, 40), (20, 40), (60, 20) and (60, 0). If the objective function of an LPP is Z = 4x + 3y, then the maximum value is :"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "200"
+        },
+        {
+          "label": "B",
+          "text": "300"
+        },
+        {
+          "label": "C",
+          "text": "240"
+        },
+        {
+          "label": "D",
+          "text": "120"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-fe349f562f45a9e394c0.reveal",
+        "headline": "Option B — 300",
+        "subline": "Evaluating Z = 4x + 3y at all 5 vertices gives Z(60, 20) = 240 + 60 = 300 as the maximum."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-fe349f562f45a9e394c0.beat.0",
+          "tag": "STEP 1  •  EVALUATE Z = 4x + 3y AT (0, 0), (0, 40), AND (60, 0)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(0, 0) = 0,     Z(0, 40) = 120,     Z(60, 0) = 240"
+            }
+          ],
+          "sub": "Axis vertices give 0, 120, and 240."
+        },
+        {
+          "narration_key": "math-q-fe349f562f45a9e394c0.beat.1",
+          "tag": "STEP 2  •  EVALUATE Z AT (20, 40)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(20, 40) = 4(20) + 3(40) = 80 + 120 = 200"
+            }
+          ],
+          "sub": "Check interior first-quadrant corner (20, 40)."
+        },
+        {
+          "narration_key": "math-q-fe349f562f45a9e394c0.beat.2",
+          "tag": "STEP 3  •  EVALUATE Z AT (60, 20)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(60, 20) = 4(60) + 3(20) = 240 + 60 = 300"
+            }
+          ],
+          "sub": "300 beats 240, 200, 120, and 0!"
+        },
+        {
+          "narration_key": "math-q-fe349f562f45a9e394c0.beat.3",
+          "tag": "STEP 4  •  SELECT MAXIMUM VALUE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Maximum Z = 300  at  (60, 20)   ⇒   Option B"
+            }
+          ],
+          "sub": "Every option (200, 300, 240, 120) corresponds to one of the corner points!"
+        },
+        {
+          "narration_key": "math-q-fe349f562f45a9e394c0.beat.4",
+          "tag": "⚡ EXAM TRAP  •  NEVER SKIP THE FURTHEST CORNER (60, 20)!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Notice 120, 200, and 240 are ALL printed as distractors from the other corners! Since 4x + 3y grows with BOTH x and y, compare (20, 40) and (60, 20) first—(60, 20) has x = 60 and y = 20 > 0, beating (60, 0) cleanly."
+            }
+          ],
+          "sub": "Matches CBSE official key B across all 3 sets of 2026 65/5.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Corner Point Evaluation: Z = 4x + 3y",
+        "cards": [
+          {
+            "heading": "(0, 40) & (60, 0)",
+            "formula": "120  &  240",
+            "note": "Distractors D & C",
+            "accent": "coral"
+          },
+          {
+            "heading": "(20, 40)",
+            "formula": "80 + 120 = 200",
+            "note": "Distractor A",
+            "accent": "coral"
+          },
+          {
+            "heading": "(60, 20)",
+            "formula": "240 + 60 = 300",
+            "note": "Maximum Z ✓ (Option B)",
+            "accent": "emerald"
+          },
+          {
+            "heading": "DOMINANCE CHECK",
+            "formula": "(60, 20) > (60, 0)",
+            "note": "Same x = 60, larger y!",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "id": "sec_mcq_ar",
+      "narration_key": "sec_mcq_ar.narration",
+      "badge": "PART 1B  •  5 ASSERTION-REASON MCQs",
+      "title": "Section B: Assertion–Reason Board MCQs",
+      "subtitle": "5 Unique Questions (15 Paper Occurrences)  •  Corner Point Theorem, Empty Regions & Infinite Optimal Solutions"
+    },
+    {
+      "id": "math-q-27ffcec9796e95400aac",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 01 / 05",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-4-1-q20",
+          "year": 2024,
+          "paper_code": "65/4/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-4-3-q20",
+          "year": 2024,
+          "paper_code": "65/4/3",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-4-2-q19",
+          "year": 2024,
+          "paper_code": "65/4/2",
+          "question_number": 19,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-27ffcec9796e95400aac.prompt",
+        "assertion": "The corner points of the bounded feasible region of a L.P.P. are shown below. The maximum value of Z = x + 2y occurs at infinite points.",
+        "reason": "The optimal solution of a LPP having bounded feasible region must occur at corner points.",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Bounded Feasible Region PQRS",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='335' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='60' y1='25' x2='60' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='180,175 300,175 180,115 140,135' fill='rgba(56,189,248,0.28)' stroke='none'/><line x1='60' y1='55' x2='315' y2='182.5' stroke='#38bdf8' stroke-width='2'/><line x1='60' y1='175' x2='315' y2='47.5' stroke='#fbbf24' stroke-width='2'/><line x1='130' y1='125' x2='190' y2='185' stroke='#cbd5e1' stroke-width='1.8'/><line x1='300' y1='175' x2='180' y2='115' stroke='#34d399' stroke-width='3'/><circle cx='60' cy='55' r='3.5' fill='#e2e8f0'/><circle cx='300' cy='55' r='3.5' fill='#e2e8f0'/><circle cx='180' cy='115' r='4' fill='#34d399'/><circle cx='140' cy='135' r='3.5' fill='#e2e8f0'/><circle cx='180' cy='175' r='3.5' fill='#e2e8f0'/><circle cx='300' cy='175' r='4' fill='#34d399'/><text x='66' y='50' fill='#e2e8f0' font-size='10'>N(0,60)</text><text x='282' y='45' fill='#e2e8f0' font-size='10'>T(120,60)</text><text x='180' y='105' text-anchor='middle' fill='#34d399' font-size='10' font-weight='bold'>R(60,30)</text><text x='100' y='136' fill='#e2e8f0' font-size='10'>S(40,20)</text><text x='180' y='191' text-anchor='middle' fill='#e2e8f0' font-size='10'>P(60,0)</text><text x='300' y='191' text-anchor='middle' fill='#34d399' font-size='10' font-weight='bold'>Q(120,0)</text></svg>",
+          "caption": "P(60,0), Q(120,0), R(60,30), S(40,20)"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-27ffcec9796e95400aac.reveal",
+        "headline": "Option B — Both A and R are true, R is NOT the explanation of A",
+        "subline": "Z = 120 at both Q(120, 0) and R(60, 30), so max occurs at all ∞ points on QR (A is true); R states the Corner Point Theorem (true), which doesn't explain why a tie gives ∞ points!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-27ffcec9796e95400aac.beat.0",
+          "tag": "STEP 1  •  EVALUATE Z = x + 2y AT CORNERS P, Q, R, S",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "P(60, 0): 60,   S(40, 20): 80,   Q(120, 0): 120,   R(60, 30): 120"
+            }
+          ],
+          "sub": "Both Q(120, 0) and R(60, 30) attain the maximum value Z = 120!"
+        },
+        {
+          "narration_key": "math-q-27ffcec9796e95400aac.beat.1",
+          "tag": "STEP 2  •  VERIFY ASSERTION (A)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Same max Z = 120 at Q and R  ⇒  all ∞ points on segment QR give Z = 120  ⇒  A is TRUE ✓"
+            }
+          ],
+          "sub": "Every convex combination on QR achieves the same maximum 120."
+        },
+        {
+          "narration_key": "math-q-27ffcec9796e95400aac.beat.2",
+          "tag": "STEP 3  •  VERIFY REASON (R) AND EXPLANATION LINK",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Corner Point Theorem: optimal value of bounded LPP occurs at corner point(s)  ⇒  R is TRUE ✓"
+            }
+          ],
+          "sub": "However, R does NOT mention two corners tying or the line-segment theorem, so R does NOT explain A!"
+        },
+        {
+          "narration_key": "math-q-27ffcec9796e95400aac.beat.3",
+          "tag": "⚡ EXAM TRAP  •  TRUE + TRUE DOESN'T ALWAYS MEAN OPTION A!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Both A and R are true, but R only says optima occur at corner points—it never explains why INFINITE points on segment QR share the max! So official CBSE key is Option B."
+            }
+          ],
+          "sub": "Matches CBSE official key B across all 3 sets of 2024 65/4.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Tie at Q(120, 0) & R(60, 30) ⇒ Max = 120 on QR",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='335' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='60' y1='25' x2='60' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='180,175 300,175 180,115 140,135' fill='rgba(56,189,248,0.28)' stroke='none'/><line x1='60' y1='55' x2='315' y2='182.5' stroke='#38bdf8' stroke-width='2'/><line x1='60' y1='175' x2='315' y2='47.5' stroke='#fbbf24' stroke-width='2'/><line x1='130' y1='125' x2='190' y2='185' stroke='#cbd5e1' stroke-width='1.8'/><line x1='300' y1='175' x2='180' y2='115' stroke='#34d399' stroke-width='3'/><circle cx='60' cy='55' r='3.5' fill='#e2e8f0'/><circle cx='300' cy='55' r='3.5' fill='#e2e8f0'/><circle cx='180' cy='115' r='4' fill='#34d399'/><circle cx='140' cy='135' r='3.5' fill='#e2e8f0'/><circle cx='180' cy='175' r='3.5' fill='#e2e8f0'/><circle cx='300' cy='175' r='4' fill='#34d399'/><text x='66' y='50' fill='#e2e8f0' font-size='10'>N(0,60)</text><text x='282' y='45' fill='#e2e8f0' font-size='10'>T(120,60)</text><text x='180' y='105' text-anchor='middle' fill='#34d399' font-size='10' font-weight='bold'>R(60,30)</text><text x='100' y='136' fill='#e2e8f0' font-size='10'>S(40,20)</text><text x='180' y='191' text-anchor='middle' fill='#e2e8f0' font-size='10'>P(60,0)</text><text x='300' y='191' text-anchor='middle' fill='#34d399' font-size='10' font-weight='bold'>Q(120,0)</text><text x='235' y='108' fill='#34d399' font-size='10' font-weight='bold'>Z=120 along QR</text></svg>",
+        "caption": "Both A and R are true, but R does not explain the tie on QR"
+      }
+    },
+    {
+      "id": "math-q-04f83f5222e94aef645a",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 02 / 05",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-2-q20",
+          "year": 2025,
+          "paper_code": "65/2/2",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-3-q19",
+          "year": 2025,
+          "paper_code": "65/2/3",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-1-q20",
+          "year": 2025,
+          "paper_code": "65/2/1",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-04f83f5222e94aef645a.prompt",
+        "assertion": "Every point of the feasible region of a Linear Programming Problem is an optimal solution.",
+        "reason": "The optimal solution for a Linear Programming Problem exists only at one or more corner point(s) of the feasible region."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-04f83f5222e94aef645a.reveal",
+        "headline": "Option D — Assertion (A) is false, but Reason (R) is true.",
+        "subline": "Points in the feasible region are FEASIBLE solutions, not optimal; by NCERT Theorem 1, optimal solutions exist at corner point(s)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-04f83f5222e94aef645a.beat.0",
+          "tag": "STEP 1  •  CHECK ASSERTION (A)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Every point in feasible region = feasible solution, NOT optimal!  ⇒  A is FALSE ✕"
+            }
+          ],
+          "sub": "Optimal solution requires attaining the maximum or minimum of Z."
+        },
+        {
+          "narration_key": "math-q-04f83f5222e94aef645a.beat.1",
+          "tag": "STEP 2  •  CHECK REASON (R) (CBSE NCERT THEOREM 1)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "By Corner Point Theorem, an optimal solution (when it exists) occurs at corner point(s)  ⇒  R is TRUE ✓"
+            }
+          ],
+          "sub": "CBSE Marking Scheme explicitly accepts Reason (R) as true."
+        },
+        {
+          "narration_key": "math-q-04f83f5222e94aef645a.beat.2",
+          "tag": "STEP 3  •  COMBINE (A) FALSE AND (R) TRUE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Assertion (A) is false, Reason (R) is true   ⇒   Option D"
+            }
+          ],
+          "sub": "Matches official CBSE key D across all 3 sets of 2025 65/2."
+        },
+        {
+          "narration_key": "math-q-04f83f5222e94aef645a.beat.3",
+          "tag": "⚡ EXAM TIP  •  FEASIBLE ≠ OPTIMAL!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Any point satisfying the constraints is 'feasible', whereas 'optimal' means it gives the best Z (max or min). Don't confuse the two words!"
+            }
+          ],
+          "sub": "Matches CBSE official key D across all 3 sets of 2025 65/2.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Feasible vs Optimal Solution",
+        "cards": [
+          {
+            "heading": "ASSERTION (A)",
+            "formula": "Every point is optimal ✕",
+            "note": "Points are only feasible → FALSE",
+            "accent": "coral"
+          },
+          {
+            "heading": "REASON (R)",
+            "formula": "Optimal at corner(s) ✓",
+            "note": "Corner Point Theorem → TRUE",
+            "accent": "emerald"
+          },
+          {
+            "heading": "CONTRAST",
+            "formula": "Feasible ≠ Optimal",
+            "note": "Optimal = Best Z value",
+            "accent": "teal"
+          },
+          {
+            "heading": "ANSWER",
+            "formula": "Option D",
+            "note": "A is false, R is true ✓",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-bcc27bf2d5ac23556597",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 03 / 05",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-3-q20",
+          "year": 2025,
+          "paper_code": "65/4/3",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-1-q20",
+          "year": 2025,
+          "paper_code": "65/4/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-2-q20",
+          "year": 2025,
+          "paper_code": "65/4/2",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-bcc27bf2d5ac23556597.prompt",
+        "assertion": "In a Linear Programming Problem, if the feasible region is empty, then the Linear Programming Problem has no solution.",
+        "reason": "A feasible region is defined as the region that satisfies all the constraints."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-bcc27bf2d5ac23556597.reveal",
+        "headline": "Option B — Both A and R are true, R is NOT the explanation of A",
+        "subline": "Empty feasible region means no point satisfies all constraints ⇒ no solution (A true); R defines feasible region (true), which is just a definition and not the full explanation."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-bcc27bf2d5ac23556597.beat.0",
+          "tag": "STEP 1  •  VERIFY ASSERTION (A)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Feasible region = ∅  ⇒  no (x, y) satisfies all constraints  ⇒  no solution  ⇒  A is TRUE ✓"
+            }
+          ],
+          "sub": "Example: x + y ≤ 4 and x + y ≥ 6 has no feasible point, hence infeasible."
+        },
+        {
+          "narration_key": "math-q-bcc27bf2d5ac23556597.beat.1",
+          "tag": "STEP 2  •  VERIFY REASON (R)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Feasible region = common region satisfying all constraints  ⇒  R is TRUE ✓"
+            }
+          ],
+          "sub": "Standard NCERT definition of feasible region."
+        },
+        {
+          "narration_key": "math-q-bcc27bf2d5ac23556597.beat.2",
+          "tag": "STEP 3  •  CHECK IF R EXPLAINS A (CBSE MS)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "R only defines feasible region; doesn't state why empty region yields no optimal solution  ⇒  Option B"
+            }
+          ],
+          "sub": "Official 2025 CBSE Marking Scheme key is Option B."
+        },
+        {
+          "narration_key": "math-q-bcc27bf2d5ac23556597.beat.3",
+          "tag": "⚡ EXAM TIP  •  DEFINITION STATEMENTS USUALLY GIVE OPTION B!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "When Assertion states a consequence (empty region ⇒ no solution) and Reason merely states a textbook definition without linking 'no feasible point ⇒ no optimal solution', CBSE scores it as Option B."
+            }
+          ],
+          "sub": "Matches CBSE official key B across all 3 sets of 2025 65/4.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Empty Feasible Region Check",
+        "cards": [
+          {
+            "heading": "ASSERTION (A)",
+            "formula": "Empty region ⇒ No soln",
+            "note": "No valid (x, y) exists → TRUE ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "REASON (R)",
+            "formula": "Satisfies all constraints",
+            "note": "Textbook definition → TRUE ✓",
+            "accent": "teal"
+          },
+          {
+            "heading": "EXPLANATION?",
+            "formula": "Definition only",
+            "note": "CBSE MS: Not explanation",
+            "accent": "coral"
+          },
+          {
+            "heading": "ANSWER",
+            "formula": "Option B",
+            "note": "Both true, R doesn't explain A",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-0ee37f86bccc4dadb921",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 04 / 05",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-5-2-q19",
+          "year": 2025,
+          "paper_code": "65/5/2",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-3-q19",
+          "year": 2025,
+          "paper_code": "65/5/3",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-1-q19",
+          "year": 2025,
+          "paper_code": "65/5/1",
+          "question_number": 19,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-0ee37f86bccc4dadb921.prompt",
+        "assertion": "The shaded portion of the graph represents the feasible region for the given Linear Programming Problem (LPP). Min Z = 50x + 70y subject to constraints 2x + y ≥ 8, x + 2y ≥ 10, x, y ≥ 0. Z = 50x + 70y has a minimum value = 380 at B(2, 4).",
+        "reason": "The region representing 50x + 70y < 380 does not have any point common with the feasible region.",
+        "figure": {
+          "kind": "svg_diagram",
+          "title": "Given Graph: A(0, 8), B(2, 4), C(10, 0)",
+          "theme": "dark",
+          "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='330' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='55' y1='25' x2='55' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='55,55 103,115 295,175 320,175 320,30 55,30' fill='rgba(56,189,248,0.25)' stroke='none'/><line x1='55' y1='55' x2='159' y2='185' stroke='#38bdf8' stroke-width='2.2'/><line x1='45' y1='97' x2='310' y2='180' stroke='#fbbf24' stroke-width='2.2'/><circle cx='55' cy='55' r='3.5' fill='#e2e8f0'/><circle cx='103' cy='115' r='4.2' fill='#34d399'/><circle cx='295' cy='175' r='3.5' fill='#e2e8f0'/><text x='64' y='56' fill='#e2e8f0' font-size='10'>A(0, 8)</text><text x='111' y='112' fill='#34d399' font-size='10' font-weight='bold'>B(2, 4)</text><text x='295' y='191' text-anchor='middle' fill='#e2e8f0' font-size='10'>C(10, 0)</text><text x='164' y='168' fill='#38bdf8' font-size='10'>2x+y=8</text><text x='220' y='142' fill='#fbbf24' font-size='10'>x+2y=10</text></svg>",
+          "caption": "Unbounded feasible region for 2x + y ≥ 8, x + 2y ≥ 10, x, y ≥ 0"
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-0ee37f86bccc4dadb921.reveal",
+        "headline": "Option A — Both A and R are true and R is the correct explanation of A",
+        "subline": "In an unbounded feasible region, Z_min = 380 at B(2, 4) holds specifically BECAUSE the open half-plane 50x + 70y < 380 has no common point with the feasible region!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-0ee37f86bccc4dadb921.beat.0",
+          "tag": "STEP 1  •  EVALUATE Z = 50x + 70y AT CORNERS A(0, 8), B(2, 4), C(10, 0)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(0, 8) = 560,     Z(2, 4) = 100 + 280 = 380,     Z(10, 0) = 500"
+            }
+          ],
+          "sub": "Smallest corner value is m = 380 at B(2, 4)."
+        },
+        {
+          "narration_key": "math-q-0ee37f86bccc4dadb921.beat.1",
+          "tag": "STEP 2  •  CHECK UNBOUNDED CONDITION: 50x + 70y < 380",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Divide by 10:  5x + 7y < 38  (intercepts (7.6, 0) and (0, 5.43))"
+            }
+          ],
+          "sub": "Notice (7.6, 0) < (10, 0) and (0, 5.43) < (0, 8), touching only at B(2, 4)!"
+        },
+        {
+          "narration_key": "math-q-0ee37f86bccc4dadb921.beat.2",
+          "tag": "STEP 3  •  CONFIRM NO OVERLAP WITH FEASIBLE REGION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Open half-plane 50x + 70y < 380 is disjoint from feasible region  ⇒  R is TRUE ✓"
+            }
+          ],
+          "sub": "Because it is unbounded, THIS exact disjointness proves 380 is the true minimum!"
+        },
+        {
+          "narration_key": "math-q-0ee37f86bccc4dadb921.beat.3",
+          "tag": "STEP 4  •  CONCLUDE BOTH TRUE AND R EXPLAINS A",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z_min = 380 at B(2, 4) (A true) BECAUSE 50x + 70y < 380 has no common point (R explains A)  ⇒  Option A"
+            }
+          ],
+          "sub": "Textbook application of NCERT Theorem for unbounded LPP."
+        },
+        {
+          "narration_key": "math-q-0ee37f86bccc4dadb921.beat.4",
+          "tag": "⚡ EXAM TIP  •  UNBOUNDED MINIMUM ALWAYS NEEDS THE '< m' CHECK!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "For an unbounded region, evaluating corners alone isn't enough—you MUST check that ax + by < m has no common point with the feasible region. That makes R the exact reason A is true!"
+            }
+          ],
+          "sub": "Matches CBSE official key A across all 3 sets of 2025 65/5.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Solution: Unbounded Check 50x + 70y < 380",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='330' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='55' y1='25' x2='55' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='55,55 103,115 295,175 320,175 320,30 55,30' fill='rgba(56,189,248,0.25)' stroke='none'/><line x1='55' y1='55' x2='159' y2='185' stroke='#38bdf8' stroke-width='2.2'/><line x1='45' y1='97' x2='310' y2='180' stroke='#fbbf24' stroke-width='2.2'/><circle cx='55' cy='55' r='3.5' fill='#e2e8f0'/><circle cx='103' cy='115' r='4.2' fill='#34d399'/><circle cx='295' cy='175' r='3.5' fill='#e2e8f0'/><text x='64' y='56' fill='#e2e8f0' font-size='10'>A(0, 8)</text><text x='111' y='112' fill='#34d399' font-size='10' font-weight='bold'>B(2, 4)</text><text x='295' y='191' text-anchor='middle' fill='#e2e8f0' font-size='10'>C(10, 0)</text><text x='164' y='168' fill='#38bdf8' font-size='10'>2x+y=8</text><text x='220' y='142' fill='#fbbf24' font-size='10'>x+2y=10</text><line x1='55' y1='94' x2='237' y2='175' stroke='#f87171' stroke-width='2' stroke-dasharray='5,4'/><text x='185' y='92' fill='#f87171' font-size='10' font-weight='bold'>50x+70y &lt; 380 (disjoint)</text></svg>",
+        "caption": "Open half-plane 5x + 7y < 38 stays strictly below the feasible region"
+      }
+    },
+    {
+      "id": "math-q-0552bb673cd985e83fd6",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 05 / 05",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-5-3-q20",
+          "year": 2026,
+          "paper_code": "65/5/3",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-1-q20",
+          "year": 2026,
+          "paper_code": "65/5/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-2-q20",
+          "year": 2026,
+          "paper_code": "65/5/2",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-0552bb673cd985e83fd6.prompt",
+        "assertion": "Consider a Linear Programming Problem with minimise Z = x + 2y subject to constraints 2x + y ≥ 3, x + 2y ≥ 6, x, y ≥ 0 which gives minimum Z at infinitely many points. The corner points of feasible region are (0, 3) and (6, 0).",
+        "reason": "If two corner points produce the same minimum value of the objective function, then every point on the line segment joining the points will give the same minimum value."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-0552bb673cd985e83fd6.reveal",
+        "headline": "Option A — Both A and R are true and R is the correct explanation of A",
+        "subline": "At both (0, 3) and (6, 0), Z = 6; since both corners yield the same minimum 6 and x + 2y < 6 is disjoint, every point on their joining segment gives Z = 6."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-0552bb673cd985e83fd6.beat.0",
+          "tag": "STEP 1  •  FIND THE FEASIBLE REGION & CORNERS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "2x + y ≥ 3 meets axes at (1.5, 0), (0, 3);   x + 2y ≥ 6 meets axes at (6, 0), (0, 3)"
+            }
+          ],
+          "sub": "In the 1st quadrant, x + 2y ≥ 6 lies above 2x + y ≥ 3, giving corners (0, 3) and (6, 0)."
+        },
+        {
+          "narration_key": "math-q-0552bb673cd985e83fd6.beat.1",
+          "tag": "STEP 2  •  EVALUATE Z = x + 2y AT BOTH CORNERS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Z(0, 3) = 0 + 2(3) = 6,     Z(6, 0) = 6 + 2(0) = 6"
+            }
+          ],
+          "sub": "And open half-plane x + 2y < 6 has no point in common with x + 2y ≥ 6!"
+        },
+        {
+          "narration_key": "math-q-0552bb673cd985e83fd6.beat.2",
+          "tag": "STEP 3  •  CHECK ASSERTION (A) & REASON (R)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Minimum Z = 6 at all ∞ points on segment (0, 3)–(6, 0)  ⇒  A is TRUE ✓,  R is TRUE ✓"
+            }
+          ],
+          "sub": "Reason (R) states the exact theorem explaining why two equal-minimum corners give infinitely many solutions!"
+        },
+        {
+          "narration_key": "math-q-0552bb673cd985e83fd6.beat.3",
+          "tag": "⚡ EXAM TIP  •  PARALLEL OBJECTIVE & CONSTRAINT = INFINITE OPTIMA!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Notice the objective Z = x + 2y has the EXACT same expression as the binding constraint x + 2y ≥ 6! Whenever Z is a multiple of a binding edge, every point on that edge is optimal—giving Option A."
+            }
+          ],
+          "sub": "Matches CBSE official key A across all 3 sets of 2026 65/5.",
+          "is_trick": true
+        }
+      ],
+      "diagram": {
+        "kind": "svg_diagram",
+        "title": "Min Z = x + 2y = 6 Along Segment (0, 3)–(6, 0)",
+        "theme": "dark",
+        "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg'><line x1='35' y1='175' x2='325' y2='175' stroke='#94a3b8' stroke-width='2'/><line x1='55' y1='25' x2='55' y2='195' stroke='#94a3b8' stroke-width='2'/><polygon points='55,70 283,175 315,175 315,30 55,30' fill='rgba(52,211,153,0.24)' stroke='none'/><line x1='55' y1='70' x2='120' y2='190' stroke='#38bdf8' stroke-width='2.2'/><line x1='45' y1='65' x2='300' y2='183' stroke='#fbbf24' stroke-width='2.2'/><line x1='55' y1='70' x2='283' y2='175' stroke='#34d399' stroke-width='3'/><circle cx='55' cy='70' r='4' fill='#34d399'/><circle cx='283' cy='175' r='4' fill='#34d399'/><text x='64' y='65' fill='#34d399' font-size='10' font-weight='bold'>(0, 3)</text><text x='283' y='191' text-anchor='middle' fill='#34d399' font-size='10' font-weight='bold'>(6, 0)</text><text x='110' y='150' fill='#38bdf8' font-size='10'>2x+y=3</text><text x='185' y='115' fill='#fbbf24' font-size='10'>x+2y=6 (Min Z=6)</text></svg>",
+        "caption": "Both corners give Z = 6, so all ∞ points on the segment give Z = 6"
+      }
+    }
+  ],
+  "outro": {
+    "clip_id": "outro",
+    "narration_key": "outro",
+    "badge": "CHAPTER 12  •  PART 1 COMPLETE",
+    "title": "Linear Programming — 1-Mark PYQs Mastered!",
+    "summary": [
+      "Bounded feasible region ALWAYS attains both Max & Min Z at corner point(s) (Fundamental Theorem of LPP)",
+      "Unbounded feasible region: check ax + by > M (for Max) or ax + by < m (for Min) has NO common points",
+      "Equal optimal Z at two adjacent corners P & Q ⇒ infinitely many optimal points along segment PQ",
+      "Always test (0, 0) or a shaded point for ≤ vs ≥, and verify corner points against ALL constraints"
+    ]
+  }
+}

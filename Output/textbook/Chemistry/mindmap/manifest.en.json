@@ -1,0 +1,187 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-12-27T11:15:00.612849+00:00",
+  "subject": "Chemistry",
+  "mode": "textbook",
+  "chapter_id": "book_mindmap",
+  "chapter_number": 0,
+  "chapter_title": "Class 12 Chemistry: The Big Picture",
+  "language": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes_file": "scenes.json",
+  "narration_file": "narration.en.json",
+  "default_merged_filename": "Class12_Chemistry_Mindmap_en.mp4",
+  "clip_count": 8,
+  "total_duration_seconds": 444.083,
+  "clips": [
+    {
+      "order": 0,
+      "clip_id": "intro",
+      "kind": "intro",
+      "title": "Chemistry Big Picture",
+      "file": "clips/en/00_intro.mp4",
+      "sha256": "946f8fc1531f4c473a23ccac29b9c4cfe943e1d6ac0e6b0260c001bcf6a04329",
+      "size_mb": 2.29,
+      "duration_seconds": 19.955,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.26,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "0157f4d0eb137f35a3e3586560028dca5f55cb1923f01e4963fbb84e73902cac"
+    },
+    {
+      "order": 1,
+      "clip_id": "big_picture_hook",
+      "kind": "concept",
+      "title": "BIG PICTURE",
+      "file": "clips/en/01_big_picture_hook.mp4",
+      "sha256": "7d024e872ce24efb0980da603e9842465efc3779ad504dfe9e184fd7a20b4261",
+      "size_mb": 12.22,
+      "duration_seconds": 47.312,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.07,
+        "true_peak_dbtp": -0.82,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "8751910e17a7c58eb081ec17e45059c83b275bc1c24bef4cd7431bc361ce57f5"
+    },
+    {
+      "order": 2,
+      "clip_id": "world1_physical",
+      "kind": "concept",
+      "title": "WORLD 1 • UNITS 1–3",
+      "file": "clips/en/02_world1_physical.mp4",
+      "sha256": "13c9b1bf5765d597e6f5e16c417adc160093314ced549fe6c6baf0fbff6977c5",
+      "size_mb": 11.33,
+      "duration_seconds": 101.212,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.1,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "3ba0f3fa72a1480b4b8d173aa834c6c05e83c563f2625e34e77fac64e625cee6"
+    },
+    {
+      "order": 3,
+      "clip_id": "world2_inorganic",
+      "kind": "concept",
+      "title": "WORLD 2 • UNITS 4–5",
+      "file": "clips/en/03_world2_inorganic.mp4",
+      "sha256": "1f429cc505a25a485d3df61242229ba129fa94fd94698def35a4c048e9a3e194",
+      "size_mb": 9.39,
+      "duration_seconds": 69.784,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.1,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "bfc8cee64ff0e8f0982b90b85db187766744c41371a4281363644f8fa8af7a0b"
+    },
+    {
+      "order": 4,
+      "clip_id": "world3_organic_foundations",
+      "kind": "concept",
+      "title": "WORLD 3A • UNITS 6–7",
+      "file": "clips/en/04_world3_organic_foundations.mp4",
+      "sha256": "c8990951dcb9698701ecc3c85b5f7fc4c726285bffd89ca74288d7896100d295",
+      "size_mb": 7.0,
+      "duration_seconds": 64.212,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.07,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "d559e5a7939cc6bd47c74722585977f4dda737693a87b76428f9af51b5665532"
+    },
+    {
+      "order": 5,
+      "clip_id": "world3_organic_synthesis_life",
+      "kind": "concept",
+      "title": "WORLD 3B • UNITS 8–10",
+      "file": "clips/en/05_world3_organic_synthesis_life.mp4",
+      "sha256": "e66e7f53d3b270612247f61406f981a59f51db1870811acb2d69f8fdec9cef67",
+      "size_mb": 4.74,
+      "duration_seconds": 67.017,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.07,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "8f5cfd0c06d7401e67f7839239e727d78deac987fdef1099886486ee07c0bc5f"
+    },
+    {
+      "order": 6,
+      "clip_id": "master_camera_journey",
+      "kind": "concept",
+      "title": "COMPLETE MAP",
+      "file": "clips/en/06_master_camera_journey.mp4",
+      "sha256": "4da0eb6396e971e07fefd1dc2b5258140d513f7e3d50d54cb2416d945787ba99",
+      "size_mb": 18.12,
+      "duration_seconds": 53.523,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.11,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "a777ad650f53e6a44bc8cebfc3feca169037dcf244f3123efdf5d5894661870e"
+    },
+    {
+      "order": 7,
+      "clip_id": "outro",
+      "kind": "outro",
+      "title": "You Now See the Whole Book!",
+      "file": "clips/en/07_outro.mp4",
+      "sha256": "c5bdf5c01ee60e85f14e1d5de4c7e4bafc4093fd7fd2696c04ba44b6c252f91f",
+      "size_mb": 1.86,
+      "duration_seconds": 21.068,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.36,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "74683273a3bba2132a0c761d007cdcf3714ec2564429ed32f2cc5fbe110157dc"
+    }
+  ]
+}

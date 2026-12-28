@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-27T09:56:17.936066+00:00",
+  "video_file": "ThankYou.mp4",
+  "video_sha256": "70ac38bb64e3ad83917348d74fc9ef66c65f30f139ffcc878f4116d5d1bc6284",
+  "video_size_mb": 4.3,
+  "merge_mode": "lossless_stream_copy",
+  "clip_count": 1,
+  "duration_seconds": 11.74,
+  "resolution": "1920x1080",
+  "fps": "30",
+  "chapters": [
+    {
+      "clip_id": "outro",
+      "kind": "outro",
+      "title": "Thanks for Watching!",
+      "start_seconds": 0.0,
+      "end_seconds": 11.72,
+      "duration_seconds": 11.72,
+      "marks": null,
+      "years": [],
+      "sources": []
+    }
+  ],
+  "subject": "Mathematics",
+  "mode": "textbook",
+  "language": "en",
+  "chapter_id": "common_thankyou",
+  "chapter_title": "The Last Bench - Thank You Outro",
+  "source_manifest": "manifest.en.json",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "bookends": {
+    "welcome": false,
+    "thankyou": false
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "scope": "Automated structural checks, not a scientific certification of every solution.",
+  "paper_count": 78,
+  "question_count": 2289,
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-1-1-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-1-2-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-1-3-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-2-1-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-2-2-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-2-3-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-3-1-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-3-2-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-3-3-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-4-1-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-4-2-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    },
+    {
+      "severity": "warning",
+      "code": "conflicting_printed_years",
+      "source_id": "2024-56-4-3-answers",
+      "printed_years": [
+        2023,
+        2024
+      ],
+      "note": "The original document contains inconsistent year labels; folder year retained."
+    }
+  ],
+  "review_flag_counts": {
+    "text_and_formula_transcription_not_manually_verified": 2289,
+    "chapter_classification_not_manually_verified": 2276,
+    "ocr_used_check_source_images": 2205,
+    "marking_scheme_concession_or_printing_error": 31,
+    "mcq_option_labels_require_image_review": 11
+  },
+  "source_pairing_checks": [
+    "year and normalized paper code",
+    "source SHA-256 duplicates",
+    "internal answer-key paper code",
+    "printed answer-key year",
+    "question and answer number coverage",
+    "section marks total",
+    "MCQ key letter occurs among detected question options"
+  ],
+  "question_texts_present": 2289,
+  "answer_texts_present": 2289,
+  "unclassified_question_count": 0,
+  "sample_checks": [
+    {
+      "id": "chem-2022-56-1-1-q06",
+      "status": "consistent",
+      "method": "independent_calculation",
+      "calculation": "t90 = 40 * ln(10) / ln(2) = 132.8771 minutes",
+      "key_result": "132.9 minutes",
+      "note": "The numerical result agrees after rounding."
+    },
+    {
+      "id": "chem-2023-56-1-1-q01",
+      "status": "consistent",
+      "method": "question_and_key_content_review",
+      "key_option": "A",
+      "note": "Osmotic pressure is suitable for determining the molar masses of proteins and polymers."
+    },
+    {
+      "id": "chem-2023-56-1-2-q02",
+      "status": "source_concession",
+      "method": "question_and_key_content_review",
+      "key_option": "C",
+      "note": "The marking key explicitly awards full marks if attempted because of a printing error; retain the concession rather than enforcing C alone."
+    },
+    {
+      "id": "chem-2023-56-2-1-q03",
+      "status": "consistent",
+      "method": "source_diagram_and_key_review",
+      "key_option": "C",
+      "note": "Benzylamine is the strongest base among the displayed amines because its nitrogen lone pair is not delocalised into the benzene ring."
+    },
+    {
+      "id": "chem-2023-56-4-2-q07",
+      "status": "consistent",
+      "method": "source_diagram_and_key_review",
+      "key_option": "A",
+      "note": "NaBH4 reduces the ketone to an alcohol while retaining the ester group."
+    },
+    {
+      "id": "chem-2023-56-4-3-q13",
+      "status": "consistent",
+      "method": "source_diagram_and_key_review",
+      "key_option": "C",
+      "note": "Option C is an acetal; the other depicted structures are an ether, a ketal and a hemiacetal."
+    },
+    {
+      "id": "chem-2024-56-1-1-q17",
+      "status": "consistent",
+      "method": "independent_calculation",
+      "calculation": "E = -0.45 + (0.059/2) * log10(0.01) = -0.509 V",
+      "key_result": "-0.509 V",
+      "note": "Uses the standard potential and temperature supplied in the question."
+    },
+    {
+      "id": "chem-2024-56-1-3-q08",
+      "status": "consistent",
+      "method": "source_diagram_and_key_review",
+      "key_option": "B",
+      "note": "Tollens reagent oxidises the aldehyde to carboxylate and leaves the ketone unchanged."
+    },
+    {
+      "id": "chem-2024-56-3-1-q04",
+      "status": "consistent",
+      "method": "source_diagram_and_key_review",
+      "key_option": "C",
+      "note": "KCN replaces the benzylic chlorine; the chlorine bonded directly to the aromatic ring remains."
+    },
+    {
+      "id": "chem-2024-56-3-2-q09",
+      "status": "consistent",
+      "method": "source_diagram_and_key_review",
+      "key_option": "D",
+      "note": "Night blindness is associated with vitamin A deficiency."
+    },
+    {
+      "id": "chem-2024-56-3-3-q08",
+      "status": "consistent",
+      "method": "source_diagram_and_key_review",
+      "key_option": "C",
+      "note": "Scurvy is associated with vitamin C deficiency."
+    },
+    {
+      "id": "chem-2025-56-4-1-q01",
+      "status": "consistent",
+      "method": "question_and_key_content_review",
+      "key_option": "B",
+      "note": "As zinc-ion concentration rises and copper(I)-ion concentration falls, the reaction quotient increases and cell voltage decreases."
+    },
+    {
+      "id": "chem-2025-56-4-1-q08",
+      "status": "consistent",
+      "method": "source_diagram_and_key_review",
+      "key_option": "B",
+      "note": "Aniline is diazotised and the diazonium group is replaced by hydrogen on treatment with ethanol, giving benzene."
+    },
+    {
+      "id": "chem-2026-56-1-1-q01",
+      "status": "consistent",
+      "method": "source_diagram_and_key_review",
+      "key_option": "B",
+      "note": "For a first-order reaction the half-life is independent of the initial reactant concentration."
+    },
+    {
+      "id": "chem-2026-56-3-1-q06",
+      "status": "consistent",
+      "method": "source_diagram_and_key_review",
+      "key_option": "B",
+      "note": "Benzylamine is the strongest base among the displayed amines."
+    },
+    {
+      "id": "chem-2026-56-3-1-q22",
+      "status": "consistent_with_supplied_rounded_logs",
+      "method": "independent_calculation",
+      "calculation": "t = (2.303/0.693) * 1.5e10 * (0.60 - 0.48) = 5.9818e9 years",
+      "key_result": "0.598e10 years or 6e9 years",
+      "note": "Use the rounded logarithms supplied by the paper. Full-precision logarithms give a slightly different result."
+    },
+    {
+      "id": "chem-2026-56-5-2-q24",
+      "status": "consistent",
+      "method": "independent_calculation",
+      "calculation": "Ea = 2.303 * 8.314 * 0.60 * 293 * 313 / (313 - 293), approximately 52.68 kJ/mol",
+      "key_result": "52678.57 J/mol or 52.68 kJ/mol",
+      "note": "The result agrees within rounding of 2.303R to 19.147."
+    }
+  ],
+  "sample_checked_question_count": 17
+}

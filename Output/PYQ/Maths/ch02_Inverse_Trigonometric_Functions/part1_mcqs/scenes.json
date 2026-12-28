@@ -1,0 +1,5870 @@
+{
+  "schema_version": "2.0.0",
+  "subject": "Mathematics",
+  "subject_code": "041",
+  "mode": "pyq",
+  "chapter_id": "ch02",
+  "chapter_number": 2,
+  "chapter_title": "Inverse Trigonometric Functions",
+  "subtitle": "CBSE Class XII Mathematics • Part 1: All 1-Mark MCQs & Assertion-Reason (2023–2026)",
+  "source_chapter_file": "../../../../../docs/PYQ/Maths/database/cleaned/chapters/ch02.json",
+  "merged_filename": "ch02_part1_mcqs.mp4",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "theme": {
+    "preset": "blackboard"
+  },
+  "intro": {
+    "clip_id": "intro",
+    "narration_key": "intro",
+    "badge": "CBSE CLASS XII  •  MATHEMATICS (041)",
+    "chapter_tag": "CHAPTER 02  •  PART 1 (1-MARK PYQs)",
+    "title": "Inverse Trigonometric Functions",
+    "tagline": "All 31 Board MCQs & Assertion-Reason (53 Paper Occurrences • 2023–2026)"
+  },
+  "items": [
+    {
+      "kind": "section",
+      "id": "sec_mcq_single",
+      "narration_key": "sec_mcq_single.narration",
+      "badge": "PART 1A  •  1-MARK MCQs",
+      "title": "Section A: Single-Correct MCQs",
+      "subtitle": "26 Board Questions (39 Paper Occurrences)  •  Principal Values, Domains, Ranges & Graphs"
+    },
+    {
+      "id": "math-q-e82ebfceb8efba1a698c",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 01 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-2-q01",
+          "year": 2025,
+          "paper_code": "65/4/2",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-e82ebfceb8efba1a698c.prompt",
+        "math_line": "Principal Value Branch of  cos⁻¹ x",
+        "highlight_token": "cos⁻¹ x",
+        "question_line": "Which closed interval is the principal branch of cos⁻¹ x?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "[π/2, 3π/2]"
+        },
+        {
+          "label": "B",
+          "text": "[π, 2π]"
+        },
+        {
+          "label": "C",
+          "text": "[0, π]"
+        },
+        {
+          "label": "D",
+          "text": "[2π, 3π]"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-e82ebfceb8efba1a698c.reveal",
+        "headline": "Option C — [0, π]",
+        "subline": "cos x is strictly decreasing and bijective from [0, π] onto [−1, 1]."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-e82ebfceb8efba1a698c.beat.0",
+          "tag": "STEP 1  •  WHY RESTRICT cos x?",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cos : [0, π] → [−1, 1]   is 1-1 & onto (bijective)"
+            }
+          ],
+          "sub": "On [0, π], cos x falls strictly from 1 down to −1 with no repeated values."
+        },
+        {
+          "narration_key": "math-q-e82ebfceb8efba1a698c.beat.1",
+          "tag": "STEP 2  •  SWAP DOMAIN & RANGE",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cos⁻¹ : [−1, 1] → [0, π]"
+            }
+          ],
+          "sub": "Domain is [−1, 1]; principal value range is [0, π]."
+        },
+        {
+          "narration_key": "math-q-e82ebfceb8efba1a698c.beat.2",
+          "tag": "STEP 3  •  ELIMINATE OTHER BRANCHES",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "[π, 2π], [2π, 3π] are other branches; [π/2, 3π/2] fails 1-1"
+            }
+          ],
+          "sub": "Only [0, π] is the standard NCERT principal value branch."
+        },
+        {
+          "narration_key": "math-q-e82ebfceb8efba1a698c.beat.3",
+          "tag": "⚡ EXAM TRICK  •  TWO FAMILIES OF RANGES",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "C-family (cos⁻¹, cot⁻¹, sec⁻¹) ⊂ [0, π]"
+            }
+          ],
+          "sub": "S-family (sin⁻¹, tan⁻¹, cosec⁻¹) lives in [−π/2, π/2]!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Principal Branch of y = cos⁻¹ x",
+        "x_range": [
+          -1.5,
+          1.5
+        ],
+        "y_range": [
+          -0.5,
+          3.6
+        ],
+        "x_ticks": [
+          -1,
+          1
+        ],
+        "y_ticks": [
+          1.5708,
+          3.1416
+        ],
+        "y_tick_labels": [
+          "π/2",
+          "π"
+        ],
+        "domain": [
+          -1,
+          1
+        ],
+        "domain_label": "Domain [−1, 1]",
+        "curve": {
+          "expr": "acos",
+          "x_start": -1,
+          "x_end": 1,
+          "label": "y = cos⁻¹ x",
+          "label_pos": [
+            0.15,
+            2.85
+          ]
+        },
+        "points": [
+          {
+            "x": -1,
+            "y": 3.1416,
+            "label": "(−1, π)",
+            "color": "gold",
+            "dx": 10,
+            "dy": -8
+          },
+          {
+            "x": 0,
+            "y": 1.5708,
+            "label": "(0, π/2)",
+            "color": "teal",
+            "dx": 10,
+            "dy": -8
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "label": "(1, 0)",
+            "color": "emerald",
+            "dx": -10,
+            "dy": -16,
+            "align": "right"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Range = [0, π] ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "Strictly Decreasing",
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-4dd4e1a5641fb49b9e04",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 02 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-5-1-q03",
+          "year": 2026,
+          "paper_code": "65/5/1",
+          "question_number": 3,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-2-q04",
+          "year": 2026,
+          "paper_code": "65/5/2",
+          "question_number": 4,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-3-q05",
+          "year": 2026,
+          "paper_code": "65/5/3",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4dd4e1a5641fb49b9e04.prompt",
+        "math_line": "Principal Value Branch Audit (NOT Correct)",
+        "highlight_token": "NOT Correct",
+        "question_line": "Which of the following Principal Value Branches is NOT correctly defined?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "tan⁻¹ : ℝ → (−π/2, π/2)"
+        },
+        {
+          "label": "B",
+          "text": "sec⁻¹ : ℝ − (−1, 1) → [0, π] − {π/2}"
+        },
+        {
+          "label": "C",
+          "text": "cot⁻¹ : ℝ → (0, π)"
+        },
+        {
+          "label": "D",
+          "text": "cosec⁻¹ : ℝ − (−1, 1) → [−π/2, π/2]"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4dd4e1a5641fb49b9e04.reveal",
+        "headline": "Option D — Missing '− {0}' in cosec⁻¹ range!",
+        "subline": "cosec 0 is undefined, so 0 MUST be excluded: [−π/2, π/2] − {0}."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4dd4e1a5641fb49b9e04.beat.0",
+          "tag": "STEP 1  •  VERIFY OPTIONS A & C (OPEN INTERVALS)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "tan⁻¹ : ℝ → (−π/2, π/2) ✓   |   cot⁻¹ : ℝ → (0, π) ✓"
+            }
+          ],
+          "sub": "Both use open intervals because tan(±π/2) and cot(0), cot(π) are undefined."
+        },
+        {
+          "narration_key": "math-q-4dd4e1a5641fb49b9e04.beat.1",
+          "tag": "STEP 2  •  VERIFY OPTION B (sec⁻¹ EXCLUDES π/2)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sec⁻¹ : ℝ − (−1, 1) → [0, π] − {π/2}   ✓"
+            }
+          ],
+          "sub": "cos(π/2) = 0, so sec(π/2) is undefined and π/2 is properly removed."
+        },
+        {
+          "narration_key": "math-q-4dd4e1a5641fb49b9e04.beat.2",
+          "tag": "STEP 3  •  SPOT THE BUG IN OPTION D",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cosec(0) = 1 / sin(0) = undefined  ⇒  0 ∉ Range(cosec⁻¹)"
+            }
+          ],
+          "sub": "Option D writes [−π/2, π/2] instead of [−π/2, π/2] − {0} ✕."
+        },
+        {
+          "narration_key": "math-q-4dd4e1a5641fb49b9e04.beat.3",
+          "tag": "⚡ EXAM TRAP  •  CHECK THE EXCLUDED SINGLETON!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sec⁻¹ drops {π/2}   |   cosec⁻¹ drops {0}"
+            }
+          ],
+          "sub": "In 'NOT correct' MCQs, CBSE loves dropping −{0} or swapping ( ) with [ ]."
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "All 4 Options Audited Against NCERT Table",
+        "cards": [
+          {
+            "heading": "OPTION A — tan⁻¹ x",
+            "formula": "ℝ → (−π/2, π/2)",
+            "note": "Open endpoints ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "OPTION B — sec⁻¹ x",
+            "formula": "ℝ − (−1, 1) → [0, π] − {π/2}",
+            "note": "π/2 excluded ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "OPTION C — cot⁻¹ x",
+            "formula": "ℝ → (0, π)",
+            "note": "Open endpoints ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "OPTION D — cosec⁻¹ x (WRONG)",
+            "formula": "Needs [−π/2, π/2] − {0}",
+            "note": "Missing − {0} ✕",
+            "accent": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-29d160dad106db7a3aab",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 03 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-5-1-q07",
+          "year": 2025,
+          "paper_code": "65/5/1",
+          "question_number": 7,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-2-q02",
+          "year": 2025,
+          "paper_code": "65/5/2",
+          "question_number": 2,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-3-q01",
+          "year": 2025,
+          "paper_code": "65/5/3",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-29d160dad106db7a3aab.prompt",
+        "math_line": "cot⁻¹(−1/√3)",
+        "highlight_token": "−1/√3",
+        "question_line": "Find the principal value of cot⁻¹(−1/√3)."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "−π/3"
+        },
+        {
+          "label": "B",
+          "text": "−2π/3"
+        },
+        {
+          "label": "C",
+          "text": "π/3"
+        },
+        {
+          "label": "D",
+          "text": "2π/3"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-29d160dad106db7a3aab.reveal",
+        "headline": "Option D — 2π/3",
+        "subline": "cot⁻¹(−x) = π − cot⁻¹(x), giving π − π/3 = 2π/3 ∈ (0, π)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-29d160dad106db7a3aab.beat.0",
+          "tag": "STEP 1  •  RECALL PRINCIPAL RANGE OF cot⁻¹",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Range(cot⁻¹ x) = (0, π)   ⇒   Output must be positive!"
+            }
+          ],
+          "sub": "Options A (−π/3) and B (−2π/3) are eliminated immediately."
+        },
+        {
+          "narration_key": "math-q-29d160dad106db7a3aab.beat.1",
+          "tag": "STEP 2  •  APPLY NEGATIVE-ARGUMENT IDENTITY",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cot⁻¹(−x) = π − cot⁻¹(x)   ⇒   cot⁻¹(−"
+            },
+            {
+              "kind": "frac",
+              "num": "1",
+              "den": "√3"
+            },
+            {
+              "kind": "math",
+              "text": ") = π − cot⁻¹("
+            },
+            {
+              "kind": "frac",
+              "num": "1",
+              "den": "√3"
+            },
+            {
+              "kind": "math",
+              "text": ")"
+            }
+          ],
+          "sub": "All C-family inverses (cos⁻¹, cot⁻¹, sec⁻¹) subtract from π."
+        },
+        {
+          "narration_key": "math-q-29d160dad106db7a3aab.beat.2",
+          "tag": "STEP 3  •  EVALUATE STANDARD ANGLE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cot("
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": ") = "
+            },
+            {
+              "kind": "frac",
+              "num": "1",
+              "den": "√3"
+            },
+            {
+              "kind": "math",
+              "text": "   ⇒   π − "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "2π",
+              "den": "3"
+            }
+          ],
+          "sub": "Check: 2π/3 lies strictly inside (0, π) ✓."
+        },
+        {
+          "narration_key": "math-q-29d160dad106db7a3aab.beat.3",
+          "tag": "⚡ EXAM TRAP  •  DON'T TREAT cot⁻¹ LIKE tan⁻¹!",
+          "accent": "coral",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "tan⁻¹(−x) = −tan⁻¹(x)   ≠   cot⁻¹(−x) = π − cot⁻¹(x)"
+            }
+          ],
+          "sub": "Students who write −π/3 pick Option A and lose an easy mark!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Negative Input Rules: Two Families",
+        "cards": [
+          {
+            "heading": "S-FAMILY: PULL OUT MINUS",
+            "formula": "sin⁻¹(−x) = −sin⁻¹x",
+            "note": "Same for tan⁻¹ and cosec⁻¹",
+            "accent": "teal"
+          },
+          {
+            "heading": "C-FAMILY: SUBTRACT FROM π",
+            "formula": "cot⁻¹(−x) = π − cot⁻¹x",
+            "note": "Same for cos⁻¹ and sec⁻¹",
+            "accent": "gold"
+          },
+          {
+            "heading": "COMPUTATION",
+            "formula": "π − π/3 = 2π/3 ∈ (0, π)",
+            "note": "Option D locked ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-e32569d1c3450772bf6f",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 04 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-5-1-q02",
+          "year": 2023,
+          "paper_code": "65/5/1",
+          "question_number": 2,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-5-2-q01",
+          "year": 2023,
+          "paper_code": "65/5/2",
+          "question_number": 1,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-5-3-q03",
+          "year": 2023,
+          "paper_code": "65/5/3",
+          "question_number": 3,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-e32569d1c3450772bf6f.prompt",
+        "math_line": "sin [ π/3 + sin⁻¹(1/2) ]",
+        "highlight_token": "sin⁻¹(1/2)",
+        "question_line": "Evaluate the exact value of the expression."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "1/2"
+        },
+        {
+          "label": "C",
+          "text": "1/3"
+        },
+        {
+          "label": "D",
+          "text": "1/4"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-e32569d1c3450772bf6f.reveal",
+        "headline": "Option A — 1",
+        "subline": "sin⁻¹(1/2) = π/6, so π/3 + π/6 = π/2 and sin(π/2) = 1."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-e32569d1c3450772bf6f.beat.0",
+          "tag": "STEP 1  •  EVALUATE INNER INVERSE TERM",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sin⁻¹("
+            },
+            {
+              "kind": "frac",
+              "num": "1",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": ") = "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": "   ∈ [−π/2, π/2]"
+            }
+          ],
+          "sub": "Because sin(30°) = sin(π/6) = 1/2."
+        },
+        {
+          "narration_key": "math-q-e32569d1c3450772bf6f.beat.1",
+          "tag": "STEP 2  •  ADD THE TWO ANGLES",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " + "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "2π + π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            }
+          ],
+          "sub": "60° + 30° = 90° = π/2."
+        },
+        {
+          "narration_key": "math-q-e32569d1c3450772bf6f.beat.2",
+          "tag": "STEP 3  •  APPLY OUTER SINE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sin("
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": ") = 1   ⇒   Option A ✓"
+            }
+          ],
+          "sub": "Clean, exact integer value."
+        },
+        {
+          "narration_key": "math-q-e32569d1c3450772bf6f.beat.3",
+          "tag": "⚡ EXAM TRICK  •  NEVER DISTRIBUTE sin(A + B)!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Evaluate inner inverse first → 60° + 30° = 90° in 3 seconds!"
+            }
+          ],
+          "sub": "Also watch sign variants: NCERT has π/3 − sin⁻¹(−1/2) = π/3 + π/6 = π/2 too!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Inside-Out Evaluation",
+        "cards": [
+          {
+            "heading": "1. INNER ANGLE",
+            "formula": "sin⁻¹(1/2) = π/6  (30°)",
+            "note": "Principal branch [−π/2, π/2]",
+            "accent": "teal"
+          },
+          {
+            "heading": "2. ANGLE SUM",
+            "formula": "π/3 + π/6 = π/2  (90°)",
+            "note": "60° + 30° = 90°",
+            "accent": "gold"
+          },
+          {
+            "heading": "3. OUTER SINE",
+            "formula": "sin(π/2) = 1",
+            "note": "Option A ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-780889c8be6999b3f824",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 05 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-3-q05",
+          "year": 2025,
+          "paper_code": "65/2/3",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-780889c8be6999b3f824.prompt",
+        "math_line": "cos ( π/6 + cot⁻¹(−√3) )",
+        "highlight_token": "cot⁻¹(−√3)",
+        "question_line": "Find the value of this expression."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "−1"
+        },
+        {
+          "label": "B",
+          "text": "−√3/2"
+        },
+        {
+          "label": "C",
+          "text": "0"
+        },
+        {
+          "label": "D",
+          "text": "1"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-780889c8be6999b3f824.reveal",
+        "headline": "Option A — −1",
+        "subline": "cot⁻¹(−√3) = 5π/6, so π/6 + 5π/6 = π and cos(π) = −1."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-780889c8be6999b3f824.beat.0",
+          "tag": "STEP 1  •  EVALUATE cot⁻¹(−√3)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cot⁻¹(−√3) = π − cot⁻¹(√3) = π − "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "5π",
+              "den": "6"
+            }
+          ],
+          "sub": "Range of cot⁻¹ is (0, π), and cot(π/6) = √3."
+        },
+        {
+          "narration_key": "math-q-780889c8be6999b3f824.beat.1",
+          "tag": "STEP 2  •  ADD THE ANGLES",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": " + "
+            },
+            {
+              "kind": "frac",
+              "num": "5π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "6π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": " = π"
+            }
+          ],
+          "sub": "30° + 150° = 180° = π."
+        },
+        {
+          "narration_key": "math-q-780889c8be6999b3f824.beat.2",
+          "tag": "STEP 3  •  EVALUATE OUTER COSINE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cos(π) = −1   ⇒   Option A ✓"
+            }
+          ],
+          "sub": "Exact value at 180°."
+        },
+        {
+          "narration_key": "math-q-780889c8be6999b3f824.beat.3",
+          "tag": "⚡ EXAM TRAP  •  WRONG SIGN LEADS TO OPTION D (+1)!",
+          "accent": "coral",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "If you wrote −π/6:  cos(π/6 − π/6) = cos 0 = +1  (Trap D!)"
+            }
+          ],
+          "sub": "CBSE planted Option D specifically for students who forget π − cot⁻¹(x)!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Step-by-Step Evaluation & Trap Alert",
+        "cards": [
+          {
+            "heading": "1. C-FAMILY RULE",
+            "formula": "cot⁻¹(−√3) = π − π/6 = 5π/6",
+            "note": "Lies in (0, π) ✓",
+            "accent": "teal"
+          },
+          {
+            "heading": "2. ANGLE SUM",
+            "formula": "π/6 + 5π/6 = π",
+            "note": "30° + 150° = 180°",
+            "accent": "gold"
+          },
+          {
+            "heading": "3. RESULT vs TRAP",
+            "formula": "cos(π) = −1  (NOT cos 0 = 1)",
+            "note": "Option A ✓  |  Option D is trap ✕",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-f25ddaaabce4a0de888b",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 06 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-6-1-q05",
+          "year": 2025,
+          "paper_code": "65/6/1",
+          "question_number": 5,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-6-2-q07",
+          "year": 2025,
+          "paper_code": "65/6/2",
+          "question_number": 7,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-f25ddaaabce4a0de888b.prompt",
+        "math_line": "sec⁻¹(−√2) − tan⁻¹(1/√3)",
+        "highlight_token": "sec⁻¹(−√2)",
+        "question_line": "What is the principal value of this difference?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "11π/12"
+        },
+        {
+          "label": "B",
+          "text": "5π/12"
+        },
+        {
+          "label": "C",
+          "text": "−5π/12"
+        },
+        {
+          "label": "D",
+          "text": "7π/12"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-f25ddaaabce4a0de888b.reveal",
+        "headline": "Option D — 7π/12",
+        "subline": "sec⁻¹(−√2) = 3π/4 and tan⁻¹(1/√3) = π/6; difference is 9π/12 − 2π/12 = 7π/12."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-f25ddaaabce4a0de888b.beat.0",
+          "tag": "STEP 1  •  EVALUATE sec⁻¹(−√2)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sec⁻¹(−√2) = π − sec⁻¹(√2) = π − "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "3π",
+              "den": "4"
+            }
+          ],
+          "sub": "sec⁻¹ belongs to [0, π] − {π/2}, so sec⁻¹(−x) = π − sec⁻¹(x)."
+        },
+        {
+          "narration_key": "math-q-f25ddaaabce4a0de888b.beat.1",
+          "tag": "STEP 2  •  EVALUATE tan⁻¹(1/√3)",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "tan⁻¹("
+            },
+            {
+              "kind": "frac",
+              "num": "1",
+              "den": "√3"
+            },
+            {
+              "kind": "math",
+              "text": ") = "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": "   ∈ (−π/2, π/2)"
+            }
+          ],
+          "sub": "Because tan(30°) = 1/√3."
+        },
+        {
+          "narration_key": "math-q-f25ddaaabce4a0de888b.beat.2",
+          "tag": "STEP 3  •  SUBTRACT WITH LCM 12",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "3π",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": " − "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "9π − 2π",
+              "den": "12"
+            },
+            {
+              "kind": "math",
+              "text": " = "
+            },
+            {
+              "kind": "frac",
+              "num": "7π",
+              "den": "12"
+            }
+          ],
+          "sub": "135° − 30° = 105° = 7π/12  ⇒  Option D ✓."
+        },
+        {
+          "narration_key": "math-q-f25ddaaabce4a0de888b.beat.3",
+          "tag": "⚡ EXAM TRAP  •  EVERY DISTRACTOR MATCHES ONE MISTAKE!",
+          "accent": "coral",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "−π/4 − π/6 = −5π/12 (Trap C)  |  3π/4 + π/6 = 11π/12 (Trap A)"
+            }
+          ],
+          "sub": "Check in degrees: 135° − 30° = 105° = 7 × 15° = 7π/12!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Term-by-Term Principal Values",
+        "cards": [
+          {
+            "heading": "TERM 1: sec⁻¹(−√2)",
+            "formula": "π − π/4 = 3π/4  (135°)",
+            "note": "Range [0, π] − {π/2}",
+            "accent": "teal"
+          },
+          {
+            "heading": "TERM 2: tan⁻¹(1/√3)",
+            "formula": "π/6  (30°)",
+            "note": "Range (−π/2, π/2)",
+            "accent": "gold"
+          },
+          {
+            "heading": "DIFFERENCE",
+            "formula": "9π/12 − 2π/12 = 7π/12",
+            "note": "105° → Option D ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-e9cd920175e63a929d78",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 07 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-1-q03",
+          "year": 2026,
+          "paper_code": "65/4/1",
+          "question_number": 3,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-4-2-q05",
+          "year": 2026,
+          "paper_code": "65/4/2",
+          "question_number": 5,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-4-3-q07",
+          "year": 2026,
+          "paper_code": "65/4/3",
+          "question_number": 7,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-e9cd920175e63a929d78.prompt",
+        "math_line": "sec⁻¹(√2) + 2 cosec⁻¹(−√2)",
+        "highlight_token": "2 cosec⁻¹(−√2)",
+        "question_line": "Find the principal value of this expression."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "−π/2"
+        },
+        {
+          "label": "B",
+          "text": "−π/4"
+        },
+        {
+          "label": "C",
+          "text": "π/4"
+        },
+        {
+          "label": "D",
+          "text": "π/2"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-e9cd920175e63a929d78.reveal",
+        "headline": "Option B — −π/4",
+        "subline": "sec⁻¹(√2) = π/4 and cosec⁻¹(−√2) = −π/4, so π/4 + 2(−π/4) = −π/4."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-e9cd920175e63a929d78.beat.0",
+          "tag": "STEP 1  •  EVALUATE sec⁻¹(√2)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sec("
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": ") = √2   ⇒   sec⁻¹(√2) = "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "4"
+            }
+          ],
+          "sub": "Lies in [0, π] − {π/2} ✓."
+        },
+        {
+          "narration_key": "math-q-e9cd920175e63a929d78.beat.1",
+          "tag": "STEP 2  •  EVALUATE cosec⁻¹(−√2)",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cosec⁻¹(−x) = −cosec⁻¹(x)   ⇒   cosec⁻¹(−√2) = −"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "4"
+            }
+          ],
+          "sub": "cosec⁻¹ is S-family: range is [−π/2, π/2] − {0}, so pull the minus out!"
+        },
+        {
+          "narration_key": "math-q-e9cd920175e63a929d78.beat.2",
+          "tag": "STEP 3  •  SUBSTITUTE WITH COEFFICIENT 2",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": " + 2(−"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": ") = "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": " − "
+            },
+            {
+              "kind": "frac",
+              "num": "2π",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": " = −"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "4"
+            }
+          ],
+          "sub": "Matches Option B ✓."
+        },
+        {
+          "narration_key": "math-q-e9cd920175e63a929d78.beat.3",
+          "tag": "⚡ EXAM TRICK  •  COMPARE sec⁻¹(−x) vs cosec⁻¹(−x)",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sec⁻¹(−x) = π − sec⁻¹x   |   cosec⁻¹(−x) = −cosec⁻¹x"
+            }
+          ],
+          "sub": "Reciprocals inherit their parent's sign rule: sec ↔ cos, cosec ↔ sin!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Reciprocal Sign Rules in Action",
+        "cards": [
+          {
+            "heading": "TERM 1",
+            "formula": "sec⁻¹(√2) = +π/4",
+            "note": "cos(π/4) = 1/√2",
+            "accent": "teal"
+          },
+          {
+            "heading": "TERM 2",
+            "formula": "2 cosec⁻¹(−√2) = 2(−π/4) = −π/2",
+            "note": "cosec⁻¹(−x) = −cosec⁻¹(x)",
+            "accent": "gold"
+          },
+          {
+            "heading": "TOTAL",
+            "formula": "π/4 − π/2 = −π/4",
+            "note": "Option B ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-cc7c8f5b95ef76f35ae3",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 08 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-1-q01",
+          "year": 2025,
+          "paper_code": "65/4/1",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-cc7c8f5b95ef76f35ae3.prompt",
+        "math_line": "sin⁻¹ ( sin(−10π/3) )",
+        "highlight_token": "−10π/3",
+        "question_line": "Find the principal value of sin⁻¹(sin(−10π/3))."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "−2π/3"
+        },
+        {
+          "label": "B",
+          "text": "−π/3"
+        },
+        {
+          "label": "C",
+          "text": "π/3"
+        },
+        {
+          "label": "D",
+          "text": "2π/3"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-cc7c8f5b95ef76f35ae3.reveal",
+        "headline": "Option C — π/3",
+        "subline": "−10π/3 + 4π = 2π/3, and sin(2π/3) = sin(π/3), with π/3 ∈ [−π/2, π/2]."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-cc7c8f5b95ef76f35ae3.beat.0",
+          "tag": "STEP 1  •  CHECK PRINCIPAL RANGE FIRST",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−"
+            },
+            {
+              "kind": "frac",
+              "num": "10π",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " ∉ [−"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": ", "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": "]   ⇒   Options A & D impossible!"
+            }
+          ],
+          "sub": "Both −2π/3 and 2π/3 lie outside [−π/2, π/2]."
+        },
+        {
+          "narration_key": "math-q-cc7c8f5b95ef76f35ae3.beat.1",
+          "tag": "STEP 2  •  ADD FULL 2π PERIODS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sin(−"
+            },
+            {
+              "kind": "frac",
+              "num": "10π",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": ") = sin(4π − "
+            },
+            {
+              "kind": "frac",
+              "num": "10π",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": ") = sin("
+            },
+            {
+              "kind": "frac",
+              "num": "2π",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": ")"
+            }
+          ],
+          "sub": "Adding 4π = 12π/3 leaves sine unchanged."
+        },
+        {
+          "narration_key": "math-q-cc7c8f5b95ef76f35ae3.beat.2",
+          "tag": "STEP 3  •  FOLD INTO [−π/2, π/2]",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sin("
+            },
+            {
+              "kind": "frac",
+              "num": "2π",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": ") = sin(π − "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": ") = sin("
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": ")  ⇒  Ans = "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "3"
+            }
+          ],
+          "sub": "2π/3 is in Quadrant II where sine is POSITIVE (+√3/2)!"
+        },
+        {
+          "narration_key": "math-q-cc7c8f5b95ef76f35ae3.beat.3",
+          "tag": "⚡ EXAM TRAP  •  DON'T DROP 3π (ODD MULTIPLE OF π)!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−10π/3 = −3π − π/3   ⇒   sin(−3π − θ) = +sin θ  (NOT −sin θ!)"
+            }
+          ],
+          "sub": "Always verify the final quadrant sign: Quadrant II ⇒ sine is +, so +π/3!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Reducing sin(−10π/3) Safely",
+        "cards": [
+          {
+            "heading": "1. RANGE FILTER",
+            "formula": "Ans ∈ [−π/2, π/2]",
+            "note": "Eliminates ±2π/3 (A, D)",
+            "accent": "coral"
+          },
+          {
+            "heading": "2. ADD 4π (EVEN π)",
+            "formula": "−10π/3 + 12π/3 = 2π/3",
+            "note": "Quadrant II → sine > 0",
+            "accent": "teal"
+          },
+          {
+            "heading": "3. PRINCIPAL ANGLE",
+            "formula": "sin(2π/3) = sin(π/3) ⇒ π/3",
+            "note": "Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-8bdee03224010c4b1dbe",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 09 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-2-q05",
+          "year": 2025,
+          "paper_code": "65/2/2",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-8bdee03224010c4b1dbe.prompt",
+        "math_line": "sin⁻¹ ( cos(43π/5) )",
+        "highlight_token": "cos(43π/5)",
+        "question_line": "Find the principal value of sin⁻¹(cos(43π/5))."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "−7π/5"
+        },
+        {
+          "label": "B",
+          "text": "−π/10"
+        },
+        {
+          "label": "C",
+          "text": "π/10"
+        },
+        {
+          "label": "D",
+          "text": "3π/5"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-8bdee03224010c4b1dbe.reveal",
+        "headline": "Option B — −π/10",
+        "subline": "cos(43π/5) = cos(3π/5) = sin(π/2 − 3π/5) = sin(−π/10) ⇒ −π/10."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-8bdee03224010c4b1dbe.beat.0",
+          "tag": "STEP 1  •  RANGE ELIMINATION",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Range(sin⁻¹) = [−π/2, π/2]   ⇒   −7π/5 and 3π/5 are OUT!"
+            }
+          ],
+          "sub": "3π/5 = 0.6π > 0.5π, so only Option B (−π/10) or C (+π/10) can survive."
+        },
+        {
+          "narration_key": "math-q-8bdee03224010c4b1dbe.beat.1",
+          "tag": "STEP 2  •  STRIP EVEN MULTIPLE OF π (8π)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cos("
+            },
+            {
+              "kind": "frac",
+              "num": "43π",
+              "den": "5"
+            },
+            {
+              "kind": "math",
+              "text": ") = cos(8π + "
+            },
+            {
+              "kind": "frac",
+              "num": "3π",
+              "den": "5"
+            },
+            {
+              "kind": "math",
+              "text": ") = cos("
+            },
+            {
+              "kind": "frac",
+              "num": "3π",
+              "den": "5"
+            },
+            {
+              "kind": "math",
+              "text": ")"
+            }
+          ],
+          "sub": "Since 43 = 40 + 3 and 40π/5 = 8π (4 full rotations)."
+        },
+        {
+          "narration_key": "math-q-8bdee03224010c4b1dbe.beat.2",
+          "tag": "STEP 3  •  CONVERT cos θ TO sin(π/2 − θ)",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cos("
+            },
+            {
+              "kind": "frac",
+              "num": "3π",
+              "den": "5"
+            },
+            {
+              "kind": "math",
+              "text": ") = sin("
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " − "
+            },
+            {
+              "kind": "frac",
+              "num": "3π",
+              "den": "5"
+            },
+            {
+              "kind": "math",
+              "text": ") = sin(−"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "10"
+            },
+            {
+              "kind": "math",
+              "text": ")  ⇒  −"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "10"
+            }
+          ],
+          "sub": "Check: −π/10 ∈ [−π/2, π/2] ✓  ⇒  Option B!"
+        },
+        {
+          "narration_key": "math-q-8bdee03224010c4b1dbe.beat.3",
+          "tag": "⚡ EXAM TRICK  •  2-SECOND SIGN CHECK!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "3π/5 = 108° (Quadrant II)  ⇒  cos(108°) < 0  ⇒  Ans MUST be negative!"
+            }
+          ],
+          "sub": "Between B (−π/10) and C (+π/10), negative cosine locks B instantly!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "43π/5 Reduction Pipeline",
+        "cards": [
+          {
+            "heading": "1. RANGE CHECK",
+            "formula": "Ans ∈ [−π/2, π/2]",
+            "note": "Cuts A (−7π/5) & D (3π/5)",
+            "accent": "coral"
+          },
+          {
+            "heading": "2. PERIOD STRIP",
+            "formula": "43π/5 = 8π + 3π/5",
+            "note": "3π/5 = 108° → cos < 0",
+            "accent": "teal"
+          },
+          {
+            "heading": "3. CO-FUNCTION",
+            "formula": "sin(π/2 − 3π/5) = sin(−π/10)",
+            "note": "Option B: −π/10 ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-4ae35f97771009c52ce8",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 10 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-7-1-q02",
+          "year": 2025,
+          "paper_code": "65/7/1",
+          "question_number": 2,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-7-2-q07",
+          "year": 2025,
+          "paper_code": "65/7/2",
+          "question_number": 7,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-7-3-q05",
+          "year": 2025,
+          "paper_code": "65/7/3",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4ae35f97771009c52ce8.prompt",
+        "math_line": "f(x) = cos⁻¹ x + sin x",
+        "highlight_token": "cos⁻¹ x",
+        "question_line": "What is the domain of f(x)?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "ℝ"
+        },
+        {
+          "label": "B",
+          "text": "(−1, 1)"
+        },
+        {
+          "label": "C",
+          "text": "[−1, 1]"
+        },
+        {
+          "label": "D",
+          "text": "ϕ"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4ae35f97771009c52ce8.reveal",
+        "headline": "Option C — [−1, 1]",
+        "subline": "Dom(cos⁻¹ x) ∩ Dom(sin x) = [−1, 1] ∩ ℝ = [−1, 1]."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4ae35f97771009c52ce8.beat.0",
+          "tag": "STEP 1  •  DOMAIN OF FIRST TERM cos⁻¹ x",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Dom(cos⁻¹ x) = [−1, 1]"
+            }
+          ],
+          "sub": "Both endpoints x = −1 and x = 1 are INCLUDED (cos⁻¹(±1) = 0, π)."
+        },
+        {
+          "narration_key": "math-q-4ae35f97771009c52ce8.beat.1",
+          "tag": "STEP 2  •  DOMAIN OF SECOND TERM sin x",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Dom(sin x) = ℝ   (all real numbers)"
+            }
+          ],
+          "sub": "Notice it is sin x (ordinary trig), NOT sin⁻¹ x — defined everywhere!"
+        },
+        {
+          "narration_key": "math-q-4ae35f97771009c52ce8.beat.2",
+          "tag": "STEP 3  •  INTERSECT THE TWO DOMAINS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Dom(f) = [−1, 1] ∩ ℝ = [−1, 1]   ⇒   Option C ✓"
+            }
+          ],
+          "sub": "Intersection picks the tighter constraint, preserving closed brackets."
+        },
+        {
+          "narration_key": "math-q-4ae35f97771009c52ce8.beat.3",
+          "tag": "⚡ EXAM TRAP  •  CLOSED [−1, 1] vs OPEN (−1, 1)!",
+          "accent": "coral",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Never confuse Option B (−1, 1) with Option C [−1, 1]!"
+            }
+          ],
+          "sub": "Only tan⁻¹/cot⁻¹ have open RANGES; sin⁻¹ & cos⁻¹ have CLOSED domains [−1, 1]."
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Domain Intersection Rule: Dom(g + h) = Dom(g) ∩ Dom(h)",
+        "cards": [
+          {
+            "heading": "TERM 1: cos⁻¹ x",
+            "formula": "D₁ = [−1, 1]",
+            "note": "Closed endpoints ±1 valid",
+            "accent": "teal"
+          },
+          {
+            "heading": "TERM 2: sin x",
+            "formula": "D₂ = ℝ = (−∞, ∞)",
+            "note": "No restriction on x",
+            "accent": "gold"
+          },
+          {
+            "heading": "INTERSECTION D₁ ∩ D₂",
+            "formula": "[−1, 1] ∩ ℝ = [−1, 1]",
+            "note": "Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-9530bc971544da8548d3",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 11 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-3-3-q05",
+          "year": 2026,
+          "paper_code": "65/3/3",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-9530bc971544da8548d3.prompt",
+        "math_line": "f(x) = cos⁻¹(4x + 1)",
+        "highlight_token": "4x + 1",
+        "question_line": "Find the domain of cos⁻¹(4x + 1)."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "[−1, 1]"
+        },
+        {
+          "label": "B",
+          "text": "[−3, 5]"
+        },
+        {
+          "label": "C",
+          "text": "[−4, 4]"
+        },
+        {
+          "label": "D",
+          "text": "[−1/2, 0]"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-9530bc971544da8548d3.reveal",
+        "headline": "Option D — [−1/2, 0]",
+        "subline": "−1 ≤ 4x + 1 ≤ 1  ⇒  −2 ≤ 4x ≤ 0  ⇒  −1/2 ≤ x ≤ 0."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-9530bc971544da8548d3.beat.0",
+          "tag": "STEP 1  •  SET ARGUMENT IN [−1, 1]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 ≤ 4x + 1 ≤ 1"
+            }
+          ],
+          "sub": "cos⁻¹(u) is real if and only if −1 ≤ u ≤ 1."
+        },
+        {
+          "narration_key": "math-q-9530bc971544da8548d3.beat.1",
+          "tag": "STEP 2  •  SUBTRACT 1 FROM ALL THREE SIDES",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 − 1 ≤ 4x ≤ 1 − 1   ⇒   −2 ≤ 4x ≤ 0"
+            }
+          ],
+          "sub": "Isolate the 4x term cleanly."
+        },
+        {
+          "narration_key": "math-q-9530bc971544da8548d3.beat.2",
+          "tag": "STEP 3  •  DIVIDE BY +4",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−"
+            },
+            {
+              "kind": "frac",
+              "num": "2",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": " ≤ x ≤ "
+            },
+            {
+              "kind": "frac",
+              "num": "0",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": "   ⇒   x ∈ [−"
+            },
+            {
+              "kind": "frac",
+              "num": "1",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": ", 0]"
+            }
+          ],
+          "sub": "Dividing by positive 4 keeps inequality direction unchanged ⇒ Option D ✓."
+        },
+        {
+          "narration_key": "math-q-9530bc971544da8548d3.beat.3",
+          "tag": "⚡ EXAM TRICK  •  ENDPOINT PLUG-IN CHECK!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x = 0 ⇒ 4(0)+1 = 1 ✓   |   x = −1/2 ⇒ 4(−1/2)+1 = −1 ✓"
+            }
+          ],
+          "sub": "x = 1 gives 5 ∉ [−1, 1], eliminating Options A, B, and C in 1 second!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Linear Inequality Chain",
+        "cards": [
+          {
+            "heading": "1. CONDITION",
+            "formula": "−1 ≤ 4x + 1 ≤ 1",
+            "note": "cos⁻¹ domain is [−1, 1]",
+            "accent": "teal"
+          },
+          {
+            "heading": "2. SHIFT (−1)",
+            "formula": "−2 ≤ 4x ≤ 0",
+            "note": "Subtract 1 throughout",
+            "accent": "gold"
+          },
+          {
+            "heading": "3. SCALE (÷4)",
+            "formula": "−1/2 ≤ x ≤ 0",
+            "note": "Domain = [−1/2, 0] → D ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-251552152f51a0417b20",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 12 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-3-1-q01",
+          "year": 2026,
+          "paper_code": "65/3/1",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-251552152f51a0417b20.prompt",
+        "math_line": "f(x) = cos⁻¹(2x − 5)",
+        "highlight_token": "2x − 5",
+        "question_line": "Find the domain of f(x) = cos⁻¹(2x − 5)."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "[−1, 1]"
+        },
+        {
+          "label": "B",
+          "text": "[4, 6]"
+        },
+        {
+          "label": "C",
+          "text": "[−7, −3]"
+        },
+        {
+          "label": "D",
+          "text": "[2, 3]"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-251552152f51a0417b20.reveal",
+        "headline": "Option D — [2, 3]",
+        "subline": "−1 ≤ 2x − 5 ≤ 1  ⇒  4 ≤ 2x ≤ 6  ⇒  2 ≤ x ≤ 3."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-251552152f51a0417b20.beat.0",
+          "tag": "STEP 1  •  APPLY cos⁻¹ DOMAIN RULE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 ≤ 2x − 5 ≤ 1"
+            }
+          ],
+          "sub": "The argument 2x − 5 must stay inside [−1, 1]."
+        },
+        {
+          "narration_key": "math-q-251552152f51a0417b20.beat.1",
+          "tag": "STEP 2  •  ADD 5 TO ALL THREE SIDES",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 + 5 ≤ 2x ≤ 1 + 5   ⇒   4 ≤ 2x ≤ 6"
+            }
+          ],
+          "sub": "Do NOT stop here — Option B [4, 6] is the trap for 2x, not x!"
+        },
+        {
+          "narration_key": "math-q-251552152f51a0417b20.beat.2",
+          "tag": "STEP 3  •  DIVIDE BY 2",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "2 ≤ x ≤ 3   ⇒   Domain = [2, 3]   ⇒   Option D ✓"
+            }
+          ],
+          "sub": "Check: x = 2 gives −1; x = 3 gives +1."
+        },
+        {
+          "narration_key": "math-q-251552152f51a0417b20.beat.3",
+          "tag": "⚡ EXAM TRICK  •  LENGTH OF DOMAIN IS 2 / |a|!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Dom(cos⁻¹(ax + b)) has width 2 / |a| = 2 / 2 = 1"
+            }
+          ],
+          "sub": "Only Option D [2, 3] has length 1! (A & B have length 2, C has length 4.)"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Solving −1 ≤ 2x − 5 ≤ 1",
+        "cards": [
+          {
+            "heading": "1. SQUEEZE",
+            "formula": "−1 ≤ 2x − 5 ≤ 1",
+            "note": "cos⁻¹ domain",
+            "accent": "teal"
+          },
+          {
+            "heading": "2. ADD 5 (NOT DONE!)",
+            "formula": "4 ≤ 2x ≤ 6",
+            "note": "[4, 6] is Trap B ✕",
+            "accent": "coral"
+          },
+          {
+            "heading": "3. DIVIDE BY 2",
+            "formula": "2 ≤ x ≤ 3  ⇒  [2, 3]",
+            "note": "Width = 1 → Option D ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-2621d5eef067c000b887",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 13 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-3-2-q12",
+          "year": 2026,
+          "paper_code": "65/3/2",
+          "question_number": 12,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-2621d5eef067c000b887.prompt",
+        "math_line": "f(x) = sin⁻¹(1 − 2x)",
+        "highlight_token": "1 − 2x",
+        "question_line": "Find the domain of sin⁻¹(1 − 2x)."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "[−1, 1]"
+        },
+        {
+          "label": "B",
+          "text": "[−1, 3]"
+        },
+        {
+          "label": "C",
+          "text": "[−2, 2]"
+        },
+        {
+          "label": "D",
+          "text": "[0, 1]"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-2621d5eef067c000b887.reveal",
+        "headline": "Option D — [0, 1]",
+        "subline": "−1 ≤ 1 − 2x ≤ 1  ⇒  −2 ≤ −2x ≤ 0  ⇒  0 ≤ x ≤ 1."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-2621d5eef067c000b887.beat.0",
+          "tag": "STEP 1  •  APPLY sin⁻¹ DOMAIN CONDITION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 ≤ 1 − 2x ≤ 1"
+            }
+          ],
+          "sub": "Same [−1, 1] domain as cos⁻¹."
+        },
+        {
+          "narration_key": "math-q-2621d5eef067c000b887.beat.1",
+          "tag": "STEP 2  •  SUBTRACT 1 THROUGHOUT",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−2 ≤ −2x ≤ 0"
+            }
+          ],
+          "sub": "Careful: x now has a NEGATIVE coefficient (−2)."
+        },
+        {
+          "narration_key": "math-q-2621d5eef067c000b887.beat.2",
+          "tag": "STEP 3  •  DIVIDE BY −2 (FLIP INEQUALITIES!)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "1 ≥ x ≥ 0   ⇒   0 ≤ x ≤ 1   ⇒   Domain = [0, 1]"
+            }
+          ],
+          "sub": "Always reverse ≤ to ≥ when dividing by a negative number ⇒ Option D ✓."
+        },
+        {
+          "narration_key": "math-q-2621d5eef067c000b887.beat.3",
+          "tag": "⚡ EXAM TRICK  •  WIDTH FORMULA WORKS HERE TOO!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Width = 2 / |−2| = 1   ⇒   Only Option D [0, 1] has width 1!"
+            }
+          ],
+          "sub": "Verify endpoints: x = 0 ⇒ 1 ✓, x = 1 ⇒ −1 ✓."
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Negative Coefficient Flip Alert",
+        "cards": [
+          {
+            "heading": "1. SQUEEZE",
+            "formula": "−1 ≤ 1 − 2x ≤ 1",
+            "note": "sin⁻¹ domain",
+            "accent": "teal"
+          },
+          {
+            "heading": "2. SUBTRACT 1",
+            "formula": "−2 ≤ −2x ≤ 0",
+            "note": "Coefficient of x is −2",
+            "accent": "gold"
+          },
+          {
+            "heading": "3. DIVIDE BY −2",
+            "formula": "1 ≥ x ≥ 0  ⇒  [0, 1]",
+            "note": "Signs flip! Option D ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-dcd0b348493860c660f1",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 14 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-3-q01",
+          "year": 2025,
+          "paper_code": "65/4/3",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-dcd0b348493860c660f1.prompt",
+        "math_line": "f(x) = sin⁻¹(2x² − 3)",
+        "highlight_token": "2x² − 3",
+        "question_line": "Find the domain of sin⁻¹(2x² − 3)."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "(−1, 0) ∪ (1, √2)"
+        },
+        {
+          "label": "B",
+          "text": "(−√2, −1) ∪ (0, 1)"
+        },
+        {
+          "label": "C",
+          "text": "[−√2, −1] ∪ [1, √2]"
+        },
+        {
+          "label": "D",
+          "text": "(−√2, −1) ∪ (1, √2)"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-dcd0b348493860c660f1.reveal",
+        "headline": "Option C — [−√2, −1] ∪ [1, √2]",
+        "subline": "−1 ≤ 2x² − 3 ≤ 1  ⇒  1 ≤ x² ≤ 2  ⇒  1 ≤ |x| ≤ √2 (closed!)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-dcd0b348493860c660f1.beat.0",
+          "tag": "STEP 1  •  SET QUADRATIC ARGUMENT IN [−1, 1]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 ≤ 2x² − 3 ≤ 1"
+            }
+          ],
+          "sub": "Add 3 to all three parts:  2 ≤ 2x² ≤ 4."
+        },
+        {
+          "narration_key": "math-q-dcd0b348493860c660f1.beat.1",
+          "tag": "STEP 2  •  DIVIDE BY 2 TO ISOLATE x²",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "1 ≤ x² ≤ 2   ⇒   1 ≤ |x| ≤ √2"
+            }
+          ],
+          "sub": "Taking square roots gives |x| between 1 and √2."
+        },
+        {
+          "narration_key": "math-q-dcd0b348493860c660f1.beat.2",
+          "tag": "STEP 3  •  SPLIT |x| INTO TWO SYMMETRIC INTERVALS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ∈ [−√2, −1] ∪ [1, √2]   ⇒   Option C ✓"
+            }
+          ],
+          "sub": "Even function 2x² − 3 ⇒ domain is symmetric about 0, endpoints included."
+        },
+        {
+          "narration_key": "math-q-dcd0b348493860c660f1.beat.3",
+          "tag": "⚡ EXAM TRICK  •  BRACKET CHECK IN 1 SECOND!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "sin⁻¹ uses ≤ (CLOSED brackets [ ])  ⇒  ONLY Option C has [ ]!"
+            }
+          ],
+          "sub": "Options A, B, D all use open parentheses ( ), so C wins immediately!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Solving 1 ≤ x² ≤ 2 Visually",
+        "cards": [
+          {
+            "heading": "1. ISOLATE x²",
+            "formula": "−1 ≤ 2x²−3 ≤ 1 ⇒ 1 ≤ x² ≤ 2",
+            "note": "Add 3, divide by 2",
+            "accent": "teal"
+          },
+          {
+            "heading": "2. TWO BRANCHES",
+            "formula": "−√2 ≤ x ≤ −1  OR  1 ≤ x ≤ √2",
+            "note": "Because (−x)² = x²",
+            "accent": "gold"
+          },
+          {
+            "heading": "3. CLOSED BRACKETS",
+            "formula": "[−√2, −1] ∪ [1, √2]",
+            "note": "Only Option C has [ ] ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-628aee3fb89a211f6b58",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 15 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-1-q05",
+          "year": 2025,
+          "paper_code": "65/2/1",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-628aee3fb89a211f6b58.prompt",
+        "math_line": "y = sin⁻¹ x,   −1 ≤ x ≤ 0",
+        "highlight_token": "−1 ≤ x ≤ 0",
+        "question_line": "Then the range of y is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "(−π/2, 0)"
+        },
+        {
+          "label": "B",
+          "text": "[−π/2, 0]"
+        },
+        {
+          "label": "C",
+          "text": "[−π/2, 0)"
+        },
+        {
+          "label": "D",
+          "text": "(−π/2, 0]"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-628aee3fb89a211f6b58.reveal",
+        "headline": "Option B — [−π/2, 0]",
+        "subline": "sin⁻¹ x is strictly increasing from sin⁻¹(−1) = −π/2 to sin⁻¹(0) = 0, both included."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-628aee3fb89a211f6b58.beat.0",
+          "tag": "STEP 1  •  MONOTONICITY OF sin⁻¹ x",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sin⁻¹ x is strictly INCREASING on [−1, 1]"
+            }
+          ],
+          "sub": "Applying sin⁻¹ to −1 ≤ x ≤ 0 preserves both ≤ signs."
+        },
+        {
+          "narration_key": "math-q-628aee3fb89a211f6b58.beat.1",
+          "tag": "STEP 2  •  EVALUATE BOTH ENDPOINTS",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sin⁻¹(−1) = −"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": "   |   sin⁻¹(0) = 0"
+            }
+          ],
+          "sub": "Both x = −1 and x = 0 are included in −1 ≤ x ≤ 0."
+        },
+        {
+          "narration_key": "math-q-628aee3fb89a211f6b58.beat.2",
+          "tag": "STEP 3  •  FORM CLOSED RANGE INTERVAL",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " ≤ y ≤ 0   ⇒   y ∈ [−"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": ", 0]   ⇒   Option B ✓"
+            }
+          ],
+          "sub": "Both endpoints attained ⇒ closed brackets on both sides."
+        },
+        {
+          "narration_key": "math-q-628aee3fb89a211f6b58.beat.3",
+          "tag": "⚡ EXAM TRICK  •  INEQUALITY TYPE MATCHES BRACKET TYPE!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 ≤ x ≤ 0  (two ≤ signs)  ⇒  [ , ]  (two closed brackets!)"
+            }
+          ],
+          "sub": "All 4 options share the same endpoints; the ≤ signs immediately select B!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "y = sin⁻¹ x Restricted to [−1, 0]",
+        "x_range": [
+          -1.5,
+          1.5
+        ],
+        "y_range": [
+          -2.0,
+          2.0
+        ],
+        "x_ticks": [
+          -1,
+          1
+        ],
+        "y_ticks": [
+          -1.5708,
+          1.5708
+        ],
+        "y_tick_labels": [
+          "−π/2",
+          "π/2"
+        ],
+        "domain": [
+          -1,
+          0
+        ],
+        "domain_label": "Given: −1 ≤ x ≤ 0",
+        "curves": [
+          {
+            "expr": "asin",
+            "x_start": 0,
+            "x_end": 1,
+            "color": "muted",
+            "dashed": true,
+            "width": 2.8
+          },
+          {
+            "expr": "asin",
+            "x_start": -1,
+            "x_end": 0,
+            "color": "teal",
+            "width": 5.0,
+            "label": "Active piece",
+            "label_pos": [
+              -1.35,
+              -0.35
+            ]
+          }
+        ],
+        "points": [
+          {
+            "x": -1,
+            "y": -1.5708,
+            "label": "(−1, −π/2)",
+            "color": "gold",
+            "dx": 10,
+            "dy": 4
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "label": "(0, 0)",
+            "color": "emerald",
+            "dx": 10,
+            "dy": -10
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Range = [−π/2, 0] ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "Both Endpoints Closed",
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-3e43c4d605f194c9c1bb",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 16 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-1-q01",
+          "year": 2026,
+          "paper_code": "65/1/1",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-3e43c4d605f194c9c1bb.prompt",
+        "math_line": "2 cos⁻¹ x = y",
+        "highlight_token": "2 cos⁻¹ x",
+        "question_line": "Which inequality gives the exact range of y?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "0 ≤ y ≤ π"
+        },
+        {
+          "label": "B",
+          "text": "−π ≤ y ≤ π"
+        },
+        {
+          "label": "C",
+          "text": "0 ≤ y ≤ 2π"
+        },
+        {
+          "label": "D",
+          "text": "−π ≤ y ≤ 0"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-3e43c4d605f194c9c1bb.reveal",
+        "headline": "Option C — 0 ≤ y ≤ 2π",
+        "subline": "0 ≤ cos⁻¹ x ≤ π  ⇒  multiply by 2  ⇒  0 ≤ 2 cos⁻¹ x ≤ 2π."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-3e43c4d605f194c9c1bb.beat.0",
+          "tag": "STEP 1  •  START WITH PRINCIPAL RANGE OF cos⁻¹ x",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "0 ≤ cos⁻¹ x ≤ π"
+            }
+          ],
+          "sub": "Always starts at 0 and ends at π (never negative!)."
+        },
+        {
+          "narration_key": "math-q-3e43c4d605f194c9c1bb.beat.1",
+          "tag": "STEP 2  •  MULTIPLY ALL THREE PARTS BY 2",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "2(0) ≤ 2 cos⁻¹ x ≤ 2(π)   ⇒   0 ≤ y ≤ 2π"
+            }
+          ],
+          "sub": "Positive multiplier 2 keeps ≤ signs intact."
+        },
+        {
+          "narration_key": "math-q-3e43c4d605f194c9c1bb.beat.2",
+          "tag": "STEP 3  •  ELIMINATE DISTRACTORS",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Option B [−π, π] is for 2 sin⁻¹ x, NOT 2 cos⁻¹ x!"
+            }
+          ],
+          "sub": "Option A forgets the factor 2; Option D has wrong sign ⇒ Option C ✓."
+        },
+        {
+          "narration_key": "math-q-3e43c4d605f194c9c1bb.beat.3",
+          "tag": "⚡ EXAM TRICK  •  CHECK x = 1 AND x = −1!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x = 1 ⇒ y = 0   |   x = −1 ⇒ y = 2π   ⇒   [0, 2π]"
+            }
+          ],
+          "sub": "Plugging endpoints x = ±1 verifies any linear function of sin⁻¹ or cos⁻¹!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Vertical Stretch: y = 2 cos⁻¹ x",
+        "x_range": [
+          -1.5,
+          1.5
+        ],
+        "y_range": [
+          -0.6,
+          6.9
+        ],
+        "x_ticks": [
+          -1,
+          1
+        ],
+        "y_ticks": [
+          3.1416,
+          6.2832
+        ],
+        "y_tick_labels": [
+          "π",
+          "2π"
+        ],
+        "domain": [
+          -1,
+          1
+        ],
+        "domain_label": "Domain [−1, 1]",
+        "curves": [
+          {
+            "expr": "acos",
+            "x_start": -1,
+            "x_end": 1,
+            "color": "muted",
+            "dashed": true,
+            "width": 2.6,
+            "label": "cos⁻¹ x",
+            "label_pos": [
+              0.22,
+              1.85
+            ]
+          },
+          {
+            "expr": "acos",
+            "a": 2,
+            "x_start": -1,
+            "x_end": 1,
+            "color": "teal",
+            "width": 4.6,
+            "label": "y = 2 cos⁻¹ x",
+            "label_pos": [
+              -0.15,
+              5.45
+            ]
+          }
+        ],
+        "points": [
+          {
+            "x": -1,
+            "y": 6.2832,
+            "label": "(−1, 2π)",
+            "color": "gold",
+            "dx": 10,
+            "dy": -6
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "label": "(1, 0)",
+            "color": "emerald",
+            "dx": -10,
+            "dy": -14,
+            "align": "right"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "0 ≤ y ≤ 2π ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "2× Vertical Stretch",
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-c83ed2eea6d1186be08a",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 17 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-3-q05",
+          "year": 2026,
+          "paper_code": "65/1/3",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-c83ed2eea6d1186be08a.prompt",
+        "math_line": "sin⁻¹ x + π = y",
+        "highlight_token": "+ π",
+        "question_line": "Which inequality gives the exact range of y?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "−π/2 ≤ y ≤ π/2"
+        },
+        {
+          "label": "B",
+          "text": "−3π/2 ≤ y ≤ −π/2"
+        },
+        {
+          "label": "C",
+          "text": "π/2 ≤ y ≤ 3π/2"
+        },
+        {
+          "label": "D",
+          "text": "0 ≤ y ≤ π"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-c83ed2eea6d1186be08a.reveal",
+        "headline": "Option C — π/2 ≤ y ≤ 3π/2",
+        "subline": "−π/2 ≤ sin⁻¹ x ≤ π/2  ⇒  add π  ⇒  π/2 ≤ y ≤ 3π/2."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-c83ed2eea6d1186be08a.beat.0",
+          "tag": "STEP 1  •  RECALL PRINCIPAL RANGE OF sin⁻¹ x",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " ≤ sin⁻¹ x ≤ "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            }
+          ],
+          "sub": "Closed interval of length π centered at 0."
+        },
+        {
+          "narration_key": "math-q-c83ed2eea6d1186be08a.beat.1",
+          "tag": "STEP 2  •  ADD π TO ALL THREE PARTS",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " + π ≤ sin⁻¹ x + π ≤ "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " + π"
+            }
+          ],
+          "sub": "Shifts the entire graph vertically upward by +π."
+        },
+        {
+          "narration_key": "math-q-c83ed2eea6d1186be08a.beat.2",
+          "tag": "STEP 3  •  SIMPLIFY ENDPOINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " ≤ y ≤ "
+            },
+            {
+              "kind": "frac",
+              "num": "3π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": "   ⇒   Option C ✓"
+            }
+          ],
+          "sub": "Minimum at x = −1 is π/2; maximum at x = 1 is 3π/2."
+        },
+        {
+          "narration_key": "math-q-c83ed2eea6d1186be08a.beat.3",
+          "tag": "⚡ EXAM TRICK  •  TEST x = 0 FOR INSTANT CENTER!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x = 0 ⇒ y = 0 + π = π  (midpoint of [π/2, 3π/2]!)"
+            }
+          ],
+          "sub": "Only Option C is centered at π (width stays π)!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Vertical Shift: y = sin⁻¹ x + π",
+        "x_range": [
+          -1.5,
+          1.5
+        ],
+        "y_range": [
+          -2.0,
+          5.4
+        ],
+        "x_ticks": [
+          -1,
+          1
+        ],
+        "y_ticks": [
+          -1.5708,
+          1.5708,
+          3.1416,
+          4.7124
+        ],
+        "y_tick_labels": [
+          "−π/2",
+          "π/2",
+          "π",
+          "3π/2"
+        ],
+        "domain": [
+          -1,
+          1
+        ],
+        "domain_label": "Domain [−1, 1]",
+        "curves": [
+          {
+            "expr": "asin",
+            "x_start": -1,
+            "x_end": 1,
+            "color": "muted",
+            "dashed": true,
+            "width": 2.6,
+            "label": "sin⁻¹ x",
+            "label_pos": [
+              0.22,
+              -0.35
+            ]
+          },
+          {
+            "expr": "asin",
+            "d": 3.1416,
+            "x_start": -1,
+            "x_end": 1,
+            "color": "teal",
+            "width": 4.6,
+            "label": "y = sin⁻¹ x + π",
+            "label_pos": [
+              -1.35,
+              3.85
+            ]
+          }
+        ],
+        "points": [
+          {
+            "x": -1,
+            "y": 1.5708,
+            "label": "(−1, π/2)",
+            "color": "gold",
+            "dx": 10,
+            "dy": 4
+          },
+          {
+            "x": 1,
+            "y": 4.7124,
+            "label": "(1, 3π/2)",
+            "color": "emerald",
+            "dx": -12,
+            "dy": 8,
+            "align": "right"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "π/2 ≤ y ≤ 3π/2 ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "Shifted Up by +π",
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-fb6584b8c4ec5a27a209",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 18 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-2-q12",
+          "year": 2026,
+          "paper_code": "65/1/2",
+          "question_number": 12,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-fb6584b8c4ec5a27a209.prompt",
+        "math_line": "tan⁻¹ x = 3y",
+        "highlight_token": "3y",
+        "question_line": "Which inequality holds for y?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "−π/2 < y < π/2"
+        },
+        {
+          "label": "B",
+          "text": "−3π/2 < y < 3π/2"
+        },
+        {
+          "label": "C",
+          "text": "−π/6 < y < π/6"
+        },
+        {
+          "label": "D",
+          "text": "−π/6 ≤ y ≤ π/6"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-fb6584b8c4ec5a27a209.reveal",
+        "headline": "Option C — −π/6 < y < π/6 (Strict!)",
+        "subline": "−π/2 < 3y < π/2  ⇒  divide by 3  ⇒  −π/6 < y < π/6 (open!)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-fb6584b8c4ec5a27a209.beat.0",
+          "tag": "STEP 1  •  STRICT PRINCIPAL RANGE OF tan⁻¹ x",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " < tan⁻¹ x < "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            }
+          ],
+          "sub": "STRICT inequality (<) because tan(±π/2) is undefined!"
+        },
+        {
+          "narration_key": "math-q-fb6584b8c4ec5a27a209.beat.1",
+          "tag": "STEP 2  •  SUBSTITUTE tan⁻¹ x = 3y",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " < 3y < "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            }
+          ],
+          "sub": "Be careful: DIVIDE by 3, do not multiply by 3 (Trap B)!"
+        },
+        {
+          "narration_key": "math-q-fb6584b8c4ec5a27a209.beat.2",
+          "tag": "STEP 3  •  DIVIDE BY 3",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−"
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": " < y < "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "6"
+            },
+            {
+              "kind": "math",
+              "text": "   ⇒   Option C ✓"
+            }
+          ],
+          "sub": "Strict < signs stay strict, beating Option D (≤)."
+        },
+        {
+          "narration_key": "math-q-fb6584b8c4ec5a27a209.beat.3",
+          "tag": "⚡ EXAM TRAP  •  OPTION C (<) vs OPTION D (≤)!",
+          "accent": "coral",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "tan⁻¹ & cot⁻¹ NEVER reach endpoints → ALWAYS strict < !"
+            }
+          ],
+          "sub": "Also avoid Trap B (multiplying by 3 instead of dividing by 3)."
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "y = (1/3) tan⁻¹ x  —  Open Asymptotes ±π/6",
+        "x_range": [
+          -5,
+          5
+        ],
+        "y_range": [
+          -0.9,
+          0.9
+        ],
+        "x_ticks": [
+          -4,
+          -2,
+          2,
+          4
+        ],
+        "y_ticks": [
+          -0.5236,
+          0.5236
+        ],
+        "y_tick_labels": [
+          "−π/6",
+          "π/6"
+        ],
+        "asymptotes_y": [
+          {
+            "y": 0.5236,
+            "label": "y = π/6 (never reached)",
+            "color": "gold",
+            "dy": -8
+          },
+          {
+            "y": -0.5236,
+            "label": "y = −π/6 (never reached)",
+            "color": "gold",
+            "dy": 18
+          }
+        ],
+        "curve": {
+          "expr": "atan",
+          "a": 0.3333333333333333,
+          "x_start": -5,
+          "x_end": 5,
+          "label": "y = (1/3) tan⁻¹ x",
+          "label_pos": [
+            -4.4,
+            0.25
+          ]
+        },
+        "points": [
+          {
+            "x": 0,
+            "y": 0,
+            "label": "(0, 0)",
+            "color": "emerald",
+            "dx": 10,
+            "dy": 18
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "−π/6 < y < π/6 (Strict ✓)",
+            "color": "emerald"
+          },
+          {
+            "text": "Option D (≤) is Trap ✕",
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-edfa80623d42ece8aec0",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 19 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-7-2-q01",
+          "year": 2025,
+          "paper_code": "65/7/2",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-edfa80623d42ece8aec0.prompt",
+        "math_line": "Identify the Inverse Trig Graph",
+        "question_line": "Study the given graph. Which function does it illustrate?",
+        "mini_graph": {
+          "x_range": [
+            -1.8,
+            1.8
+          ],
+          "y_range": [
+            -2.2,
+            2.2
+          ],
+          "x_ticks": [
+            -1,
+            1
+          ],
+          "x_tick_labels": [
+            "(−1,0)",
+            "(1,0)"
+          ],
+          "y_ticks": [
+            -1.5708,
+            1.5708
+          ],
+          "y_tick_labels": [
+            "−π/2",
+            "π/2"
+          ],
+          "curve": {
+            "expr": "asin",
+            "x_start": -1,
+            "x_end": 1,
+            "color": "teal",
+            "width": 3.8
+          },
+          "points": [
+            {
+              "x": -1,
+              "y": -1.5708,
+              "color": "gold"
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "color": "emerald"
+            },
+            {
+              "x": 1,
+              "y": 1.5708,
+              "color": "gold"
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "y = tan⁻¹ x"
+        },
+        {
+          "label": "B",
+          "text": "y = cos⁻¹ x"
+        },
+        {
+          "label": "C",
+          "text": "y = sec⁻¹ x"
+        },
+        {
+          "label": "D",
+          "text": "y = sin⁻¹ x"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-edfa80623d42ece8aec0.reveal",
+        "headline": "Option D — y = sin⁻¹ x",
+        "subline": "Bounded domain [−1, 1], range [−π/2, π/2], increasing through (0, 0)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-edfa80623d42ece8aec0.beat.0",
+          "tag": "STEP 1  •  READ THE DOMAIN ON x-AXIS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Curve starts at x = −1 and stops at x = 1   ⇒   Domain = [−1, 1]"
+            }
+          ],
+          "sub": "Eliminates tan⁻¹ x (domain ℝ) and sec⁻¹ x (domain |x| ≥ 1)!"
+        },
+        {
+          "narration_key": "math-q-edfa80623d42ece8aec0.beat.1",
+          "tag": "STEP 2  •  READ THE RANGE ON y-AXIS",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y runs from −π/2 to +π/2   ⇒   Range = [−π/2, π/2]"
+            }
+          ],
+          "sub": "cos⁻¹ x has range [0, π] (never negative), so Option B is out!"
+        },
+        {
+          "narration_key": "math-q-edfa80623d42ece8aec0.beat.2",
+          "tag": "STEP 3  •  CONFIRM ORIGIN & SLOPE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Passes through (0, 0) & strictly increasing  ⇒  y = sin⁻¹ x"
+            }
+          ],
+          "sub": "Matches (−1, −π/2), (0, 0), (1, π/2) ⇒ Option D ✓."
+        },
+        {
+          "narration_key": "math-q-edfa80623d42ece8aec0.beat.3",
+          "tag": "⚡ EXAM TRICK  •  sin⁻¹ vs tan⁻¹ AT A GLANCE!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Stops at x = ±1 → sin⁻¹ x  |  Extends forever with asymptotes → tan⁻¹ x"
+            }
+          ],
+          "sub": "Both pass through (0, 0) and rise, so check whether x is bounded!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Fingerprint of y = sin⁻¹ x",
+        "x_range": [
+          -1.6,
+          1.6
+        ],
+        "y_range": [
+          -2.1,
+          2.1
+        ],
+        "x_ticks": [
+          -1,
+          1
+        ],
+        "y_ticks": [
+          -1.5708,
+          1.5708
+        ],
+        "y_tick_labels": [
+          "−π/2",
+          "π/2"
+        ],
+        "domain": [
+          -1,
+          1
+        ],
+        "domain_label": "Bounded Domain [−1, 1]",
+        "curve": {
+          "expr": "asin",
+          "x_start": -1,
+          "x_end": 1,
+          "label": "y = sin⁻¹ x",
+          "label_pos": [
+            -1.45,
+            0.9
+          ]
+        },
+        "points": [
+          {
+            "x": -1,
+            "y": -1.5708,
+            "label": "(−1, −π/2)",
+            "color": "gold",
+            "dx": 10,
+            "dy": 4
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "label": "(0, 0)",
+            "color": "emerald",
+            "dx": 10,
+            "dy": 18
+          },
+          {
+            "x": 1,
+            "y": 1.5708,
+            "label": "(1, π/2)",
+            "color": "gold",
+            "dx": -12,
+            "dy": 6,
+            "align": "right"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Domain [−1, 1]",
+            "color": "teal"
+          },
+          {
+            "text": "Range [−π/2, π/2] → Option D ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-8691f09864beedc9c3b4",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 20 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-3-q01",
+          "year": 2026,
+          "paper_code": "65/4/3",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-8691f09864beedc9c3b4.prompt",
+        "math_line": "Identify the Inverse Trig Graph",
+        "question_line": "The following graph represents which inverse trigonometric function?",
+        "mini_graph": {
+          "x_range": [
+            -1.8,
+            1.8
+          ],
+          "y_range": [
+            -0.6,
+            3.8
+          ],
+          "x_ticks": [
+            -1,
+            1
+          ],
+          "x_tick_labels": [
+            "(−1,0)",
+            "(1,0)"
+          ],
+          "y_ticks": [
+            1.5708,
+            3.1416
+          ],
+          "y_tick_labels": [
+            "π/2",
+            "π"
+          ],
+          "curve": {
+            "expr": "acos",
+            "x_start": -1,
+            "x_end": 1,
+            "color": "teal",
+            "width": 3.8
+          },
+          "points": [
+            {
+              "x": -1,
+              "y": 3.1416,
+              "label": "(−1,π)",
+              "color": "gold",
+              "dx": 7,
+              "dy": -4
+            },
+            {
+              "x": 0,
+              "y": 1.5708,
+              "color": "emerald"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "color": "gold"
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "y = cos⁻¹ x"
+        },
+        {
+          "label": "B",
+          "text": "y = sec⁻¹ x"
+        },
+        {
+          "label": "C",
+          "text": "y = sin⁻¹ x"
+        },
+        {
+          "label": "D",
+          "text": "y = tan⁻¹ x"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-8691f09864beedc9c3b4.reveal",
+        "headline": "Option A — y = cos⁻¹ x",
+        "subline": "Bounded on [−1, 1], decreasing from (−1, π) through (0, π/2) to (1, 0)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-8691f09864beedc9c3b4.beat.0",
+          "tag": "STEP 1  •  CHECK DOMAIN BOUNDARIES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ∈ [−1, 1]   ⇒   Eliminates sec⁻¹ x and tan⁻¹ x"
+            }
+          ],
+          "sub": "Finite endpoints at x = −1 and x = 1 leave only cos⁻¹ x or sin⁻¹ x."
+        },
+        {
+          "narration_key": "math-q-8691f09864beedc9c3b4.beat.1",
+          "tag": "STEP 2  •  CHECK RANGE & DIRECTION",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y ∈ [0, π]  &  strictly DECREASING   ⇒   y = cos⁻¹ x"
+            }
+          ],
+          "sub": "Entire curve sits above x-axis (y ≥ 0), unlike sin⁻¹ x."
+        },
+        {
+          "narration_key": "math-q-8691f09864beedc9c3b4.beat.2",
+          "tag": "STEP 3  •  VERIFY ALL THREE ANCHOR POINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cos⁻¹(−1) = π,   cos⁻¹(0) = π/2,   cos⁻¹(1) = 0   ✓"
+            }
+          ],
+          "sub": "Every plotted point matches y = cos⁻¹ x ⇒ Option A ✓."
+        },
+        {
+          "narration_key": "math-q-8691f09864beedc9c3b4.beat.3",
+          "tag": "⚡ EXAM TRICK  •  ONLY TWO BOUNDED INVERSE GRAPHS!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Bounded on [−1, 1]?  Rising ⇒ sin⁻¹ x   |   Falling ⇒ cos⁻¹ x"
+            }
+          ],
+          "sub": "That single rule identifies sin⁻¹ and cos⁻¹ graphs in 1 second!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Fingerprint of y = cos⁻¹ x",
+        "x_range": [
+          -1.6,
+          1.6
+        ],
+        "y_range": [
+          -0.5,
+          3.6
+        ],
+        "x_ticks": [
+          -1,
+          1
+        ],
+        "y_ticks": [
+          1.5708,
+          3.1416
+        ],
+        "y_tick_labels": [
+          "π/2",
+          "π"
+        ],
+        "domain": [
+          -1,
+          1
+        ],
+        "domain_label": "Domain [−1, 1]",
+        "curve": {
+          "expr": "acos",
+          "x_start": -1,
+          "x_end": 1,
+          "label": "y = cos⁻¹ x",
+          "label_pos": [
+            0.18,
+            2.85
+          ]
+        },
+        "points": [
+          {
+            "x": -1,
+            "y": 3.1416,
+            "label": "(−1, π)",
+            "color": "gold",
+            "dx": 10,
+            "dy": -6
+          },
+          {
+            "x": 0,
+            "y": 1.5708,
+            "label": "(0, π/2)",
+            "color": "emerald",
+            "dx": 10,
+            "dy": -8
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "label": "(1, 0)",
+            "color": "gold",
+            "dx": -12,
+            "dy": -14,
+            "align": "right"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Strictly Decreasing",
+            "color": "gold"
+          },
+          {
+            "text": "Range [0, π] → Option A ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-8db9c5cedff813695916",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 21 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-1-1-q18",
+          "year": 2025,
+          "paper_code": "65/1/1",
+          "question_number": 18,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-2-q05",
+          "year": 2025,
+          "paper_code": "65/1/2",
+          "question_number": 5,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-3-q14",
+          "year": 2025,
+          "paper_code": "65/1/3",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-8db9c5cedff813695916.prompt",
+        "math_line": "Given Graph of y = cos x  →  Find Inverse Graph",
+        "question_line": "The graph of a trig function is shown. Which option represents its inverse?",
+        "mini_graph": {
+          "x_range": [
+            -2.2,
+            3.6
+          ],
+          "y_range": [
+            -1.4,
+            1.5
+          ],
+          "x_ticks": [
+            -1.5708,
+            1.5708,
+            3.1416
+          ],
+          "x_tick_labels": [
+            "−π/2",
+            "π/2",
+            "π"
+          ],
+          "y_ticks": [
+            -1,
+            1
+          ],
+          "curve": {
+            "expr": "cos",
+            "x_start": -1.5708,
+            "x_end": 3.1416,
+            "color": "gold",
+            "width": 3.6
+          },
+          "points": [
+            {
+              "x": 0,
+              "y": 1,
+              "label": "(0,1)",
+              "color": "teal",
+              "dx": 7,
+              "dy": -4
+            },
+            {
+              "x": 1.5708,
+              "y": 0,
+              "color": "emerald"
+            },
+            {
+              "x": 3.1416,
+              "y": -1,
+              "color": "coral"
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "x ∈ [−π/2, π/2], y ∈ [−1, 1] via (0, 0) (sine wave)"
+        },
+        {
+          "label": "B",
+          "text": "x ∈ [−π/2, π/2], y ∈ [−1, 1] rising S-curve"
+        },
+        {
+          "label": "C",
+          "text": "x ∈ [−1, 1], y ∈ [0, π] via (−1, π), (0, π/2), (1, 0)"
+        },
+        {
+          "label": "D",
+          "text": "x ≥ 0, y ∈ (0, π] decreasing toward x-axis"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-8db9c5cedff813695916.reveal",
+        "headline": "Option C — Graph of y = cos⁻¹ x on [−1, 1] → [0, π]",
+        "subline": "Reflecting y = cos x (on [0, π]) across y = x swaps (x, y) → (y, x)!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-8db9c5cedff813695916.beat.0",
+          "tag": "STEP 1  •  IDENTIFY THE GIVEN TRIG GRAPH",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Passes through (0, 1), (π/2, 0), (π, −1)   ⇒   y = cos x"
+            }
+          ],
+          "sub": "On principal branch [0, π], cos x maps [0, π] onto [−1, 1]."
+        },
+        {
+          "narration_key": "math-q-8db9c5cedff813695916.beat.1",
+          "tag": "STEP 2  •  SWAP (x, y) → (y, x) FOR THE INVERSE",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(0, 1) → (1, 0)   |   (π/2, 0) → (0, π/2)   |   (π, −1) → (−1, π)"
+            }
+          ],
+          "sub": "Reflection across y = x swaps domain [0, π] with range [−1, 1]."
+        },
+        {
+          "narration_key": "math-q-8db9c5cedff813695916.beat.2",
+          "tag": "STEP 3  •  MATCH THE 4 GRAPH OPTIONS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ∈ [−1, 1],  y ∈ [0, π],  decreasing  ⇒  Option C ✓"
+            }
+          ],
+          "sub": "Options A & B keep π/2 on the x-axis (wrong!); Option D misses x < 0."
+        },
+        {
+          "narration_key": "math-q-8db9c5cedff813695916.beat.3",
+          "tag": "⚡ EXAM TRICK  •  INVERSE ALWAYS MOVES π TO THE y-AXIS!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Trig graph: π on x-axis  ⇒  Inverse trig graph: π on y-axis!"
+            }
+          ],
+          "sub": "That instantly cuts Options A & B; checking x ∈ [−1, 1] locks C!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Reflection Across y = x : cos x ↔ cos⁻¹ x",
+        "x_range": [
+          -1.4,
+          3.5
+        ],
+        "y_range": [
+          -1.4,
+          3.5
+        ],
+        "x_ticks": [
+          -1,
+          1,
+          1.5708,
+          3.1416
+        ],
+        "x_tick_labels": [
+          "−1",
+          "1",
+          "π/2",
+          "π"
+        ],
+        "y_ticks": [
+          -1,
+          1,
+          1.5708,
+          3.1416
+        ],
+        "y_tick_labels": [
+          "−1",
+          "1",
+          "π/2",
+          "π"
+        ],
+        "curves": [
+          {
+            "expr": "linear",
+            "a": 1,
+            "b": 0,
+            "x_start": -1.3,
+            "x_end": 3.4,
+            "color": "muted",
+            "dashed": true,
+            "width": 2.0,
+            "label": "y = x",
+            "label_pos": [
+              2.25,
+              2.55
+            ]
+          },
+          {
+            "expr": "cos",
+            "x_start": 0,
+            "x_end": 3.1416,
+            "color": "gold",
+            "width": 3.8,
+            "label": "y = cos x",
+            "label_pos": [
+              1.85,
+              -0.55
+            ]
+          },
+          {
+            "expr": "acos",
+            "x_start": -1,
+            "x_end": 1,
+            "color": "teal",
+            "width": 4.6,
+            "label": "y = cos⁻¹ x",
+            "label_pos": [
+              -1.25,
+              2.25
+            ]
+          }
+        ],
+        "points": [
+          {
+            "x": -1,
+            "y": 3.1416,
+            "label": "(−1, π)",
+            "color": "teal",
+            "dx": 10,
+            "dy": -6
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "label": "(1, 0)",
+            "color": "emerald",
+            "dx": 8,
+            "dy": -12
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Mirror Across y = x",
+            "color": "gold"
+          },
+          {
+            "text": "Option C: y = cos⁻¹ x ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-82846f53d5ec2e64c431",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 22 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-7-1-q01",
+          "year": 2025,
+          "paper_code": "65/7/1",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-82846f53d5ec2e64c431.prompt",
+        "math_line": "Identify the Inverse Trig Graph",
+        "question_line": "The given graph illustrates which inverse trigonometric function?",
+        "mini_graph": {
+          "x_range": [
+            -5,
+            5
+          ],
+          "y_range": [
+            -2.2,
+            2.2
+          ],
+          "x_ticks": [],
+          "y_ticks": [
+            -1.5708,
+            1.5708
+          ],
+          "y_tick_labels": [
+            "−π/2",
+            "π/2"
+          ],
+          "asymptotes_y": [
+            {
+              "y": 1.5708,
+              "color": "gold"
+            },
+            {
+              "y": -1.5708,
+              "color": "gold"
+            }
+          ],
+          "curve": {
+            "expr": "atan",
+            "x_start": -5,
+            "x_end": 5,
+            "color": "teal",
+            "width": 3.8
+          },
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "color": "emerald"
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "y = tan⁻¹ x"
+        },
+        {
+          "label": "B",
+          "text": "y = cosec⁻¹ x"
+        },
+        {
+          "label": "C",
+          "text": "y = cot⁻¹ x"
+        },
+        {
+          "label": "D",
+          "text": "y = sec⁻¹ x"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-82846f53d5ec2e64c431.reveal",
+        "headline": "Option A — y = tan⁻¹ x",
+        "subline": "Domain ℝ, strictly increasing through (0, 0), asymptotes y = ±π/2."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-82846f53d5ec2e64c431.beat.0",
+          "tag": "STEP 1  •  CONTINUOUS OVER ALL x ∈ ℝ",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "No gap on (−1, 1)   ⇒   Eliminates sec⁻¹ x & cosec⁻¹ x"
+            }
+          ],
+          "sub": "Only tan⁻¹ x and cot⁻¹ x are continuous over the entire x-axis."
+        },
+        {
+          "narration_key": "math-q-82846f53d5ec2e64c431.beat.1",
+          "tag": "STEP 2  •  READ HORIZONTAL ASYMPTOTES",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Asymptotes at y = −π/2 and y = +π/2   ⇒   Range = (−π/2, π/2)"
+            }
+          ],
+          "sub": "cot⁻¹ x has asymptotes at y = 0 and y = π instead."
+        },
+        {
+          "narration_key": "math-q-82846f53d5ec2e64c431.beat.2",
+          "tag": "STEP 3  •  CONFIRM ORIGIN & INCREASING TREND",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "tan⁻¹(0) = 0  &  strictly increasing   ⇒   Option A ✓"
+            }
+          ],
+          "sub": "As x → +∞, y → π/2; as x → −∞, y → −π/2."
+        },
+        {
+          "narration_key": "math-q-82846f53d5ec2e64c431.beat.3",
+          "tag": "⚡ EXAM TRICK  •  tan⁻¹ vs cot⁻¹ IN 1 SECOND!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "All x ∈ ℝ?  Rising through (0, 0) → tan⁻¹  |  Falling through (0, π/2) → cot⁻¹"
+            }
+          ],
+          "sub": "Zero chance of mixing them up when you check the y-intercept!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Fingerprint of y = tan⁻¹ x",
+        "x_range": [
+          -5,
+          5
+        ],
+        "y_range": [
+          -2.2,
+          2.2
+        ],
+        "x_ticks": [
+          -4,
+          -2,
+          2,
+          4
+        ],
+        "y_ticks": [
+          -1.5708,
+          1.5708
+        ],
+        "y_tick_labels": [
+          "−π/2",
+          "π/2"
+        ],
+        "asymptotes_y": [
+          {
+            "y": 1.5708,
+            "label": "y = π/2",
+            "color": "gold",
+            "dy": -8
+          },
+          {
+            "y": -1.5708,
+            "label": "y = −π/2",
+            "color": "gold",
+            "dy": 18
+          }
+        ],
+        "curve": {
+          "expr": "atan",
+          "x_start": -5,
+          "x_end": 5,
+          "label": "y = tan⁻¹ x",
+          "label_pos": [
+            -4.4,
+            0.55
+          ]
+        },
+        "points": [
+          {
+            "x": 0,
+            "y": 0,
+            "label": "(0, 0)",
+            "color": "emerald",
+            "dx": 10,
+            "dy": 18
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Domain ℝ  •  Increasing",
+            "color": "teal"
+          },
+          {
+            "text": "Range (−π/2, π/2) → Option A ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-1c9dfa868356849a25ea",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 23 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-2-q01",
+          "year": 2026,
+          "paper_code": "65/4/2",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-1c9dfa868356849a25ea.prompt",
+        "math_line": "Identify the Inverse Trig Graph",
+        "question_line": "The following graph represents which inverse trigonometric function?",
+        "mini_graph": {
+          "x_range": [
+            -5,
+            5
+          ],
+          "y_range": [
+            -0.6,
+            3.8
+          ],
+          "x_ticks": [],
+          "y_ticks": [
+            1.5708,
+            3.1416
+          ],
+          "y_tick_labels": [
+            "π/2",
+            "π"
+          ],
+          "asymptotes_y": [
+            {
+              "y": 3.1416,
+              "color": "gold"
+            }
+          ],
+          "curve": {
+            "expr": "acot",
+            "x_start": -5,
+            "x_end": 5,
+            "color": "teal",
+            "width": 3.8
+          },
+          "points": [
+            {
+              "x": 0,
+              "y": 1.5708,
+              "label": "(0,π/2)",
+              "color": "emerald",
+              "dx": 8,
+              "dy": -6
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "y = sec⁻¹ x"
+        },
+        {
+          "label": "B",
+          "text": "y = cot⁻¹ x"
+        },
+        {
+          "label": "C",
+          "text": "y = tan⁻¹ x"
+        },
+        {
+          "label": "D",
+          "text": "y = cosec⁻¹ x"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-1c9dfa868356849a25ea.reveal",
+        "headline": "Option B — y = cot⁻¹ x",
+        "subline": "Domain ℝ, strictly decreasing through (0, π/2), asymptotes y = 0 and y = π."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-1c9dfa868356849a25ea.beat.0",
+          "tag": "STEP 1  •  CONTINUOUS FOR ALL x ∈ ℝ",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Defined at x = 0 (no (−1, 1) gap)  ⇒  Eliminates sec⁻¹ & cosec⁻¹"
+            }
+          ],
+          "sub": "Only tan⁻¹ x and cot⁻¹ x pass cleanly across the y-axis."
+        },
+        {
+          "narration_key": "math-q-1c9dfa868356849a25ea.beat.1",
+          "tag": "STEP 2  •  CHECK y-INTERCEPT & RANGE (0, π)",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Crosses (0, π/2)  &  0 < y < π   ⇒   y = cot⁻¹ x"
+            }
+          ],
+          "sub": "tan⁻¹(0) = 0, whereas cot⁻¹(0) = π/2!"
+        },
+        {
+          "narration_key": "math-q-1c9dfa868356849a25ea.beat.2",
+          "tag": "STEP 3  •  CONFIRM DECREASING ASYMPTOTIC BEHAVIOR",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x → −∞ ⇒ y → π⁻   |   x → +∞ ⇒ y → 0⁺   ⇒   Option B ✓"
+            }
+          ],
+          "sub": "Strictly decreasing across ℝ, matching y = cot⁻¹ x."
+        },
+        {
+          "narration_key": "math-q-1c9dfa868356849a25ea.beat.3",
+          "tag": "⚡ EXAM TRICK  •  ALL 'co-' INVERSES DECREASE!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "cos⁻¹, cot⁻¹, cosec⁻¹ are DECREASING  |  sin⁻¹, tan⁻¹, sec⁻¹ INCREASE"
+            }
+          ],
+          "sub": "Decreasing + domain ℝ ⇒ cot⁻¹ x in 1 second!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Fingerprint of y = cot⁻¹ x",
+        "x_range": [
+          -5,
+          5
+        ],
+        "y_range": [
+          -0.5,
+          3.7
+        ],
+        "x_ticks": [
+          -4,
+          -2,
+          2,
+          4
+        ],
+        "y_ticks": [
+          1.5708,
+          3.1416
+        ],
+        "y_tick_labels": [
+          "π/2",
+          "π"
+        ],
+        "asymptotes_y": [
+          {
+            "y": 3.1416,
+            "label": "y = π (as x → −∞)",
+            "color": "gold",
+            "dy": -8
+          }
+        ],
+        "curve": {
+          "expr": "acot",
+          "x_start": -5,
+          "x_end": 5,
+          "label": "y = cot⁻¹ x",
+          "label_pos": [
+            1.3,
+            2.3
+          ]
+        },
+        "points": [
+          {
+            "x": 0,
+            "y": 1.5708,
+            "label": "(0, π/2)",
+            "color": "emerald",
+            "dx": 10,
+            "dy": -8
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Domain ℝ  •  Decreasing",
+            "color": "gold"
+          },
+          {
+            "text": "Range (0, π) → Option B ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-08b6cd48e63f2876cc2f",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 24 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-7-3-q01",
+          "year": 2025,
+          "paper_code": "65/7/3",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-08b6cd48e63f2876cc2f.prompt",
+        "math_line": "Identify the Inverse Trig Graph",
+        "question_line": "The given graph illustrates which inverse trigonometric function?",
+        "mini_graph": {
+          "x_range": [
+            -4.5,
+            4.5
+          ],
+          "y_range": [
+            -0.6,
+            3.8
+          ],
+          "x_ticks": [
+            -1,
+            1
+          ],
+          "y_ticks": [
+            1.5708,
+            3.1416
+          ],
+          "y_tick_labels": [
+            "π/2",
+            "π"
+          ],
+          "asymptotes_y": [
+            {
+              "y": 1.5708,
+              "color": "gold"
+            }
+          ],
+          "curves": [
+            {
+              "expr": "asec",
+              "x_start": -4.5,
+              "x_end": -1,
+              "color": "teal",
+              "width": 3.8
+            },
+            {
+              "expr": "asec",
+              "x_start": 1,
+              "x_end": 4.5,
+              "color": "teal",
+              "width": 3.8
+            }
+          ],
+          "points": [
+            {
+              "x": -1,
+              "y": 3.1416,
+              "label": "(−1,π)",
+              "color": "gold",
+              "dx": -6,
+              "dy": -8,
+              "align": "right"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "color": "emerald"
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "y = sec⁻¹ x"
+        },
+        {
+          "label": "B",
+          "text": "y = cot⁻¹ x"
+        },
+        {
+          "label": "C",
+          "text": "y = tan⁻¹ x"
+        },
+        {
+          "label": "D",
+          "text": "y = cosec⁻¹ x"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-08b6cd48e63f2876cc2f.reveal",
+        "headline": "Option A — y = sec⁻¹ x",
+        "subline": "Domain ℝ − (−1, 1), range [0, π] − {π/2}, asymptote y = π/2."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-08b6cd48e63f2876cc2f.beat.0",
+          "tag": "STEP 1  •  SPOT THE CENTRAL GAP (−1, 1)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "No graph for −1 < x < 1   ⇒   Domain = ℝ − (−1, 1)"
+            }
+          ],
+          "sub": "Eliminates tan⁻¹ x and cot⁻¹ x immediately!"
+        },
+        {
+          "narration_key": "math-q-08b6cd48e63f2876cc2f.beat.1",
+          "tag": "STEP 2  •  CHECK THE HORIZONTAL ASYMPTOTE",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Both branches hug y = π/2   ⇒   Range = [0, π] − {π/2}"
+            }
+          ],
+          "sub": "cosec⁻¹ x hugs y = 0 (the x-axis) instead of y = π/2!"
+        },
+        {
+          "narration_key": "math-q-08b6cd48e63f2876cc2f.beat.2",
+          "tag": "STEP 3  •  CONFIRM KEY POINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sec⁻¹(1) = 0  &  sec⁻¹(−1) = π   ⇒   y = sec⁻¹ x (Option A ✓)"
+            }
+          ],
+          "sub": "Right branch rises (1, 0) → π/2; left branch rises π/2 → (−1, π)."
+        },
+        {
+          "narration_key": "math-q-08b6cd48e63f2876cc2f.beat.3",
+          "tag": "⚡ EXAM TRICK  •  sec⁻¹ vs cosec⁻¹ BY ASYMPTOTE!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Gap (−1, 1)?  Asymptote y = π/2 → sec⁻¹ x  |  Asymptote y = 0 → cosec⁻¹ x"
+            }
+          ],
+          "sub": "Also: sec⁻¹ stays entirely ABOVE x-axis (y ≥ 0)!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Principal Branch of y = sec⁻¹ x",
+        "x_range": [
+          -4.5,
+          4.5
+        ],
+        "y_range": [
+          -0.5,
+          3.7
+        ],
+        "x_ticks": [
+          -3,
+          -1,
+          1,
+          3
+        ],
+        "y_ticks": [
+          1.5708,
+          3.1416
+        ],
+        "y_tick_labels": [
+          "π/2",
+          "π"
+        ],
+        "asymptotes_y": [
+          {
+            "y": 1.5708,
+            "label": "Asymptote y = π/2",
+            "color": "gold",
+            "dy": -8
+          }
+        ],
+        "curves": [
+          {
+            "expr": "asec",
+            "x_start": -4.5,
+            "x_end": -1,
+            "color": "teal",
+            "width": 4.6,
+            "label": "y = sec⁻¹ x",
+            "label_pos": [
+              -4.1,
+              2.75
+            ]
+          },
+          {
+            "expr": "asec",
+            "x_start": 1,
+            "x_end": 4.5,
+            "color": "teal",
+            "width": 4.6
+          }
+        ],
+        "points": [
+          {
+            "x": -1,
+            "y": 3.1416,
+            "label": "(−1, π)",
+            "color": "gold",
+            "dx": 10,
+            "dy": -6
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "label": "(1, 0)",
+            "color": "emerald",
+            "dx": 8,
+            "dy": -12
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Domain ℝ − (−1, 1)",
+            "color": "teal"
+          },
+          {
+            "text": "Range [0, π] − {π/2} → Option A ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-5f85cf5624d329e99437",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 25 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-6-3-q03",
+          "year": 2025,
+          "paper_code": "65/6/3",
+          "question_number": 3,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-5f85cf5624d329e99437.prompt",
+        "math_line": "Identify the Multi-Branch Graph",
+        "question_line": "The graph shown below depicts which function?",
+        "mini_graph": {
+          "x_range": [
+            -3.6,
+            3.6
+          ],
+          "y_range": [
+            -2.2,
+            5.4
+          ],
+          "x_ticks": [
+            -2,
+            -1,
+            1,
+            2
+          ],
+          "y_ticks": [
+            -1.5708,
+            1.5708,
+            3.1416,
+            4.7124
+          ],
+          "y_tick_labels": [
+            "−π/2",
+            "π/2",
+            "π",
+            "3π/2"
+          ],
+          "asymptotes_y": [
+            {
+              "y": -1.5708,
+              "color": "gold"
+            },
+            {
+              "y": 1.5708,
+              "color": "gold"
+            },
+            {
+              "y": 4.7124,
+              "color": "gold"
+            }
+          ],
+          "curves": [
+            {
+              "expr": "asec",
+              "x_start": 1,
+              "x_end": 3.6,
+              "color": "teal",
+              "width": 3.4
+            },
+            {
+              "expr": "asec_neg",
+              "x_start": 1,
+              "x_end": 3.6,
+              "color": "teal",
+              "width": 3.4
+            },
+            {
+              "expr": "asec",
+              "x_start": -3.6,
+              "x_end": -1,
+              "color": "teal",
+              "width": 3.4
+            },
+            {
+              "expr": "asec_neg",
+              "d": 6.2832,
+              "x_start": -3.6,
+              "x_end": -1,
+              "color": "teal",
+              "width": 3.4
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 0,
+              "color": "emerald"
+            },
+            {
+              "x": -1,
+              "y": 3.1416,
+              "color": "gold"
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "y = sec⁻¹ x"
+        },
+        {
+          "label": "B",
+          "text": "y = sec x"
+        },
+        {
+          "label": "C",
+          "text": "y = cosec⁻¹ x"
+        },
+        {
+          "label": "D",
+          "text": "y = cosec x"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-5f85cf5624d329e99437.reveal",
+        "headline": "Option A — y = sec⁻¹ x",
+        "subline": "π-angles on y-axis ⇒ inverse trig; vertices at (1, 0) & (−1, π) ⇒ sec⁻¹ x."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-5f85cf5624d329e99437.beat.0",
+          "tag": "STEP 1  •  TRIG vs INVERSE TRIG BY AXIS LABELS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "π/2, π, 3π/2 are on the y-axis   ⇒   INVERSE trig function!"
+            }
+          ],
+          "sub": "Eliminates Option B (sec x) and Option D (cosec x) immediately."
+        },
+        {
+          "narration_key": "math-q-5f85cf5624d329e99437.beat.1",
+          "tag": "STEP 2  •  CHECK THE HORIZONTAL ASYMPTOTES",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Asymptotes at y = ±π/2, 3π/2 (odd multiples of π/2)"
+            }
+          ],
+          "sub": "sec y is undefined at odd multiples of π/2, where cos y = 0!"
+        },
+        {
+          "narration_key": "math-q-5f85cf5624d329e99437.beat.2",
+          "tag": "STEP 3  •  VERIFY VERTICES AT (1, 0) AND (−1, π)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x = sec y  hits (1, 0) & (−1, π)   ⇒   y = sec⁻¹ x (Option A ✓)"
+            }
+          ],
+          "sub": "cosec⁻¹ x would have vertices at (1, π/2) and (−1, −π/2) with asymptotes at nπ."
+        },
+        {
+          "narration_key": "math-q-5f85cf5624d329e99437.beat.3",
+          "tag": "⚡ EXAM TRICK  •  NCERT MULTI-BRANCH SHORTCUT!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Vertices on y = 0, π ⇒ sec⁻¹ x   |   Vertices on y = ±π/2 ⇒ cosec⁻¹ x"
+            }
+          ],
+          "sub": "Dark/solid principal piece runs from (1, 0) and (−1, π) toward y = π/2."
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "NCERT Multi-Branch Graph: y = sec⁻¹ x",
+        "x_range": [
+          -3.8,
+          3.8
+        ],
+        "y_range": [
+          -2.1,
+          5.3
+        ],
+        "x_ticks": [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        "y_ticks": [
+          -1.5708,
+          1.5708,
+          3.1416,
+          4.7124
+        ],
+        "y_tick_labels": [
+          "−π/2",
+          "π/2",
+          "π",
+          "3π/2"
+        ],
+        "asymptotes_y": [
+          {
+            "y": -1.5708,
+            "label": "y = −π/2",
+            "color": "gold",
+            "dy": 18
+          },
+          {
+            "y": 1.5708,
+            "label": "y = π/2",
+            "color": "gold",
+            "dy": -8
+          },
+          {
+            "y": 4.7124,
+            "label": "y = 3π/2",
+            "color": "gold",
+            "dy": -8
+          }
+        ],
+        "curves": [
+          {
+            "expr": "asec_neg",
+            "x_start": 1,
+            "x_end": 3.8,
+            "color": "muted",
+            "dashed": true,
+            "width": 2.6
+          },
+          {
+            "expr": "asec_neg",
+            "d": 6.2832,
+            "x_start": -3.8,
+            "x_end": -1,
+            "color": "muted",
+            "dashed": true,
+            "width": 2.6
+          },
+          {
+            "expr": "asec",
+            "x_start": 1,
+            "x_end": 3.8,
+            "color": "teal",
+            "width": 4.6,
+            "label": "Principal branch",
+            "label_pos": [
+              1.35,
+              0.7
+            ]
+          },
+          {
+            "expr": "asec",
+            "x_start": -3.8,
+            "x_end": -1,
+            "color": "teal",
+            "width": 4.6
+          }
+        ],
+        "points": [
+          {
+            "x": 1,
+            "y": 0,
+            "label": "(1, 0)",
+            "color": "emerald",
+            "dx": 10,
+            "dy": -12
+          },
+          {
+            "x": -1,
+            "y": 3.1416,
+            "label": "(−1, π)",
+            "color": "gold",
+            "dx": 10,
+            "dy": -6
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Asymptotes: Odd π/2",
+            "color": "gold"
+          },
+          {
+            "text": "Option A: y = sec⁻¹ x ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-1b3ac22d6aeb4ca163ae",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 26 / 26",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-1-q01",
+          "year": 2026,
+          "paper_code": "65/4/1",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-1b3ac22d6aeb4ca163ae.prompt",
+        "math_line": "Identify the Inverse Trig Graph",
+        "question_line": "The following graph represents which inverse trigonometric function?",
+        "mini_graph": {
+          "x_range": [
+            -4.5,
+            4.5
+          ],
+          "y_range": [
+            -2.2,
+            2.2
+          ],
+          "x_ticks": [
+            -1,
+            1
+          ],
+          "y_ticks": [
+            -1.5708,
+            1.5708
+          ],
+          "y_tick_labels": [
+            "−π/2",
+            "π/2"
+          ],
+          "curves": [
+            {
+              "expr": "acsc",
+              "x_start": -4.5,
+              "x_end": -1,
+              "color": "teal",
+              "width": 3.8
+            },
+            {
+              "expr": "acsc",
+              "x_start": 1,
+              "x_end": 4.5,
+              "color": "teal",
+              "width": 3.8
+            }
+          ],
+          "points": [
+            {
+              "x": 1,
+              "y": 1.5708,
+              "label": "(1,π/2)",
+              "color": "gold",
+              "dx": 7,
+              "dy": -5
+            },
+            {
+              "x": -1,
+              "y": -1.5708,
+              "label": "(−1,−π/2)",
+              "color": "gold",
+              "dx": -6,
+              "dy": 14,
+              "align": "right"
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "y = cos⁻¹ x"
+        },
+        {
+          "label": "B",
+          "text": "y = sec⁻¹ x"
+        },
+        {
+          "label": "C",
+          "text": "y = tan⁻¹ x"
+        },
+        {
+          "label": "D",
+          "text": "y = cosec⁻¹ x"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-1b3ac22d6aeb4ca163ae.reveal",
+        "headline": "Option D — y = cosec⁻¹ x",
+        "subline": "Domain ℝ − (−1, 1), range [−π/2, π/2] − {0}, asymptote y = 0."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-1b3ac22d6aeb4ca163ae.beat.0",
+          "tag": "STEP 1  •  SPOT THE DOMAIN GAP (−1, 1)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Defined only for |x| ≥ 1   ⇒   Domain = ℝ − (−1, 1)"
+            }
+          ],
+          "sub": "Eliminates cos⁻¹ x (domain [−1, 1]) and tan⁻¹ x (domain ℝ)."
+        },
+        {
+          "narration_key": "math-q-1b3ac22d6aeb4ca163ae.beat.1",
+          "tag": "STEP 2  •  CHECK THE RANGE & ASYMPTOTE y = 0",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Both branches hug x-axis (y = 0)  ⇒  Range = [−π/2, π/2] − {0}"
+            }
+          ],
+          "sub": "sec⁻¹ x lives in [0, π] − {π/2} and never goes below the x-axis!"
+        },
+        {
+          "narration_key": "math-q-1b3ac22d6aeb4ca163ae.beat.2",
+          "tag": "STEP 3  •  CONFIRM ANCHOR POINTS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cosec⁻¹(1) = π/2   &   cosec⁻¹(−1) = −π/2   ⇒   Option D ✓"
+            }
+          ],
+          "sub": "Odd symmetric curve about the origin ⇒ y = cosec⁻¹ x."
+        },
+        {
+          "narration_key": "math-q-1b3ac22d6aeb4ca163ae.beat.3",
+          "tag": "⚡ EXAM TRICK  •  COMPLETE 6-GRAPH MASTER KEY!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "[−1,1]: sin⁻¹↑, cos⁻¹↓  |  ℝ: tan⁻¹↑, cot⁻¹↓  |  |x|≥1: sec⁻¹(y=π/2), cosec⁻¹(y=0)"
+            }
+          ],
+          "sub": "Domain + 1 direction/asymptote identifies ALL 6 graphs in 2 seconds!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Fingerprint of y = cosec⁻¹ x",
+        "x_range": [
+          -4.5,
+          4.5
+        ],
+        "y_range": [
+          -2.2,
+          2.2
+        ],
+        "x_ticks": [
+          -3,
+          -1,
+          1,
+          3
+        ],
+        "y_ticks": [
+          -1.5708,
+          1.5708
+        ],
+        "y_tick_labels": [
+          "−π/2",
+          "π/2"
+        ],
+        "asymptotes_y": [
+          {
+            "y": 0,
+            "label": "Asymptote y = 0",
+            "color": "gold",
+            "dy": -8
+          }
+        ],
+        "curves": [
+          {
+            "expr": "acsc",
+            "x_start": -4.5,
+            "x_end": -1,
+            "color": "teal",
+            "width": 4.6
+          },
+          {
+            "expr": "acsc",
+            "x_start": 1,
+            "x_end": 4.5,
+            "color": "teal",
+            "width": 4.6,
+            "label": "y = cosec⁻¹ x",
+            "label_pos": [
+              1.5,
+              1.15
+            ]
+          }
+        ],
+        "points": [
+          {
+            "x": 1,
+            "y": 1.5708,
+            "label": "(1, π/2)",
+            "color": "gold",
+            "dx": 10,
+            "dy": -6
+          },
+          {
+            "x": -1,
+            "y": -1.5708,
+            "label": "(−1, −π/2)",
+            "color": "gold",
+            "dx": -10,
+            "dy": 18,
+            "align": "right"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Domain ℝ − (−1, 1)",
+            "color": "teal"
+          },
+          {
+            "text": "Range [−π/2, π/2] − {0} → D ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "id": "sec_ar",
+      "narration_key": "sec_ar.narration",
+      "badge": "PART 1B  •  ASSERTION–REASON",
+      "title": "Section B: Assertion–Reason MCQs",
+      "subtitle": "5 Board Questions (14 Paper Occurrences)  •  2023–2025 CBSE Papers"
+    },
+    {
+      "id": "math-q-18494afc51ecd1546de0",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 01 / 05",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-1-1-q19",
+          "year": 2023,
+          "paper_code": "65/1/1",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-1-3-q19",
+          "year": 2023,
+          "paper_code": "65/1/3",
+          "question_number": 19,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-18494afc51ecd1546de0.prompt",
+        "short_math_line": "f(x) = 2 sin⁻¹ x + 3π/2,   x ∈ [−1, 1]",
+        "assertion": "The range of f(x) = 2 sin⁻¹ x + 3π/2, where x ∈ [−1, 1], is [π/2, 5π/2].",
+        "reason": "The range of the principal value branch of sin⁻¹(x) is [0, π]."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-18494afc51ecd1546de0.reveal",
+        "headline": "Option C — Assertion (A) True, Reason (R) False",
+        "subline": "Range of f(x) IS [π/2, 5π/2], but principal range of sin⁻¹ x is [−π/2, π/2], NOT [0, π]."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-18494afc51ecd1546de0.beat.0",
+          "tag": "STEP 1  •  TEST REASON (R) FIRST (FASTEST!)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Range(sin⁻¹ x) = [−π/2, π/2]  ≠  [0, π]   ⇒   Reason (R) is FALSE ✕"
+            }
+          ],
+          "sub": "[0, π] is the principal range of cos⁻¹ x, not sin⁻¹ x!"
+        },
+        {
+          "narration_key": "math-q-18494afc51ecd1546de0.beat.1",
+          "tag": "STEP 2  •  TEST ASSERTION (A): SCALE BY 2",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−π/2 ≤ sin⁻¹ x ≤ π/2   ⇒   −π ≤ 2 sin⁻¹ x ≤ π"
+            }
+          ],
+          "sub": "Multiply the true principal range of sin⁻¹ x by 2."
+        },
+        {
+          "narration_key": "math-q-18494afc51ecd1546de0.beat.2",
+          "tag": "STEP 3  •  ADD 3π/2 THROUGHOUT",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−π + "
+            },
+            {
+              "kind": "frac",
+              "num": "3π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " ≤ f(x) ≤ π + "
+            },
+            {
+              "kind": "frac",
+              "num": "3π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": "   ⇒   ["
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": ", "
+            },
+            {
+              "kind": "frac",
+              "num": "5π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": "] ✓"
+            }
+          ],
+          "sub": "Assertion (A) is TRUE and Reason (R) is FALSE ⇒ Option C ✓."
+        },
+        {
+          "narration_key": "math-q-18494afc51ecd1546de0.beat.3",
+          "tag": "⚡ EXAM TRICK  •  FALSE REASON = INSTANT OPTION C!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "In CBSE A–R options, ONLY Option C has 'Reason (R) is false'!"
+            }
+          ],
+          "sub": "Still verify (A) to stay 100% safe, but spotting R = False saves huge time!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Assertion vs Reason Audit",
+        "cards": [
+          {
+            "heading": "REASON (R) — FALSE ✕",
+            "formula": "sin⁻¹ x ∈ [−π/2, π/2], NOT [0, π]",
+            "note": "[0, π] is cos⁻¹ x!",
+            "accent": "coral"
+          },
+          {
+            "heading": "ASSERTION (A) — STEP 1",
+            "formula": "−π ≤ 2 sin⁻¹ x ≤ π",
+            "note": "Scale true range by 2",
+            "accent": "teal"
+          },
+          {
+            "heading": "ASSERTION (A) — TRUE ✓",
+            "formula": "f(x) ∈ [π/2, 5π/2]",
+            "note": "Shift by +3π/2 → Option C ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-45124948ce364f0be7ab",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 02 / 05",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-3-1-q19",
+          "year": 2023,
+          "paper_code": "65/3/1",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-3-2-q20",
+          "year": 2023,
+          "paper_code": "65/3/2",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-3-3-q19",
+          "year": 2023,
+          "paper_code": "65/3/3",
+          "question_number": 19,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-45124948ce364f0be7ab.prompt",
+        "short_math_line": "f(x) = sin⁻¹ x + 2 cos⁻¹ x",
+        "assertion": "Range of [sin⁻¹ x + 2 cos⁻¹ x] is [0, π].",
+        "reason": "Principal value branch of sin⁻¹ x has range [−π/2, π/2]."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-45124948ce364f0be7ab.reveal",
+        "headline": "Option D — Assertion (A) False, Reason (R) True",
+        "subline": "sin⁻¹ x + 2 cos⁻¹ x = π/2 + cos⁻¹ x ∈ [π/2, 3π/2] ≠ [0, π]."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-45124948ce364f0be7ab.beat.0",
+          "tag": "STEP 1  •  USE COMPLEMENTARY IDENTITY",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sin⁻¹ x + cos⁻¹ x = "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": "   (for all x ∈ [−1, 1])"
+            }
+          ],
+          "sub": "Rewrite sin⁻¹ x + 2 cos⁻¹ x = (sin⁻¹ x + cos⁻¹ x) + cos⁻¹ x."
+        },
+        {
+          "narration_key": "math-q-45124948ce364f0be7ab.beat.1",
+          "tag": "STEP 2  •  FIND EXACT RANGE OF f(x)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(x) = "
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " + cos⁻¹ x   ⇒   Range = ["
+            },
+            {
+              "kind": "frac",
+              "num": "π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": ", "
+            },
+            {
+              "kind": "frac",
+              "num": "3π",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": "] ≠ [0, π]"
+            }
+          ],
+          "sub": "Since 0 ≤ cos⁻¹ x ≤ π ⇒ Assertion (A) is FALSE ✕."
+        },
+        {
+          "narration_key": "math-q-45124948ce364f0be7ab.beat.2",
+          "tag": "STEP 3  •  CHECK REASON (R)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Principal range of sin⁻¹ x = [−π/2, π/2]   ⇒   Reason (R) is TRUE ✓"
+            }
+          ],
+          "sub": "(A) False and (R) True ⇒ Option D ✓."
+        },
+        {
+          "narration_key": "math-q-45124948ce364f0be7ab.beat.3",
+          "tag": "⚡ EXAM TRICK  •  NEVER ADD RANGES OF DEPENDENT TERMS!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Test x = −1:  sin⁻¹(−1) + 2 cos⁻¹(−1) = −π/2 + 2π = 3π/2 ∉ [0, π]!"
+            }
+          ],
+          "sub": "One plug-in x = −1 disproves Assertion (A) in 2 seconds flat!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Why Assertion (A) Fails",
+        "cards": [
+          {
+            "heading": "IDENTITY COLLAPSE",
+            "formula": "(sin⁻¹x + cos⁻¹x) + cos⁻¹x = π/2 + cos⁻¹x",
+            "note": "Single trig term left!",
+            "accent": "teal"
+          },
+          {
+            "heading": "TRUE RANGE vs CLAIMED",
+            "formula": "True: [π/2, 3π/2]  ≠  [0, π]",
+            "note": "Assertion (A) is FALSE ✕",
+            "accent": "coral"
+          },
+          {
+            "heading": "REASON (R)",
+            "formula": "Range(sin⁻¹ x) = [−π/2, π/2]",
+            "note": "TRUE ✓  ⇒  Option D ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-1c5b802c75b48fba974e",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 03 / 05",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-4-1-q19",
+          "year": 2023,
+          "paper_code": "65/4/1",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-2-q19",
+          "year": 2023,
+          "paper_code": "65/4/2",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-3-q20",
+          "year": 2023,
+          "paper_code": "65/4/3",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-1c5b802c75b48fba974e.prompt",
+        "short_math_line": "Invertibility of Trigonometric Functions",
+        "assertion": "All trigonometric functions have their inverses over their respective domains.",
+        "reason": "The inverse of tan⁻¹ x exists for some x ∈ ℝ."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-1c5b802c75b48fba974e.reveal",
+        "headline": "Option D — Assertion (A) False, Reason (R) True",
+        "subline": "Trig functions are periodic (many-one) on full domains, so domains MUST be restricted!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-1c5b802c75b48fba974e.beat.0",
+          "tag": "STEP 1  •  TEST ASSERTION (A)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sin 0 = sin π = 0   ⇒   Many-One on ℝ   ⇒   NOT Invertible!"
+            }
+          ],
+          "sub": "Every trig function is periodic over its natural domain ⇒ (A) is FALSE ✕."
+        },
+        {
+          "narration_key": "math-q-1c5b802c75b48fba974e.beat.1",
+          "tag": "STEP 2  •  TEST REASON (R)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "tan⁻¹ : ℝ → (−π/2, π/2) is bijective  ⇒  inverse tan x exists!"
+            }
+          ],
+          "sub": "In particular, the inverse exists on (−π/2, π/2) ⊂ ℝ, so 'for some x ∈ ℝ' is TRUE ✓."
+        },
+        {
+          "narration_key": "math-q-1c5b802c75b48fba974e.beat.2",
+          "tag": "STEP 3  •  COMBINE VERDICTS",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Assertion (A) = FALSE   &   Reason (R) = TRUE   ⇒   Option D ✓"
+            }
+          ],
+          "sub": "Matches official CBSE marking scheme across all 3 sets."
+        },
+        {
+          "narration_key": "math-q-1c5b802c75b48fba974e.beat.3",
+          "tag": "⚡ EXAM TRICK  •  'OVER FULL DOMAIN' = ALWAYS FALSE FOR TRIG!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Inverse trig ONLY exists after RESTRICTING domain to a principal branch!"
+            }
+          ],
+          "sub": "Spotting 'over their respective domains' (unrestricted) immediately flags (A) False!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Invertibility Concept Check",
+        "cards": [
+          {
+            "heading": "ASSERTION (A) — FALSE ✕",
+            "formula": "sin(0) = sin(π) = sin(2π) = 0",
+            "note": "Periodic ⇒ many-one on full domain",
+            "accent": "coral"
+          },
+          {
+            "heading": "FIX FOR INVERTIBILITY",
+            "formula": "Restrict domain to principal branch",
+            "note": "Makes trig function bijective",
+            "accent": "teal"
+          },
+          {
+            "heading": "REASON (R) — TRUE ✓",
+            "formula": "Inverse of tan⁻¹ exists on (−π/2, π/2) ⊂ ℝ",
+            "note": "(A) False, (R) True → Option D ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-1182faf26869c426f51b",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 04 / 05",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-5-1-q19",
+          "year": 2024,
+          "paper_code": "65/5/1",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-2-q20",
+          "year": 2024,
+          "paper_code": "65/5/2",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-3-q19",
+          "year": 2024,
+          "paper_code": "65/5/3",
+          "question_number": 19,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-1182faf26869c426f51b.prompt",
+        "short_math_line": "y = cos⁻¹(x) :  Domain & Principal Range",
+        "assertion": "Domain of y = cos⁻¹(x) is [−1, 1].",
+        "reason": "The range of the principal value branch of y = cos⁻¹(x) is [0, π] − {π/2}."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-1182faf26869c426f51b.reveal",
+        "headline": "Option C — Assertion (A) True, Reason (R) False",
+        "subline": "cos⁻¹(0) = π/2 IS valid! [0, π] − {π/2} is the range of sec⁻¹ x, NOT cos⁻¹ x."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-1182faf26869c426f51b.beat.0",
+          "tag": "STEP 1  •  TEST ASSERTION (A)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Since −1 ≤ cos y ≤ 1   ⇒   Domain(cos⁻¹ x) = [−1, 1]   ✓"
+            }
+          ],
+          "sub": "Assertion (A) is 100% TRUE."
+        },
+        {
+          "narration_key": "math-q-1182faf26869c426f51b.beat.1",
+          "tag": "STEP 2  •  TEST REASON (R)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cos⁻¹(0) = π/2  ⇒  π/2 IS in Range(cos⁻¹ x) = [0, π]"
+            }
+          ],
+          "sub": "Reason (R) wrongly removes {π/2} ⇒ Reason (R) is FALSE ✕."
+        },
+        {
+          "narration_key": "math-q-1182faf26869c426f51b.beat.2",
+          "tag": "STEP 3  •  SPOT THE SWAPPED FUNCTION",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "[0, π] − {π/2} is Range(sec⁻¹ x),  NOT Range(cos⁻¹ x)!"
+            }
+          ],
+          "sub": "(A) True, (R) False ⇒ Option C ✓."
+        },
+        {
+          "narration_key": "math-q-1182faf26869c426f51b.beat.3",
+          "tag": "⚡ EXAM TRAP  •  ONLY sec⁻¹ & cosec⁻¹ REMOVE A POINT!",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "cos⁻¹ → [0, π] (full)   |   sec⁻¹ → [0, π] − {π/2} (hole at π/2)"
+            }
+          ],
+          "sub": "sin⁻¹ & cos⁻¹ NEVER have a hole in their range!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "cos⁻¹ x vs sec⁻¹ x Range Comparison",
+        "cards": [
+          {
+            "heading": "ASSERTION (A) — TRUE ✓",
+            "formula": "Dom(cos⁻¹ x) = [−1, 1]",
+            "note": "Exact NCERT domain",
+            "accent": "emerald"
+          },
+          {
+            "heading": "REASON (R) — FALSE ✕",
+            "formula": "Range(cos⁻¹ x) = [0, π]",
+            "note": "Includes π/2 since cos⁻¹(0) = π/2!",
+            "accent": "coral"
+          },
+          {
+            "heading": "WHO DROPS {π/2}?",
+            "formula": "Range(sec⁻¹ x) = [0, π] − {π/2}",
+            "note": "(A) True, (R) False → Option C ✓",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-7aaaf4d79813dd9fc664",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 05 / 05",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-7-1-q20",
+          "year": 2025,
+          "paper_code": "65/7/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-7-2-q20",
+          "year": 2025,
+          "paper_code": "65/7/2",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-7-3-q20",
+          "year": 2025,
+          "paper_code": "65/7/3",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-7aaaf4d79813dd9fc664.prompt",
+        "short_math_line": "sec⁻¹(√3 / 2)  vs  Domain of sec⁻¹ x",
+        "assertion": "Set of values of sec⁻¹(√3/2) is a null set.",
+        "reason": "sec⁻¹ x is defined for x ∈ ℝ − (−1, 1)."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-7aaaf4d79813dd9fc664.reveal",
+        "headline": "Option A — Both True, (R) Correctly Explains (A)",
+        "subline": "√3/2 ≈ 0.866 ∈ (−1, 1), which lies OUTSIDE the domain ℝ − (−1, 1) of sec⁻¹ x!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-7aaaf4d79813dd9fc664.beat.0",
+          "tag": "STEP 1  •  VERIFY REASON (R)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "|sec θ| ≥ 1   ⇒   Domain(sec⁻¹ x) = ℝ − (−1, 1)   ✓"
+            }
+          ],
+          "sub": "Reason (R) is TRUE: sec⁻¹ x requires x ≤ −1 or x ≥ 1."
+        },
+        {
+          "narration_key": "math-q-7aaaf4d79813dd9fc664.beat.1",
+          "tag": "STEP 2  •  CHECK SIZE OF √3 / 2",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "frac",
+              "num": "√3",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " ≈ 0.866 < 1   ⇒   "
+            },
+            {
+              "kind": "frac",
+              "num": "√3",
+              "den": "2"
+            },
+            {
+              "kind": "math",
+              "text": " ∈ (−1, 1)  (FORBIDDEN GAP!)"
+            }
+          ],
+          "sub": "No real angle θ satisfies sec θ = √3/2 < 1!"
+        },
+        {
+          "narration_key": "math-q-7aaaf4d79813dd9fc664.beat.2",
+          "tag": "STEP 3  •  LINK (R) → (A)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "√3/2 ∉ Domain(sec⁻¹)  ⇒  Values = ϕ (null set)  ⇒  Option A ✓"
+            }
+          ],
+          "sub": "Reason (R) is the exact mathematical cause of Assertion (A)!"
+        },
+        {
+          "narration_key": "math-q-7aaaf4d79813dd9fc664.beat.3",
+          "tag": "⚡ EXAM TRAP  •  DON'T CONFUSE √3/2 WITH 2/√3!",
+          "accent": "coral",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "sec(π/6) = 2/√3 > 1  (valid!)   ≠   √3/2 < 1  (undefined!)"
+            }
+          ],
+          "sub": "Students confuse cos(π/6) = √3/2 with sec(π/6) = 2/√3 and think (A) is false!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Why sec⁻¹(√3/2) Has No Real Value",
+        "cards": [
+          {
+            "heading": "REASON (R) — TRUE ✓",
+            "formula": "Dom(sec⁻¹ x) = (−∞, −1] ∪ [1, ∞)",
+            "note": "Forbidden gap: (−1, 1)",
+            "accent": "teal"
+          },
+          {
+            "heading": "TEST INPUT √3/2",
+            "formula": "√3/2 ≈ 0.866 ∈ (−1, 1)",
+            "note": "Outside domain! (cos π/6, NOT sec π/6)",
+            "accent": "coral"
+          },
+          {
+            "heading": "CAUSE → EFFECT",
+            "formula": "Undefined ⇒ Value Set = ϕ",
+            "note": "(R) explains (A) → Option A ✓",
+            "accent": "emerald"
+          }
+        ]
+      }
+    }
+  ],
+  "outro": {
+    "clip_id": "outro",
+    "narration_key": "outro",
+    "badge": "CHAPTER 02  •  PART 1 COMPLETE",
+    "title": "All 31 Board 1-Mark PYQs Mastered!",
+    "summary": [
+      "S-family (sin⁻¹, tan⁻¹, cosec⁻¹) ⊂ [−π/2, π/2]  |  C-family (cos⁻¹, cot⁻¹, sec⁻¹) ⊂ [0, π]",
+      "Negative inputs: S-family pulls minus out (−f(x)); C-family subtracts from π (π − f(x))",
+      "Domains: sin⁻¹/cos⁻¹ use [−1, 1]; tan⁻¹/cot⁻¹ use ℝ; sec⁻¹/cosec⁻¹ use ℝ − (−1, 1)",
+      "Graphs: check domain, rising vs decreasing ('co-' falls!), and asymptotes (y = ±π/2, π, 0)"
+    ]
+  }
+}

@@ -1,0 +1,4088 @@
+{
+  "schema_version": "1.1.0",
+  "subject": "Physics",
+  "paper_id": "2022-55-3-1",
+  "year": 2022,
+  "paper_code": "55/3/1",
+  "maximum_marks": 35,
+  "expected_question_count": 12,
+  "source_ids": [
+    "2022-55-3-1-questions",
+    "2022-55-3-1-answers"
+  ],
+  "sanity_issues": [],
+  "questions": [
+    {
+      "id": "phys-2022-55-3-1-q01",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 1,
+      "section": "A",
+      "marks": 2,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch14",
+        "chapter_ids": [
+          "ch14"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch14",
+            "score": 6,
+            "matches": [
+              {
+                "term": "semiconductor",
+                "in": "question"
+              },
+              {
+                "term": "doping",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch03",
+            "score": 1,
+            "matches": [
+              {
+                "term": "conductivity",
+                "in": "answer"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "1. What is meant by doping of an intrinsic semiconductor ? Name the two types\nof atoms used for doping of Ge/Si. 2",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              151.12,
+              583.32,
+              208.19
+            ],
+            "extraction": "ocr",
+            "text": "1. What is meant by doping of an intrinsic semiconductor ? Name the two types\nof atoms used for doping of Ge/Si. 2",
+            "image": {
+              "path": "assets/0f/0fd820e6a93fbb038f3caf1e6e473278f2066a855f99bb99708dea9db0280782.webp",
+              "sha256": "0fd820e6a93fbb038f3caf1e6e473278f2066a855f99bb99708dea9db0280782",
+              "width": 1143,
+              "height": 115,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "1.\nMeaning of doping 1\nTwo types of atom 1\nDoping is the process of adding some external impurity atoms in an 1\nintrinsic semiconductor to increase its conductivity.\n½+½\nDopant atoms may be pentavalent or trivalent.\n2",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 3,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              191.97,
+              583.44,
+              311.25
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "1.\nMeaning of doping 1\nTwo types of atom 1\nDoping is the process of adding some external impurity atoms in an 1\nintrinsic semiconductor to increase its conductivity.\n½+½\nDopant atoms may be pentavalent or trivalent.\n2",
+            "image": {
+              "path": "assets/c2/c23230ba6332d9b0f332aead658fcf93acbc1346c5ccf7cba9b28bfe6588fafc.webp",
+              "sha256": "c23230ba6332d9b0f332aead658fcf93acbc1346c5ccf7cba9b28bfe6588fafc",
+              "width": 1143,
+              "height": 240,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Meaning of doping",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "Two types of atom",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "Doping is the process of adding some external impurity atoms in an",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "intrinsic semiconductor to increase its conductivity.",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "½+½",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "Dopant atoms may be pentavalent or trivalent.",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "2",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": []
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q02",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 2,
+      "section": "A",
+      "marks": 2,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch11",
+        "chapter_ids": [
+          "ch11",
+          "ch13"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch11",
+            "score": 7,
+            "matches": [
+              {
+                "term": "work function",
+                "in": "answer"
+              },
+              {
+                "term": "threshold frequency",
+                "in": "question"
+              },
+              {
+                "term": "photoelectric",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch13",
+            "score": 6,
+            "matches": [
+              {
+                "term": "isotope",
+                "in": "question"
+              },
+              {
+                "term": "nucle",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "2. (a) Q)_ Distinguish between isotopes and isobars. 2\n(i) Two nuclei have different mass numbers A, and A). Are these nuclei\nnecessarily the isotopes of the same element ? Explain.\nOR\n(b) (i) Name the factors on which photoelectric emission from a surface\ndepends.\nGi) Define the term ‘threshold frequency’ for a photosensitive material.",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              200.19,
+              583.32,
+              343.28
+            ],
+            "extraction": "ocr",
+            "text": "2. (a) Q)_ Distinguish between isotopes and isobars. 2\n(i) Two nuclei have different mass numbers A, and A). Are these nuclei\nnecessarily the isotopes of the same element ? Explain.\nOR\n(b) (i) Name the factors on which photoelectric emission from a surface\ndepends.\nGi) Define the term ‘threshold frequency’ for a photosensitive material.",
+            "image": {
+              "path": "assets/1b/1b5442f32a37bc88017e273ce18d03bbe4f76be7c12962cfd6884ce67e4f01f0.webp",
+              "sha256": "1b5442f32a37bc88017e273ce18d03bbe4f76be7c12962cfd6884ce67e4f01f0",
+              "width": 1143,
+              "height": 287,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "2. a)\nDistinction between isotopes and isobars 1\nExplanation 1\n(i) Isotopes – These are the atoms having same atomic number (Z) but ½\ndifferent atomic mass(A).\nIsobars – The atoms of different element having same atomic masses. ½\n½\n(ii) No\nthe mass number of a nucleus is the sum of number of proton(Z)   and\n2\nnumber of neutrons (N) /  A  Z  N / Two nuclei with different mass ½\nnumbers A1 and  A2 , may have , have different Z .\nOR\nb)\nTwo factors 1\nDefinition of threshold frequency 1\n(i)   Factors\n½\n(a) Frequency of incident radiation\n½\n(b) Work function of the surface\n2\n1\n(ii) The minimum frequency of the incident radiation below which\nphotoelectric emission does not take place.",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 3,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              303.25,
+              583.44,
+              659.16
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "2. a)\nDistinction between isotopes and isobars 1\nExplanation 1\n(i) Isotopes – These are the atoms having same atomic number (Z) but ½\ndifferent atomic mass(A).\nIsobars – The atoms of different element having same atomic masses. ½\n½\n(ii) No\nthe mass number of a nucleus is the sum of number of proton(Z)   and\n2\nnumber of neutrons (N) /  A  Z  N / Two nuclei with different mass ½\nnumbers A1 and  A2 , may have , have different Z .\nOR\nb)\nTwo factors 1\nDefinition of threshold frequency 1\n(i)   Factors\n½\n(a) Frequency of incident radiation\n½\n(b) Work function of the surface\n2\n1\n(ii) The minimum frequency of the incident radiation below which\nphotoelectric emission does not take place.",
+            "image": {
+              "path": "assets/08/08e86a6670230870cc9e3ac35b775761ccdd671bd472b7999c50b9ea51202ee5.webp",
+              "sha256": "08e86a6670230870cc9e3ac35b775761ccdd671bd472b7999c50b9ea51202ee5",
+              "width": 1143,
+              "height": 713,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "a)",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "Distinction between isotopes and isobars",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "Explanation",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "(i) Isotopes – These are the atoms having same atomic number (Z) but",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "different atomic mass(A).",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "Isobars – The atoms of different element having same atomic masses.",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "(ii) No",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "the mass number of a nucleus is the sum of number of proton(Z)   and",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "number of neutrons (N) /  A",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "Z",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "N",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "/ Two nuclei with different mass",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "numbers A1 and  A2 , may have , have different Z .",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "OR",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "b)",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "Two factors",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "Definition of threshold frequency",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "(i)   Factors",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "(a) Frequency of incident radiation",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "(b) Work function of the surface",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "(ii) The minimum frequency of the incident radiation below which",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "photoelectric emission does not take place.",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              454.0,
+              538.96,
+              467.14
+            ]
+          },
+          {
+            "raw_text": "2",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              614.27,
+              538.96,
+              627.41
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q03",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 3,
+      "section": "A",
+      "marks": 2,
+      "mark_category": "2_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "very_short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch14",
+        "chapter_ids": [
+          "ch14"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch14",
+            "score": 4,
+            "matches": [
+              {
+                "term": "junction",
+                "in": "question"
+              },
+              {
+                "term": "holes",
+                "in": "answer"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "3. Explain the formation of the barrier potential in a p-n junction. 2\nSECTION-B",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              335.28,
+              583.32,
+              413.28
+            ],
+            "extraction": "ocr",
+            "text": "3. Explain the formation of the barrier potential in a p-n junction. 2\nSECTION-B",
+            "image": {
+              "path": "assets/bd/bdf1fe45d5ea3f3cdb1d32b6d8e71c5302cedef4fffa1dee123cea5c2d2093c0.webp",
+              "sha256": "bdf1fe45d5ea3f3cdb1d32b6d8e71c5302cedef4fffa1dee123cea5c2d2093c0",
+              "width": 1143,
+              "height": 157,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "3. Explanation of movement of charge carriers / diffusion 1\nFormation of the barrier potential 1\nThe diffusion of electrons from n-region to p-region and that of the holes from\np-region to n-region creates positive charge on the n-side and negative charge\n1\non the p-side  which causes a difference of potential across the junction.\nThis  potential, setup across the junction tends to prevent the movement of\n1 2\nelectrons from the n-region to p-region .This is called barrier potential.\nSECTION—B",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 3,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              651.16,
+              583.44,
+              778.1
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "3. Explanation of movement of charge carriers / diffusion 1\nFormation of the barrier potential 1\nThe diffusion of electrons from n-region to p-region and that of the holes from\np-region to n-region creates positive charge on the n-side and negative charge\n1\non the p-side  which causes a difference of potential across the junction.\nThis  potential, setup across the junction tends to prevent the movement of\n1 2\nelectrons from the n-region to p-region .This is called barrier potential.",
+            "image": {
+              "path": "assets/1a/1a1c3bd8e17e67cbda0caac8569d4247a76ba8aac9e6652980194304e68989f8.webp",
+              "sha256": "1a1c3bd8e17e67cbda0caac8569d4247a76ba8aac9e6652980194304e68989f8",
+              "width": 1143,
+              "height": 255,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 4,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.44,
+              62.37
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "SECTION—B",
+            "image": {
+              "path": "assets/0b/0b5aba28b467c2d9f05715d88e7c4b610d176304041cb19d2e3eae48683bb0f1.webp",
+              "sha256": "0b5aba28b467c2d9f05715d88e7c4b610d176304041cb19d2e3eae48683bb0f1",
+              "width": 1143,
+              "height": 105,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Explanation of movement of charge carriers / diffusion",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "Formation of the barrier potential",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "The diffusion of electrons from n-region to p-region and that of the holes from",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "p-region to n-region creates positive charge on the n-side and negative charge",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "on the p-side  which causes a difference of potential across the junction.",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "This  potential, setup across the junction tends to prevent the movement of",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "electrons from the n-region to p-region .This is called barrier potential.",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "SECTION—B",
+            "source_segment": 1
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": []
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q04",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 4,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch12",
+        "chapter_ids": [
+          "ch12"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch12",
+            "score": 6,
+            "matches": [
+              {
+                "term": "bohr",
+                "in": "question"
+              },
+              {
+                "term": "hydrogen atom",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch13",
+            "score": 1,
+            "matches": [
+              {
+                "term": "nucle",
+                "in": "answer"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "4. State Bohr’s postulate to explain stable orbits in a hydrogen atom. Prove that\nthe speed with which the electron revolves in n*® orbit is proportional to\n(1/n). 3",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              405.28,
+              583.32,
+              477.06
+            ],
+            "extraction": "ocr",
+            "text": "4. State Bohr’s postulate to explain stable orbits in a hydrogen atom. Prove that\nthe speed with which the electron revolves in n*® orbit is proportional to\n(1/n). 3",
+            "image": {
+              "path": "assets/44/44ef7a9b08c5bdee8b70dfd984d344ed41458f1348ec4981c3f8e042261b5128.webp",
+              "sha256": "44ef7a9b08c5bdee8b70dfd984d344ed41458f1348ec4981c3f8e042261b5128",
+              "width": 1143,
+              "height": 145,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "4.\nStatement of Bohr’s 2nd postulate 1\nDerivation of speed 2\n(i) An electron can revolve around the nucleus in an orbit in which its angular\n1\nmomentum is an integral multiple of .\n(ii) Proof\n2 2\nmv 1 e\n\n 2 ½\nr 4 r\n0\nnh\nmvr  ½\n2 \nEliminating r we get\n2\ne 1 ½\nv  \n2  h n\n0\n1\n 3\nv\n½\nn",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 4,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              54.37,
+              583.44,
+              345.81
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "4.\nStatement of Bohr’s 2nd postulate 1\nDerivation of speed 2\n(i) An electron can revolve around the nucleus in an orbit in which its angular\n1\nmomentum is an integral multiple of .\n(ii) Proof\n2 2\nmv 1 e\n\n 2 ½\nr 4 r\n0\nnh\nmvr  ½\n2 \nEliminating r we get\n2\ne 1 ½\nv  \n2  h n\n0\n1\n 3\nv\n½\nn",
+            "image": {
+              "path": "assets/1e/1ef5da49696f87b91e27b3eaf4f7cc33e6aad16aa38aa3d7537fd9d8620d3580.webp",
+              "sha256": "1ef5da49696f87b91e27b3eaf4f7cc33e6aad16aa38aa3d7537fd9d8620d3580",
+              "width": 1143,
+              "height": 584,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Statement of Bohr’s 2nd postulate",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "Derivation of speed",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "(i) An electron can revolve around the nucleus in an orbit in which its angular",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "momentum is an integral multiple of",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": ".",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "(ii) Proof",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "mv",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "e",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "r",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "4",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "r",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "nh",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "mvr ",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "Eliminating r we get",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "e",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "v",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 36,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 37,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 38,
+            "text": "h n",
+            "source_segment": 0
+          },
+          {
+            "order": 39,
+            "text": "0",
+            "source_segment": 0
+          },
+          {
+            "order": 40,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 41,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 42,
+            "text": "v",
+            "source_segment": 0
+          },
+          {
+            "order": 43,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 44,
+            "text": "n",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              311.75,
+              538.96,
+              324.89
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q05",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 5,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch14",
+        "chapter_ids": [
+          "ch14"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch14",
+            "score": 3,
+            "matches": [
+              {
+                "term": "junction",
+                "in": "answer"
+              },
+              {
+                "term": "depletion",
+                "in": "answer"
+              },
+              {
+                "term": "holes",
+                "in": "answer"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch01",
+            "score": 1,
+            "matches": [
+              {
+                "term": "electric field",
+                "in": "answer"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "5. Briefly explain how emf is generated in a solar cell. Draw its I-V\ncharacteristics. 3",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              469.06,
+              583.32,
+              525.8
+            ],
+            "extraction": "ocr",
+            "text": "5. Briefly explain how emf is generated in a solar cell. Draw its I-V\ncharacteristics. 3",
+            "image": {
+              "path": "assets/f1/f1e80ce518446fedb3561afab456d3f52eb9a099ee5fe973d7e443a978296980.webp",
+              "sha256": "f1e80ce518446fedb3561afab456d3f52eb9a099ee5fe973d7e443a978296980",
+              "width": 1143,
+              "height": 114,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "5.\nGeneration of emf 2\nI - V characteristics 1\nThree processes due to which emf is generated in a solar cell are .\n(i) Generation of electron-hole pairs due to light incident close to the ½\njunction.\n(ii) Separation of electrons and holes due to electric field of the depletion ½\nregion. Electrons swept to n-side and holes to p-side.\n(iii) The electrons reaching the n-side are collected by the front contact and ½\nthe holes reaching the p-side are collected by the back contact.\n Thus p-side becomes positive and n-side becomes negative giving ½\nrise to photovoltage.\n\ni\nFoe Open circuit voltage\n1\n[Ir\nLge\nshort circuit current —\n3",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 4,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              337.81,
+              583.44,
+              675.0
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "5.\nGeneration of emf 2\nI - V characteristics 1\nThree processes due to which emf is generated in a solar cell are .\n(i) Generation of electron-hole pairs due to light incident close to the ½\njunction.\n(ii) Separation of electrons and holes due to electric field of the depletion ½\nregion. Electrons swept to n-side and holes to p-side.\n(iii) The electrons reaching the n-side are collected by the front contact and ½\nthe holes reaching the p-side are collected by the back contact.\n Thus p-side becomes positive and n-side becomes negative giving ½\nrise to photovoltage.\n\ni\nFoe Open circuit voltage\n1\n[Ir\nLge\nshort circuit current —\n3",
+            "image": {
+              "path": "assets/c6/c6750402542a10f49fc0e84ab7079ae05e65160b82c4ddcf58342055b6775656.webp",
+              "sha256": "c6750402542a10f49fc0e84ab7079ae05e65160b82c4ddcf58342055b6775656",
+              "width": 1143,
+              "height": 675,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Generation of emf",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "I - V characteristics",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "Three processes due to which emf is generated in a solar cell are .",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "(i)",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "Generation of electron-hole pairs due to light incident close to the",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "junction.",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "(ii)",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "Separation of electrons and holes due to electric field of the depletion",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "region. Electrons swept to n-side and holes to p-side.",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "(iii) The electrons reaching the n-side are collected by the front contact and",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "the holes reaching the p-side are collected by the back contact.",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": " Thus p-side becomes positive and n-side becomes negative giving",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "rise to photovoltage.",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "i",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "Foe",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "Open circuit voltage",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "[Ir",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "Lge",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "—",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "short circuit current",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              613.19,
+              538.96,
+              626.33
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q06",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 6,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch12",
+        "chapter_ids": [
+          "ch12"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch12",
+            "score": 3,
+            "matches": [
+              {
+                "term": "closest approach",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "6. A narrow beam of protons, each having 4.1 MeV energy is approaching a\nsheet of lead (Z = 82). Calculate :\nGj) the speed of a proton in the beam, and\nGi) the distance of its closest approach 3",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              517.8,
+              583.32,
+              609.54
+            ],
+            "extraction": "ocr",
+            "text": "6. A narrow beam of protons, each having 4.1 MeV energy is approaching a\nsheet of lead (Z = 82). Calculate :\nGj) the speed of a proton in the beam, and\nGi) the distance of its closest approach 3",
+            "image": {
+              "path": "assets/ec/ec035f7ea12c778cc7a3e8f7f199e5054a87107e7ca79853b1b2211a76665675.webp",
+              "sha256": "ec035f7ea12c778cc7a3e8f7f199e5054a87107e7ca79853b1b2211a76665675",
+              "width": 1143,
+              "height": 185,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "6.\n(i) Calculation of speed 1 ½\n(ii) Calculation of the distance of closest approach 1 ½\n1 \n2   13\n(i) 2 mv 4 1 1 6 10 J ½\n 13\n2  4 1 1.6 10  \nv \n½\n 27\n1 673 10  \n  7\n2 8 10 m/s ½\n2\nZ e\n(ii) d \n½\n4  E\n0 k\n9  19  19 ½\n9 10   82 1 6 10   1 6 10\n\n 13\n4 1 1 6 10 \n½\n= 2.88 X 10-14 m\n3",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 4,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              667.0,
+              583.44,
+              778.1
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "6.\n(i) Calculation of speed 1 ½\n(ii) Calculation of the distance of closest approach 1 ½",
+            "image": {
+              "path": "assets/6c/6cefae7de688362086d8ca8d5f23dc8b16c6238225ad1c67de3702f1aa392888.webp",
+              "sha256": "6cefae7de688362086d8ca8d5f23dc8b16c6238225ad1c67de3702f1aa392888",
+              "width": 1143,
+              "height": 223,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 5,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.44,
+              280.63
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "1 \n2   13\n(i) 2 mv 4 1 1 6 10 J ½\n 13\n2  4 1 1.6 10  \nv \n½\n 27\n1 673 10  \n  7\n2 8 10 m/s ½\n2\nZ e\n(ii) d \n½\n4  E\n0 k\n9  19  19 ½\n9 10   82 1 6 10   1 6 10\n\n 13\n4 1 1 6 10 \n½\n= 2.88 X 10-14 m\n3",
+            "image": {
+              "path": "assets/93/9380a22c7f35fdb4fe15c2e5b4a4788b5c34c30a10f911d9c47994bc830c7948.webp",
+              "sha256": "9380a22c7f35fdb4fe15c2e5b4a4788b5c34c30a10f911d9c47994bc830c7948",
+              "width": 1143,
+              "height": 542,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "(i) Calculation of speed",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "1 ½",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "(ii) Calculation of the distance of closest approach 1 ½",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "1",
+            "source_segment": 1
+          },
+          {
+            "order": 5,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 6,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 7,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 8,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 9,
+            "text": "13",
+            "source_segment": 1
+          },
+          {
+            "order": 10,
+            "text": "(i)",
+            "source_segment": 1
+          },
+          {
+            "order": 11,
+            "text": "2 mv",
+            "source_segment": 1
+          },
+          {
+            "order": 12,
+            "text": "4 1 1 6 10",
+            "source_segment": 1
+          },
+          {
+            "order": 13,
+            "text": "J",
+            "source_segment": 1
+          },
+          {
+            "order": 14,
+            "text": "½",
+            "source_segment": 1
+          },
+          {
+            "order": 15,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 16,
+            "text": "13",
+            "source_segment": 1
+          },
+          {
+            "order": 17,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 18,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 19,
+            "text": "4 1 1.6 10",
+            "source_segment": 1
+          },
+          {
+            "order": 20,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 21,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 22,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 23,
+            "text": "v",
+            "source_segment": 1
+          },
+          {
+            "order": 24,
+            "text": "½",
+            "source_segment": 1
+          },
+          {
+            "order": 25,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 26,
+            "text": "27",
+            "source_segment": 1
+          },
+          {
+            "order": 27,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 28,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 29,
+            "text": "1 673 10",
+            "source_segment": 1
+          },
+          {
+            "order": 30,
+            "text": "7",
+            "source_segment": 1
+          },
+          {
+            "order": 31,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 32,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 33,
+            "text": "½",
+            "source_segment": 1
+          },
+          {
+            "order": 34,
+            "text": "2 8 10",
+            "source_segment": 1
+          },
+          {
+            "order": 35,
+            "text": "m/s",
+            "source_segment": 1
+          },
+          {
+            "order": 36,
+            "text": "2",
+            "source_segment": 1
+          },
+          {
+            "order": 37,
+            "text": "Z e",
+            "source_segment": 1
+          },
+          {
+            "order": 38,
+            "text": "(ii)",
+            "source_segment": 1
+          },
+          {
+            "order": 39,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 40,
+            "text": "d",
+            "source_segment": 1
+          },
+          {
+            "order": 41,
+            "text": "½",
+            "source_segment": 1
+          },
+          {
+            "order": 42,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 43,
+            "text": "4",
+            "source_segment": 1
+          },
+          {
+            "order": 44,
+            "text": "E",
+            "source_segment": 1
+          },
+          {
+            "order": 45,
+            "text": "0",
+            "source_segment": 1
+          },
+          {
+            "order": 46,
+            "text": "k",
+            "source_segment": 1
+          },
+          {
+            "order": 47,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 48,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 49,
+            "text": "9",
+            "source_segment": 1
+          },
+          {
+            "order": 50,
+            "text": "19",
+            "source_segment": 1
+          },
+          {
+            "order": 51,
+            "text": "19",
+            "source_segment": 1
+          },
+          {
+            "order": 52,
+            "text": "½",
+            "source_segment": 1
+          },
+          {
+            "order": 53,
+            "text": "9 10",
+            "source_segment": 1
+          },
+          {
+            "order": 54,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 55,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 56,
+            "text": "82 1 6 10",
+            "source_segment": 1
+          },
+          {
+            "order": 57,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 58,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 59,
+            "text": "1 6 10",
+            "source_segment": 1
+          },
+          {
+            "order": 60,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 61,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 62,
+            "text": "13",
+            "source_segment": 1
+          },
+          {
+            "order": 63,
+            "text": "4 1 1 6 10",
+            "source_segment": 1
+          },
+          {
+            "order": 64,
+            "text": "",
+            "source_segment": 1
+          },
+          {
+            "order": 65,
+            "text": "½",
+            "source_segment": 1
+          },
+          {
+            "order": 66,
+            "text": "= 2.88 X 10-14 m",
+            "source_segment": 1
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 1,
+            "bbox_pdf_points": [
+              529.87,
+              250.53,
+              538.96,
+              263.67
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q07",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 7,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch10",
+        "chapter_ids": [
+          "ch10"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch10",
+            "score": 3,
+            "matches": [
+              {
+                "term": "diffraction",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "7. In a diffraction pattern due to a single slit, how will the angular width of\ncentral maximum change, if\nG) Orange light is used in place of green light,\n(ii) the screen is moved closer to the slit,\n(iii) the slit width is decreased ?\nJustify your answer in each case. 3\na\nret\n|",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 5,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              601.54,
+              583.32,
+              710.75
+            ],
+            "extraction": "ocr",
+            "text": "7. In a diffraction pattern due to a single slit, how will the angular width of\ncentral maximum change, if\nG) Orange light is used in place of green light,\n(ii) the screen is moved closer to the slit,\n(iii) the slit width is decreased ?\nJustify your answer in each case. 3",
+            "image": {
+              "path": "assets/8c/8c0d686567c3a6a4b76dbd8c6ea010944d2695d25bc595856d7afc5ed7358daf.webp",
+              "sha256": "8c0d686567c3a6a4b76dbd8c6ea010944d2695d25bc595856d7afc5ed7358daf",
+              "width": 1143,
+              "height": 219,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              124.12
+            ],
+            "extraction": "ocr",
+            "text": "a\nret\n|",
+            "image": {
+              "path": "assets/e6/e699738db6f7cf30c046ed88e3036c951b1d66dd22a826fe666f803028ad8e90.webp",
+              "sha256": "e699738db6f7cf30c046ed88e3036c951b1d66dd22a826fe666f803028ad8e90",
+              "width": 1143,
+              "height": 229,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "7.\nEffect on angular width of central maximum in the three cases 1 ½\nJustification for the three cases 1 ½\n2 \nIn diffraction pattern the angular width of central maximum  where a is\na\nthe slit width and λ is the wavelength.\n½\n(i) Increases\n2 \n½\nAs  and  λorange >  λ green\na\n(ii) No change / no effect\n½\nAs  does not depend upon the distance of the screen from the slit(D)\n½\n(iii) Increases\n½\nAs  is inversely proportional to the slit width(a).\n½\n2 \n( Note :- Give ½ mark , if only the formula  is given.)\na 3\n",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 5,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              272.63,
+              583.44,
+              778.1
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "7.\nEffect on angular width of central maximum in the three cases 1 ½\nJustification for the three cases 1 ½\n2 \nIn diffraction pattern the angular width of central maximum  where a is\na\nthe slit width and λ is the wavelength.\n½\n(i) Increases\n2 \n½\nAs  and  λorange >  λ green\na\n(ii) No change / no effect\n½\nAs  does not depend upon the distance of the screen from the slit(D)\n½\n(iii) Increases\n½\nAs  is inversely proportional to the slit width(a).\n½\n2 \n( Note :- Give ½ mark , if only the formula  is given.)\na 3",
+            "image": {
+              "path": "assets/14/14b3db862b4fa500dbbefeb2812bd9af8021415a5d359508b50a1c4636f3e0a3.webp",
+              "sha256": "14b3db862b4fa500dbbefeb2812bd9af8021415a5d359508b50a1c4636f3e0a3",
+              "width": 1143,
+              "height": 1012,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 6,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.44,
+              41.05
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "",
+            "image": {
+              "path": "assets/bc/bce8574fbcf944cbefba916a87f70bb72b42734994e08adc723029220327486b.webp",
+              "sha256": "bce8574fbcf944cbefba916a87f70bb72b42734994e08adc723029220327486b",
+              "width": 1143,
+              "height": 63,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "Effect on angular width of central maximum in the three cases",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "1 ½",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "Justification for the three cases",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "1 ½",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "In diffraction pattern the angular width of central maximum",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "where a is",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "a",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "the slit width and λ is the wavelength.",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "(i) Increases",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "As",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "and  λorange >  λ green",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "a",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "(ii) No change / no effect",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "As  does not depend upon the distance of the screen from the slit(D)",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "(iii) Increases",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "As  is inversely proportional to the slit width(a).",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "( Note :- Give ½ mark , if only the formula",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "is given.)",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "a",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": []
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q08",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 8,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch09",
+        "chapter_ids": [
+          "ch09"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch09",
+            "score": 12,
+            "matches": [
+              {
+                "term": "total internal reflection",
+                "in": "question"
+              },
+              {
+                "term": "prism",
+                "in": "question"
+              },
+              {
+                "term": "critical angle",
+                "in": "question"
+              },
+              {
+                "term": "lens",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "8. (a) Write two necessary conditions for total internal reflection.\n(b) Two prisms ABC and DBC are arranged as shown in figure.\n‘NS\n609\nV\nD\nThe critical angles for the two prisms with respect to air are 41.1° and 45°\nrespectively. Trace the path of the ray through the combination. 3\nOR\n(a) An object is placed in front of a converging lens. Obtain the conditions\nunder which the magnification produced by the lens is (i) negative and\n(ii) positive.\n(b) A point object is placed at O in front of a glass sphere as shown in figure.\nO\ne-------\nk— 3r\nShow the formation of image by the sphere.",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              116.12,
+              583.32,
+              522.2
+            ],
+            "extraction": "ocr",
+            "text": "8. (a) Write two necessary conditions for total internal reflection.\n(b) Two prisms ABC and DBC are arranged as shown in figure.\n‘NS\n609\nV\nD\nThe critical angles for the two prisms with respect to air are 41.1° and 45°\nrespectively. Trace the path of the ray through the combination. 3\nOR\n(a) An object is placed in front of a converging lens. Obtain the conditions\nunder which the magnification produced by the lens is (i) negative and\n(ii) positive.\n(b) A point object is placed at O in front of a glass sphere as shown in figure.\nO\ne-------\nk— 3r\nShow the formation of image by the sphere.",
+            "image": {
+              "path": "assets/f8/f80766565f4bdfba4f6bc68afec81f00a461fb8b158c5044bd2bb5a741c88508.webp",
+              "sha256": "f80766565f4bdfba4f6bc68afec81f00a461fb8b158c5044bd2bb5a741c88508",
+              "width": 1143,
+              "height": 813,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "8 a)\n(a) Two necessary conditions 2\n(b) Tracing the path of the ray 1\na) Two conditions\n(i) The light must travel from an optically denser medium to a rarer medium. 1\n(ii) Angle of incidence should be greater than the critical angle. 1\now\n1\n4 be wor\n(b)\nSie\n+” Ne\n3\n(/\nOR\nb)\n(a) Obtaining conditions for two cases 2\n(b) Formation of image 1\nh  v\n(a) Two conditions m  \nh u ½ + ½\n(i) For real images / when object is placed beyond F, As u is negative\nand v is  positive..\n(ii) for virtual image / when object is kept between F and the optical\n½ + ½\ncentre of the lens. As u and v both are negative.\nee —€, 1\n3\n",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 6,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              32.05,
+              583.44,
+              778.1
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "8 a)\n(a) Two necessary conditions 2\n(b) Tracing the path of the ray 1\na) Two conditions\n(i) The light must travel from an optically denser medium to a rarer medium. 1\n(ii) Angle of incidence should be greater than the critical angle. 1\now\n1\n4 be wor\n(b)\nSie\n+” Ne\n3\n(/\nOR\nb)\n(a) Obtaining conditions for two cases 2\n(b) Formation of image 1\nh  v\n(a) Two conditions m  \nh u ½ + ½\n(i) For real images / when object is placed beyond F, As u is negative\nand v is  positive..\n(ii) for virtual image / when object is kept between F and the optical\n½ + ½\ncentre of the lens. As u and v both are negative.\nee —€, 1\n3",
+            "image": {
+              "path": "assets/26/2663b399f177e17b4a7f01ed30d4649cc388793bcb57a63c887f100014595893.webp",
+              "sha256": "2663b399f177e17b4a7f01ed30d4649cc388793bcb57a63c887f100014595893",
+              "width": 1143,
+              "height": 1493,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 7,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.44,
+              48.97
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "",
+            "image": {
+              "path": "assets/4c/4c5b7efdcba794656fe91f63fe8128a653f91709b2485cb5eec1e5b1b03cdc29.webp",
+              "sha256": "4c5b7efdcba794656fe91f63fe8128a653f91709b2485cb5eec1e5b1b03cdc29",
+              "width": 1143,
+              "height": 78,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "a)",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "(a) Two necessary conditions",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "(b) Tracing the path of the ray",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "a) Two conditions",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "(i) The light must travel from an optically denser medium to a rarer medium.",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "(ii) Angle of incidence should be greater than the critical angle.",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "ow",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "4 be",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "wor",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "(b)",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "Sie",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "+” Ne",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "(/",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "OR",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "b)",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "(a) Obtaining conditions for two cases",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "(b) Formation of image",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "h",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "v",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "(a)",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "Two conditions",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "m",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "h",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "u",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "½ + ½",
+            "source_segment": 0
+          },
+          {
+            "order": 36,
+            "text": "For real images / when object is placed beyond F, As u is negative",
+            "source_segment": 0
+          },
+          {
+            "order": 37,
+            "text": "(i)",
+            "source_segment": 0
+          },
+          {
+            "order": 38,
+            "text": "and v is  positive..",
+            "source_segment": 0
+          },
+          {
+            "order": 39,
+            "text": "for virtual image / when object is kept between F and the optical",
+            "source_segment": 0
+          },
+          {
+            "order": 40,
+            "text": "(ii)",
+            "source_segment": 0
+          },
+          {
+            "order": 41,
+            "text": "½ + ½",
+            "source_segment": 0
+          },
+          {
+            "order": 42,
+            "text": "centre of the lens. As u and v both are negative.",
+            "source_segment": 0
+          },
+          {
+            "order": 43,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 44,
+            "text": "ee",
+            "source_segment": 0
+          },
+          {
+            "order": 45,
+            "text": "—€,",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              307.43,
+              538.96,
+              320.57
+            ]
+          },
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              645.62,
+              538.96,
+              658.76
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q09",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 9,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch11",
+        "chapter_ids": [
+          "ch11"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch11",
+            "score": 3,
+            "matches": [
+              {
+                "term": "wavelength associated",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "9. An electron is accelerated from rest through a potential difference of 100 V.\nFind :\n(Gi) the wavelength associated with\nGi) the momentum of and\n(iii) the velocity required by, the electron. 3",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              514.2,
+              583.32,
+              618.7
+            ],
+            "extraction": "ocr",
+            "text": "9. An electron is accelerated from rest through a potential difference of 100 V.\nFind :\n(Gi) the wavelength associated with\nGi) the momentum of and\n(iii) the velocity required by, the electron. 3",
+            "image": {
+              "path": "assets/95/95e8e20d13d3ae5cb0e56dfbb5a86ea5c84484a1c35708239cfe4c55a5287dfe.webp",
+              "sha256": "95e8e20d13d3ae5cb0e56dfbb5a86ea5c84484a1c35708239cfe4c55a5287dfe",
+              "width": 1143,
+              "height": 210,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "9.\n(i)  Finding Wavelength 1\n(ii) Finding Momentum 1\n(iii) Finding Velocity 1\n1 23  1.23 ½\n nm =\n(i)\nV 100\n½\n= 0 123 nm \nh\n(ii) p \n½\n 34\n6 63 10  \n\n 9\n0 123 10  \n 24  1 ½\n 5.4 10  kg m s\np Alternative method\n(iii) v \nm ½\n√\n 24\n5.4 10 \nv \n 31\n9 1 10  √            \n\n 6\n5 9 10 m/s = 5.9  106 m/s\n½\n3",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 7,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              39.97,
+              583.44,
+              390.12
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "9.\n(i)  Finding Wavelength 1\n(ii) Finding Momentum 1\n(iii) Finding Velocity 1\n1 23  1.23 ½\n nm =\n(i)\nV 100\n½\n= 0 123 nm \nh\n(ii) p \n½\n 34\n6 63 10  \n\n 9\n0 123 10  \n 24  1 ½\n 5.4 10  kg m s\np Alternative method\n(iii) v \nm ½\n√\n 24\n5.4 10 \nv \n 31\n9 1 10  √            \n\n 6\n5 9 10 m/s = 5.9  106 m/s\n½\n3",
+            "image": {
+              "path": "assets/37/379f875310ee8036b3a399049895a9ac1f314d69fdadbf0fab419e8fe0840958.webp",
+              "sha256": "379f875310ee8036b3a399049895a9ac1f314d69fdadbf0fab419e8fe0840958",
+              "width": 1143,
+              "height": 702,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "(i)  Finding Wavelength",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "(ii) Finding Momentum",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "(iii) Finding Velocity",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "1 23",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "1.23",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "nm =",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "(i)",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "V",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "100",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "= 0 123 nm",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "h",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "(ii)",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "p ",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "34",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "6 63 10",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "9",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "0 123 10",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "24",
+            "source_segment": 0
+          },
+          {
+            "order": 36,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 37,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 38,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 39,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 40,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 41,
+            "text": "5.4 10",
+            "source_segment": 0
+          },
+          {
+            "order": 42,
+            "text": "kg m s",
+            "source_segment": 0
+          },
+          {
+            "order": 43,
+            "text": "p",
+            "source_segment": 0
+          },
+          {
+            "order": 44,
+            "text": "Alternative method",
+            "source_segment": 0
+          },
+          {
+            "order": 45,
+            "text": "(iii)",
+            "source_segment": 0
+          },
+          {
+            "order": 46,
+            "text": "v",
+            "source_segment": 0
+          },
+          {
+            "order": 47,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 48,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 49,
+            "text": "m",
+            "source_segment": 0
+          },
+          {
+            "order": 50,
+            "text": "√",
+            "source_segment": 0
+          },
+          {
+            "order": 51,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 52,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 53,
+            "text": "24",
+            "source_segment": 0
+          },
+          {
+            "order": 54,
+            "text": "5.4 10",
+            "source_segment": 0
+          },
+          {
+            "order": 55,
+            "text": "v",
+            "source_segment": 0
+          },
+          {
+            "order": 56,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 57,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 58,
+            "text": "31",
+            "source_segment": 0
+          },
+          {
+            "order": 59,
+            "text": "9 1 10",
+            "source_segment": 0
+          },
+          {
+            "order": 60,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 61,
+            "text": "√            ",
+            "source_segment": 0
+          },
+          {
+            "order": 62,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 63,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 64,
+            "text": "6",
+            "source_segment": 0
+          },
+          {
+            "order": 65,
+            "text": "5 9 10 m/s",
+            "source_segment": 0
+          },
+          {
+            "order": 66,
+            "text": "= 5.9  106 m/s",
+            "source_segment": 0
+          },
+          {
+            "order": 67,
+            "text": "½",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              368.66,
+              538.96,
+              381.8
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q10",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 10,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch10",
+        "chapter_ids": [
+          "ch10"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch10",
+            "score": 9,
+            "matches": [
+              {
+                "term": "fringe",
+                "in": "question"
+              },
+              {
+                "term": "double slit",
+                "in": "question"
+              },
+              {
+                "term": "young",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "10. Ina Young’s double slit experiment using light of wavelength 600 nm, the slit\nseparation is 0.8 mm and the screen is kept 1.6 m from the plane of the slits.\nCalculate :\nG) the fringe width\n(ii) the distance of (a) third minimum and (b) fifth maximum, from the\ncentral maximum. 3\nCob O|",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 7,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              610.7,
+              583.32,
+              710.75
+            ],
+            "extraction": "ocr",
+            "text": "10. Ina Young’s double slit experiment using light of wavelength 600 nm, the slit\nseparation is 0.8 mm and the screen is kept 1.6 m from the plane of the slits.\nCalculate :\nG) the fringe width\n(ii) the distance of (a) third minimum and (b) fifth maximum, from the\ncentral maximum. 3",
+            "image": {
+              "path": "assets/b4/b468aa3830beca24df740dff1236a52ab9626978aeb5accf2c8b7c96bcca374c.webp",
+              "sha256": "b468aa3830beca24df740dff1236a52ab9626978aeb5accf2c8b7c96bcca374c",
+              "width": 1143,
+              "height": 201,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 9,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              124.45
+            ],
+            "extraction": "ocr",
+            "text": "Cob O|",
+            "image": {
+              "path": "assets/e6/e699738db6f7cf30c046ed88e3036c951b1d66dd22a826fe666f803028ad8e90.webp",
+              "sha256": "e699738db6f7cf30c046ed88e3036c951b1d66dd22a826fe666f803028ad8e90",
+              "width": 1143,
+              "height": 229,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "10.\n(i) Calculating Fringe width 1\n(ii) Calculating distances of fringes 1+1\n 9 ½+½\n D 600 10   1.2\n(i)    1.2 mm\nd  4\n8 10 \n5  D 5 1.2\n(ii) (a) x    mm  3 mm ½+½\n3\n2 d 2\n5  D\n(iii) (b) x   2 3 mm  6 mm ½+½\n5\nd\n3\n",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 7,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              382.12,
+              583.44,
+              778.1
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "10.\n(i) Calculating Fringe width 1\n(ii) Calculating distances of fringes 1+1\n 9 ½+½\n D 600 10   1.2\n(i)    1.2 mm\nd  4\n8 10 \n5  D 5 1.2\n(ii) (a) x    mm  3 mm ½+½\n3\n2 d 2\n5  D\n(iii) (b) x   2 3 mm  6 mm ½+½\n5\nd\n3",
+            "image": {
+              "path": "assets/22/228e5b5fd62b871a77d79fdf38d6ae86af9a30d91f22f960546bf65101edf58c.webp",
+              "sha256": "228e5b5fd62b871a77d79fdf38d6ae86af9a30d91f22f960546bf65101edf58c",
+              "width": 1143,
+              "height": 793,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 8,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.44,
+              41.05
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "",
+            "image": {
+              "path": "assets/bc/bce8574fbcf944cbefba916a87f70bb72b42734994e08adc723029220327486b.webp",
+              "sha256": "bce8574fbcf944cbefba916a87f70bb72b42734994e08adc723029220327486b",
+              "width": 1143,
+              "height": 63,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "(i) Calculating Fringe width",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "(ii) Calculating distances of fringes",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "1+1",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "9",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "½+½",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "D",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "600 10",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "1.2",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "(i)",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "1.2",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "mm",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "4",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "d",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "8 10",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "5",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "D",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "5 1.2",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "(ii)",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "(a)",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 36,
+            "text": "mm",
+            "source_segment": 0
+          },
+          {
+            "order": 37,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 38,
+            "text": "mm",
+            "source_segment": 0
+          },
+          {
+            "order": 39,
+            "text": "½+½",
+            "source_segment": 0
+          },
+          {
+            "order": 40,
+            "text": "3",
+            "source_segment": 0
+          },
+          {
+            "order": 41,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 42,
+            "text": "d",
+            "source_segment": 0
+          },
+          {
+            "order": 43,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 44,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 45,
+            "text": "5",
+            "source_segment": 0
+          },
+          {
+            "order": 46,
+            "text": "D",
+            "source_segment": 0
+          },
+          {
+            "order": 47,
+            "text": "(iii) (b)",
+            "source_segment": 0
+          },
+          {
+            "order": 48,
+            "text": "x",
+            "source_segment": 0
+          },
+          {
+            "order": 49,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 50,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 51,
+            "text": "2 3",
+            "source_segment": 0
+          },
+          {
+            "order": 52,
+            "text": "mm",
+            "source_segment": 0
+          },
+          {
+            "order": 53,
+            "text": "",
+            "source_segment": 0
+          },
+          {
+            "order": 54,
+            "text": "6",
+            "source_segment": 0
+          },
+          {
+            "order": 55,
+            "text": "mm",
+            "source_segment": 0
+          },
+          {
+            "order": 56,
+            "text": "½+½",
+            "source_segment": 0
+          },
+          {
+            "order": 57,
+            "text": "5",
+            "source_segment": 0
+          },
+          {
+            "order": 58,
+            "text": "d",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              665.78,
+              538.96,
+              678.92
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q11",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 11,
+      "section": "B",
+      "marks": 3,
+      "mark_category": "3_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "short_answer",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch10",
+        "chapter_ids": [
+          "ch10"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch10",
+            "score": 10,
+            "matches": [
+              {
+                "term": "fringe",
+                "in": "answer"
+              },
+              {
+                "term": "coherent",
+                "in": "question"
+              },
+              {
+                "term": "diffraction",
+                "in": "question"
+              },
+              {
+                "term": "interference",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch08",
+            "score": 4,
+            "matches": [
+              {
+                "term": "microwave",
+                "in": "answer"
+              },
+              {
+                "term": "electromagnetic wave",
+                "in": "question"
+              }
+            ]
+          },
+          {
+            "chapter_id": "ch14",
+            "score": 1,
+            "matches": [
+              {
+                "term": "diode",
+                "in": "answer"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "11. (a) Electromagnetic waves of wavelengths A,, 4, and A; are used in radar\nsystems, in water purifiers and in remote switches of TV, respectively.\n(i) Identify the electromagnetic waves, and\nGi) Write one source of each of them. 3\nOR\n(b) (i) State two conditions for two light sources to be coherent.\nGi) Give two points of difference between an interference pattern due to\na double — slit and a diffraction pattern due to a single slit.\nSECTION-C\nCASE STUDY",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 9,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              116.45,
+              583.32,
+              340.01
+            ],
+            "extraction": "ocr",
+            "text": "11. (a) Electromagnetic waves of wavelengths A,, 4, and A; are used in radar\nsystems, in water purifiers and in remote switches of TV, respectively.\n(i) Identify the electromagnetic waves, and\nGi) Write one source of each of them. 3\nOR\n(b) (i) State two conditions for two light sources to be coherent.\nGi) Give two points of difference between an interference pattern due to\na double — slit and a diffraction pattern due to a single slit.\nSECTION-C\nCASE STUDY",
+            "image": {
+              "path": "assets/47/477073345a3f28c8617931d6b68e9acf16530f7003c4c81f04293c3050842f18.webp",
+              "sha256": "477073345a3f28c8617931d6b68e9acf16530f7003c4c81f04293c3050842f18",
+              "width": 1143,
+              "height": 449,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": true,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "11 oo\n(i) Identification of the three em waves 1 ½\na)\n(ii) Sources of the three em waves 1 ½\nEM Waves                                     Sources\n½+ ½\nλ1          Microwaves             magnetron valve / klystron valve / gun diodes\nλ2           Ultra  Violet           high voltage gas discharge tube ½+ ½\n3\nλ3           Infra red                 hot bodies and molecules\n½+ ½\nOR\nb)\n(i) Two conditions 1\n(ii) Two points of difference 2\n(i) The two sources should emit the waves in the same phase or with a\n½\nconstant phase difference .\nThe two sources must continuously emit light wave of the same\nwavelength. ½\n(ii)\n1 Interference Diffraction\n1) Intensity of all bright 1) Intensity of bright bands\nbands are nearly same decreases rapidly on both sides\nof central maxima. 1+1\n2) All fringes are of same 2) All the fringes are not of same\nwidth. width / the width of central\nmaximum is double that of the\nwidth of secondary maxima. 3\nOr any other two differences.\nSECTION—C",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 8,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              32.05,
+              583.44,
+              570.19
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "11 oo\n(i) Identification of the three em waves 1 ½\na)\n(ii) Sources of the three em waves 1 ½\nEM Waves                                     Sources\n½+ ½\nλ1          Microwaves             magnetron valve / klystron valve / gun diodes\nλ2           Ultra  Violet           high voltage gas discharge tube ½+ ½\n3\nλ3           Infra red                 hot bodies and molecules\n½+ ½\nOR\nb)\n(i) Two conditions 1\n(ii) Two points of difference 2\n(i) The two sources should emit the waves in the same phase or with a\n½\nconstant phase difference .\nThe two sources must continuously emit light wave of the same\nwavelength. ½\n(ii)\n1 Interference Diffraction\n1) Intensity of all bright 1) Intensity of bright bands\nbands are nearly same decreases rapidly on both sides\nof central maxima. 1+1\n2) All fringes are of same 2) All the fringes are not of same\nwidth. width / the width of central\nmaximum is double that of the\nwidth of secondary maxima. 3\nOr any other two differences.\nSECTION—C",
+            "image": {
+              "path": "assets/d2/d25a1af5964590ff047efb6fd3011bfcef122197f020d9bdb22e6b9a05b996e3.webp",
+              "sha256": "d25a1af5964590ff047efb6fd3011bfcef122197f020d9bdb22e6b9a05b996e3",
+              "width": 1143,
+              "height": 1077,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "oo",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "(i) Identification of the three em waves",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "1 ½",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "a)",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "(ii) Sources of the three em waves",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "1 ½",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "EM Waves                                     Sources",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "½+ ½",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "λ1          Microwaves             magnetron valve / klystron valve / gun diodes",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "½+ ½",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "λ2           Ultra  Violet           high voltage gas discharge tube",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "λ3           Infra red                 hot bodies and molecules",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "½+ ½",
+            "source_segment": 0
+          },
+          {
+            "order": 14,
+            "text": "OR",
+            "source_segment": 0
+          },
+          {
+            "order": 15,
+            "text": "b)",
+            "source_segment": 0
+          },
+          {
+            "order": 16,
+            "text": "(i) Two conditions",
+            "source_segment": 0
+          },
+          {
+            "order": 17,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 18,
+            "text": "(ii) Two points of difference",
+            "source_segment": 0
+          },
+          {
+            "order": 19,
+            "text": "2",
+            "source_segment": 0
+          },
+          {
+            "order": 20,
+            "text": "(i)",
+            "source_segment": 0
+          },
+          {
+            "order": 21,
+            "text": "The two sources should emit the waves in the same phase or with a",
+            "source_segment": 0
+          },
+          {
+            "order": 22,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 23,
+            "text": "constant phase difference .",
+            "source_segment": 0
+          },
+          {
+            "order": 24,
+            "text": "The two sources must continuously emit light wave of the same",
+            "source_segment": 0
+          },
+          {
+            "order": 25,
+            "text": "wavelength.",
+            "source_segment": 0
+          },
+          {
+            "order": 26,
+            "text": "½",
+            "source_segment": 0
+          },
+          {
+            "order": 27,
+            "text": "(ii)",
+            "source_segment": 0
+          },
+          {
+            "order": 28,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 29,
+            "text": "Interference",
+            "source_segment": 0
+          },
+          {
+            "order": 30,
+            "text": "Diffraction",
+            "source_segment": 0
+          },
+          {
+            "order": 31,
+            "text": "1) Intensity of all bright",
+            "source_segment": 0
+          },
+          {
+            "order": 32,
+            "text": "1) Intensity of bright bands",
+            "source_segment": 0
+          },
+          {
+            "order": 33,
+            "text": "bands are nearly same",
+            "source_segment": 0
+          },
+          {
+            "order": 34,
+            "text": "decreases rapidly on both sides",
+            "source_segment": 0
+          },
+          {
+            "order": 35,
+            "text": "of central maxima.",
+            "source_segment": 0
+          },
+          {
+            "order": 36,
+            "text": "1+1",
+            "source_segment": 0
+          },
+          {
+            "order": 37,
+            "text": "2) All fringes are of same",
+            "source_segment": 0
+          },
+          {
+            "order": 38,
+            "text": "2) All the fringes are not of same",
+            "source_segment": 0
+          },
+          {
+            "order": 39,
+            "text": "width.",
+            "source_segment": 0
+          },
+          {
+            "order": 40,
+            "text": "width / the width of central",
+            "source_segment": 0
+          },
+          {
+            "order": 41,
+            "text": "maximum is double that of the",
+            "source_segment": 0
+          },
+          {
+            "order": 42,
+            "text": "width of secondary maxima.",
+            "source_segment": 0
+          },
+          {
+            "order": 43,
+            "text": "Or any other two differences.",
+            "source_segment": 0
+          },
+          {
+            "order": 44,
+            "text": "SECTION—C",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              182.8,
+              538.96,
+              195.94
+            ]
+          },
+          {
+            "raw_text": "3",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              485.35,
+              538.96,
+              498.49
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    },
+    {
+      "id": "phys-2022-55-3-1-q12",
+      "paper_id": "2022-55-3-1",
+      "year": 2022,
+      "exam_term": "term_ii",
+      "paper_code": "55/3/1",
+      "series_group": 3,
+      "set": 1,
+      "question_number": 12,
+      "section": "C",
+      "marks": 5,
+      "mark_category": "5_marks",
+      "marks_basis": "question_paper_section_instructions",
+      "question_type": "case_based",
+      "is_mcq": false,
+      "mcq_subtype": null,
+      "language": "en",
+      "chapter": {
+        "primary": "ch09",
+        "chapter_ids": [
+          "ch09"
+        ],
+        "method": "subject_keyword_rules",
+        "confidence": "provisional",
+        "evidence": [
+          {
+            "chapter_id": "ch09",
+            "score": 9,
+            "matches": [
+              {
+                "term": "microscope",
+                "in": "question"
+              },
+              {
+                "term": "lens",
+                "in": "question"
+              },
+              {
+                "term": "telescope",
+                "in": "question"
+              }
+            ]
+          }
+        ],
+        "review_required": true
+      },
+      "question": {
+        "text": "12. A compound microscope consists of two converging lenses. One of them, of\nsmaller aperture and smaller focal length is called objective and the other of\nslightly larger aperture and slightly larger focal length is called eye-piece.\nBoth the lenses are fitted in a tube with an arrangement to vary the distance\nbetween them. A tiny object is placed in front of the objective at a distance\nslightly greater than its focal length. The objective produces the image of the\nobject which acts as an object for the eye-piece. The eye piece, in turn\nproduces the final magnified image. 1x5=5\nI. Ina compound microscope the images formed by the objective and the\neye-piece are respectively\n(A) virtual, real (B) real, virtual\n(C) virtual, virtual (D) real, real\nII. The magnification due to a compound microscope does not depend upon\n(A) the aperture of the objective and the eye-piece\n(B) the focal length of the objective and the eye-piece\n(C) the length of the tube\n(D) the colour of the light used\nim\nIII. Which of the following is not correct in the context of a compound\nmicroscope ?\n(A) Both the lenses are of short focal lengths.\n(B) The magnifying power increases by decreasing the focal lengths of\nthe two lenses.\n(C) The distance between the two lenses is more than (fo + fe).\n(D) The microscope can be used as a telescope by interchanging the two\nlenses.\nIV. A compound microscope consists of an objective of 10X and an eye-piece\nof 20X. The magnification due to the microscope would be\n(A) 2 (B) 10\n(C) 30 (D) 200\nV. The focal lengths of objective and eye-piece of a compound microscope\nare 1.2 cm and 3.0 cm respectively. The object is placed at a distance of\n1.25 cm from the objective. If the final image is formed at infinity, the\nmagnifying power of the microscope would be\n(A) 100 (B) 150\n(C) 200 (D) 250",
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 9,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              332.01,
+              583.32,
+              709.11
+            ],
+            "extraction": "ocr",
+            "text": "12. A compound microscope consists of two converging lenses. One of them, of\nsmaller aperture and smaller focal length is called objective and the other of\nslightly larger aperture and slightly larger focal length is called eye-piece.\nBoth the lenses are fitted in a tube with an arrangement to vary the distance\nbetween them. A tiny object is placed in front of the objective at a distance\nslightly greater than its focal length. The objective produces the image of the\nobject which acts as an object for the eye-piece. The eye piece, in turn\nproduces the final magnified image. 1x5=5\nI. Ina compound microscope the images formed by the objective and the\neye-piece are respectively\n(A) virtual, real (B) real, virtual\n(C) virtual, virtual (D) real, real\nII. The magnification due to a compound microscope does not depend upon\n(A) the aperture of the objective and the eye-piece\n(B) the focal length of the objective and the eye-piece\n(C) the length of the tube\n(D) the colour of the light used",
+            "image": {
+              "path": "assets/ca/ca0af7b314d14e1951dae5ca6d2dcc9808b1a3fe6b61d738999b6cf36def21f2.webp",
+              "sha256": "ca0af7b314d14e1951dae5ca6d2dcc9808b1a3fe6b61d738999b6cf36def21f2",
+              "width": 1143,
+              "height": 755,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          },
+          {
+            "source_id": "2022-55-3-1-questions",
+            "page": 11,
+            "page_width": 595.3200073242188,
+            "bbox_pdf_points": [
+              12,
+              10,
+              583.32,
+              808.24
+            ],
+            "extraction": "ocr",
+            "text": "im\nIII. Which of the following is not correct in the context of a compound\nmicroscope ?\n(A) Both the lenses are of short focal lengths.\n(B) The magnifying power increases by decreasing the focal lengths of\nthe two lenses.\n(C) The distance between the two lenses is more than (fo + fe).\n(D) The microscope can be used as a telescope by interchanging the two\nlenses.\nIV. A compound microscope consists of an objective of 10X and an eye-piece\nof 20X. The magnification due to the microscope would be\n(A) 2 (B) 10\n(C) 30 (D) 200\nV. The focal lengths of objective and eye-piece of a compound microscope\nare 1.2 cm and 3.0 cm respectively. The object is placed at a distance of\n1.25 cm from the objective. If the final image is formed at infinity, the\nmagnifying power of the microscope would be\n(A) 100 (B) 150\n(C) 200 (D) 250",
+            "image": {
+              "path": "assets/57/57116f54d3e44dedf5498635533e66a9246c64d4e597f8016aacbfba7cd09697.webp",
+              "sha256": "57116f54d3e44dedf5498635533e66a9246c64d4e597f8016aacbfba7cd09697",
+              "width": 1143,
+              "height": 1597,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "has_internal_choice": false,
+        "detected_mcq_options": [],
+        "shared_instructions": null,
+        "recovery": null
+      },
+      "answer": {
+        "text": "il\n12. (I)     ( B )    real , virtual 1\n(II)   ( A )    The aperture of the objective and the eye piece 1\n(III) ( D )  The microscope can be used as a telescope by interchanging the 1\ntwo lenses.\n(IV)  ( D )    200\n1\n(V) ( C )    200\n1 5\n* * *",
+        "transcription_override": null,
+        "segments": [
+          {
+            "source_id": "2022-55-3-1-answers",
+            "page": 8,
+            "page_width": 595.4400024414062,
+            "bbox_pdf_points": [
+              12,
+              541.93,
+              583.44,
+              778.1
+            ],
+            "extraction": "native_with_image_ocr",
+            "text": "il\n12. (I)     ( B )    real , virtual 1\n(II)   ( A )    The aperture of the objective and the eye piece 1\n(III) ( D )  The microscope can be used as a telescope by interchanging the 1\ntwo lenses.\n(IV)  ( D )    200\n1\n(V) ( C )    200\n1 5\n* * *",
+            "image": {
+              "path": "assets/ec/ec24b77f001a84d67cfa13dc772205386a790425f7a46c90df9f95f3f6626606.webp",
+              "sha256": "ec24b77f001a84d67cfa13dc772205386a790425f7a46c90df9f95f3f6626606",
+              "width": 1143,
+              "height": 474,
+              "kind": "lossless_source_crop_preserving_diagrams_and_formulas"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "order": 1,
+            "text": "il",
+            "source_segment": 0
+          },
+          {
+            "order": 2,
+            "text": "(I)     ( B )    real , virtual",
+            "source_segment": 0
+          },
+          {
+            "order": 3,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 4,
+            "text": "(II)   ( A )    The aperture of the objective and the eye piece",
+            "source_segment": 0
+          },
+          {
+            "order": 5,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 6,
+            "text": "(III) ( D )  The microscope can be used as a telescope by interchanging the",
+            "source_segment": 0
+          },
+          {
+            "order": 7,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 8,
+            "text": "two lenses.",
+            "source_segment": 0
+          },
+          {
+            "order": 9,
+            "text": "(IV)  ( D )    200",
+            "source_segment": 0
+          },
+          {
+            "order": 10,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 11,
+            "text": "(V) ( C )    200",
+            "source_segment": 0
+          },
+          {
+            "order": 12,
+            "text": "1",
+            "source_segment": 0
+          },
+          {
+            "order": 13,
+            "text": "* * *",
+            "source_segment": 0
+          }
+        ],
+        "steps_basis": "original_key_value_point_lines_not_newly_authored_solutions",
+        "correct_options": [],
+        "correct_option": null,
+        "has_marking_concession": false,
+        "option_acceptance": "as_stated_in_key",
+        "mark_allocations": [
+          {
+            "raw_text": "5",
+            "source_segment": 0,
+            "bbox_pdf_points": [
+              529.87,
+              659.3,
+              538.96,
+              672.44
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "needs_review",
+        "video_ready": false,
+        "flags": [
+          "text_and_formula_transcription_not_manually_verified",
+          "chapter_classification_not_manually_verified",
+          "ocr_used_check_local_source_images"
+        ],
+        "scientific_correctness": "not_exhaustively_verified",
+        "pairing": "verified_exam_year_full_paper_code_and_question_number"
+      }
+    }
+  ]
+}

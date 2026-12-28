@@ -1,0 +1,108 @@
+{
+  "language": "en",
+  "locale": "en-US",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Cinematic documentary storyteller meets warm, inspiring Class 12 Chemistry mentor. Clear, vivid, and easy for an average student to grasp without losing depth.",
+    "pacing": "Steady documentary flow (+8% base rate, +10% on energetic hooks). Leave crisp breathing room as the camera transitions across the mind map.",
+    "math_reading_rules": "Speak chemical formulas naturally (N a C l, C double bond O, N H 2, F e 2 plus, M g 2 plus). Read S N 1 and S N 2 clearly.",
+    "punctuation_rules": "Plain ASCII commas and periods only. Never use Unicode em-dashes, en-dashes, or ellipses.",
+    "localization_instructions": "Keep all segment keys identical when dubbing to Hindi, Tamil, or Telugu, preserve the inspiring documentary tone, and update voice_profile.voice."
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "NCERT": "N C E R T",
+    "NaCl": "N a C l",
+    "RO": "R O",
+    "IV": "I V",
+    "EV": "E V",
+    "MRI": "M R I",
+    "DNA": "D N A",
+    "RNA": "R N A",
+    "Ea": "E a",
+    "CFT": "C F T",
+    "RLVP": "R L V P",
+    "SN1": "S N 1",
+    "SN2": "S N 2",
+    "pH": "p H"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench! What if I told you that the entire Class 12 Chemistry textbook is actually one connected story? From salt in water and smartphone batteries to medicines, metals, and life itself, nothing in those ten units stands alone. Let us unlock the big picture in just a few minutes.",
+      "rate_override": "+10%"
+    },
+    "big_picture_hook.beat.0": {
+      "text": "First, what is Class 12 Chemistry really trying to teach you? Instead of ten random chapters to memorize, organize the whole textbook into three major worlds. Physical Chemistry teaches how much substance you have, how energy flows, and how fast reactions occur. Inorganic Chemistry explores transition elements and their three dimensional complexes. And Organic Chemistry traces carbon compounds all the way to living cells."
+    },
+    "big_picture_hook.beat.1": {
+      "text": "Look at the complete mind map. Units 1 to 3 build the Physical foundation. Units 4 and 5 reveal the Inorganic metals and coordination bridge. And Units 6 to 10 form the Organic highway ending in Biomolecules. Notice the glowing bridges between them, because every chapter unlocks the next."
+    },
+    "world1_physical.beat.0": {
+      "text": "Let us zoom into World 1, Physical Chemistry. Physical Chemistry explains quantities, electricity, and reaction speed. Here is how Units 1, 2, and 3 form one unbroken chain."
+    },
+    "world1_physical.beat.1": {
+      "text": "Unit 1 is Solutions. When salt dissolves in water, water molecules pull sodium and chloride ions apart. To understand this chapter, you need the mole concept, concentration units like molarity and molality, and intermolecular forces. In real life, Solutions explain reverse osmosis water purifiers, hospital I V drips, antifreeze in cars, and why scuba divers get the bends."
+    },
+    "world1_physical.beat.2": {
+      "text": "Once ions are floating in solution, Unit 2, Electrochemistry, asks a brilliant question. How does chemical energy become electrical energy? Inside a galvanic battery, zinc releases electrons that flow through a wire to power a bulb, while ions move through a salt bridge. You need redox oxidation numbers and Gibbs free energy here. In real life, this is your phone battery, electric cars, fuel cells, and why iron rusts."
+    },
+    "world1_physical.beat.3": {
+      "text": "Now Unit 3, Chemical Kinetics, explains how fast reactions actually occur. Molecules must collide with enough activation energy, E a, and the right orientation. Fundamentally, you need rate laws, collision theory, and basic logarithms for graphs. In real life, Kinetics explains why a refrigerator keeps food fresh, why pressure cookers cook faster, and how catalytic converters clean car exhaust."
+    },
+    "world1_physical.beat.4": {
+      "text": "And right here, redox stability from Electrochemistry and catalysis from Kinetics build a glowing bridge straight into World 2, Inorganic Chemistry."
+    },
+    "world2_inorganic.beat.0": {
+      "text": "Welcome to Unit 4, the d and f Block Elements. Why are iron, copper, chromium, and platinum so special? Because of partially filled d and f orbitals! Knowing electronic configurations and redox trends unlocks why these metals show multiple oxidation states, form vibrant coloured ions, make strong alloys like stainless steel, power M R I contrast agents, and act as industrial catalysts."
+    },
+    "world2_inorganic.beat.1": {
+      "text": "Unit 5, Coordination Compounds, shows what happens when those transition metal ions act as Lewis acids and bond with surrounding electron donating ligands. Using hybridization and crystal field splitting, delta zero, you see why complexes take three dimensional shapes and absorb colour. In real life, coordination chemistry is the iron in haemoglobin carrying oxygen, magnesium in chlorophyll, and cisplatin fighting cancer."
+    },
+    "world2_inorganic.beat.2": {
+      "text": "Even better, transition metal catalysts from Units 4 and 5 drive modern organic reactions, while metal centres sit right inside enzymes and life molecules. That carries us smoothly into World 3, Organic Chemistry."
+    },
+    "world3_organic_foundations.beat.0": {
+      "text": "Organic Chemistry in Class 12 is not a pile of disconnected reactions. Think of Units 6 to 10 as a five stop highway of functional groups, where each chapter transforms a molecule into the next."
+    },
+    "world3_organic_foundations.beat.1": {
+      "text": "Stop one is Unit 6, Haloalkanes and Haloarenes. A halogen pulls electrons away from carbon, creating a polar C delta plus, X delta minus bond. That polar bond is the entry gate! With basic electronegativity and nucleophile ideas, you watch an incoming group attack and replace the halogen via S N 1 or S N 2 pathways. In real life, these molecules appear in anaesthetics, medicines, and refrigerants."
+    },
+    "world3_organic_foundations.beat.2": {
+      "text": "Replace that halogen with an O H group and you arrive at Unit 7, Alcohols, Phenols, and Ethers. Here, hydrogen bonding and resonance stabilization explain boiling points and why phenol is acidic. In daily life, this chapter covers hand sanitizers, hospital antiseptics, and the building blocks for aspirin."
+    },
+    "world3_organic_synthesis_life.beat.0": {
+      "text": "Oxidize an alcohol one step up and you reach the powerhouse of Organic Chemistry, Unit 8, Aldehydes, Ketones, and Carboxylic Acids. Mastering the polar C double bond O carbonyl group and nucleophilic addition unlocks the entire oxidation ladder, from vanilla and cinnamon flavours to vinegar, acetone, and polymers."
+    },
+    "world3_organic_synthesis_life.beat.1": {
+      "text": "Next, bring nitrogen into the carbon skeleton in Unit 9, Amines. Nitrogen's lone pair makes amines natural organic bases. Understanding inductive and resonance effects explains basicity and diazonium salts, which give us vibrant azo dyes, adrenaline, antihistamines, and local anaesthetics."
+    },
+    "world3_organic_synthesis_life.beat.2": {
+      "text": "And finally, Unit 10, Biomolecules, brings the entire textbook home! Every functional group you learned, O H, C H O, C O O H, and N H 2, joins together through glycosidic, peptide, and hydrogen bonds to form carbohydrates for energy, enzymes that run digestion, vitamins, hormones, and the D N A double helix carrying your genetic code."
+    },
+    "master_camera_journey.beat.0": {
+      "text": "Now let us fly over the complete map as your study blueprint. Start with Physical Chemistry, Units 1 to 3. Lock in moles, redox, and logarithms first, because every formula here tells the story of amount, voltage, and speed."
+    },
+    "master_camera_journey.beat.1": {
+      "text": "Next, glide into Inorganic Chemistry, Units 4 and 5. Do not blindly mug up colours and formulas. Learn how d orbitals and ligand splitting work, and the periodic table suddenly makes logical sense."
+    },
+    "master_camera_journey.beat.2": {
+      "text": "Then follow the Organic Highway from Unit 6 to Unit 10. Always track electron flow from nucleophile to electrophile, and watch how haloalkanes transform into alcohols, carbonyls, amines, and finally biomolecules."
+    },
+    "master_camera_journey.beat.3": {
+      "text": "Zooming out one last time, you can see the whole textbook in a single glance. Matter, energy, elements, and life, all woven into one unforgettable map."
+    },
+    "outro": {
+      "text": "You now hold the complete Class 12 Chemistry roadmap! Physical gives you energy and speed, Inorganic explains metals and 3 D complexes, and Organic builds functional groups all the way to life. If this big picture clicked for you, hit like, subscribe to The Last Bench, and dive into Unit 1 Solutions next!",
+      "rate_override": "+9%"
+    }
+  }
+}

@@ -1,0 +1,3977 @@
+{
+  "schema_version": "2.0.0",
+  "subject": "Mathematics",
+  "subject_code": "041",
+  "mode": "pyq",
+  "chapter_id": "ch01",
+  "chapter_number": 1,
+  "chapter_title": "Relations and Functions",
+  "subtitle": "CBSE Class XII Mathematics • Part 1: All 1-Mark MCQs & Assertion-Reason (2023–2026)",
+  "source_chapter_file": "../../../../../docs/PYQ/Maths/database/cleaned/chapters/ch01.json",
+  "merged_filename": "ch01_part1_mcqs.mp4",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "theme": {
+    "preset": "blackboard"
+  },
+  "intro": {
+    "clip_id": "intro",
+    "narration_key": "intro",
+    "badge": "CBSE CLASS XII  •  MATHEMATICS (041)",
+    "chapter_tag": "CHAPTER 01  •  PART 1 (1-MARK PYQs)",
+    "title": "Relations & Functions",
+    "tagline": "All 24 Board MCQs & Assertion-Reason (43 Paper Occurrences • 2023–2026)"
+  },
+  "items": [
+    {
+      "kind": "section",
+      "id": "sec_mcq_single",
+      "narration_key": "sec_mcq_single.narration",
+      "badge": "PART 1A  •  1-MARK MCQs",
+      "title": "Section A: Single-Correct MCQs",
+      "subtitle": "17 Board Questions (25 Paper Occurrences)  •  Relations, Classes & Functions"
+    },
+    {
+      "id": "math-q-b8c9b383d0853767ff24",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 01 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-5-3-q01",
+          "year": 2023,
+          "paper_code": "65/5/3",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-b8c9b383d0853767ff24.prompt",
+        "math_line": "R = {(a, b) ∈ ℕ × ℕ : a = b − 2,  b > 6}",
+        "highlight_token": "b > 6",
+        "question_line": "Which ordered pair belongs to R?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "(8, 7) ∈ R"
+        },
+        {
+          "label": "B",
+          "text": "(6, 8) ∈ R"
+        },
+        {
+          "label": "C",
+          "text": "(3, 8) ∈ R"
+        },
+        {
+          "label": "D",
+          "text": "(2, 4) ∈ R"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-b8c9b383d0853767ff24.reveal",
+        "headline": "Option B — (6, 8) ∈ R",
+        "subline": "Only (6, 8) satisfies BOTH b > 6 and a = b − 2."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-b8c9b383d0853767ff24.beat.0",
+          "tag": "STEP 1  •  FILTER BY b > 6 FIRST",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(2, 4) :  b = 4 ≯ 6   ⇒   Option D eliminated ✕"
+            }
+          ],
+          "sub": "Always apply the inequality constraint before checking the equation!"
+        },
+        {
+          "narration_key": "math-q-b8c9b383d0853767ff24.beat.1",
+          "tag": "STEP 2  •  TEST a = b − 2 ON REMAINING PAIRS",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(8, 7): 8 ≠ 5 ✕     (3, 8): 3 ≠ 6 ✕"
+            }
+          ],
+          "sub": "Both Option A and Option C fail the rule a = b − 2."
+        },
+        {
+          "narration_key": "math-q-b8c9b383d0853767ff24.beat.2",
+          "tag": "STEP 3  •  VERIFY OPTION B",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(6, 8) :  b = 8 > 6 ✓   and   6 = 8 − 2 ✓"
+            }
+          ],
+          "sub": "Both conditions hold simultaneously → (6, 8) ∈ R ✓"
+        },
+        {
+          "narration_key": "math-q-b8c9b383d0853767ff24.beat.3",
+          "tag": "⚡ EXAM TRAP",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Don't fall for (2, 4)! It fits a = b − 2, but breaks b > 6."
+            }
+          ],
+          "sub": "Read every restriction after the comma; CBSE places one decoy that breaks only the inequality."
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "Option Audit: b > 6 AND a = b − 2",
+        "cards": [
+          {
+            "heading": "OPTION (A)  (8, 7)",
+            "formula": "b = 7 > 6 ✓,   8 = 7 − 2 ?",
+            "note": "8 ≠ 5  →  Rejected ✕",
+            "accent": "coral"
+          },
+          {
+            "heading": "OPTION (B)  (6, 8)",
+            "formula": "b = 8 > 6 ✓,   6 = 8 − 2 ✓",
+            "note": "Both conditions satisfied  →  Correct ✓",
+            "accent": "emerald"
+          },
+          {
+            "heading": "OPTION (C)  (3, 8)",
+            "formula": "b = 8 > 6 ✓,   3 = 8 − 2 ?",
+            "note": "3 ≠ 6  →  Rejected ✕",
+            "accent": "coral"
+          },
+          {
+            "heading": "OPTION (D)  (2, 4)  — TRAP!",
+            "formula": "2 = 4 − 2 ✓,   b = 4 ≯ 6 ✕",
+            "note": "Violates strict inequality b > 6  →  Rejected ✕",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-3418fc494130e37fd987",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 02 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-5-1-q01",
+          "year": 2023,
+          "paper_code": "65/5/1",
+          "question_number": 1,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-5-2-q02",
+          "year": 2023,
+          "paper_code": "65/5/2",
+          "question_number": 2,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-3418fc494130e37fd987.prompt",
+        "math_line": "A = {3, 5}   ⇒   n(A) = 2",
+        "highlight_token": "n(A) = 2",
+        "question_line": "What is the number of reflexive relations on A?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "2"
+        },
+        {
+          "label": "B",
+          "text": "4"
+        },
+        {
+          "label": "C",
+          "text": "0"
+        },
+        {
+          "label": "D",
+          "text": "8"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-3418fc494130e37fd987.reveal",
+        "headline": "Option B — 4 Reflexive Relations",
+        "subline": "Diagonal pairs (3, 3) and (5, 5) are locked in; only 2 off-diagonal pairs are free."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-3418fc494130e37fd987.beat.0",
+          "tag": "STEP 1  •  LOCK THE DIAGONAL PAIRS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Reflexive  ⇒  (3, 3) ∈ R   and   (5, 5) ∈ R"
+            }
+          ],
+          "sub": "Every element must loop to itself → 0 choice for diagonal pairs (1 way)."
+        },
+        {
+          "narration_key": "math-q-3418fc494130e37fd987.beat.1",
+          "tag": "STEP 2  •  COUNT FREE OFF-DIAGONAL PAIRS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Remaining pairs in A × A :  (3, 5)  and  (5, 3)"
+            }
+          ],
+          "sub": "Each of the 2 remaining pairs can be either IN or OUT → 2 × 2 = 4 ways."
+        },
+        {
+          "narration_key": "math-q-3418fc494130e37fd987.beat.2",
+          "tag": "STEP 3  •  GENERAL FORMULA",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Reflexive relations on n elements = 2^(n² − n) = 2^(4 − 2) = 4"
+            }
+          ],
+          "sub": "Out of n² total pairs, n diagonal pairs are forced, leaving n² − n free."
+        },
+        {
+          "narration_key": "math-q-3418fc494130e37fd987.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Total: 2^(n²)  |  Reflexive: 2^(n²−n)  |  Symmetric: 2^(n(n+1)/2)"
+            }
+          ],
+          "sub": "Memorize all three counting formulas together—they appear almost every year!"
+        }
+      ],
+      "diagram": {
+        "kind": "relation_graph",
+        "title": "A = {3, 5}: 2 Forced Loops + 2 Free Arrows",
+        "nodes": [
+          {
+            "id": "3",
+            "label": "3",
+            "x": 0.28,
+            "y": 0.54
+          },
+          {
+            "id": "5",
+            "label": "5",
+            "x": 0.72,
+            "y": 0.54
+          }
+        ],
+        "edges": [
+          {
+            "from": "3",
+            "to": "3",
+            "style": "ok",
+            "label": "LOCKED ✓"
+          },
+          {
+            "from": "5",
+            "to": "5",
+            "style": "ok",
+            "label": "LOCKED ✓"
+          },
+          {
+            "from": "3",
+            "to": "5",
+            "style": "gold",
+            "dashed": true,
+            "label": "IN / OUT"
+          },
+          {
+            "from": "5",
+            "to": "3",
+            "style": "gold",
+            "dashed": true,
+            "label": "IN / OUT"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Forced Loops",
+            "ok": true,
+            "note": "(3,3), (5,5) → 1 way"
+          },
+          {
+            "label": "Free Pairs",
+            "ok": true,
+            "note": "(3,5), (5,3) → 2² = 4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-374582d4add24c707715",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 03 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-1-q01",
+          "year": 2026,
+          "paper_code": "65/2/1",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-374582d4add24c707715.prompt",
+        "math_line": "A = {1, 2, 3},   R = {(1, 1), (2, 2), (1, 2)}",
+        "highlight_token": "(1, 1), (2, 2), (1, 2)",
+        "question_line": "Which property holds for relation R?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Reflexive only"
+        },
+        {
+          "label": "B",
+          "text": "Reflexive and Transitive"
+        },
+        {
+          "label": "C",
+          "text": "Symmetric and Transitive"
+        },
+        {
+          "label": "D",
+          "text": "Transitive only"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-374582d4add24c707715.reveal",
+        "headline": "Option D — Transitive only",
+        "subline": "Missing (3, 3) breaks reflexivity; missing (2, 1) breaks symmetry; transitivity holds!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-374582d4add24c707715.beat.0",
+          "tag": "STEP 1  •  CHECK REFLEXIVE",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(1, 1) ∈ R,  (2, 2) ∈ R,  but  (3, 3) ∉ R  ⇒  Not Reflexive ✕"
+            }
+          ],
+          "sub": "Even one missing self-loop on A = {1, 2, 3} destroys reflexivity."
+        },
+        {
+          "narration_key": "math-q-374582d4add24c707715.beat.1",
+          "tag": "STEP 2  •  CHECK SYMMETRIC",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(1, 2) ∈ R,  but  (2, 1) ∉ R  ⇒  Not Symmetric ✕"
+            }
+          ],
+          "sub": "One-way arrow from 1 to 2 has no return arrow."
+        },
+        {
+          "narration_key": "math-q-374582d4add24c707715.beat.2",
+          "tag": "STEP 3  •  CHECK TRANSITIVE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(1,1),(1,2) ⇒ (1,2) ✓   |   (1,2),(2,2) ⇒ (1,2) ✓"
+            }
+          ],
+          "sub": "Every valid two-step chain (a, b), (b, c) already lands inside R → Transitive ✓"
+        },
+        {
+          "narration_key": "math-q-374582d4add24c707715.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Always check ALL elements of A for reflexivity, even isolated ones like 3!"
+            }
+          ],
+          "sub": "Node 3 isn't even mentioned in R, yet (3, 3) ∉ R instantly rules out Options A & B."
+        }
+      ],
+      "diagram": {
+        "kind": "relation_graph",
+        "title": "Directed Graph of R = {(1,1), (2,2), (1,2)}",
+        "nodes": [
+          {
+            "id": "1",
+            "label": "1",
+            "x": 0.24,
+            "y": 0.44
+          },
+          {
+            "id": "2",
+            "label": "2",
+            "x": 0.76,
+            "y": 0.44
+          },
+          {
+            "id": "3",
+            "label": "3",
+            "x": 0.5,
+            "y": 0.8,
+            "color": "coral"
+          }
+        ],
+        "edges": [
+          {
+            "from": "1",
+            "to": "1",
+            "style": "ok"
+          },
+          {
+            "from": "2",
+            "to": "2",
+            "style": "ok"
+          },
+          {
+            "from": "3",
+            "to": "3",
+            "style": "bad",
+            "label": "missing!"
+          },
+          {
+            "from": "1",
+            "to": "2",
+            "style": "ok"
+          },
+          {
+            "from": "2",
+            "to": "1",
+            "style": "bad",
+            "label": "missing"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Reflexive",
+            "ok": false,
+            "note": "(3,3) ∉ R"
+          },
+          {
+            "label": "Symmetric",
+            "ok": false,
+            "note": "(2,1) ∉ R"
+          },
+          {
+            "label": "Transitive",
+            "ok": true,
+            "note": "All chains in R"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-b82b1125ed9a56929b37",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 04 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-2-q12",
+          "year": 2026,
+          "paper_code": "65/2/2",
+          "question_number": 12,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-b82b1125ed9a56929b37.prompt",
+        "math_line": "A = {1, 2, 3},   R = {(1, 2), (2, 1), (2, 2)}",
+        "highlight_token": "(1, 2), (2, 1), (2, 2)",
+        "question_line": "Which property holds for relation R?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Reflexive only"
+        },
+        {
+          "label": "B",
+          "text": "Reflexive and Transitive"
+        },
+        {
+          "label": "C",
+          "text": "Symmetric and Transitive"
+        },
+        {
+          "label": "D",
+          "text": "Symmetric only"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-b82b1125ed9a56929b37.reveal",
+        "headline": "Option D — Symmetric only",
+        "subline": "(1, 2) ↔ (2, 1) makes it symmetric, yet (1, 2) and (2, 1) require (1, 1) for transitivity!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-b82b1125ed9a56929b37.beat.0",
+          "tag": "STEP 1  •  CHECK REFLEXIVE",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(1, 1) ∉ R   and   (3, 3) ∉ R  ⇒  Not Reflexive ✕"
+            }
+          ],
+          "sub": "Only 2 has a self-loop; 1 and 3 do not."
+        },
+        {
+          "narration_key": "math-q-b82b1125ed9a56929b37.beat.1",
+          "tag": "STEP 2  •  CHECK SYMMETRIC",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(1, 2) ∈ R  ⇔  (2, 1) ∈ R   and   (2, 2) ↔ (2, 2) ✓"
+            }
+          ],
+          "sub": "Every arrow has its exact reverse arrow in R → Symmetric ✓"
+        },
+        {
+          "narration_key": "math-q-b82b1125ed9a56929b37.beat.2",
+          "tag": "STEP 3  •  CHECK TRANSITIVE (THE TRAP!)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(1, 2) ∈ R  and  (2, 1) ∈ R   ⇒   need (1, 1) ∈ R ✕"
+            }
+          ],
+          "sub": "Since (1, 1) is missing, transitivity FAILS!"
+        },
+        {
+          "narration_key": "math-q-b82b1125ed9a56929b37.beat.3",
+          "tag": "⚡ EXAM TRAP",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Whenever (a, b) AND (b, a) are in R, transitivity forces BOTH (a, a) and (b, b)!"
+            }
+          ],
+          "sub": "Here (2, 2) was present to lure you into Option C, while (1, 1) was missing."
+        }
+      ],
+      "diagram": {
+        "kind": "relation_graph",
+        "title": "Directed Graph of R = {(1,2), (2,1), (2,2)}",
+        "nodes": [
+          {
+            "id": "1",
+            "label": "1",
+            "x": 0.24,
+            "y": 0.48,
+            "color": "coral"
+          },
+          {
+            "id": "2",
+            "label": "2",
+            "x": 0.76,
+            "y": 0.48
+          },
+          {
+            "id": "3",
+            "label": "3",
+            "x": 0.5,
+            "y": 0.82
+          }
+        ],
+        "edges": [
+          {
+            "from": "1",
+            "to": "2",
+            "style": "ok"
+          },
+          {
+            "from": "2",
+            "to": "1",
+            "style": "ok"
+          },
+          {
+            "from": "2",
+            "to": "2",
+            "style": "ok"
+          },
+          {
+            "from": "1",
+            "to": "1",
+            "style": "bad",
+            "label": "needed!"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Reflexive",
+            "ok": false,
+            "note": "(1,1),(3,3) ∉ R"
+          },
+          {
+            "label": "Symmetric",
+            "ok": true,
+            "note": "(1,2) ↔ (2,1)"
+          },
+          {
+            "label": "Transitive",
+            "ok": false,
+            "note": "1→2→1 misses (1,1)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-423fbe93875536d08d68",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 05 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-3-q05",
+          "year": 2026,
+          "paper_code": "65/2/3",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-423fbe93875536d08d68.prompt",
+        "math_line": "A = {1, 2, 3},   R = {(1,3), (3,3), (1,1), (2,2), (3,1)}",
+        "highlight_token": "(1,3), (3,3), (1,1), (2,2), (3,1)",
+        "question_line": "Which properties hold for relation R?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Only reflexive and symmetric"
+        },
+        {
+          "label": "B",
+          "text": "Reflexive only"
+        },
+        {
+          "label": "C",
+          "text": "Only reflexive and transitive"
+        },
+        {
+          "label": "D",
+          "text": "Reflexive, symmetric and transitive"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-423fbe93875536d08d68.reveal",
+        "headline": "Option D — Reflexive, Symmetric & Transitive",
+        "subline": "R partitions {1, 2, 3} cleanly into two complete cliques: {1, 3} and {2}."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-423fbe93875536d08d68.beat.0",
+          "tag": "STEP 1  •  CHECK REFLEXIVE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(1, 1) ∈ R,   (2, 2) ∈ R,   (3, 3) ∈ R  ⇒  Reflexive ✓"
+            }
+          ],
+          "sub": "All three elements of A have self-loops."
+        },
+        {
+          "narration_key": "math-q-423fbe93875536d08d68.beat.1",
+          "tag": "STEP 2  •  CHECK SYMMETRIC",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(1, 3) ∈ R  ⇔  (3, 1) ∈ R  ⇒  Symmetric ✓"
+            }
+          ],
+          "sub": "Every off-diagonal pair has its exact reverse present."
+        },
+        {
+          "narration_key": "math-q-423fbe93875536d08d68.beat.2",
+          "tag": "STEP 3  •  CHECK TRANSITIVE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(1,3),(3,1) ⇒ (1,1) ∈ R ✓   |   (3,1),(1,3) ⇒ (3,3) ∈ R ✓"
+            }
+          ],
+          "sub": "Unlike the previous MCQ, BOTH diagonal pairs (1,1) and (3,3) are present!"
+        },
+        {
+          "narration_key": "math-q-423fbe93875536d08d68.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "R = ({1, 3} × {1, 3}) ∪ ({2} × {2})  ⇒  Instant Equivalence!"
+            }
+          ],
+          "sub": "Spot disjoint complete blocks ({1, 3} and {2}) to prove R, S, T all at once!"
+        }
+      ],
+      "diagram": {
+        "kind": "relation_graph",
+        "title": "Partition Cliques: {1, 3} and {2}",
+        "nodes": [
+          {
+            "id": "1",
+            "label": "1",
+            "x": 0.24,
+            "y": 0.48
+          },
+          {
+            "id": "3",
+            "label": "3",
+            "x": 0.72,
+            "y": 0.48
+          },
+          {
+            "id": "2",
+            "label": "2",
+            "x": 0.48,
+            "y": 0.8,
+            "color": "gold"
+          }
+        ],
+        "groups": [
+          {
+            "node_ids": [
+              "1",
+              "3"
+            ],
+            "label": "Class {1, 3}",
+            "color": "emerald"
+          },
+          {
+            "node_ids": [
+              "2"
+            ],
+            "label": "Class {2}",
+            "color": "gold"
+          }
+        ],
+        "edges": [
+          {
+            "from": "1",
+            "to": "1",
+            "style": "ok"
+          },
+          {
+            "from": "3",
+            "to": "3",
+            "style": "ok"
+          },
+          {
+            "from": "2",
+            "to": "2",
+            "style": "ok"
+          },
+          {
+            "from": "1",
+            "to": "3",
+            "style": "ok"
+          },
+          {
+            "from": "3",
+            "to": "1",
+            "style": "ok"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Reflexive",
+            "ok": true,
+            "note": "1, 2, 3 loops ✓"
+          },
+          {
+            "label": "Symmetric",
+            "ok": true,
+            "note": "(1,3) ↔ (3,1)"
+          },
+          {
+            "label": "Transitive",
+            "ok": true,
+            "note": "Complete blocks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-42e0c2aed1c5b00603bc",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 06 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-3-q07",
+          "year": 2024,
+          "paper_code": "65/1/3",
+          "question_number": 7,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-42e0c2aed1c5b00603bc.prompt",
+        "math_line": "R = {(x, y) : x is exactly 5 cm shorter than y}",
+        "highlight_token": "5 cm shorter",
+        "question_line": "On the set of human beings, relation R is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Reflexive only"
+        },
+        {
+          "label": "B",
+          "text": "Reflexive and transitive"
+        },
+        {
+          "label": "C",
+          "text": "Symmetric and transitive"
+        },
+        {
+          "label": "D",
+          "text": "Neither transitive, nor symmetric, nor reflexive"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-42e0c2aed1c5b00603bc.reveal",
+        "headline": "Option D — Neither R, nor S, nor T",
+        "subline": "Exact fixed-difference relations fail all three properties!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-42e0c2aed1c5b00603bc.beat.0",
+          "tag": "STEP 1  •  NOT REFLEXIVE",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "h(x) = h(x)  ⇒  h(x) ≠ h(x) − 5  ⇒  (x, x) ∉ R ✕"
+            }
+          ],
+          "sub": "No person can be 5 cm shorter than themselves."
+        },
+        {
+          "narration_key": "math-q-42e0c2aed1c5b00603bc.beat.1",
+          "tag": "STEP 2  •  NOT SYMMETRIC",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "h(x) = h(y) − 5  ⇒  h(y) = h(x) + 5  ⇒  (y, x) ∉ R ✕"
+            }
+          ],
+          "sub": "If x is 5 cm shorter than y, then y is 5 cm TALLER than x."
+        },
+        {
+          "narration_key": "math-q-42e0c2aed1c5b00603bc.beat.2",
+          "tag": "STEP 3  •  NOT TRANSITIVE",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "h(x) = h(y) − 5,  h(y) = h(z) − 5  ⇒  h(x) = h(z) − 10 ✕"
+            }
+          ],
+          "sub": "Differences ADD UP to 10 cm, not 5 cm → (x, z) ∉ R!"
+        },
+        {
+          "narration_key": "math-q-42e0c2aed1c5b00603bc.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "'Exactly k cm shorter' fails ALL 3; 'shorter than' (<) is transitive!"
+            }
+          ],
+          "sub": "Compare fixed offset (x = y − 5 → none) vs open inequality (x < y → transitive only)."
+        }
+      ],
+      "diagram": {
+        "kind": "relation_graph",
+        "title": "Height Chain: −5 cm + (−5 cm) = −10 cm ≠ −5 cm",
+        "nodes": [
+          {
+            "id": "x",
+            "label": "x",
+            "x": 0.18,
+            "y": 0.56
+          },
+          {
+            "id": "y",
+            "label": "y",
+            "x": 0.5,
+            "y": 0.42
+          },
+          {
+            "id": "z",
+            "label": "z",
+            "x": 0.82,
+            "y": 0.28
+          }
+        ],
+        "edges": [
+          {
+            "from": "x",
+            "to": "x",
+            "style": "bad",
+            "label": "0 ≠ 5"
+          },
+          {
+            "from": "x",
+            "to": "y",
+            "style": "ok",
+            "label": "−5 cm"
+          },
+          {
+            "from": "y",
+            "to": "z",
+            "style": "ok",
+            "label": "−5 cm"
+          },
+          {
+            "from": "x",
+            "to": "z",
+            "style": "bad",
+            "label": "−10 cm ✕"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Reflexive",
+            "ok": false,
+            "note": "0 cm ≠ 5 cm"
+          },
+          {
+            "label": "Symmetric",
+            "ok": false,
+            "note": "+5 cm ≠ −5 cm"
+          },
+          {
+            "label": "Transitive",
+            "ok": false,
+            "note": "10 cm ≠ 5 cm"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-6f979dc97ce0be1a61e4",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 07 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-7-2-q10",
+          "year": 2025,
+          "paper_code": "65/7/2",
+          "question_number": 10,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-6f979dc97ce0be1a61e4.prompt",
+        "math_line": "a R b  ⇔  |a − b| > 0     (a, b ∈ ℝ)",
+        "highlight_token": "|a − b| > 0",
+        "question_line": "Which property holds for relation R on ℝ?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Reflexive"
+        },
+        {
+          "label": "B",
+          "text": "Symmetric"
+        },
+        {
+          "label": "C",
+          "text": "Transitive"
+        },
+        {
+          "label": "D",
+          "text": "Symmetric and transitive"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-6f979dc97ce0be1a61e4.reveal",
+        "headline": "Option B — Symmetric",
+        "subline": "|a − b| > 0 simply means a ≠ b: symmetric, but neither reflexive nor transitive!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-6f979dc97ce0be1a61e4.beat.0",
+          "tag": "STEP 1  •  TRANSLATE THE CONDITION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "|a − b| > 0   ⇔   a ≠ b"
+            }
+          ],
+          "sub": "Absolute difference is strictly positive iff the two numbers are distinct."
+        },
+        {
+          "narration_key": "math-q-6f979dc97ce0be1a61e4.beat.1",
+          "tag": "STEP 2  •  REFLEXIVE FAILS, SYMMETRIC HOLDS",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "|a − a| = 0 ≯ 0 ✕     |     |a − b| = |b − a| > 0 ✓"
+            }
+          ],
+          "sub": "Distance from a to b equals distance from b to a → Symmetric ✓"
+        },
+        {
+          "narration_key": "math-q-6f979dc97ce0be1a61e4.beat.2",
+          "tag": "STEP 3  •  TRANSITIVE COUNTEREXAMPLE",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "1 R 2  (|1−2|=1>0)  &  2 R 1  (|2−1|=1>0),  but  1 R̸ 1 ✕"
+            }
+          ],
+          "sub": "Bounce back to the same element: |1 − 1| = 0 ≯ 0 → Not Transitive!"
+        },
+        {
+          "narration_key": "math-q-6f979dc97ce0be1a61e4.beat.3",
+          "tag": "⚡ EXAM TRAP",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "To break transitivity on '≠' relations, ALWAYS try a → b → a!"
+            }
+          ],
+          "sub": "Students test 1≠2 and 2≠3 ⇒ 1≠3 and mistakenly pick Option D. Set c = a to break it!"
+        }
+      ],
+      "diagram": {
+        "kind": "relation_graph",
+        "title": "a R b  ⇔  a ≠ b : Bounce-Back Counterexample",
+        "nodes": [
+          {
+            "id": "1",
+            "label": "1",
+            "x": 0.28,
+            "y": 0.54,
+            "color": "coral"
+          },
+          {
+            "id": "2",
+            "label": "2",
+            "x": 0.72,
+            "y": 0.54
+          }
+        ],
+        "edges": [
+          {
+            "from": "1",
+            "to": "2",
+            "style": "ok",
+            "label": "|1−2|=1>0"
+          },
+          {
+            "from": "2",
+            "to": "1",
+            "style": "ok",
+            "label": "|2−1|=1>0"
+          },
+          {
+            "from": "1",
+            "to": "1",
+            "style": "bad",
+            "label": "|1−1|=0 ✕"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Reflexive",
+            "ok": false,
+            "note": "|a−a| = 0"
+          },
+          {
+            "label": "Symmetric",
+            "ok": true,
+            "note": "|a−b| = |b−a|"
+          },
+          {
+            "label": "Transitive",
+            "ok": false,
+            "note": "1R2 & 2R1 ⇏ 1R1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-ch01-singleton-classes-mcq",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 08 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-2-q13",
+          "year": 2024,
+          "paper_code": "65/1/2",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-ch01-singleton-classes-mcq.prompt",
+        "math_line": "A = {0, 1, 2, …, 10},   R = {(x, y) : x = y}",
+        "highlight_token": "0, 1, 2, …, 10",
+        "question_line": "How many equivalence classes does R have?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "label": "C",
+          "text": "10"
+        },
+        {
+          "label": "D",
+          "text": "11"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-ch01-singleton-classes-mcq.reveal",
+        "headline": "Option D — 11 Equivalence Classes",
+        "subline": "Equality isolates every element into its own singleton class—and zero counts!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-ch01-singleton-classes-mcq.beat.0",
+          "tag": "STEP 1  •  EQUALITY ISOLATES EVERY ELEMENT",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "[a] = { x ∈ A : x = a } = {a}"
+            }
+          ],
+          "sub": "No two distinct elements can ever share a class (2 ≠ 5 ✕).",
+          "diagram_phase": "self_loops"
+        },
+        {
+          "narration_key": "math-ch01-singleton-classes-mcq.beat.1",
+          "tag": "STEP 2  •  SINGLETON CLASSES",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "{0}, {1}, {2}, …, {10}"
+            }
+          ],
+          "sub": "Every element in A forms its own separate singleton equivalence class.",
+          "diagram_phase": "bubbles"
+        },
+        {
+          "narration_key": "math-ch01-singleton-classes-mcq.beat.2",
+          "tag": "STEP 3  •  INCLUSIVE COUNT FORMULA",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Count = 10 − 0 + 1 = 11"
+            }
+          ],
+          "sub": "Both endpoints 0 and 10 are included → 11 total classes ✓",
+          "diagram_phase": "count_highlight"
+        },
+        {
+          "narration_key": "math-ch01-singleton-classes-mcq.beat.3",
+          "tag": "⚡ EXAM TRAP",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Don't pick 10! Inclusive integers from a to b always have (b − a + 1) items."
+            }
+          ],
+          "sub": "Identity relation on a set of n elements ALWAYS produces exactly n classes.",
+          "diagram_phase": "trap"
+        }
+      ],
+      "diagram": {
+        "kind": "singleton_classes",
+        "title": "Visual Proof: 11 Isolated Singleton Classes"
+      }
+    },
+    {
+      "id": "math-q-ee9ebc00c3179bab1c3f",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 09 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-2-2-q14",
+          "year": 2024,
+          "paper_code": "65/2/2",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-ee9ebc00c3179bab1c3f.prompt",
+        "math_line": "Equivalence classes A₁, A₂, …, Aₙ of relation R on A",
+        "highlight_token": "A₁, A₂, …, Aₙ",
+        "question_line": "Which statement is NOT true about these equivalence classes?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "⋃ᵢ₌₁ⁿ Aᵢ = A"
+        },
+        {
+          "label": "B",
+          "text": "Aᵢ ∩ Aⱼ ≠ φ,  i ≠ j"
+        },
+        {
+          "label": "C",
+          "text": "x ∈ Aᵢ and x ∈ Aⱼ  ⇒  Aᵢ = Aⱼ"
+        },
+        {
+          "label": "D",
+          "text": "All elements of Aᵢ are related to each other, ∀ i"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-ee9ebc00c3179bab1c3f.reveal",
+        "headline": "Option B — Aᵢ ∩ Aⱼ ≠ φ (i ≠ j) is FALSE",
+        "subline": "Distinct equivalence classes MUST be pairwise disjoint: Aᵢ ∩ Aⱼ = φ!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-ee9ebc00c3179bab1c3f.beat.0",
+          "tag": "STEP 1  •  PARTITION THEOREM",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Equivalence classes partition A into disjoint non-empty blocks"
+            }
+          ],
+          "sub": "Every element of A belongs to ONE AND ONLY ONE equivalence class."
+        },
+        {
+          "narration_key": "math-q-ee9ebc00c3179bab1c3f.beat.1",
+          "tag": "STEP 2  •  VERIFY TRUE STATEMENTS (A, C, D)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "⋃ Aᵢ = A ✓   |   shared x ⇒ Aᵢ = Aⱼ ✓   |   internal pairs ∈ R ✓"
+            }
+          ],
+          "sub": "Options A, C, and D are the exact textbook properties of equivalence classes."
+        },
+        {
+          "narration_key": "math-q-ee9ebc00c3179bab1c3f.beat.2",
+          "tag": "STEP 3  •  SPOT THE FALSE STATEMENT (B)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "For i ≠ j :   Aᵢ ∩ Aⱼ = φ   (NEVER  ≠ φ!)"
+            }
+          ],
+          "sub": "Two distinct equivalence classes cannot overlap even at a single element."
+        },
+        {
+          "narration_key": "math-q-ee9ebc00c3179bab1c3f.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Circle the word NOT! Equivalence classes = EITHER identical OR disjoint."
+            }
+          ],
+          "sub": "Notice Options B and C contradict each other—so the answer MUST be one of them!"
+        }
+      ],
+      "diagram": {
+        "kind": "key_points_panel",
+        "title": "4 Laws of Equivalence Classes (NCERT Theorem)",
+        "cards": [
+          {
+            "heading": "LAW 1  •  EXHAUSTIVE UNION  (Option A ✓)",
+            "formula": "A₁ ∪ A₂ ∪ … ∪ Aₙ = A",
+            "note": "Together, all classes cover the entire set A.",
+            "accent": "emerald"
+          },
+          {
+            "heading": "LAW 2  •  PAIRWISE DISJOINT  (Option B ✕)",
+            "formula": "Aᵢ ∩ Aⱼ = φ   for i ≠ j",
+            "note": "Option B writes ≠ φ, which is FALSE!",
+            "accent": "coral"
+          },
+          {
+            "heading": "LAW 3  •  NO PARTIAL OVERLAP  (Option C ✓)",
+            "formula": "x ∈ Aᵢ ∩ Aⱼ   ⇒   Aᵢ = Aⱼ",
+            "note": "If two classes share even one element, they are identical.",
+            "accent": "teal"
+          },
+          {
+            "heading": "LAW 4  •  INTERNAL CLIQUES  (Option D ✓)",
+            "formula": "∀ a, b ∈ Aᵢ :  (a, b) ∈ R",
+            "note": "Every member of a class is related to every other member.",
+            "accent": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-ch01-linear-domain-mcq",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 10 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-1-q01",
+          "year": 2024,
+          "paper_code": "65/1/1",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-ch01-linear-domain-mcq.prompt",
+        "math_line": "f : [0, ∞) → ℝ,   f(x) = 4x + 3",
+        "highlight_token": "[0, ∞)",
+        "question_line": "Which description of f is correct?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "One-one, but not onto"
+        },
+        {
+          "label": "B",
+          "text": "Onto, but not one-one"
+        },
+        {
+          "label": "C",
+          "text": "Both one-one and onto"
+        },
+        {
+          "label": "D",
+          "text": "Neither one-one nor onto"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-ch01-linear-domain-mcq.reveal",
+        "headline": "Option A — One-one, but not onto",
+        "subline": "Every input gives a unique output, yet outputs below 3 are never reached."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-ch01-linear-domain-mcq.beat.0",
+          "tag": "STEP 1  •  CHECK ONE-ONE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(a) = f(b)  ⇒  4a + 3 = 4b + 3  ⇒  a = b"
+            }
+          ],
+          "sub": "Strict linear slope → every horizontal line hits the ray once ✓",
+          "diagram_phase": "one_one"
+        },
+        {
+          "narration_key": "math-ch01-linear-domain-mcq.beat.1",
+          "tag": "STEP 2  •  CHECK RANGE VS CODOMAIN",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ≥ 0  ⇒  4x + 3 ≥ 3  ⇒  Range = [3, ∞) ≠ ℝ"
+            }
+          ],
+          "sub": "Everything in (−∞, 3) is completely missed by the function!",
+          "diagram_phase": "range_gap"
+        },
+        {
+          "narration_key": "math-ch01-linear-domain-mcq.beat.2",
+          "tag": "STEP 3  •  INSTANT COUNTEREXAMPLE",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Try  "
+            },
+            {
+              "kind": "math",
+              "text": "y = 0  ⇒  x = "
+            },
+            {
+              "kind": "frac",
+              "num": "−3",
+              "den": "4"
+            },
+            {
+              "kind": "math",
+              "text": " ∉ [0, ∞)"
+            }
+          ],
+          "sub": "No valid input produces 0 → Not Onto ✕",
+          "diagram_phase": "counterexample"
+        },
+        {
+          "narration_key": "math-ch01-linear-domain-mcq.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Linear ≠ always onto! Check Domain → Range vs Codomain first."
+            }
+          ],
+          "sub": "Same formula f(x) = 4x + 3 would be bijective on ℝ → ℝ, but not on [0, ∞) → ℝ.",
+          "diagram_phase": "trick"
+        }
+      ],
+      "diagram": {
+        "kind": "linear_ray_graph",
+        "title": "Visual Proof: y = 4x + 3 on [0, ∞)"
+      }
+    },
+    {
+      "id": "math-q-b1251fa3d240292fb879",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 11 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-5-1-q01",
+          "year": 2024,
+          "paper_code": "65/5/1",
+          "question_number": 1,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-2-q06",
+          "year": 2024,
+          "paper_code": "65/5/2",
+          "question_number": 6,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-3-q09",
+          "year": 2024,
+          "paper_code": "65/5/3",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-b1251fa3d240292fb879.prompt",
+        "math_line": "f : ℝ → ℝ,   f(x) = x² − 4x + 5",
+        "highlight_token": "ℝ → ℝ",
+        "question_line": "Which description of f is correct?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Injective but not surjective"
+        },
+        {
+          "label": "B",
+          "text": "Surjective but not injective"
+        },
+        {
+          "label": "C",
+          "text": "Both injective and surjective"
+        },
+        {
+          "label": "D",
+          "text": "Neither injective nor surjective"
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-b1251fa3d240292fb879.reveal",
+        "headline": "Option D — Neither Injective nor Surjective",
+        "subline": "f(x) = (x − 2)² + 1 is a U-shaped parabola on ℝ → symmetric collisions AND misses (−∞, 1)."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-b1251fa3d240292fb879.beat.0",
+          "tag": "STEP 1  •  COMPLETE THE SQUARE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(x) = x² − 4x + 5 = (x − 2)² + 1"
+            }
+          ],
+          "sub": "Upward parabola with vertex at (2, 1) — symmetric about x = 2."
+        },
+        {
+          "narration_key": "math-q-b1251fa3d240292fb879.beat.1",
+          "tag": "STEP 2  •  NOT INJECTIVE (2 INPUTS → 1 OUTPUT)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(0) = 5   and   f(4) = 5,   yet  0 ≠ 4  ✕"
+            }
+          ],
+          "sub": "Horizontal line y = 5 crosses the parabola TWICE → Not One-One!"
+        },
+        {
+          "narration_key": "math-q-b1251fa3d240292fb879.beat.2",
+          "tag": "STEP 3  •  NOT SURJECTIVE (RANGE < CODOMAIN)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(x − 2)² ≥ 0  ⇒  f(x) ≥ 1  ⇒  Range = [1, ∞) ≠ ℝ"
+            }
+          ],
+          "sub": "No real x produces y = 0 or any value below 1 → Not Onto!"
+        },
+        {
+          "narration_key": "math-q-b1251fa3d240292fb879.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "ANY quadratic ax² + bx + c (a ≠ 0) on ℝ → ℝ is NEVER injective and NEVER surjective!"
+            }
+          ],
+          "sub": "Save 30 seconds in the exam—every parabola on ℝ → ℝ is instantly Option D!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Parabola: y = (x − 2)² + 1 on ℝ → ℝ",
+        "x_range": [
+          -1.5,
+          5.5
+        ],
+        "y_range": [
+          -2.0,
+          9.5
+        ],
+        "x_ticks": [
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "y_ticks": [
+          -1,
+          1,
+          3,
+          5,
+          7,
+          9
+        ],
+        "curve": {
+          "expr": "quad",
+          "a": 1,
+          "b": -4,
+          "c": 5,
+          "x_start": -0.8,
+          "x_end": 4.8,
+          "label": "y = (x−2)² + 1",
+          "label_pos": [
+            2.2,
+            8.6
+          ]
+        },
+        "horizontal_test": {
+          "y": 5,
+          "hits": [
+            [
+              0,
+              5
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "label": "2 hits → Not 1-1 ✕",
+          "pass": false
+        },
+        "missed_y_below": 1,
+        "missed_y_label": "Missed: (−∞, 1)",
+        "points": [
+          {
+            "x": 2,
+            "y": 1,
+            "label": "Vertex (2, 1)",
+            "color": "gold"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Injective: NO ✕",
+            "color": "coral"
+          },
+          {
+            "text": "Range [1,∞) ≠ ℝ → Onto: NO ✕",
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-d3cdc5dcbd95ab0e0104",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 12 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-3-2-q08",
+          "year": 2024,
+          "paper_code": "65/3/2",
+          "question_number": 8,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-d3cdc5dcbd95ab0e0104.prompt",
+        "math_line": "f : ℝ → A,   f(x) = x² + 1   is onto",
+        "highlight_token": "is onto",
+        "question_line": "What must the codomain A be?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "(−∞, ∞)"
+        },
+        {
+          "label": "B",
+          "text": "(1, ∞)"
+        },
+        {
+          "label": "C",
+          "text": "[1, ∞)"
+        },
+        {
+          "label": "D",
+          "text": "[−1, ∞)"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-d3cdc5dcbd95ab0e0104.reveal",
+        "headline": "Option C — A = [1, ∞)",
+        "subline": "A function is onto if and only if Codomain = Range, and x = 0 hits y = 1!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-d3cdc5dcbd95ab0e0104.beat.0",
+          "tag": "STEP 1  •  ONTO CONDITION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f is onto   ⇔   Codomain A = Range(f)"
+            }
+          ],
+          "sub": "Every element in A must have at least one pre-image in ℝ."
+        },
+        {
+          "narration_key": "math-q-d3cdc5dcbd95ab0e0104.beat.1",
+          "tag": "STEP 2  •  FIND EXACT RANGE OF x² + 1",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ∈ ℝ  ⇒  x² ≥ 0  ⇒  x² + 1 ≥ 1"
+            }
+          ],
+          "sub": "Outputs start at 1 and grow without bound as |x| → ∞."
+        },
+        {
+          "narration_key": "math-q-d3cdc5dcbd95ab0e0104.beat.2",
+          "tag": "STEP 3  •  CHECK THE ENDPOINT BRACKET!",
+          "accent": "gold",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "At x = 0 :  f(0) = 0² + 1 = 1  ⇒  1 ∈ Range  ⇒  [1, ∞)"
+            }
+          ],
+          "sub": "Closed bracket '[' because y = 1 IS attained (unlike open interval (1, ∞))."
+        },
+        {
+          "narration_key": "math-q-d3cdc5dcbd95ab0e0104.beat.3",
+          "tag": "⚡ EXAM TRAP",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Watch Option B (1, ∞) vs Option C [1, ∞)! Always test the minimum value."
+            }
+          ],
+          "sub": "If A = (1, ∞), then f(0) = 1 wouldn't even lie inside A!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Range of f(x) = x² + 1 on ℝ is [1, ∞)",
+        "x_range": [
+          -3.5,
+          3.5
+        ],
+        "y_range": [
+          -2.0,
+          9.5
+        ],
+        "x_ticks": [
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "y_ticks": [
+          -1,
+          1,
+          3,
+          5,
+          7,
+          9
+        ],
+        "curve": {
+          "expr": "quad",
+          "a": 1,
+          "b": 0,
+          "c": 1,
+          "x_start": -2.9,
+          "x_end": 2.9,
+          "label": "y = x² + 1",
+          "label_pos": [
+            0.8,
+            8.5
+          ]
+        },
+        "missed_y_below": 1,
+        "missed_y_label": "Never reached: (−∞, 1)",
+        "points": [
+          {
+            "x": 0,
+            "y": 1,
+            "label": "Min (0, 1) ∈ Range ✓",
+            "color": "emerald"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Min at x = 0 → y = 1 ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "A = Range = [1, ∞)",
+            "color": "gold"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-dfc963907b2983ed7906",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 13 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-3-1-q02",
+          "year": 2024,
+          "paper_code": "65/3/1",
+          "question_number": 2,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-dfc963907b2983ed7906.prompt",
+        "math_line": "f : ℝ₊ → ℝ₊,   f(x) = x² + 1   (ℝ₊ = [0, ∞))",
+        "highlight_token": "ℝ₊ → ℝ₊",
+        "question_line": "Which description of f is correct?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "One-one but not onto"
+        },
+        {
+          "label": "B",
+          "text": "Onto but not one-one"
+        },
+        {
+          "label": "C",
+          "text": "Both one-one and onto"
+        },
+        {
+          "label": "D",
+          "text": "Neither one-one nor onto"
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-dfc963907b2983ed7906.reveal",
+        "headline": "Option A — One-one, but not onto",
+        "subline": "Restricting x ≥ 0 makes x² + 1 one-one, yet [0, 1) inside codomain ℝ₊ is missed!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-dfc963907b2983ed7906.beat.0",
+          "tag": "STEP 1  •  ONE-ONE ON ℝ₊ = [0, ∞)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "a² + 1 = b² + 1  ⇒  a² = b²  ⇒  a = b  (since a, b ≥ 0) ✓"
+            }
+          ],
+          "sub": "Negative x values are excluded, so the left branch of the parabola is gone!"
+        },
+        {
+          "narration_key": "math-q-dfc963907b2983ed7906.beat.1",
+          "tag": "STEP 2  •  COMPARE RANGE VS CODOMAIN ℝ₊",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ≥ 0  ⇒  x² + 1 ≥ 1  ⇒  Range = [1, ∞) ⊂ [0, ∞) = ℝ₊"
+            }
+          ],
+          "sub": "The whole gap [0, 1) sits inside codomain ℝ₊ with NO pre-images!"
+        },
+        {
+          "narration_key": "math-q-dfc963907b2983ed7906.beat.2",
+          "tag": "STEP 3  •  COUNTEREXAMPLE",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y = 0 ∈ ℝ₊  ⇒  x² + 1 = 0  ⇒  x² = −1  (No real x ✕)"
+            }
+          ],
+          "sub": "Zero is in ℝ₊, yet no input can map to 0 → Not Onto!"
+        },
+        {
+          "narration_key": "math-q-dfc963907b2983ed7906.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Same formula x² + 1: ℝ → ℝ (neither), ℝ₊ → ℝ₊ (1-1 only), ℝ₊ → [1,∞) (bijective)!"
+            }
+          ],
+          "sub": "Always read Domain AND Codomain before judging a quadratic!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Right Branch y = x² + 1 on [0, ∞) → [0, ∞)",
+        "x_range": [
+          -1.0,
+          3.8
+        ],
+        "y_range": [
+          -1.0,
+          10.5
+        ],
+        "x_ticks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "y_ticks": [
+          1,
+          3,
+          5,
+          7,
+          9
+        ],
+        "domain": [
+          0,
+          3.6
+        ],
+        "domain_label": "Domain ℝ₊ = [0, ∞)",
+        "curve": {
+          "expr": "quad",
+          "a": 1,
+          "b": 0,
+          "c": 1,
+          "x_start": 0,
+          "x_end": 3.05,
+          "label": "y = x² + 1",
+          "label_pos": [
+            0.4,
+            8.8
+          ]
+        },
+        "horizontal_test": {
+          "y": 5,
+          "hits": [
+            [
+              2,
+              5
+            ]
+          ],
+          "label": "1 hit only → 1-1 ✓",
+          "pass": true
+        },
+        "missed_y_band": [
+          0,
+          1
+        ],
+        "missed_y_label": "Gap [0, 1) missed!",
+        "points": [
+          {
+            "x": 0,
+            "y": 1,
+            "label": "(0, 1)",
+            "color": "gold"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "One-One: YES ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "[0, 1) missed → Onto: NO ✕",
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-10a94021f620fc2da2d7",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 14 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-2-1-q02",
+          "year": 2024,
+          "paper_code": "65/2/1",
+          "question_number": 2,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-3-q08",
+          "year": 2024,
+          "paper_code": "65/2/3",
+          "question_number": 8,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-10a94021f620fc2da2d7.prompt",
+        "math_line": "f : ℝ₊ → [−5, ∞),   f(x) = 9x² + 6x − 5",
+        "highlight_token": "ℝ₊ → [−5, ∞)",
+        "question_line": "Where ℝ₊ = [0, ∞), then f is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "One-one"
+        },
+        {
+          "label": "B",
+          "text": "Onto"
+        },
+        {
+          "label": "C",
+          "text": "Bijective"
+        },
+        {
+          "label": "D",
+          "text": "Neither one-one nor onto"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-10a94021f620fc2da2d7.reveal",
+        "headline": "Option C — Bijective (Both One-One & Onto)",
+        "subline": "f(x) = (3x + 1)² − 6 rises strictly from f(0) = −5 to ∞, matching [−5, ∞)!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-10a94021f620fc2da2d7.beat.0",
+          "tag": "STEP 1  •  COMPLETE THE SQUARE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(x) = 9x² + 6x − 5 = (3x + 1)² − 6"
+            }
+          ],
+          "sub": "Vertex is at x = −1/3, which lies strictly to the LEFT of domain [0, ∞)."
+        },
+        {
+          "narration_key": "math-q-10a94021f620fc2da2d7.beat.1",
+          "tag": "STEP 2  •  CHECK ONE-ONE ON x ≥ 0",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 18x + 6 > 0  ∀ x ≥ 0   ⇒   Strictly Increasing ✓"
+            }
+          ],
+          "sub": "Strictly increasing on [0, ∞) guarantees f is One-One!"
+        },
+        {
+          "narration_key": "math-q-10a94021f620fc2da2d7.beat.2",
+          "tag": "STEP 3  •  CHECK ONTO (RANGE = CODOMAIN)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x ≥ 0  ⇒  3x + 1 ≥ 1  ⇒  (3x+1)² − 6 ≥ −5  ⇒  Range = [−5, ∞) ✓"
+            }
+          ],
+          "sub": "For any y ≥ −5, pre-image x = (√(y + 6) − 1) / 3 ≥ 0 ∈ ℝ₊ → Onto ✓"
+        },
+        {
+          "narration_key": "math-q-10a94021f620fc2da2d7.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "When BOTH 'one-one' (A) and 'onto' (B) hold, ALWAYS pick 'bijective' (C)!"
+            }
+          ],
+          "sub": "Famous NCERT Misc. example! Check vertex x = −b/2a ≤ 0 and f(0) = codomain start."
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Strictly Rising Branch: y = (3x+1)² − 6 on [0, ∞)",
+        "x_range": [
+          -0.5,
+          2.2
+        ],
+        "y_range": [
+          -7.0,
+          26.0
+        ],
+        "x_ticks": [
+          0,
+          0.5,
+          1,
+          1.5,
+          2
+        ],
+        "y_ticks": [
+          -5,
+          0,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "domain": [
+          0,
+          2.1
+        ],
+        "domain_label": "Domain [0, ∞)",
+        "curve": {
+          "expr": "quad",
+          "a": 9,
+          "b": 6,
+          "c": -5,
+          "x_start": 0,
+          "x_end": 1.52,
+          "label": "y = 9x² + 6x − 5",
+          "label_pos": [
+            0.12,
+            22.5
+          ]
+        },
+        "horizontal_test": {
+          "y": 10,
+          "hits": [
+            [
+              1,
+              10
+            ]
+          ],
+          "label": "1 hit → One-One ✓",
+          "pass": true
+        },
+        "points": [
+          {
+            "x": 0,
+            "y": -5,
+            "label": "Start (0, −5)",
+            "color": "emerald"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "One-One: YES ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "Range = [−5, ∞) = Codomain ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-dd1353e371aab562d2e4",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 15 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-1-q03",
+          "year": 2025,
+          "paper_code": "65/4/1",
+          "question_number": 3,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-2-q05",
+          "year": 2025,
+          "paper_code": "65/4/2",
+          "question_number": 5,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-3-q08",
+          "year": 2025,
+          "paper_code": "65/4/3",
+          "question_number": 8,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-dd1353e371aab562d2e4.prompt",
+        "math_line": "f : ℝ → ℝ,   f(x) = x³ + 5x + 1",
+        "highlight_token": "x³ + 5x + 1",
+        "question_line": "Which description of f on ℝ is correct?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "f is one-one but not onto on ℝ"
+        },
+        {
+          "label": "B",
+          "text": "f is onto on ℝ but not one-one"
+        },
+        {
+          "label": "C",
+          "text": "f is one-one and onto on ℝ"
+        },
+        {
+          "label": "D",
+          "text": "f is neither one-one nor onto on ℝ"
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-dd1353e371aab562d2e4.reveal",
+        "headline": "Option C — One-one and Onto on ℝ",
+        "subline": "f'(x) = 3x² + 5 > 0 everywhere (strictly increasing) & odd cubic covers all of ℝ!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-dd1353e371aab562d2e4.beat.0",
+          "tag": "STEP 1  •  FAST DERIVATIVE TEST FOR ONE-ONE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f'(x) = 3x² + 5  ≥  5  >  0   ∀ x ∈ ℝ"
+            }
+          ],
+          "sub": "Positive slope everywhere → strictly increasing → One-One ✓"
+        },
+        {
+          "narration_key": "math-q-dd1353e371aab562d2e4.beat.1",
+          "tag": "STEP 2  •  ALGEBRAIC CHECK (WITHOUT CALCULUS)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "a³ + 5a = b³ + 5b  ⇒  (a − b)(a² + ab + b² + 5) = 0  ⇒  a = b"
+            }
+          ],
+          "sub": "Second factor is strictly positive → only solution is a = b ✓"
+        },
+        {
+          "narration_key": "math-q-dd1353e371aab562d2e4.beat.2",
+          "tag": "STEP 3  •  ODD-DEGREE POLYNOMIAL IS ONTO ℝ",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x → −∞ ⇒ f(x) → −∞    and    x → +∞ ⇒ f(x) → +∞"
+            }
+          ],
+          "sub": "Continuous function spanning (−∞, ∞) hits EVERY real number → Onto ✓"
+        },
+        {
+          "narration_key": "math-q-dd1353e371aab562d2e4.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Every odd-degree polynomial on ℝ → ℝ is ALWAYS onto! Just check f'(x) ≥ 0 for 1-1."
+            }
+          ],
+          "sub": "Wait: x³ − 5x + 1 has turns (not 1-1), whereas x³ + 5x + 1 has f'(x) > 0 (bijective!)."
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "Strictly Increasing Cubic: y = x³ + 5x + 1",
+        "x_range": [
+          -2.6,
+          2.6
+        ],
+        "y_range": [
+          -22.0,
+          24.0
+        ],
+        "x_ticks": [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "y_ticks": [
+          -20,
+          -10,
+          0,
+          10,
+          20
+        ],
+        "curve": {
+          "expr": "cubic",
+          "a": 1,
+          "b": 0,
+          "c": 5,
+          "d": 1,
+          "x_start": -2.25,
+          "x_end": 2.25,
+          "label": "y = x³ + 5x + 1",
+          "label_pos": [
+            -2.3,
+            17.5
+          ]
+        },
+        "horizontal_test": {
+          "y": 7,
+          "hits": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "1 hit everywhere ✓",
+          "pass": true
+        },
+        "points": [
+          {
+            "x": 0,
+            "y": 1,
+            "label": "(0, 1)",
+            "color": "gold"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "f'(x) = 3x² + 5 > 0 → 1-1 ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "Range = (−∞, ∞) → Onto ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-41676b278190e88cab81",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 16 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-3-3-q08",
+          "year": 2024,
+          "paper_code": "65/3/3",
+          "question_number": 8,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-41676b278190e88cab81.prompt",
+        "math_line": "f : ℤ → ℤ,   f(x) = x³ − 1",
+        "highlight_token": "ℤ → ℤ",
+        "question_line": "Which description of f is correct?"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both one-one and onto"
+        },
+        {
+          "label": "B",
+          "text": "One-one but not onto"
+        },
+        {
+          "label": "C",
+          "text": "Onto but not one-one"
+        },
+        {
+          "label": "D",
+          "text": "Neither one-one nor onto"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-41676b278190e88cab81.reveal",
+        "headline": "Option B — One-one, but not onto",
+        "subline": "Cubes of integers are strictly increasing (one-one), yet leave huge gaps in ℤ!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-41676b278190e88cab81.beat.0",
+          "tag": "STEP 1  •  CHECK ONE-ONE ON ℤ",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "a³ − 1 = b³ − 1  ⇒  a³ = b³  ⇒  a = b   (∀ a, b ∈ ℤ) ✓"
+            }
+          ],
+          "sub": "Cube function is strictly increasing across all real numbers, hence on ℤ."
+        },
+        {
+          "narration_key": "math-q-41676b278190e88cab81.beat.1",
+          "tag": "STEP 2  •  LIST OUTPUTS OF f(x) = x³ − 1",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "…,  f(−1)=−2,  f(0)=−1,  f(1)=0,  f(2)=7,  f(3)=26, …"
+            }
+          ],
+          "sub": "Notice the huge gap between 0 and 7: integers 1, 2, 3, 4, 5, 6 are skipped!"
+        },
+        {
+          "narration_key": "math-q-41676b278190e88cab81.beat.2",
+          "tag": "STEP 3  •  COUNTEREXAMPLE FOR ONTO",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Try y = 1 ∈ ℤ  ⇒  x³ − 1 = 1  ⇒  x = ∛2 ∉ ℤ ✕"
+            }
+          ],
+          "sub": "Cube root of 2 is irrational, not an integer → Not Onto!"
+        },
+        {
+          "narration_key": "math-q-41676b278190e88cab81.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "x³ − 1 is BIJECTIVE on ℝ → ℝ, but NOT ONTO on ℤ → ℤ or ℕ → ℕ!"
+            }
+          ],
+          "sub": "Whenever domain/codomain is ℤ or ℕ, test a tiny integer y like 1 or 2 for non-integer roots."
+        }
+      ],
+      "diagram": {
+        "kind": "mapping_arrows",
+        "title": "Integer Mapping: f(x) = x³ − 1 (ℤ → ℤ)",
+        "left_label": "Domain ℤ",
+        "right_label": "Codomain ℤ",
+        "left": [
+          "-1",
+          "0",
+          "1",
+          "2"
+        ],
+        "right": [
+          "-2",
+          "-1",
+          "0",
+          "1",
+          "2",
+          "7"
+        ],
+        "pairs": [
+          [
+            0,
+            0,
+            "ok"
+          ],
+          [
+            1,
+            1,
+            "ok"
+          ],
+          [
+            2,
+            2,
+            "ok"
+          ],
+          [
+            3,
+            5,
+            "ok"
+          ]
+        ],
+        "missed_right": [
+          3,
+          4
+        ],
+        "status_pills": [
+          {
+            "text": "Unique outputs → 1-1 ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "1, 2 missed → Onto: NO ✕",
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-c1583ca79fc83ceb7654",
+      "kind": "mcq",
+      "mcq_subtype": "single_correct",
+      "number_label": "MCQ 17 / 17",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-1-q09",
+          "year": 2025,
+          "paper_code": "65/4/1",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-2-q10",
+          "year": 2025,
+          "paper_code": "65/4/2",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-4-3-q05",
+          "year": 2025,
+          "paper_code": "65/4/3",
+          "question_number": 5,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-c1583ca79fc83ceb7654.prompt",
+        "math_line": "f : ℕ → W,   f(n) = n/2 (n even),   0 (n odd)",
+        "highlight_token": "ℕ → W",
+        "question_line": "Where W = {0, 1, 2, …}, then f is:"
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Injective only"
+        },
+        {
+          "label": "B",
+          "text": "Surjective only"
+        },
+        {
+          "label": "C",
+          "text": "A bijection"
+        },
+        {
+          "label": "D",
+          "text": "Neither surjective nor injective"
+        }
+      ],
+      "correct_option": "B",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-c1583ca79fc83ceb7654.reveal",
+        "headline": "Option B — Surjective only",
+        "subline": "All odd naturals collide at 0 (not 1-1), while even naturals hit every w ≥ 1 (onto W)!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-c1583ca79fc83ceb7654.beat.0",
+          "tag": "STEP 1  •  NOT INJECTIVE (ALL ODDS COLLIDE!)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(1) = 0   and   f(3) = 0,   yet  1 ≠ 3  ⇒  Not Injective ✕"
+            }
+          ],
+          "sub": "In fact, infinitely many odd inputs 1, 3, 5, … all collapse to 0!"
+        },
+        {
+          "narration_key": "math-q-c1583ca79fc83ceb7654.beat.1",
+          "tag": "STEP 2  •  CHECK SURJECTIVE ON W = {0, 1, 2, …}",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y = 0 ← n = 1 (odd)   |   any y ≥ 1 ← n = 2y (even)"
+            }
+          ],
+          "sub": "f(2y) = (2y)/2 = y for every positive integer y → every w ∈ W is hit ✓"
+        },
+        {
+          "narration_key": "math-q-c1583ca79fc83ceb7654.beat.2",
+          "tag": "STEP 3  •  VERIFY FULL COVERAGE",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Range(f) = {0} ∪ {1, 2, 3, …} = W = Codomain  ⇒  Surjective ✓"
+            }
+          ],
+          "sub": "Odd branch covers 0; even branch covers 1, 2, 3, …"
+        },
+        {
+          "narration_key": "math-q-c1583ca79fc83ceb7654.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Remember W = {0, 1, 2, …} includes 0, while ℕ = {1, 2, 3, …} starts at 1!"
+            }
+          ],
+          "sub": "Constant branch f(odd) = 0 immediately kills injectivity AND supplies 0 for surjectivity."
+        }
+      ],
+      "diagram": {
+        "kind": "mapping_arrows",
+        "title": "Piecewise Mapping: ℕ → W = {0, 1, 2, …}",
+        "left_label": "Domain ℕ",
+        "right_label": "Codomain W",
+        "left": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "6"
+        ],
+        "right": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "pairs": [
+          [
+            0,
+            0,
+            "gold"
+          ],
+          [
+            2,
+            0,
+            "gold"
+          ],
+          [
+            1,
+            1,
+            "ok"
+          ],
+          [
+            3,
+            2,
+            "ok"
+          ],
+          [
+            4,
+            3,
+            "ok"
+          ]
+        ],
+        "highlight_left": [
+          0,
+          2
+        ],
+        "status_pills": [
+          {
+            "text": "f(1)=f(3)=0 → 1-1: NO ✕",
+            "color": "coral"
+          },
+          {
+            "text": "All of W hit → Onto: YES ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "section",
+      "id": "sec_assertion_reason",
+      "narration_key": "sec_assertion_reason.narration",
+      "badge": "PART 1B  •  1-MARK ASSERTION-REASON",
+      "title": "Section B: Assertion-Reason MCQs",
+      "subtitle": "7 Board Questions (18 Paper Occurrences)  •  Verify A, Verify R, Check Link"
+    },
+    {
+      "id": "math-q-5f45555230ec4f1dfdf1",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 01 / 07",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-5-1-q19",
+          "year": 2026,
+          "paper_code": "65/5/1",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-2-q19",
+          "year": 2026,
+          "paper_code": "65/5/2",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-5-3-q19",
+          "year": 2026,
+          "paper_code": "65/5/3",
+          "question_number": 19,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-5f45555230ec4f1dfdf1.prompt",
+        "short_math_line": "A = {1, 2, 3},   R = {(1,1), (1,2), (2,1), (2,2), (3,3)}",
+        "assertion": "R = {(1,1), (1,2), (2,1), (2,2), (3,3)} on {1, 2, 3} is an equivalence relation.",
+        "reason": "A relation that is reflexive, symmetric and transitive is an equivalence relation."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-5f45555230ec4f1dfdf1.reveal",
+        "headline": "Option A — Both True & R Explains A",
+        "subline": "R satisfies Reflexive, Symmetric & Transitive—and Reason (R) states that exact definition."
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-5f45555230ec4f1dfdf1.beat.0",
+          "tag": "STEP 1  •  TEST ASSERTION (A)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Loops: (1,1),(2,2),(3,3) ✓  |  Mirror: (1,2)↔(2,1) ✓"
+            }
+          ],
+          "sub": "Transitive too: {1, 2} × {1, 2} ∪ {(3, 3)} is a clean partition → A is TRUE ✓"
+        },
+        {
+          "narration_key": "math-q-5f45555230ec4f1dfdf1.beat.1",
+          "tag": "STEP 2  •  TEST REASON (R)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Equivalence Relation  ⇔  Reflexive + Symmetric + Transitive"
+            }
+          ],
+          "sub": "Exact NCERT textbook definition → Reason (R) is TRUE ✓"
+        },
+        {
+          "narration_key": "math-q-5f45555230ec4f1dfdf1.beat.2",
+          "tag": "STEP 3  •  CHECK EXPLANATION LINK",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Why is R an equivalence relation? Because it satisfies R, S, and T!"
+            }
+          ],
+          "sub": "Reason (R) directly justifies Assertion (A) → Option A ✓"
+        },
+        {
+          "narration_key": "math-q-5f45555230ec4f1dfdf1.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "5 pairs on {1,2,3} = 3 diagonal + 1 symmetric pair {(a,b),(b,a)} → ALWAYS equivalence!"
+            }
+          ],
+          "sub": "Every partition of 3 elements into a pair + singleton has exactly 2² + 1² = 5 ordered pairs."
+        }
+      ],
+      "diagram": {
+        "kind": "relation_graph",
+        "title": "Equivalence Cliques: {1, 2} and {3}",
+        "nodes": [
+          {
+            "id": "1",
+            "label": "1",
+            "x": 0.24,
+            "y": 0.48
+          },
+          {
+            "id": "2",
+            "label": "2",
+            "x": 0.72,
+            "y": 0.48
+          },
+          {
+            "id": "3",
+            "label": "3",
+            "x": 0.48,
+            "y": 0.8,
+            "color": "gold"
+          }
+        ],
+        "groups": [
+          {
+            "node_ids": [
+              "1",
+              "2"
+            ],
+            "label": "Class {1, 2}",
+            "color": "emerald"
+          },
+          {
+            "node_ids": [
+              "3"
+            ],
+            "label": "Class {3}",
+            "color": "gold"
+          }
+        ],
+        "edges": [
+          {
+            "from": "1",
+            "to": "1",
+            "style": "ok"
+          },
+          {
+            "from": "2",
+            "to": "2",
+            "style": "ok"
+          },
+          {
+            "from": "3",
+            "to": "3",
+            "style": "ok"
+          },
+          {
+            "from": "1",
+            "to": "2",
+            "style": "ok"
+          },
+          {
+            "from": "2",
+            "to": "1",
+            "style": "ok"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Reflexive",
+            "ok": true,
+            "note": "1, 2, 3 ✓"
+          },
+          {
+            "label": "Symmetric",
+            "ok": true,
+            "note": "(1,2) ↔ (2,1)"
+          },
+          {
+            "label": "Transitive",
+            "ok": true,
+            "note": "Clique {1,2}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-403a9b86fe6f158cfeb8",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 02 / 07",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2024-65-4-1-q19",
+          "year": 2024,
+          "paper_code": "65/4/1",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-4-2-q20",
+          "year": 2024,
+          "paper_code": "65/4/2",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-4-3-q19",
+          "year": 2024,
+          "paper_code": "65/4/3",
+          "question_number": 19,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-403a9b86fe6f158cfeb8.prompt",
+        "short_math_line": "R = {(x, y) : x + y is prime,  x, y ∈ ℕ}",
+        "assertion": "R = {(x, y) : x + y is a prime number, x, y ∈ ℕ} is not a reflexive relation.",
+        "reason": "The number '2n' is composite for all natural numbers n."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-403a9b86fe6f158cfeb8.reveal",
+        "headline": "Option C — Assertion (A) True, Reason (R) False",
+        "subline": "R fails reflexivity at x = 2 (2 + 2 = 4), yet Reason (R) fails at n = 1 since 2(1) = 2 is PRIME!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-403a9b86fe6f158cfeb8.beat.0",
+          "tag": "STEP 1  •  TEST ASSERTION (A)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "(x, x) ∈ R  ⇔  x + x = 2x is prime   |   At x = 2: 2(2) = 4 (not prime)"
+            }
+          ],
+          "sub": "Since (2, 2) ∉ R, relation R is NOT reflexive → Assertion (A) is TRUE ✓"
+        },
+        {
+          "narration_key": "math-q-403a9b86fe6f158cfeb8.beat.1",
+          "tag": "STEP 2  •  TEST REASON (R) AT n = 1!",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "At n = 1 ∈ ℕ :   2n = 2(1) = 2   is PRIME, not composite! ✕"
+            }
+          ],
+          "sub": "Reason says 'composite for ALL natural numbers n' → Reason (R) is FALSE ✕"
+        },
+        {
+          "narration_key": "math-q-403a9b86fe6f158cfeb8.beat.2",
+          "tag": "STEP 3  •  MATCH THE OPTION",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Assertion (A) = TRUE    +    Reason (R) = FALSE    ⇒    Option C ✓"
+            }
+          ],
+          "sub": "Never stop at 'mostly true'—one counterexample n = 1 makes 'for all n' false!"
+        },
+        {
+          "narration_key": "math-q-403a9b86fe6f158cfeb8.beat.3",
+          "tag": "⚡ EXAM TRAP",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "2 is the ONLY even prime! Always test n = 1 when you see 'for all n ∈ ℕ'."
+            }
+          ],
+          "sub": "90% of rushed students think 'even = composite' and mistakenly pick Option A!"
+        }
+      ],
+      "diagram": {
+        "kind": "relation_graph",
+        "title": "Testing Self-Loops (n, n): Is n + n = 2n Prime?",
+        "nodes": [
+          {
+            "id": "1",
+            "label": "1",
+            "x": 0.22,
+            "y": 0.56,
+            "color": "gold"
+          },
+          {
+            "id": "2",
+            "label": "2",
+            "x": 0.5,
+            "y": 0.56,
+            "color": "coral"
+          },
+          {
+            "id": "3",
+            "label": "3",
+            "x": 0.78,
+            "y": 0.56,
+            "color": "coral"
+          }
+        ],
+        "edges": [
+          {
+            "from": "1",
+            "to": "1",
+            "style": "ok",
+            "label": "2 = PRIME ✓"
+          },
+          {
+            "from": "2",
+            "to": "2",
+            "style": "bad",
+            "label": "4 = COMP ✕"
+          },
+          {
+            "from": "3",
+            "to": "3",
+            "style": "bad",
+            "label": "6 = COMP ✕"
+          }
+        ],
+        "checks": [
+          {
+            "label": "Assertion (A)",
+            "ok": true,
+            "note": "(2,2) ∉ R → Not Refl"
+          },
+          {
+            "label": "Reason (R)",
+            "ok": false,
+            "note": "n=1 gives 2 (PRIME!)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-ch01-integer-bijection-ar",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 03 / 07",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-1-1-q19",
+          "year": 2025,
+          "paper_code": "65/1/1",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-2-q19",
+          "year": 2025,
+          "paper_code": "65/1/2",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-1-3-q20",
+          "year": 2025,
+          "paper_code": "65/1/3",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-ch01-integer-bijection-ar.prompt",
+        "short_math_line": "f : ℤ → ℤ,   f(x) = 3x − 5",
+        "assertion": "Let ℤ be the set of integers. f : ℤ → ℤ defined by f(x) = 3x − 5, ∀ x ∈ ℤ is bijective.",
+        "reason": "A function is bijective if it is both surjective and injective."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-ch01-integer-bijection-ar.reveal",
+        "headline": "Option D — Assertion (A) False, Reason (R) True",
+        "subline": "f(x) = 3x − 5 is injective on ℤ, but NOT surjective (y = 0 ⇒ x = 5/3 ∉ ℤ)!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-ch01-integer-bijection-ar.beat.0",
+          "tag": "STEP 1  •  CHECK INJECTIVE ON ℤ",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "3a − 5 = 3b − 5  ⇒  3a = 3b  ⇒  a = b  ⇒  Injective ✓"
+            }
+          ],
+          "sub": "Linear formula with non-zero slope is always one-one."
+        },
+        {
+          "narration_key": "math-ch01-integer-bijection-ar.beat.1",
+          "tag": "STEP 2  •  CHECK SURJECTIVE ON ℤ (FAILS!)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y = 0 ∈ ℤ  ⇒  3x − 5 = 0  ⇒  x = "
+            },
+            {
+              "kind": "frac",
+              "num": "5",
+              "den": "3"
+            },
+            {
+              "kind": "math",
+              "text": " ∉ ℤ ✕"
+            }
+          ],
+          "sub": "Outputs jump in steps of 3 (…, −5, −2, 1, 4, …) → Assertion (A) is FALSE ✕"
+        },
+        {
+          "narration_key": "math-ch01-integer-bijection-ar.beat.2",
+          "tag": "STEP 3  •  CHECK REASON (R)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Bijective  ⇔  Injective (one-one) + Surjective (onto)  ✓"
+            }
+          ],
+          "sub": "Exact textbook definition → Reason (R) is TRUE → Option D ✓"
+        },
+        {
+          "narration_key": "math-ch01-integer-bijection-ar.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "f(x) = ax + b on ℤ → ℤ is onto ONLY when a = ±1!"
+            }
+          ],
+          "sub": "Any slope |a| > 1 leaves gaps of size |a| − 1 in ℤ (even though it's bijective on ℝ → ℝ)."
+        }
+      ],
+      "diagram": {
+        "kind": "mapping_arrows",
+        "title": "Steps of 3 Leave Gaps in ℤ: f(x) = 3x − 5",
+        "left_label": "Domain ℤ",
+        "right_label": "Codomain ℤ",
+        "left": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "right": [
+          "-5",
+          "-2",
+          "0",
+          "1",
+          "2",
+          "4"
+        ],
+        "pairs": [
+          [
+            0,
+            0,
+            "ok"
+          ],
+          [
+            1,
+            1,
+            "ok"
+          ],
+          [
+            2,
+            3,
+            "ok"
+          ],
+          [
+            3,
+            5,
+            "ok"
+          ]
+        ],
+        "missed_right": [
+          2,
+          4
+        ],
+        "status_pills": [
+          {
+            "text": "Injective: YES ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "0, 2 missed → A is FALSE ✕",
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-4dc6eddd753352300cc8",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 04 / 07",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2026-65-4-1-q20",
+          "year": 2026,
+          "paper_code": "65/4/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-4-2-q20",
+          "year": 2026,
+          "paper_code": "65/4/2",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-4-3-q20",
+          "year": 2026,
+          "paper_code": "65/4/3",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-4dc6eddd753352300cc8.prompt",
+        "short_math_line": "f : ℕ → ℕ,   f(x) = x³ + 2",
+        "assertion": "A function f : ℕ → ℕ given by f(x) = x³ + 2, ∀ x ∈ ℕ is one-one but not onto.",
+        "reason": "Since ∀ y ∈ ℕ (Codomain), there does not exist x = (y − 2)^(1/3) in ℕ (Domain) such that f(x) = y."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-4dc6eddd753352300cc8.reveal",
+        "headline": "Option A — Both True & R Explains A",
+        "subline": "f(x) = x³ + 2 is strictly increasing on ℕ, yet fails onto because (y − 2)^(1/3) ∉ ℕ for most y!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-4dc6eddd753352300cc8.beat.0",
+          "tag": "STEP 1  •  ONE-ONE ON ℕ",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "a³ + 2 = b³ + 2  ⇒  a³ = b³  ⇒  a = b  (∀ a, b ∈ ℕ) ✓"
+            }
+          ],
+          "sub": "Strictly increasing cube map on ℕ → One-One ✓"
+        },
+        {
+          "narration_key": "math-q-4dc6eddd753352300cc8.beat.1",
+          "tag": "STEP 2  •  NOT ONTO ℕ (SOLVE FOR PRE-IMAGE)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "x³ + 2 = y  ⇒  x = (y − 2)^(1/3)   |   Try y = 1: x = −1 ∉ ℕ ✕"
+            }
+          ],
+          "sub": "Outputs are {3, 10, 29, …}—so 1, 2, 4, 5, … have no pre-image in ℕ!"
+        },
+        {
+          "narration_key": "math-q-4dc6eddd753352300cc8.beat.2",
+          "tag": "STEP 3  •  REASON (R) & OFFICIAL CBSE KEY",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Not every y ∈ ℕ has x = (y − 2)^(1/3) ∈ ℕ  ⇒  R explains why not onto ✓"
+            }
+          ],
+          "sub": "Official CBSE 2026 Marking Scheme accepts Option A (both true & R explains A)."
+        },
+        {
+          "narration_key": "math-q-4dc6eddd753352300cc8.beat.3",
+          "tag": "⚡ EXAM TIP",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "CBSE reads '∀ y ∈ ℕ, there does not exist x' as 'it fails to exist for ALL y'."
+            }
+          ],
+          "sub": "Check small outputs first: f(1) = 3, f(2) = 10 — clearly 1 and 2 are missing from Range!"
+        }
+      ],
+      "diagram": {
+        "kind": "mapping_arrows",
+        "title": "Natural Mapping: f(x) = x³ + 2 (ℕ → ℕ)",
+        "left_label": "Domain ℕ",
+        "right_label": "Codomain ℕ",
+        "left": [
+          "1",
+          "2",
+          "3"
+        ],
+        "right": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "10",
+          "29"
+        ],
+        "pairs": [
+          [
+            0,
+            2,
+            "ok"
+          ],
+          [
+            1,
+            4,
+            "ok"
+          ],
+          [
+            2,
+            5,
+            "ok"
+          ]
+        ],
+        "missed_right": [
+          0,
+          1,
+          3
+        ],
+        "status_pills": [
+          {
+            "text": "One-One: YES ✓",
+            "color": "emerald"
+          },
+          {
+            "text": "1, 2, 4 missed → Option A ✓",
+            "color": "coral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-9fb677140f746016b48e",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 05 / 07",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-5-1-q20",
+          "year": 2025,
+          "paper_code": "65/5/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-2-q20",
+          "year": 2025,
+          "paper_code": "65/5/2",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-5-3-q20",
+          "year": 2025,
+          "paper_code": "65/5/3",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-9fb677140f746016b48e.prompt",
+        "short_math_line": "A = [−1, 1],   f : A → A,   f(x) = x²",
+        "assertion": "Let A = {x ∈ ℝ : −1 ≤ x ≤ 1}. If f : A → A is defined by f(x) = x², then f is not onto.",
+        "reason": "If y = −1 ∈ A, then x = ±√(−1) ∉ A."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "A",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-9fb677140f746016b48e.reveal",
+        "headline": "Option A — Both True & R Explains A",
+        "subline": "Range of x² on [−1, 1] is [0, 1], missing [−1, 0)—and y = −1 proves it directly!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-9fb677140f746016b48e.beat.0",
+          "tag": "STEP 1  •  FIND RANGE OF f(x) = x² ON [−1, 1]",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "−1 ≤ x ≤ 1  ⇒  0 ≤ x² ≤ 1  ⇒  Range = [0, 1] ≠ [−1, 1]"
+            }
+          ],
+          "sub": "All negative outputs in [−1, 0) are missing → f is NOT onto → A is TRUE ✓"
+        },
+        {
+          "narration_key": "math-q-9fb677140f746016b48e.beat.1",
+          "tag": "STEP 2  •  VERIFY REASON (R)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "y = −1 ∈ A  ⇒  x² = −1  ⇒  x = ±√(−1) = ±i ∉ A ✓"
+            }
+          ],
+          "sub": "Imaginary roots are not real, hence not in A → Reason (R) is TRUE ✓"
+        },
+        {
+          "narration_key": "math-q-9fb677140f746016b48e.beat.2",
+          "tag": "STEP 3  •  CHECK EXPLANATION LINK",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "One missing codomain element (y = −1) is sufficient proof of 'not onto'!"
+            }
+          ],
+          "sub": "Reason (R) directly proves Assertion (A) → Option A ✓"
+        },
+        {
+          "narration_key": "math-q-9fb677140f746016b48e.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Even powers (x², x⁴) can NEVER hit negative numbers in a real codomain!"
+            }
+          ],
+          "sub": "Spotting a single negative value like y = −1 in the codomain proves 'not onto' in 2 seconds."
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "f(x) = x² on [−1, 1] → [−1, 1]",
+        "x_range": [
+          -1.4,
+          1.4
+        ],
+        "y_range": [
+          -1.35,
+          1.35
+        ],
+        "x_ticks": [
+          -1,
+          -0.5,
+          0,
+          0.5,
+          1
+        ],
+        "y_ticks": [
+          -1,
+          -0.5,
+          0,
+          0.5,
+          1
+        ],
+        "domain": [
+          -1,
+          1
+        ],
+        "domain_label": "Domain A = [−1, 1]",
+        "curve": {
+          "expr": "quad",
+          "a": 1,
+          "b": 0,
+          "c": 0,
+          "x_start": -1,
+          "x_end": 1,
+          "label": "y = x²",
+          "label_pos": [
+            0.35,
+            1.08
+          ]
+        },
+        "missed_y_band": [
+          -1,
+          0
+        ],
+        "missed_y_label": "Missed [−1, 0) in A!",
+        "points": [
+          {
+            "x": 0,
+            "y": -1,
+            "label": "y = −1 (No real x ✕)",
+            "color": "coral"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Range = [0, 1] ⊂ [−1, 1]",
+            "color": "gold"
+          },
+          {
+            "text": "y = −1 proves Not Onto ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-148bbe33a8bbe3828bdd",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 06 / 07",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2025-65-6-1-q20",
+          "year": 2025,
+          "paper_code": "65/6/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-6-3-q20",
+          "year": 2025,
+          "paper_code": "65/6/3",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-148bbe33a8bbe3828bdd.prompt",
+        "short_math_line": "f(x) = eˣ,   g(x) = log x   ⇒   Dom(f + g) = ?",
+        "assertion": "Let f(x) = eˣ and g(x) = log x. Then (f + g)(x) = eˣ + log x has domain ℝ.",
+        "reason": "Dom(f + g) = Dom(f) ∩ Dom(g)."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "D",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-148bbe33a8bbe3828bdd.reveal",
+        "headline": "Option D — Assertion (A) False, Reason (R) True",
+        "subline": "Dom(log x) = (0, ∞), so Dom(f + g) = ℝ ∩ (0, ∞) = (0, ∞), NOT ℝ!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-148bbe33a8bbe3828bdd.beat.0",
+          "tag": "STEP 1  •  FIND EACH INDIVIDUAL DOMAIN",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Dom(eˣ) = ℝ      and      Dom(log x) = (0, ∞)"
+            }
+          ],
+          "sub": "Logarithm is ONLY defined for strictly positive real inputs (x > 0)."
+        },
+        {
+          "narration_key": "math-q-148bbe33a8bbe3828bdd.beat.1",
+          "tag": "STEP 2  •  INTERSECT THE DOMAINS (TEST ASSERTION A)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Dom(f + g) = ℝ ∩ (0, ∞) = (0, ∞)  ≠  ℝ  ✕"
+            }
+          ],
+          "sub": "At x = 0 or x = −1, log x is undefined → Assertion (A) is FALSE ✕"
+        },
+        {
+          "narration_key": "math-q-148bbe33a8bbe3828bdd.beat.2",
+          "tag": "STEP 3  •  VERIFY REASON (R)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Dom(f + g) = Dom(f) ∩ Dom(g)  ✓"
+            }
+          ],
+          "sub": "Exact algebra-of-functions domain rule → Reason (R) is TRUE → Option D ✓"
+        },
+        {
+          "narration_key": "math-q-148bbe33a8bbe3828bdd.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "text",
+              "text": "Intersection = SMALLER (stricter) domain! Never take the union."
+            }
+          ],
+          "sub": "Watch log x (x > 0), √x (x ≥ 0), and 1/x (x ≠ 0)—the strictest rule always wins!"
+        }
+      ],
+      "diagram": {
+        "kind": "function_graph",
+        "title": "y = eˣ + log x Exists ONLY on (0, ∞)",
+        "x_range": [
+          -2.2,
+          2.6
+        ],
+        "y_range": [
+          -4.0,
+          9.0
+        ],
+        "x_ticks": [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "y_ticks": [
+          -2,
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "domain": [
+          0.02,
+          2.5
+        ],
+        "domain_label": "Dom = (0, ∞)",
+        "curve": {
+          "expr": "exp_log",
+          "x_start": 0.02,
+          "x_end": 2.05,
+          "label": "y = eˣ + log x",
+          "label_pos": [
+            0.65,
+            7.6
+          ]
+        },
+        "missed_x_below": 0,
+        "missed_x_label": "log x UNDEFINED (x ≤ 0)",
+        "points": [
+          {
+            "x": 1,
+            "y": 2.718,
+            "label": "(1, e)",
+            "color": "emerald"
+          }
+        ],
+        "status_pills": [
+          {
+            "text": "Dom(f+g) = (0, ∞) ≠ ℝ → A False",
+            "color": "coral"
+          },
+          {
+            "text": "R is True → Option D",
+            "color": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "math-q-bc1744c6414ffddbfc86",
+      "kind": "mcq",
+      "mcq_subtype": "assertion_reason",
+      "number_label": "A-R 07 / 07",
+      "marks": 1,
+      "is_mcq": true,
+      "sources": [
+        {
+          "source_id": "math-2023-65-1-2-q20",
+          "year": 2023,
+          "paper_code": "65/1/2",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "prompt": {
+        "narration_key": "math-q-bc1744c6414ffddbfc86.prompt",
+        "short_math_line": "n(P) = 5,   n(Q) = 2   ⇒   Onto functions P → Q = ?",
+        "assertion": "The number of onto functions from set P (5 elements) to set Q (2 elements) is 30.",
+        "reason": "Number of onto functions from a set with m elements to a set with n elements is nᵐ."
+      },
+      "options": [
+        {
+          "label": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "label": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "label": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false."
+        },
+        {
+          "label": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true."
+        }
+      ],
+      "correct_option": "C",
+      "think_seconds": 3.0,
+      "reveal": {
+        "narration_key": "math-q-bc1744c6414ffddbfc86.reveal",
+        "headline": "Option C — Assertion (A) True, Reason (R) False",
+        "subline": "Onto functions = 2⁵ − 2 = 30 (A is TRUE), whereas nᵐ counts TOTAL functions, not onto!"
+      },
+      "solution_beats": [
+        {
+          "narration_key": "math-q-bc1744c6414ffddbfc86.beat.0",
+          "tag": "STEP 1  •  COUNT TOTAL FUNCTIONS P → Q",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Each of 5 inputs has 2 choices  ⇒  Total = 2⁵ = 32"
+            }
+          ],
+          "sub": "Formula nᵐ gives ALL functions from m elements to n elements."
+        },
+        {
+          "narration_key": "math-q-bc1744c6414ffddbfc86.beat.1",
+          "tag": "STEP 2  •  SUBTRACT NON-ONTO FUNCTIONS (TEST A)",
+          "accent": "teal",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "Non-onto (constant) functions = 2   ⇒   Onto = 32 − 2 = 30 ✓"
+            }
+          ],
+          "sub": "Only 2 functions miss an element (all → q₁ or all → q₂) → Assertion (A) is TRUE ✓"
+        },
+        {
+          "narration_key": "math-q-bc1744c6414ffddbfc86.beat.2",
+          "tag": "STEP 3  •  TEST REASON (R)",
+          "accent": "coral",
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "nᵐ = TOTAL functions (NOT onto functions!)  ⇒  Reason (R) is FALSE ✕"
+            }
+          ],
+          "sub": "Since A is true and R is false → Option C ✓"
+        },
+        {
+          "narration_key": "math-q-bc1744c6414ffddbfc86.beat.3",
+          "tag": "⚡ EXAM TRICK",
+          "accent": "gold",
+          "is_trick": true,
+          "tokens": [
+            {
+              "kind": "math",
+              "text": "m → 2 onto functions = 2ᵐ − 2   |   Total functions = nᵐ"
+            }
+          ],
+          "sub": "For 2-element codomain, just subtract the 2 constant functions from 2ᵐ!"
+        }
+      ],
+      "diagram": {
+        "kind": "mapping_arrows",
+        "title": "P (5 elements) → Q (2 elements): 2⁵ − 2 = 30",
+        "left_label": "Set P (m = 5)",
+        "right_label": "Set Q (n = 2)",
+        "left": [
+          "p₁",
+          "p₂",
+          "p₃",
+          "p₄",
+          "p₅"
+        ],
+        "right": [
+          "q₁",
+          "q₂"
+        ],
+        "pairs": [
+          [
+            0,
+            0,
+            "ok"
+          ],
+          [
+            1,
+            0,
+            "ok"
+          ],
+          [
+            2,
+            1,
+            "ok"
+          ],
+          [
+            3,
+            1,
+            "ok"
+          ],
+          [
+            4,
+            0,
+            "ok"
+          ]
+        ],
+        "status_pills": [
+          {
+            "text": "Total = 2⁵ = 32",
+            "color": "gold"
+          },
+          {
+            "text": "Onto = 32 − 2 = 30 ✓",
+            "color": "emerald"
+          }
+        ]
+      }
+    }
+  ],
+  "outro": {
+    "clip_id": "outro",
+    "narration_key": "outro",
+    "badge": "CHAPTER 01  •  PART 1 COMPLETE (43 PAPER OCCURRENCES)",
+    "title": "24 / 24 Board MCQs Mastered",
+    "summary": [
+      "Relations Checklist: Test isolated nodes for Reflexive, mirror pairs for Symmetric, bounce-back a→b→a for Transitive",
+      "Equivalence Classes: Identity on {0..n} gives n+1 classes; distinct classes are ALWAYS pairwise disjoint (Aᵢ ∩ Aⱼ = φ)",
+      "Functions Trap: Always read Domain & Codomain first (ℝ vs ℝ₊ vs ℤ vs ℕ vs W) before judging 1-1 and Onto",
+      "Counting & A-R: Reflexive = 2^(n²−n); Onto (m→2) = 2ᵐ − 2; check boundary cases like n = 1 (2 is prime!)"
+    ]
+  }
+}

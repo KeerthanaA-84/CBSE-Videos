@@ -1,0 +1,123 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student—never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 16 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E').",
+      "Read algebraic notation naturally in spoken form ('f of x equals four x plus three', 'minus three fourths', 'zero to infinity').",
+      "Do not slowly read short numeric MCQ options verbatim; summarize or cue the student to scan them during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; avoid Unicode em-dashes so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice (e.g., hi-IN-MadhurNeural, ta-IN-ValluvarNeural, or keep en-US-AndrewMultilingualNeural for multilingual languages).",
+      "Keep mathematical symbols/labels ('Option A', 'f(x)', 'R', '0 to 10') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q"
+  },
+  "audition_script": "Question one, from the twenty twenty-four board paper. Let f map zero to infinity to all real numbers, with f of x equal to four x plus three. Since x is non-negative, the range starts at three, so zero is missed. Answer: Option A, one-one but not onto.",
+  "audition_voices": [
+    {
+      "filename": "01_AndrewMultilingual_Male_+8pct.mp3",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "rate": "+8%",
+      "label": "Warm Documentary Male (Selected Default)"
+    },
+    {
+      "filename": "02_Prabhat_IndianMale_+10pct.mp3",
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "+10%",
+      "label": "Professional Indian Male"
+    },
+    {
+      "filename": "03_Brian_Male_+8pct.mp3",
+      "voice": "en-US-BrianNeural",
+      "rate": "+8%",
+      "label": "Approachable Male Explainer"
+    },
+    {
+      "filename": "04_NeerjaExpressive_IndianFemale_+10pct.mp3",
+      "voice": "en-IN-NeerjaExpressiveNeural",
+      "rate": "+10%",
+      "label": "Expressive Indian Female (Faster)"
+    }
+  ],
+  "segments": {
+    "intro": {
+      "text": "Class Twelve Maths, Chapter One: Relations and Functions. Let's crack two board MCQs, fast, visual, and crystal clear.",
+      "voice_note": "Upbeat, crisp opener."
+    },
+    "math-ch01-linear-domain-mcq.prompt": {
+      "text": "Question one, twenty twenty-four board paper. Let f map non-negative reals, zero to infinity, to all real numbers, with f of x equal to four x plus three. Is f one-one, onto, both, or neither? Take three seconds.",
+      "voice_note": "Emphasize 'zero to infinity' as the domain highlights on screen."
+    },
+    "math-ch01-linear-domain-mcq.reveal": {
+      "text": "Answer: Option A, one-one, but not onto. Watch why you can spot this in five seconds.",
+      "voice_note": "Crisp reveal synced right after the answer chime."
+    },
+    "math-ch01-linear-domain-mcq.beat.0": {
+      "text": "First, check one-one. Set f of a equal to f of b. Four a plus three equals four b plus three, which forces a equal to b. On the graph, every horizontal line crosses the ray only once.",
+      "voice_note": "Steady algebra step paired with horizontal line sweep."
+    },
+    "math-ch01-linear-domain-mcq.beat.1": {
+      "text": "Now check onto. Because x starts at zero, four x plus three can never drop below three. So the actual range is three to infinity, everything below three in the codomain is missed.",
+      "voice_note": "Slight emphasis on 'never drop below three'."
+    },
+    "math-ch01-linear-domain-mcq.beat.2": {
+      "text": "Even quicker: test y equals zero. Solving gives x equals minus three fourths, which lies outside our domain. So f is not onto.",
+      "voice_note": "Punchy counterexample beat."
+    },
+    "math-ch01-linear-domain-mcq.beat.3": {
+      "text": "Exam trick: never assume a linear formula is onto. Always check the domain first, then compare the actual range against the codomain.",
+      "voice_note": "Memorable takeaway tone."
+    },
+    "math-ch01-singleton-classes-mcq.prompt": {
+      "text": "Question two, twenty twenty-four set two. Set A contains all integers from zero through ten, and R is the equality relation, x equals y. How many equivalence classes does R have? Three seconds.",
+      "voice_note": "Clear stress on 'zero through ten'."
+    },
+    "math-ch01-singleton-classes-mcq.reveal": {
+      "text": "Correct answer: D, eleven, not ten! Let's visualize why.",
+      "voice_note": "Playful emphasis on 'eleven, not ten'."
+    },
+    "math-ch01-singleton-classes-mcq.beat.0": {
+      "text": "Under the equality relation, each number is related only to itself, never to any other element.",
+      "voice_note": "Synced with self-loop arcs and rejected 2-to-5 link."
+    },
+    "math-ch01-singleton-classes-mcq.beat.1": {
+      "text": "So every element becomes its own singleton class: zero alone, one alone, all the way up to ten.",
+      "voice_note": "Synced with singleton bubbles popping in."
+    },
+    "math-ch01-singleton-classes-mcq.beat.2": {
+      "text": "Now count inclusively from zero to ten: ten minus zero plus one equals eleven classes.",
+      "voice_note": "Synced with the 11/11 counter lighting up."
+    },
+    "math-ch01-singleton-classes-mcq.beat.3": {
+      "text": "Classic board trap: students see ten and rush to option C. Remember, the identity relation on n elements always creates n classes, never forget zero!",
+      "voice_note": "Strong memorable exam-trap delivery."
+    },
+    "outro": {
+      "text": "Two board MCQs solved visually in under two minutes. Let me know how the speed, animations, template, and voice feel!",
+      "voice_note": "Friendly wrap-up."
+    }
+  }
+}

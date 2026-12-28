@@ -1,0 +1,31 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor temp files
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+
+# Output large media, rendered clips, TTS caches, and temporary prep folders
+# (Keeps scenes.json, narration.*.json, manifest.*.json, *.meta.json, assets/, and README.txt)
+Output/**/*.mp4
+Output/**/*.mp3
+Output/**/*.wav
+Output/**/*.m4a
+Output/**/clips/
+Output/**/.tts_cache/
+Output/**/_prep/
+Output/**/voice_auditions/
+
+# docs binary source PDFs, PPTXs, and extracted WebP crop assets
+# (Keeps Python scripts, JSON databases, and Markdown/TXT documentation)
+docs/**/*.pdf
+docs/**/*.pptx
+docs/**/*.webp
+docs/PYQ/*/database/assets/

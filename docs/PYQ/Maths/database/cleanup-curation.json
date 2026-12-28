@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "Chapter assignment review only, not certification of every formula or answer. Question and key transcriptions were inspected; ambiguous matrix/determinant delimiters were additionally compared with source crops. Full mathematics review remains separately flagged.",
+  "chapter_overrides": {},
+  "answer_key_overrides": {
+    "math-2023-65-3-2-q06": {"correct_options": ["B"], "text": "(-2/3, -2/3, -1/3)", "basis": "visual_official_key_check"},
+    "math-2023-65-3-2-q08": {"correct_options": ["D"], "text": "AD = (2, 0, 3)", "basis": "visual_official_key_check"},
+    "math-2023-65-3-2-q09": {"correct_options": ["C"], "text": "(a, b) = (1/2, 1/4)", "basis": "visual_official_key_check"},
+    "math-2025-65-4-1-q05": {"correct_options": ["C"], "text": "lambda >= sqrt(2)", "basis": "visual_official_key_check"},
+    "math-2025-65-4-1-q06": {"correct_options": ["A"], "text": "z = -3/2", "basis": "visual_official_key_check"},
+    "math-2025-65-4-1-q08": {"correct_options": ["D"], "text": "a = -1", "basis": "visual_official_key_check"},
+    "math-2025-65-4-2-q06": {"correct_options": ["D"], "text": "lambda = +/- 1/sqrt(3)", "basis": "visual_official_key_check"},
+    "math-2025-65-4-2-q08": {"correct_options": ["C"], "text": "The third displayed matrix is skew-symmetric.", "basis": "visual_official_key_check"},
+    "math-2026-65-2-1-q06": {"correct_options": ["C"], "text": "Sum of possible values of a = -4", "basis": "visual_official_key_check"},
+    "math-2026-65-2-1-q07": {"correct_options": ["D"], "text": "dy/dx = -exp(y-x)", "basis": "visual_official_key_check"},
+    "math-2026-65-2-1-q08": {"correct_options": ["C"], "text": "Local maximum value = -2", "basis": "visual_official_key_check"},
+    "math-2026-65-2-1-q09": {"correct_options": ["A"], "text": "a = sqrt(3)/4", "basis": "visual_official_key_check"},
+    "math-2026-65-2-1-q17": {"correct_options": ["C"], "text": "x+y >= 5 and x+3y <= 9", "basis": "visual_official_key_check"},
+    "math-2026-65-2-2-q09": {"correct_options": ["B"], "text": "Objective function", "basis": "visual_official_key_check"},
+    "math-2026-65-2-2-q17": {"correct_options": ["C"], "text": "Sum of possible values of a = -4", "basis": "visual_official_key_check"},
+    "math-2026-65-2-3-q06": {"correct_options": ["C"], "text": "Only statement (iii)", "basis": "visual_official_key_check"},
+    "math-2026-65-2-3-q16": {"correct_options": ["B"], "text": "Integrating factor = 1/sqrt(x)", "basis": "visual_official_key_check"}
+  },
+  "question_overrides": {
+    "math-2025-65-5-1-q02": {
+      "text": "If P(A union B) = 0.9 and P(A intersection B) = 0.4, then P(A complement) + P(B complement) is:\n(A) 0.3\n(B) 1\n(C) 1.3\n(D) 0.7",
+      "basis": "visual_question_source_check",
+      "reason": "Restore the overbars on both A and B in the requested sum; omitting them changes the correct answer."
+    },
+    "math-2025-65-5-2-q07": {
+      "text": "If P(A union B) = 0.9 and P(A intersection B) = 0.4, then P(A complement) + P(B complement) is:\n(A) 0.3\n(B) 1\n(C) 1.3\n(D) 0.7",
+      "basis": "visual_question_source_check",
+      "reason": "This set's source crop independently confirms the complement bars on both requested probabilities."
+    },
+    "math-2025-65-5-3-q06": {
+      "text": "If P(A union B) = 0.9 and P(A intersection B) = 0.4, then P(A complement) + P(B complement) is:\n(A) 0.3\n(B) 1\n(C) 1.3\n(D) 0.7",
+      "basis": "visual_question_source_check",
+      "reason": "This set's source crop independently confirms the complement bars on both requested probabilities."
+    }
+  },
+  "verified_duplicate_groups": [
+    {
+      "id": "complement-sum-2025-65-5",
+      "source_ids": ["math-2025-65-5-1-q02", "math-2025-65-5-2-q07", "math-2025-65-5-3-q06"],
+      "basis": "All three question crops independently checked: same events, numbers, complements and option order. Repaired per-source keys all specify D, 0.7. This verifies equivalence, not the readiness of the whole chapter."
+    }
+  ],
+  "chapter_review_groups": [
+    {
+      "chapter_ids": ["ch01"],
+      "reason": "Domain of a sum of real-valued functions; prerequisite function-domain material grouped with Relations and Functions.",
+      "paper_questions": {"2025-65-6-1": [20], "2025-65-6-3": [20]}
+    },
+    {
+      "chapter_ids": ["ch02"],
+      "reason": "Principal values, domains, ranges, graphs or compositions of inverse trigonometric functions; not a differentiation or integration task.",
+      "paper_questions": {
+        "2023-65-2-1": [21], "2023-65-2-3": [22],
+        "2023-65-3-1": [24], "2023-65-3-2": [22], "2023-65-3-3": [25],
+        "2023-65-4-1": [19], "2023-65-4-2": [19], "2023-65-4-3": [20],
+        "2023-65-5-1": [2, 21], "2023-65-5-2": [1], "2023-65-5-3": [3],
+        "2024-65-3-3": [22], "2024-65-5-1": [21], "2024-65-5-2": [21],
+        "2025-65-1-1": [18], "2025-65-1-2": [5], "2025-65-1-3": [14],
+        "2025-65-2-1": [5], "2025-65-2-3": [5],
+        "2025-65-4-3": [1], "2025-65-5-1": [21],
+        "2025-65-6-1": [5], "2025-65-6-2": [7, 24], "2025-65-6-3": [22],
+        "2025-65-7-1": [1, 2, 20], "2025-65-7-2": [1, 7, 20], "2025-65-7-3": [5, 20]
+      }
+    },
+    {
+      "chapter_ids": ["ch03"],
+      "reason": "Matrix equality, products, powers, transpose, order or elementary inverse identities. Square brackets and matrix operations distinguish these from scalar determinants.",
+      "paper_questions": {
+        "2023-65-1-3": [5],
+        "2023-65-2-1": [1],
+        "2023-65-3-1": [4], "2023-65-3-2": [15, 18], "2023-65-3-3": [13],
+        "2023-65-4-1": [1, 2], "2023-65-4-2": [1, 3], "2023-65-4-3": [4, 6],
+        "2023-65-5-1": [4, 26], "2023-65-5-2": [3],
+        "2024-65-1-1": [5], "2024-65-1-2": [17], "2024-65-1-3": [11],
+        "2024-65-2-1": [17], "2024-65-2-2": [11],
+        "2024-65-3-1": [18], "2024-65-3-2": [6], "2024-65-3-3": [6],
+        "2024-65-4-1": [3, 5], "2024-65-4-2": [5, 11], "2024-65-4-3": [4, 5, 17],
+        "2024-65-5-1": [5], "2024-65-5-3": [5],
+        "2025-65-1-1": [1, 9], "2025-65-1-2": [11], "2025-65-1-3": [5, 6, 16],
+        "2025-65-4-3": [21],
+        "2025-65-5-1": [1, 3], "2025-65-5-2": [5], "2025-65-5-3": [7],
+        "2025-65-6-3": [26],
+        "2025-65-7-1": [7, 22], "2025-65-7-2": [2], "2025-65-7-3": [9],
+        "2026-65-2-1": [4], "2026-65-2-2": [15], "2026-65-2-3": [8],
+        "2026-65-3-1": [2, 4], "2026-65-3-2": [13], "2026-65-3-3": [6],
+        "2026-65-4-1": [27], "2026-65-4-2": [27], "2026-65-4-3": [27],
+        "2026-65-5-2": [1]
+      }
+    },
+    {
+      "chapter_ids": ["ch04"],
+      "reason": "Scalar determinant evaluation or equation, determinant identity, or two-dimensional triangle area/collinearity using determinants. Vertical determinant bars are not matrix brackets.",
+      "paper_questions": {
+        "2023-65-4-1": [5], "2023-65-5-1": [5], "2023-65-5-3": [5],
+        "2024-65-1-1": [12], "2024-65-1-3": [18],
+        "2024-65-2-1": [3], "2024-65-2-2": [15], "2024-65-2-3": [9],
+        "2024-65-3-1": [13], "2024-65-3-2": [1], "2024-65-3-3": [1],
+        "2024-65-4-1": [4],
+        "2025-65-4-2": [7],
+        "2025-65-5-1": [4], "2025-65-5-2": [6], "2025-65-5-3": [5],
+        "2026-65-1-1": [4, 5], "2026-65-1-2": [15, 16], "2026-65-1-3": [8, 9],
+        "2026-65-2-1": [6], "2026-65-2-2": [17], "2026-65-2-3": [10],
+        "2026-65-4-1": [4], "2026-65-4-2": [3], "2026-65-4-3": [8],
+        "2026-65-5-1": [7], "2026-65-5-2": [8], "2026-65-5-3": [9]
+      }
+    },
+    {
+      "chapter_ids": ["ch05"],
+      "reason": "A first/second derivative or derivative-at-a-point task; incidental trigonometric or logarithmic notation does not change the chapter.",
+      "paper_questions": {
+        "2023-65-5-3": [6],
+        "2024-65-5-1": [7], "2024-65-5-3": [7],
+        "2025-65-4-3": [4],
+        "2025-65-6-1": [7], "2025-65-6-2": [6, 8], "2025-65-6-3": [1, 7],
+        "2025-65-7-1": [9], "2025-65-7-2": [11], "2025-65-7-3": [7]
+      }
+    },
+    {
+      "chapter_ids": ["ch06"],
+      "reason": "Related rates, monotonicity, critical points, inflexion or a kinematic application of differentiation.",
+      "paper_questions": {
+        "2023-65-4-3": [24],
+        "2024-65-3-2": [11],
+        "2024-65-5-1": [10], "2024-65-5-2": [4], "2024-65-5-3": [6],
+        "2025-65-4-1": [5], "2025-65-4-2": [2], "2025-65-4-3": [9],
+        "2025-65-6-3": [9], "2025-65-7-3": [10],
+        "2026-65-1-1": [22], "2026-65-4-1": [6],
+        "2026-65-4-2": [6], "2026-65-4-3": [6]
+      }
+    },
+    {
+      "chapter_ids": ["ch07"],
+      "reason": "An indefinite/definite integral or finding a primitive from its derivative and an initial value.",
+      "paper_questions": {
+        "2023-65-2-1": [5], "2023-65-2-3": [14],
+        "2024-65-5-2": [11],
+        "2025-65-2-3": [3],
+        "2025-65-4-1": [15], "2025-65-4-3": [12, 14],
+        "2025-65-6-1": [10], "2025-65-6-2": [11]
+      }
+    },
+    {
+      "chapter_ids": ["ch09"],
+      "reason": "Recognizing homogeneous functions as preparation for homogeneous first-order differential equations.",
+      "paper_questions": {"2025-65-1-1": [4], "2025-65-1-2": [8], "2025-65-1-3": [8]}
+    },
+    {
+      "chapter_ids": ["ch10"],
+      "reason": "Vector products, projections, components, vector triangle area, or the vector section formula for a line segment.",
+      "paper_questions": {
+        "2022-65-5-1": [4], "2022-65-5-2": [6], "2022-65-5-3": [5],
+        "2023-65-2-2": [5], "2023-65-2-3": [1],
+        "2023-65-3-1": [21], "2023-65-3-2": [24], "2023-65-3-3": [22],
+        "2023-65-5-3": [13],
+        "2025-65-2-2": [12, 24], "2025-65-2-3": [12, 24],
+        "2025-65-4-1": [6],
+        "2025-65-5-1": [25], "2025-65-5-2": [24], "2025-65-5-3": [23],
+        "2026-65-1-2": [21],
+        "2026-65-4-1": [17], "2026-65-4-2": [15], "2026-65-4-3": [14]
+      }
+    },
+    {
+      "chapter_ids": ["ch11"],
+      "reason": "A three-dimensional line, direction cosines, or point-to-line/coordinate-axis geometry. Prerequisite coordinate-axis questions are retained in the 3-D chapter.",
+      "paper_questions": {
+        "2022-65-1-2": [10], "2022-65-5-1": [5],
+        "2023-65-2-1": [24], "2023-65-2-3": [24],
+        "2023-65-3-2": [9],
+        "2023-65-4-1": [14], "2023-65-4-3": [7],
+        "2024-65-1-1": [16], "2024-65-1-2": [10], "2024-65-1-3": [4],
+        "2024-65-2-1": [9, 18], "2024-65-2-2": [3, 12], "2024-65-2-3": [6, 15],
+        "2024-65-3-1": [16], "2024-65-3-2": [4], "2024-65-3-3": [4],
+        "2024-65-5-1": [16], "2024-65-5-2": [15], "2024-65-5-3": [3],
+        "2025-65-2-1": [6], "2025-65-2-2": [2], "2025-65-2-3": [14],
+        "2025-65-4-3": [6],
+        "2026-65-1-1": [16], "2026-65-1-2": [9], "2026-65-1-3": [2],
+        "2026-65-2-1": [25]
+      }
+    },
+    {
+      "chapter_ids": ["ch12"],
+      "reason": "Checking a point against simultaneous linear inequalities.",
+      "paper_questions": {"2023-65-4-1": [16], "2023-65-4-2": [17], "2023-65-4-3": [14]}
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 15 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E', 'N C E R T').",
+      "Read inverse trig notation naturally in spoken form ('sin inverse x', 'cos inverse x', 'cosecant inverse x', 'pi by two', 'minus one to one').",
+      "Do not slowly read short numeric MCQ options verbatim; cue the student to scan them during the 3-second countdown.",
+      "Emphasize the exam trick or common trap with a decisive, memorable closing sentence."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; never use Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', 'sin⁻¹ x', '[0, π]') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T"
+  },
+  "segments": {
+    "intro": {
+      "text": "Class Twelve Maths, Chapter Two: Inverse Trigonometric Functions. In Part One, we solve all thirty one unique board MCQs and Assertion Reason questions from twenty twenty three to twenty twenty six, covering all fifty three paper occurrences, fast, visual, and exam ready.",
+      "voice_note": "Upbeat, confident opener."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: twenty six single correct board MCQs, covering thirty nine paper occurrences. We start with principal value branches and quick evaluations, move into domain and range inequalities, and finish by mastering all six inverse trig graphs. Lock your answer on the three second timer."
+    },
+    "sec_ar.narration": {
+      "text": "Section B: five Assertion and Reason board questions, covering fourteen paper occurrences. Test Assertion and Reason independently first, then check whether the Reason truly explains the Assertion."
+    },
+    "math-q-e82ebfceb8efba1a698c.prompt": {
+      "text": "Question one, twenty twenty five paper. What is the principal value branch of cos inverse x? Scan the four intervals. Three seconds."
+    },
+    "math-q-e82ebfceb8efba1a698c.reveal": {
+      "text": "Answer: Option C, closed interval zero to pi. Let's see why this branch is chosen."
+    },
+    "math-q-e82ebfceb8efba1a698c.beat.0": {
+      "text": "For cos x to have an inverse, we restrict its domain to an interval where it is one-one and onto minus one to one. Zero to pi does this cleanly."
+    },
+    "math-q-e82ebfceb8efba1a698c.beat.1": {
+      "text": "Swapping domain and range gives cos inverse from closed minus one to one, onto closed zero to pi. Both endpoints zero and pi are included."
+    },
+    "math-q-e82ebfceb8efba1a698c.beat.2": {
+      "text": "Pi to two pi and two pi to three pi are secondary branches, while pi by two to three pi by two is not even one-one for cosine."
+    },
+    "math-q-e82ebfceb8efba1a698c.beat.3": {
+      "text": "Exam trick: group the six principal ranges into two families. Cos, cot, and sec inverse always live inside zero to pi, while sin, tan, and cosecant inverse live inside minus pi by two to pi by two."
+    },
+    "math-q-4dd4e1a5641fb49b9e04.prompt": {
+      "text": "Question two, twenty twenty six paper across all three sets. Among these four inverse trig principal value branches, which one is NOT correctly defined? Watch the brackets and excluded points. Three seconds."
+    },
+    "math-q-4dd4e1a5641fb49b9e04.reveal": {
+      "text": "Answer: Option D. The range of cosecant inverse is missing the exclusion of zero."
+    },
+    "math-q-4dd4e1a5641fb49b9e04.beat.0": {
+      "text": "First check options A and C. Tan inverse maps real numbers onto open minus pi by two to pi by two, and cot inverse maps onto open zero to pi. Both are exact."
+    },
+    "math-q-4dd4e1a5641fb49b9e04.beat.1": {
+      "text": "Next check option B. Sec inverse removes pi by two from closed zero to pi, because cosine pi by two is zero. So B is completely correct."
+    },
+    "math-q-4dd4e1a5641fb49b9e04.beat.2": {
+      "text": "Now look at option D. Cosecant of zero is one over sine zero, which is undefined. Zero can never be an output of cosecant inverse, so writing closed minus pi by two to pi by two without removing zero is wrong."
+    },
+    "math-q-4dd4e1a5641fb49b9e04.beat.3": {
+      "text": "Exam trap: in not-correct branch questions, immediately hunt for missing exclusions or bracket swaps. Sec inverse always drops pi by two, and cosecant inverse always drops zero."
+    },
+    "math-q-29d160dad106db7a3aab.prompt": {
+      "text": "Question three, twenty twenty five paper, all three sets. Find the principal value of cot inverse of minus one over root three. Watch the negative sign carefully. Three seconds."
+    },
+    "math-q-29d160dad106db7a3aab.reveal": {
+      "text": "Answer: Option D, two pi by three. Never pull a minus sign straight out of cot inverse."
+    },
+    "math-q-29d160dad106db7a3aab.beat.0": {
+      "text": "Start with the principal range of cot inverse, which is open zero to pi. That means the answer must be positive, so negative options A and B are gone right away."
+    },
+    "math-q-29d160dad106db7a3aab.beat.1": {
+      "text": "Use the negative input rule for cot inverse: cot inverse of minus x equals pi minus cot inverse of x."
+    },
+    "math-q-29d160dad106db7a3aab.beat.2": {
+      "text": "Since cot pi by three is one over root three, we get pi minus pi by three, which is two pi by three. It sits cleanly inside zero to pi."
+    },
+    "math-q-29d160dad106db7a3aab.beat.3": {
+      "text": "Exam trap: tan inverse pulls out a minus sign, so students blindly write minus pi by three and pick Option A. Remember, cos, cot, and sec inverse always use pi minus the acute angle!"
+    },
+    "math-q-e32569d1c3450772bf6f.prompt": {
+      "text": "Question four, twenty twenty three paper, all three sets. Evaluate sine of pi by three plus sin inverse of one half. Work from the inside out. Three seconds."
+    },
+    "math-q-e32569d1c3450772bf6f.reveal": {
+      "text": "Answer: Option A, one. That took five seconds once you substitute inside out."
+    },
+    "math-q-e32569d1c3450772bf6f.beat.0": {
+      "text": "Start inside the brackets. Sin inverse of one half is pi by six, which lies right inside the principal range minus pi by two to pi by two."
+    },
+    "math-q-e32569d1c3450772bf6f.beat.1": {
+      "text": "Add the angles: pi by three plus pi by six is sixty degrees plus thirty degrees, which is pi by two."
+    },
+    "math-q-e32569d1c3450772bf6f.beat.2": {
+      "text": "Finally, apply the outer sine: sine of pi by two equals one, locking Option A."
+    },
+    "math-q-e32569d1c3450772bf6f.beat.3": {
+      "text": "Exam trick: never expand sine A plus B on numbers like this. Convert the inner inverse straight to degrees: sixty plus thirty is ninety, and sine ninety is one."
+    },
+    "math-q-780889c8be6999b3f824.prompt": {
+      "text": "Question five, twenty twenty five paper. Find the value of cosine of pi by six plus cot inverse of minus root three. Remember the C-family rule for cot inverse! Three seconds."
+    },
+    "math-q-780889c8be6999b3f824.reveal": {
+      "text": "Answer: Option A, minus one. Let's trace why the wrong sign gives Option D instead."
+    },
+    "math-q-780889c8be6999b3f824.beat.0": {
+      "text": "First evaluate cot inverse of minus root three. Using pi minus cot inverse of root three, we get pi minus pi by six, which is five pi by six."
+    },
+    "math-q-780889c8be6999b3f824.beat.1": {
+      "text": "Now add the two angles inside cosine: pi by six plus five pi by six equals six pi by six, which simplifies to pi."
+    },
+    "math-q-780889c8be6999b3f824.beat.2": {
+      "text": "Finally, cosine of pi is minus one, giving Option A."
+    },
+    "math-q-780889c8be6999b3f824.beat.3": {
+      "text": "Exam trap: if you mistakenly put minus pi by six for cot inverse minus root three, you get cosine zero equals plus one, which is the planted trap in Option D. Always keep cot inverse inside zero to pi!"
+    },
+    "math-q-f25ddaaabce4a0de888b.prompt": {
+      "text": "Question six, twenty twenty five paper, sets one and two. Evaluate sec inverse of minus root two, minus tan inverse of one over root three. Three seconds."
+    },
+    "math-q-f25ddaaabce4a0de888b.reveal": {
+      "text": "Answer: Option D, seven pi by twelve. Notice how the C-family rule strikes again."
+    },
+    "math-q-f25ddaaabce4a0de888b.beat.0": {
+      "text": "First find sec inverse of minus root two. Since sec inverse lives in zero to pi minus pi by two, use pi minus sec inverse root two, which is pi minus pi by four, giving three pi by four."
+    },
+    "math-q-f25ddaaabce4a0de888b.beat.1": {
+      "text": "Second, tan inverse of one over root three is simply pi by six."
+    },
+    "math-q-f25ddaaabce4a0de888b.beat.2": {
+      "text": "Now subtract with common denominator twelve: nine pi minus two pi over twelve gives seven pi by twelve, Option D."
+    },
+    "math-q-f25ddaaabce4a0de888b.beat.3": {
+      "text": "Exam trap: writing minus pi by four gives minus five pi by twelve, which is Trap C, and adding instead of subtracting gives Trap A. Quick degree check: one thirty five minus thirty is one hundred five degrees, which is seven pi by twelve."
+    },
+    "math-q-e9cd920175e63a929d78.prompt": {
+      "text": "Question seven, twenty twenty six paper, all three sets. Find the principal value of sec inverse root two plus two times cosecant inverse of minus root two. Watch the factor of two! Three seconds."
+    },
+    "math-q-e9cd920175e63a929d78.reveal": {
+      "text": "Answer: Option B, minus pi by four. Let's check both terms cleanly."
+    },
+    "math-q-e9cd920175e63a929d78.beat.0": {
+      "text": "First, sec inverse of positive root two is pi by four, since cosine pi by four is one over root two."
+    },
+    "math-q-e9cd920175e63a929d78.beat.1": {
+      "text": "Second, cosecant inverse belongs to the S-family with range minus pi by two to pi by two excluding zero. So the minus sign pulls straight out: cosecant inverse of minus root two is minus pi by four."
+    },
+    "math-q-e9cd920175e63a929d78.beat.2": {
+      "text": "Plug both values in: pi by four plus two times minus pi by four is pi by four minus two pi by four, which equals minus pi by four, Option B."
+    },
+    "math-q-e9cd920175e63a929d78.beat.3": {
+      "text": "Exam trick: reciprocals always inherit their parent's sign rule. Sec inverse copies cos inverse with pi minus, while cosecant inverse copies sin inverse and simply pulls out the minus."
+    },
+    "math-q-cc7c8f5b95ef76f35ae3.prompt": {
+      "text": "Question eight, twenty twenty five paper. Find the principal value of sin inverse of sine minus ten pi by three. Never cancel sin inverse and sine blindly! Three seconds."
+    },
+    "math-q-cc7c8f5b95ef76f35ae3.reveal": {
+      "text": "Answer: Option C, positive pi by three. Watch how adding full rotations flips the sign cleanly."
+    },
+    "math-q-cc7c8f5b95ef76f35ae3.beat.0": {
+      "text": "First check the principal range of sin inverse: minus pi by two to pi by two. That immediately wipes out options A and D, because two pi by three is bigger than pi by two!"
+    },
+    "math-q-cc7c8f5b95ef76f35ae3.beat.1": {
+      "text": "Now add four pi, which is two full periods, to minus ten pi by three. Twelve pi minus ten pi over three gives positive two pi by three."
+    },
+    "math-q-cc7c8f5b95ef76f35ae3.beat.2": {
+      "text": "Two pi by three is still in Quadrant Two, where sine is positive. Rewrite sine two pi by three as sine pi minus pi by three, which equals sine pi by three. Since pi by three is inside the principal range, the answer is pi by three, Option C."
+    },
+    "math-q-cc7c8f5b95ef76f35ae3.beat.3": {
+      "text": "Exam trap: students write minus ten pi by three as minus three pi minus pi by three and wrongly pick minus pi by three in Option B. Always add an even multiple of pi like four pi so you never miss a sign flip."
+    },
+    "math-q-8bdee03224010c4b1dbe.prompt": {
+      "text": "Question nine, twenty twenty five paper. Find the principal value of sin inverse of cosine forty three pi by five. Strip full two pi multiples, then convert cosine to sine. Three seconds."
+    },
+    "math-q-8bdee03224010c4b1dbe.reveal": {
+      "text": "Answer: Option B, minus pi by ten. That classic NCERT Exemplar problem shows up in CBSE boards again!"
+    },
+    "math-q-8bdee03224010c4b1dbe.beat.0": {
+      "text": "First apply the range filter minus pi by two to pi by two. Minus seven pi by five and three pi by five both exceed half pi, so A and D are out instantly."
+    },
+    "math-q-8bdee03224010c4b1dbe.beat.1": {
+      "text": "Next, split forty three pi by five as eight pi plus three pi by five. Eight pi is four full rotations, so cosine forty three pi by five equals cosine three pi by five."
+    },
+    "math-q-8bdee03224010c4b1dbe.beat.2": {
+      "text": "Now convert cosine to sine using pi by two minus theta: pi by two minus three pi by five is five minus six over ten, giving sine of minus pi by ten. Since minus pi by ten lies inside the principal range, the answer is minus pi by ten, Option B."
+    },
+    "math-q-8bdee03224010c4b1dbe.beat.3": {
+      "text": "Exam trick: once A and D are eliminated, just check the sign. Three pi by five is one hundred eight degrees in Quadrant Two, where cosine is negative. So sin inverse of a negative number must be negative, locking Option B in two seconds!"
+    },
+    "math-q-4ae35f97771009c52ce8.prompt": {
+      "text": "Question ten, twenty twenty five paper, all three sets. Find the domain of f of x equals cos inverse x plus sine x. Look carefully at both terms. Three seconds."
+    },
+    "math-q-4ae35f97771009c52ce8.reveal": {
+      "text": "Answer: Option C, closed interval minus one to one. Take the intersection of the two individual domains."
+    },
+    "math-q-4ae35f97771009c52ce8.beat.0": {
+      "text": "First, cos inverse x is defined on closed minus one to one, including both endpoints."
+    },
+    "math-q-4ae35f97771009c52ce8.beat.1": {
+      "text": "Second, notice the second term is ordinary sine x, which is defined for every real number in R."
+    },
+    "math-q-4ae35f97771009c52ce8.beat.2": {
+      "text": "For a sum of two functions, the domain is their intersection: closed minus one to one intersect R equals closed minus one to one, Option C."
+    },
+    "math-q-4ae35f97771009c52ce8.beat.3": {
+      "text": "Exam trap: do not slip into Option B with open parentheses. At x equals minus one and one, cos inverse x is perfectly defined, so the domain is closed minus one to one."
+    },
+    "math-q-9530bc971544da8548d3.prompt": {
+      "text": "Question eleven, twenty twenty six paper. Find the domain of cos inverse of four x plus one. Trap the input between minus one and one. Three seconds."
+    },
+    "math-q-9530bc971544da8548d3.reveal": {
+      "text": "Answer: Option D, closed minus one half to zero. Two quick algebra steps solve it cleanly."
+    },
+    "math-q-9530bc971544da8548d3.beat.0": {
+      "text": "For cos inverse of four x plus one to be defined, the inner expression four x plus one must lie between minus one and one inclusive."
+    },
+    "math-q-9530bc971544da8548d3.beat.1": {
+      "text": "Subtract one across all three parts of the inequality: minus two is less than or equal to four x, less than or equal to zero."
+    },
+    "math-q-9530bc971544da8548d3.beat.2": {
+      "text": "Divide all three parts by positive four: x lies from minus one half to zero, giving Option D."
+    },
+    "math-q-9530bc971544da8548d3.beat.3": {
+      "text": "Exam trick: plug x equals one into four x plus one. You get five, which breaks minus one to one, wiping out options A, B, and C in one second flat!"
+    },
+    "math-q-251552152f51a0417b20.prompt": {
+      "text": "Question twelve, twenty twenty six paper. Find the domain of f of x equals cos inverse of two x minus five. Same linear squeeze method. Three seconds."
+    },
+    "math-q-251552152f51a0417b20.reveal": {
+      "text": "Answer: Option D, closed two to three. Notice Option B is the half-finished trap before dividing by two!"
+    },
+    "math-q-251552152f51a0417b20.beat.0": {
+      "text": "Set the inner expression two x minus five between minus one and one."
+    },
+    "math-q-251552152f51a0417b20.beat.1": {
+      "text": "Add five across all three sides: four is less than or equal to two x, less than or equal to six. Do not stop here, because four to six is Option B, a classic halfway trap!"
+    },
+    "math-q-251552152f51a0417b20.beat.2": {
+      "text": "Divide through by two: x lies between two and three inclusive, giving closed interval two to three, Option D."
+    },
+    "math-q-251552152f51a0417b20.beat.3": {
+      "text": "Exam trick: the domain of cos inverse of a x plus b always has interval width two divided by magnitude of a. Here two over two is one, and only Option D has width one!"
+    },
+    "math-q-2621d5eef067c000b887.prompt": {
+      "text": "Question thirteen, twenty twenty six paper. Find the domain of sin inverse of one minus two x. Watch the negative coefficient on x when you divide! Three seconds."
+    },
+    "math-q-2621d5eef067c000b887.reveal": {
+      "text": "Answer: Option D, closed zero to one. Dividing by minus two flips both inequality signs."
+    },
+    "math-q-2621d5eef067c000b887.beat.0": {
+      "text": "For sin inverse of one minus two x, trap the inner expression one minus two x between minus one and one."
+    },
+    "math-q-2621d5eef067c000b887.beat.1": {
+      "text": "Subtract one from all three parts: minus two is less than or equal to minus two x, less than or equal to zero."
+    },
+    "math-q-2621d5eef067c000b887.beat.2": {
+      "text": "Divide all three parts by minus two and flip both inequality signs: one is greater than or equal to x, greater than or equal to zero. That is closed zero to one, Option D."
+    },
+    "math-q-2621d5eef067c000b887.beat.3": {
+      "text": "Exam trick: use the width shortcut again. Two over the absolute value of minus two equals one. Only Option D has width one, and plugging zero and one confirms inputs one and minus one."
+    },
+    "math-q-dcd0b348493860c660f1.prompt": {
+      "text": "Question fourteen, twenty twenty five paper. Find the domain of sin inverse of two x squared minus three. Watch for both signs of x and closed brackets! Three seconds."
+    },
+    "math-q-dcd0b348493860c660f1.reveal": {
+      "text": "Answer: Option C, closed minus root two to minus one, union closed one to root two. Notice Option C is the ONLY option with closed brackets!"
+    },
+    "math-q-dcd0b348493860c660f1.beat.0": {
+      "text": "Start by squeezing two x squared minus three between minus one and one. Adding three across gives two is less than or equal to two x squared, less than or equal to four."
+    },
+    "math-q-dcd0b348493860c660f1.beat.1": {
+      "text": "Divide by two: x squared lies between one and two inclusive. Taking square roots gives absolute value of x between one and root two."
+    },
+    "math-q-dcd0b348493860c660f1.beat.2": {
+      "text": "Splitting absolute value of x between one and root two gives two symmetric closed intervals: minus root two to minus one, union one to root two. That is Option C."
+    },
+    "math-q-dcd0b348493860c660f1.beat.3": {
+      "text": "Exam trick: sin inverse always has closed inequalities less than or equal to one, so endpoints must use square brackets. Look at the options: A, B, and D all use round parentheses, leaving Option C as the only possible answer!"
+    },
+    "math-q-628aee3fb89a211f6b58.prompt": {
+      "text": "Question fifteen, twenty twenty five paper. If y equals sin inverse x for x between minus one and zero inclusive, what is the range of y? Check the brackets carefully. Three seconds."
+    },
+    "math-q-628aee3fb89a211f6b58.reveal": {
+      "text": "Answer: Option B, closed interval minus pi by two to zero. Both endpoints are included."
+    },
+    "math-q-628aee3fb89a211f6b58.beat.0": {
+      "text": "Sin inverse x is strictly increasing across its entire domain minus one to one, so applying it to minus one less than or equal to x less than or equal to zero keeps both inequalities in the same order."
+    },
+    "math-q-628aee3fb89a211f6b58.beat.1": {
+      "text": "Evaluate the endpoints: sin inverse of minus one is minus pi by two, and sin inverse of zero is zero."
+    },
+    "math-q-628aee3fb89a211f6b58.beat.2": {
+      "text": "Since x attains both minus one and zero, y attains both minus pi by two and zero, giving the closed interval minus pi by two to zero, Option B."
+    },
+    "math-q-628aee3fb89a211f6b58.beat.3": {
+      "text": "Exam trick: when all four options have the exact same numbers and only the brackets differ, match the inequalities directly. Two less-than-or-equal signs on a continuous function mean two square brackets, Option B."
+    },
+    "math-q-3e43c4d605f194c9c1bb.prompt": {
+      "text": "Question sixteen, twenty twenty six paper. If two cos inverse x equals y, which inequality holds for y? Scale the principal range of cos inverse x. Three seconds."
+    },
+    "math-q-3e43c4d605f194c9c1bb.reveal": {
+      "text": "Answer: Option C, zero less than or equal to y less than or equal to two pi."
+    },
+    "math-q-3e43c4d605f194c9c1bb.beat.0": {
+      "text": "Start from the principal value branch of cos inverse x: zero is less than or equal to cos inverse x, less than or equal to pi."
+    },
+    "math-q-3e43c4d605f194c9c1bb.beat.1": {
+      "text": "Multiply all three parts by positive two: zero is less than or equal to two cos inverse x, less than or equal to two pi."
+    },
+    "math-q-3e43c4d605f194c9c1bb.beat.2": {
+      "text": "Watch the distractors: Option A forgets the factor of two, while Option B minus pi to pi would be the range of two sin inverse x, not two cos inverse x. So Option C is exact."
+    },
+    "math-q-3e43c4d605f194c9c1bb.beat.3": {
+      "text": "Exam trick: plug the two domain endpoints x equals one and minus one. At one, y is zero; at minus one, y is two pi. Zero to two pi locks Option C instantly."
+    },
+    "math-q-c83ed2eea6d1186be08a.prompt": {
+      "text": "Question seventeen, twenty twenty six paper. If sin inverse x plus pi equals y, what is the range of y? Shift the principal range of sin inverse x upward by pi. Three seconds."
+    },
+    "math-q-c83ed2eea6d1186be08a.reveal": {
+      "text": "Answer: Option C, pi by two less than or equal to y less than or equal to three pi by two."
+    },
+    "math-q-c83ed2eea6d1186be08a.beat.0": {
+      "text": "Begin with the principal range of sin inverse x: minus pi by two to pi by two inclusive."
+    },
+    "math-q-c83ed2eea6d1186be08a.beat.1": {
+      "text": "Add pi across all three parts of the inequality to shift the entire range upward by pi."
+    },
+    "math-q-c83ed2eea6d1186be08a.beat.2": {
+      "text": "Minus pi by two plus pi is pi by two, and pi by two plus pi is three pi by two. So y lies from pi by two to three pi by two, Option C."
+    },
+    "math-q-c83ed2eea6d1186be08a.beat.3": {
+      "text": "Exam trick: plug in x equals zero. You get y equals pi, which must be the exact center of the range. Only Option C is centered at pi!"
+    },
+    "math-q-fb6584b8c4ec5a27a209.prompt": {
+      "text": "Question eighteen, twenty twenty six paper. If tan inverse x equals three y, which inequality holds for y? Pay close attention to strict versus non-strict inequalities! Three seconds."
+    },
+    "math-q-fb6584b8c4ec5a27a209.reveal": {
+      "text": "Answer: Option C, strictly between minus pi by six and pi by six. Watch out for Option D with less than or equal to!"
+    },
+    "math-q-fb6584b8c4ec5a27a209.beat.0": {
+      "text": "Recall the principal range of tan inverse x: strictly greater than minus pi by two and strictly less than pi by two. The endpoints are asymptotes and are never reached."
+    },
+    "math-q-fb6584b8c4ec5a27a209.beat.1": {
+      "text": "Substitute three y for tan inverse x: minus pi by two is strictly less than three y, strictly less than pi by two."
+    },
+    "math-q-fb6584b8c4ec5a27a209.beat.2": {
+      "text": "Divide all three parts by three: minus pi by six is strictly less than y, strictly less than pi by six. That matches Option C."
+    },
+    "math-q-fb6584b8c4ec5a27a209.beat.3": {
+      "text": "Exam trap: CBSE put both Option C with strict less-than and Option D with less-than-or-equal side by side. Tan inverse and cot inverse never reach their boundary asymptotes, so always pick strict inequalities!"
+    },
+    "math-q-edfa80623d42ece8aec0.prompt": {
+      "text": "Question nineteen, twenty twenty five paper. Study the given graph on the right: bounded from minus one to one on x, rising through the origin from minus pi by two to pi by two. Which function is it? Three seconds."
+    },
+    "math-q-edfa80623d42ece8aec0.reveal": {
+      "text": "Answer: Option D, y equals sin inverse x. Let's lock in the three visual fingerprints."
+    },
+    "math-q-edfa80623d42ece8aec0.beat.0": {
+      "text": "First read the x-span. The curve starts cleanly at minus one and stops at plus one, so the domain is closed minus one to one. That wipes out tan inverse and sec inverse."
+    },
+    "math-q-edfa80623d42ece8aec0.beat.1": {
+      "text": "Next read the y-span: from minus pi by two up to plus pi by two. Cos inverse x stays above the x-axis from zero to pi, so Option B is out."
+    },
+    "math-q-edfa80623d42ece8aec0.beat.2": {
+      "text": "Finally confirm the key points: it passes through minus one comma minus pi by two, the origin zero zero, and one comma pi by two, rising the whole way. That is y equals sin inverse x, Option D."
+    },
+    "math-q-edfa80623d42ece8aec0.beat.3": {
+      "text": "Exam trick: sin inverse and tan inverse both rise through the origin between minus pi by two and pi by two. Check the ends: if the curve stops dead at x equals plus or minus one, it is sin inverse; if it glides along asymptotes forever, it is tan inverse."
+    },
+    "math-q-8691f09864beedc9c3b4.prompt": {
+      "text": "Question twenty, twenty twenty six paper. Look at the given graph: it starts at minus one comma pi, drops through zero comma pi by two, and ends at one comma zero. Which function is this? Three seconds."
+    },
+    "math-q-8691f09864beedc9c3b4.reveal": {
+      "text": "Answer: Option A, y equals cos inverse x. Three anchor points make it unmistakable."
+    },
+    "math-q-8691f09864beedc9c3b4.beat.0": {
+      "text": "First notice the curve stops cleanly at x equals minus one and plus one. A bounded domain minus one to one immediately removes sec inverse and tan inverse."
+    },
+    "math-q-8691f09864beedc9c3b4.beat.1": {
+      "text": "Next, the entire curve sits at or above the x-axis, falling strictly from pi down to zero. That rules out sin inverse x."
+    },
+    "math-q-8691f09864beedc9c3b4.beat.2": {
+      "text": "Double-check the three anchor points: cos inverse of minus one is pi, of zero is pi by two, and of one is zero. Option A is verified."
+    },
+    "math-q-8691f09864beedc9c3b4.beat.3": {
+      "text": "Exam trick: only two inverse trig graphs live strictly inside minus one to one. If it rises through the origin, pick sin inverse; if it falls from pi down to zero, pick cos inverse."
+    },
+    "math-q-8db9c5cedff813695916.prompt": {
+      "text": "Question twenty one, twenty twenty five paper, all three sets. The given graph shows cosine x peaking at zero comma one and crossing pi by two comma zero down to pi comma minus one. Which option describes the graph of its inverse? Three seconds."
+    },
+    "math-q-8db9c5cedff813695916.reveal": {
+      "text": "Answer: Option C, the graph of cos inverse x from minus one comma pi through zero comma pi by two to one comma zero."
+    },
+    "math-q-8db9c5cedff813695916.beat.0": {
+      "text": "First identify the given curve: it peaks at zero comma one, crosses pi by two comma zero, and hits pi comma minus one. That is y equals cos x."
+    },
+    "math-q-8db9c5cedff813695916.beat.1": {
+      "text": "To get the inverse graph, reflect across the line y equals x by swapping every coordinate pair: zero one becomes one zero, pi by two zero becomes zero pi by two, and pi minus one becomes minus one pi."
+    },
+    "math-q-8db9c5cedff813695916.beat.2": {
+      "text": "Check the options: A and B still have pi by two on the x-axis, and D skips negative x values completely. Only Option C puts minus one to one on x and zero to pi on y."
+    },
+    "math-q-8db9c5cedff813695916.beat.3": {
+      "text": "Exam trick: ordinary trig graphs have pi angles on the x-axis, so their inverse graphs ALWAYS move pi angles onto the y-axis. That instantly eliminates A and B, and minus one to one locks Option C!"
+    },
+    "math-q-82846f53d5ec2e64c431.prompt": {
+      "text": "Question twenty two, twenty twenty five paper. Look at the given graph: a smooth S-curve defined over all real x, passing through the origin, tucked between dashed asymptotes at minus pi by two and pi by two. Which function is it? Three seconds."
+    },
+    "math-q-82846f53d5ec2e64c431.reveal": {
+      "text": "Answer: Option A, y equals tan inverse x. Smooth, unbounded in x, bounded strictly between minus pi by two and pi by two."
+    },
+    "math-q-82846f53d5ec2e64c431.beat.0": {
+      "text": "First, the curve spans the entire x-axis with no break around zero. That immediately eliminates sec inverse and cosecant inverse, which have a gap between minus one and one."
+    },
+    "math-q-82846f53d5ec2e64c431.beat.1": {
+      "text": "Second, read the two dashed horizontal asymptotes: y equals minus pi by two below and plus pi by two above. That gives the open range minus pi by two to pi by two."
+    },
+    "math-q-82846f53d5ec2e64c431.beat.2": {
+      "text": "Third, it passes right through the origin and rises smoothly from left to right. Every feature matches y equals tan inverse x, Option A."
+    },
+    "math-q-82846f53d5ec2e64c431.beat.3": {
+      "text": "Exam trick: only tan inverse and cot inverse cover all real x smoothly. If it rises through zero zero, it is tan inverse; if it falls through zero pi by two, it is cot inverse."
+    },
+    "math-q-1c9dfa868356849a25ea.prompt": {
+      "text": "Question twenty three, twenty twenty six paper. Look at this smooth curve defined over all real x: it stays strictly above the x-axis, crosses zero comma pi by two, and falls toward zero as x grows. Which function is it? Three seconds."
+    },
+    "math-q-1c9dfa868356849a25ea.reveal": {
+      "text": "Answer: Option B, y equals cot inverse x. Let's check its three unmistakable features."
+    },
+    "math-q-1c9dfa868356849a25ea.beat.0": {
+      "text": "First, the curve crosses the y-axis smoothly with no gap on minus one to one, ruling out sec inverse and cosecant inverse."
+    },
+    "math-q-1c9dfa868356849a25ea.beat.1": {
+      "text": "Second, check the y-intercept: it passes through zero comma pi by two, and stays strictly between y equals zero and y equals pi."
+    },
+    "math-q-1c9dfa868356849a25ea.beat.2": {
+      "text": "Third, as x goes to minus infinity, y approaches pi, and as x goes to plus infinity, y falls toward zero. That uniquely identifies y equals cot inverse x, Option B."
+    },
+    "math-q-1c9dfa868356849a25ea.beat.3": {
+      "text": "Exam trick: every co-inverse function, cos inverse, cot inverse, and cosecant inverse, is decreasing! A decreasing smooth curve across all real x can only be cot inverse x."
+    },
+    "math-q-08b6cd48e63f2876cc2f.prompt": {
+      "text": "Question twenty four, twenty twenty five paper. Look at this two-branch graph with a gap between minus one and one, anchored at one comma zero and minus one comma pi, hugging the dashed line y equals pi by two. Which function is it? Three seconds."
+    },
+    "math-q-08b6cd48e63f2876cc2f.reveal": {
+      "text": "Answer: Option A, y equals sec inverse x. The gap on minus one to one plus the asymptote at pi by two nail it down."
+    },
+    "math-q-08b6cd48e63f2876cc2f.beat.0": {
+      "text": "First spot the empty vertical strip between x equals minus one and plus one. A domain of R minus open minus one to one eliminates tan inverse and cot inverse right away."
+    },
+    "math-q-08b6cd48e63f2876cc2f.beat.1": {
+      "text": "Next check which horizontal line both branches approach. Here both branches glide toward y equals pi by two, never touching it. Cosecant inverse glides toward the x-axis y equals zero instead."
+    },
+    "math-q-08b6cd48e63f2876cc2f.beat.2": {
+      "text": "Confirm the anchor points: sec inverse of one is zero, and sec inverse of minus one is pi. Both sit right on the graph, confirming Option A."
+    },
+    "math-q-08b6cd48e63f2876cc2f.beat.3": {
+      "text": "Exam trick: whenever you see a gap between minus one and one, just look at the asymptote. Hugs pi by two and stays above the x-axis? That is sec inverse x. Hugs the x-axis? That is cosecant inverse x."
+    },
+    "math-q-5f85cf5624d329e99437.prompt": {
+      "text": "Question twenty five, twenty twenty five paper. Look at this textbook multi-branch graph: C-shaped lobes opening left and right outside minus one to one, with pi angles on the y-axis and vertices at one comma zero and minus one comma pi. Which function does it depict? Three seconds."
+    },
+    "math-q-5f85cf5624d329e99437.reveal": {
+      "text": "Answer: Option A, y equals sec inverse x. That is the exact NCERT multi-branch figure for sec inverse x."
+    },
+    "math-q-5f85cf5624d329e99437.beat.0": {
+      "text": "First check which axis carries the pi labels. Since pi by two, pi, and three pi by two are on the y-axis and minus one to one is a horizontal gap on x, this must be an inverse trig graph. Options B and D are out."
+    },
+    "math-q-5f85cf5624d329e99437.beat.1": {
+      "text": "Second, look at the horizontal asymptotes: minus pi by two, pi by two, and three pi by two. Those are the odd multiples of pi by two where cosine is zero and secant blows up."
+    },
+    "math-q-5f85cf5624d329e99437.beat.2": {
+      "text": "Third, check the vertices: the right lobe turns around at one comma zero and the left lobe turns around at minus one comma pi. Since secant zero is one and secant pi is minus one, this is y equals sec inverse x, Option A."
+    },
+    "math-q-5f85cf5624d329e99437.beat.3": {
+      "text": "Exam trick: CBSE occasionally lifts the full NCERT multi-branch figure straight into an MCQ. Remember: vertices at y equals zero and pi mean sec inverse x; vertices at plus or minus pi by two mean cosecant inverse x."
+    },
+    "math-q-1b3ac22d6aeb4ca163ae.prompt": {
+      "text": "Question twenty six, twenty twenty six paper. Look at this two-branch graph with a gap on minus one to one, starting at one comma pi by two and minus one comma minus pi by two, hugging the x-axis. Which function is it? Three seconds."
+    },
+    "math-q-1b3ac22d6aeb4ca163ae.reveal": {
+      "text": "Answer: Option D, y equals cosecant inverse x. That completes all six inverse trig graphs tested by CBSE!"
+    },
+    "math-q-1b3ac22d6aeb4ca163ae.beat.0": {
+      "text": "First spot the missing central strip between minus one and one. That immediately eliminates cos inverse x and tan inverse x."
+    },
+    "math-q-1b3ac22d6aeb4ca163ae.beat.1": {
+      "text": "Second, both branches approach the x-axis y equals zero without touching it, with values spanning minus pi by two to pi by two excluding zero. Sec inverse stays above the x-axis, so Option B is out."
+    },
+    "math-q-1b3ac22d6aeb4ca163ae.beat.2": {
+      "text": "Confirm the endpoints: cosecant inverse of one is pi by two, and of minus one is minus pi by two. That matches Option D cleanly."
+    },
+    "math-q-1b3ac22d6aeb4ca163ae.beat.3": {
+      "text": "Exam trick: memorize the six-graph master key in three pairs. Minus one to one is sin inverse up, cos inverse down. All reals is tan inverse up, cot inverse down. Outside minus one to one is sec inverse hugging pi by two, cosecant inverse hugging zero!"
+    },
+    "math-q-18494afc51ecd1546de0.prompt": {
+      "text": "Assertion Reason one, twenty twenty three paper, sets one and three. Assertion: the range of two sin inverse x plus three pi by two on minus one to one is pi by two to five pi by two. Reason: the principal range of sin inverse x is zero to pi. Three seconds."
+    },
+    "math-q-18494afc51ecd1546de0.reveal": {
+      "text": "Answer: Option C. Assertion A is true, but Reason R is false."
+    },
+    "math-q-18494afc51ecd1546de0.beat.0": {
+      "text": "Test Reason R first because it is instant. The principal range of sin inverse x is minus pi by two to pi by two, NOT zero to pi. Zero to pi belongs to cos inverse x, so Reason R is false."
+    },
+    "math-q-18494afc51ecd1546de0.beat.1": {
+      "text": "Now test Assertion A using the true range of sin inverse x. Multiply minus pi by two to pi by two by two to get minus pi to pi."
+    },
+    "math-q-18494afc51ecd1546de0.beat.2": {
+      "text": "Add three pi by two to both endpoints: minus pi plus three pi by two is pi by two, and pi plus three pi by two is five pi by two. Assertion A is true, Reason R is false, locking Option C."
+    },
+    "math-q-18494afc51ecd1546de0.beat.3": {
+      "text": "Exam trick: in standard CBSE Assertion Reason options, Option C is the only choice where Reason R is false. Spotting the wrong principal range in R immediately points you to Option C, and checking A confirms it."
+    },
+    "math-q-45124948ce364f0be7ab.prompt": {
+      "text": "Assertion Reason two, twenty twenty three paper, all three sets. Assertion: the range of sin inverse x plus two cos inverse x is zero to pi. Reason: the principal value branch of sin inverse x has range minus pi by two to pi by two. Three seconds."
+    },
+    "math-q-45124948ce364f0be7ab.reveal": {
+      "text": "Answer: Option D. Assertion A is false, and Reason R is true. Collapse the two terms using the complementary identity!"
+    },
+    "math-q-45124948ce364f0be7ab.beat.0": {
+      "text": "Never add the separate ranges of sin inverse and two cos inverse because they depend on the same x! Instead, use the complementary identity: sin inverse x plus cos inverse x equals pi by two."
+    },
+    "math-q-45124948ce364f0be7ab.beat.1": {
+      "text": "So the expression simplifies to pi by two plus cos inverse x. Since cos inverse x runs from zero to pi, the true range is pi by two to three pi by two, NOT zero to pi. Assertion A is false."
+    },
+    "math-q-45124948ce364f0be7ab.beat.2": {
+      "text": "Now check Reason R: the principal range of sin inverse x is indeed minus pi by two to pi by two. So A is false and R is true, giving Option D."
+    },
+    "math-q-45124948ce364f0be7ab.beat.3": {
+      "text": "Exam trick: to test any range claim on minus one to one, plug x equals minus one. Sin inverse minus one is minus pi by two, plus two pi gives three pi by two, which immediately breaks zero to pi and proves Assertion A is false!"
+    },
+    "math-q-1c5b802c75b48fba974e.prompt": {
+      "text": "Assertion Reason three, twenty twenty three paper, all three sets. Assertion: all trigonometric functions have their inverses over their respective domains. Reason: the inverse of tan inverse x exists for some x in R. Three seconds."
+    },
+    "math-q-1c5b802c75b48fba974e.reveal": {
+      "text": "Answer: Option D. Assertion A is false, and Reason R is true. Let's see why full domains fail invertibility."
+    },
+    "math-q-1c5b802c75b48fba974e.beat.0": {
+      "text": "Check Assertion A. Over their natural domains, trigonometric functions are periodic and many-one, for instance sine zero equals sine pi equals zero. Because they are not one-one, their inverses do NOT exist unless we restrict their domains. So Assertion A is false."
+    },
+    "math-q-1c5b802c75b48fba974e.beat.1": {
+      "text": "Now check Reason R. Tan inverse x is a bijection from R onto open minus pi by two to pi by two, so its inverse tan x exists on minus pi by two to pi by two, which is indeed for some real x. Reason R is true."
+    },
+    "math-q-1c5b802c75b48fba974e.beat.2": {
+      "text": "With Assertion A false and Reason R true, Option D is locked in."
+    },
+    "math-q-1c5b802c75b48fba974e.beat.3": {
+      "text": "Exam trick: whenever a question claims trigonometric functions are invertible over their respective natural domains without restriction, mark it false immediately. Domain restriction is the entire foundation of Chapter Two!"
+    },
+    "math-q-1182faf26869c426f51b.prompt": {
+      "text": "Assertion Reason four, twenty twenty four paper, all three sets. Assertion: the domain of y equals cos inverse x is closed minus one to one. Reason: the principal range of cos inverse x is zero to pi minus pi by two. Three seconds."
+    },
+    "math-q-1182faf26869c426f51b.reveal": {
+      "text": "Answer: Option C. Assertion A is true, but Reason R is false because pi by two belongs inside the range of cos inverse x."
+    },
+    "math-q-1182faf26869c426f51b.beat.0": {
+      "text": "First check Assertion A. Because cosine always outputs values between minus one and one, the domain of cos inverse x is closed minus one to one. Assertion A is true."
+    },
+    "math-q-1182faf26869c426f51b.beat.1": {
+      "text": "Now check Reason R. It claims the range of cos inverse x removes pi by two. Wait: what is cos inverse of zero? It is pi by two! So pi by two is definitely in the range, making Reason R false."
+    },
+    "math-q-1182faf26869c426f51b.beat.2": {
+      "text": "Zero to pi minus pi by two is actually the principal range of sec inverse x, not cos inverse x. So Assertion A is true and Reason R is false, giving Option C."
+    },
+    "math-q-1182faf26869c426f51b.beat.3": {
+      "text": "Exam trap: sin inverse and cos inverse never have a missing point in their range. Only their reciprocals, sec inverse and cosecant inverse, drop a single point."
+    },
+    "math-q-7aaaf4d79813dd9fc664.prompt": {
+      "text": "Assertion Reason five, twenty twenty five paper, all three sets. Assertion: the set of values of sec inverse of root three by two is a null set. Reason: sec inverse x is defined for x in R minus open minus one to one. Three seconds."
+    },
+    "math-q-7aaaf4d79813dd9fc664.reveal": {
+      "text": "Answer: Option A. Both statements are true, and Reason R directly explains Assertion A."
+    },
+    "math-q-7aaaf4d79813dd9fc664.beat.0": {
+      "text": "First verify Reason R. Because secant theta always has magnitude at least one, sec inverse x is defined only for x in R minus open minus one to one. So Reason R is true."
+    },
+    "math-q-7aaaf4d79813dd9fc664.beat.1": {
+      "text": "Now check the input root three over two. Since root three is about one point seven three, root three over two is zero point eight six six, which falls strictly inside the forbidden gap minus one to one."
+    },
+    "math-q-7aaaf4d79813dd9fc664.beat.2": {
+      "text": "Therefore sec inverse of root three by two has no real value at all, so its value set is the null set. Both A and R are true, and R directly explains A, locking Option A."
+    },
+    "math-q-7aaaf4d79813dd9fc664.beat.3": {
+      "text": "Exam trap: rushed students recognize root three by two from cosine thirty degrees and think sec inverse root three by two equals pi by six. Always check magnitude first: for sec inverse and cosecant inverse, any input smaller than one is undefined!"
+    },
+    "outro": {
+      "text": "That wraps up all thirty one unique Chapter Two board MCQs and Assertion Reason questions, covering all fifty three paper occurrences from twenty twenty three to twenty twenty six. Keep the two principal-range families, the negative-argument rules, and the six graph fingerprints sharp, and you will score full marks in seconds. See you in Part Two for two-mark questions!",
+      "voice_note": "Warm, motivating wrap-up."
+    }
+  }
+}

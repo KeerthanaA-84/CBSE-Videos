@@ -1,0 +1,1588 @@
+{
+  "schema_version": "1.0.0",
+  "subject": "Chemistry",
+  "subject_code": "043",
+  "board": "CBSE",
+  "grade": 12,
+  "language": "en",
+  "generated_at": "2026-12-23T13:48:24.601331+00:00",
+  "standalone": true,
+  "pdf_required_for_consumption": false,
+  "entry_points": {
+    "chapters": "chapters.json",
+    "sources": "sources.json",
+    "sanity_report": "reports/sanity-checks.json",
+    "extraction_report": "reports/extraction.json",
+    "usage": "README.txt",
+    "curation": "curation.json",
+    "validation": "reports/validation.json"
+  },
+  "path_base": "All data and asset paths are relative to the database directory.",
+  "storage": {
+    "strategy": "canonical question and answer records per year/paper code; reference-only indexes",
+    "images": "content-addressed lossless WebP source crops at 144 dpi",
+    "formula_policy": "Source crops are authoritative when PDF text or OCR loses symbols."
+  },
+  "counts": {
+    "papers": 78,
+    "questions": 2289,
+    "sources": 156
+  },
+  "years": [
+    {
+      "year": 2022,
+      "index_file": "indexes/years/2022.json",
+      "question_count": 180,
+      "paper_count": 15,
+      "exam_term": "term_ii"
+    },
+    {
+      "year": 2023,
+      "index_file": "indexes/years/2023.json",
+      "question_count": 525,
+      "paper_count": 15,
+      "exam_term": "annual"
+    },
+    {
+      "year": 2024,
+      "index_file": "indexes/years/2024.json",
+      "question_count": 495,
+      "paper_count": 15,
+      "exam_term": "annual"
+    },
+    {
+      "year": 2025,
+      "index_file": "indexes/years/2025.json",
+      "question_count": 594,
+      "paper_count": 18,
+      "exam_term": "annual"
+    },
+    {
+      "year": 2026,
+      "index_file": "indexes/years/2026.json",
+      "question_count": 495,
+      "paper_count": 15,
+      "exam_term": "annual"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Solutions",
+      "syllabus": "provided_2026_27_contents",
+      "contents_source": "lech1ps.pdf",
+      "contents_pdf_page": 13,
+      "textbook_start_page": 1,
+      "topics": [
+        {
+          "number": "1.1",
+          "title": "Types of Solutions",
+          "textbook_page": 1
+        },
+        {
+          "number": "1.2",
+          "title": "Expressing Concentration of Solutions",
+          "textbook_page": 2
+        },
+        {
+          "number": "1.3",
+          "title": "Solubility",
+          "textbook_page": 5
+        },
+        {
+          "number": "1.4",
+          "title": "Vapour Pressure of Liquid Solutions",
+          "textbook_page": 9
+        },
+        {
+          "number": "1.5",
+          "title": "Ideal and Non-ideal Solutions",
+          "textbook_page": 13
+        },
+        {
+          "number": "1.6",
+          "title": "Colligative Properties and Determination of Molar Mass",
+          "textbook_page": 15
+        },
+        {
+          "number": "1.7",
+          "title": "Abnormal Molar Masses",
+          "textbook_page": 23
+        }
+      ],
+      "index_file": "indexes/chapters/ch01.json",
+      "question_count": 263
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Electrochemistry",
+      "syllabus": "provided_2026_27_contents",
+      "contents_source": "lech1ps.pdf",
+      "contents_pdf_page": 13,
+      "textbook_start_page": 31,
+      "topics": [
+        {
+          "number": "2.1",
+          "title": "Electrochemical Cells",
+          "textbook_page": 32
+        },
+        {
+          "number": "2.2",
+          "title": "Galvanic Cells",
+          "textbook_page": 33
+        },
+        {
+          "number": "2.3",
+          "title": "Nernst Equation",
+          "textbook_page": 36
+        },
+        {
+          "number": "2.4",
+          "title": "Conductance of Electrolytic Solutions",
+          "textbook_page": 41
+        },
+        {
+          "number": "2.5",
+          "title": "Electrolytic Cells and Electrolysis",
+          "textbook_page": 51
+        },
+        {
+          "number": "2.6",
+          "title": "Batteries",
+          "textbook_page": 54
+        },
+        {
+          "number": "2.7",
+          "title": "Fuel Cells",
+          "textbook_page": 56
+        },
+        {
+          "number": "2.8",
+          "title": "Corrosion",
+          "textbook_page": 57
+        }
+      ],
+      "index_file": "indexes/chapters/ch02.json",
+      "question_count": 271
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Chemical Kinetics",
+      "syllabus": "provided_2026_27_contents",
+      "contents_source": "lech1ps.pdf",
+      "contents_pdf_page": 13,
+      "textbook_start_page": 61,
+      "topics": [
+        {
+          "number": "3.1",
+          "title": "Rate of a Chemical Reaction",
+          "textbook_page": 62
+        },
+        {
+          "number": "3.2",
+          "title": "Factors Influencing Rate of a Reaction",
+          "textbook_page": 66
+        },
+        {
+          "number": "3.3",
+          "title": "Integrated Rate Equations",
+          "textbook_page": 71
+        },
+        {
+          "number": "3.4",
+          "title": "Temperature Dependence of the Rate of a Reaction",
+          "textbook_page": 78
+        },
+        {
+          "number": "3.5",
+          "title": "Collision Theory of Chemical Reactions",
+          "textbook_page": 82
+        }
+      ],
+      "index_file": "indexes/chapters/ch03.json",
+      "question_count": 270
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "The d-and f-Block Elements",
+      "syllabus": "provided_2026_27_contents",
+      "contents_source": "lech1ps.pdf",
+      "contents_pdf_page": 14,
+      "textbook_start_page": 89,
+      "topics": [
+        {
+          "number": "4.1",
+          "title": "Position in the Periodic Table",
+          "textbook_page": 90
+        },
+        {
+          "number": "4.2",
+          "title": "Electronic Configurations of the d-Block Elements",
+          "textbook_page": 90
+        },
+        {
+          "number": "4.3",
+          "title": "General Properties of the Transition Elements (d-Block)",
+          "textbook_page": 92
+        },
+        {
+          "number": "4.4",
+          "title": "Some Important Compounds of Transition Elements",
+          "textbook_page": 105
+        },
+        {
+          "number": "4.5",
+          "title": "The Lanthanoids",
+          "textbook_page": 108
+        },
+        {
+          "number": "4.6",
+          "title": "The Actinoids",
+          "textbook_page": 111
+        },
+        {
+          "number": "4.7",
+          "title": "Some Applications of d- and f-Block Elements",
+          "textbook_page": 113
+        }
+      ],
+      "index_file": "indexes/chapters/ch04.json",
+      "question_count": 265
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Coordination Compounds",
+      "syllabus": "provided_2026_27_contents",
+      "contents_source": "lech1ps.pdf",
+      "contents_pdf_page": 14,
+      "textbook_start_page": 118,
+      "topics": [
+        {
+          "number": "5.1",
+          "title": "Werner's Theory of Coordination Compounds",
+          "textbook_page": 118
+        },
+        {
+          "number": "5.2",
+          "title": "Definitions of Some Important Terms Pertaining to",
+          "textbook_page": 121
+        },
+        {
+          "number": "5.3",
+          "title": "Nomenclature of Coordination Compounds",
+          "textbook_page": 122
+        },
+        {
+          "number": "5.4",
+          "title": "Isomerism in Coordination Compounds",
+          "textbook_page": 125
+        },
+        {
+          "number": "5.5",
+          "title": "Bonding in Coordination Compounds",
+          "textbook_page": 128
+        },
+        {
+          "number": "5.6",
+          "title": "Bonding in Metal Carbonyls",
+          "textbook_page": 135
+        },
+        {
+          "number": "5.7",
+          "title": "Importance and Applications of Coordination",
+          "textbook_page": 136
+        }
+      ],
+      "index_file": "indexes/chapters/ch05.json",
+      "question_count": 241
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Haloalkanes and Haloarenes",
+      "syllabus": "provided_2026_27_contents",
+      "contents_source": "lech2ps.pdf",
+      "contents_pdf_page": 13,
+      "textbook_start_page": 159,
+      "topics": [
+        {
+          "number": "6.1",
+          "title": "Classification",
+          "textbook_page": 160
+        },
+        {
+          "number": "6.2",
+          "title": "Nomenclature",
+          "textbook_page": 161
+        },
+        {
+          "number": "6.3",
+          "title": "Nature of C–X Bond",
+          "textbook_page": 163
+        },
+        {
+          "number": "6.4",
+          "title": "Methods of Preparation of Haloalkanes",
+          "textbook_page": 164
+        },
+        {
+          "number": "6.5",
+          "title": "Preparation of Haloarenes",
+          "textbook_page": 166
+        },
+        {
+          "number": "6.6",
+          "title": "Physical Properties",
+          "textbook_page": 167
+        },
+        {
+          "number": "6.7",
+          "title": "Chemical Reactions",
+          "textbook_page": 169
+        },
+        {
+          "number": "6.8",
+          "title": "Polyhalogen Compounds",
+          "textbook_page": 187
+        }
+      ],
+      "index_file": "indexes/chapters/ch06.json",
+      "question_count": 240
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Alcohols, Phenols and Ethers",
+      "syllabus": "provided_2026_27_contents",
+      "contents_source": "lech2ps.pdf",
+      "contents_pdf_page": 13,
+      "textbook_start_page": 193,
+      "topics": [
+        {
+          "number": "7.1",
+          "title": "Classification",
+          "textbook_page": 194
+        },
+        {
+          "number": "7.2",
+          "title": "Nomenclature",
+          "textbook_page": 195
+        },
+        {
+          "number": "7.3",
+          "title": "Structures of Functional Groups",
+          "textbook_page": 198
+        },
+        {
+          "number": "7.4",
+          "title": "Alcohols and Phenols",
+          "textbook_page": 199
+        },
+        {
+          "number": "7.5",
+          "title": "Some Commercially Important Alcohols",
+          "textbook_page": 214
+        },
+        {
+          "number": "7.6",
+          "title": "Ethers",
+          "textbook_page": 215
+        }
+      ],
+      "index_file": "indexes/chapters/ch07.json",
+      "question_count": 289
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Aldehydes, Ketones and Carboxylic Acids",
+      "syllabus": "provided_2026_27_contents",
+      "contents_source": "lech2ps.pdf",
+      "contents_pdf_page": 13,
+      "textbook_start_page": 227,
+      "topics": [
+        {
+          "number": "8.1",
+          "title": "Nomenclature and Structure of Carbonyl Group",
+          "textbook_page": 228
+        },
+        {
+          "number": "8.2",
+          "title": "Preparation of Aldehydes and Ketones",
+          "textbook_page": 231
+        },
+        {
+          "number": "8.3",
+          "title": "Physical Properties",
+          "textbook_page": 235
+        },
+        {
+          "number": "8.4",
+          "title": "Chemical Reactions",
+          "textbook_page": 236
+        },
+        {
+          "number": "8.5",
+          "title": "Uses of Aldehydes and Ketones",
+          "textbook_page": 243
+        },
+        {
+          "number": "8.6",
+          "title": "Nomenclature and Structure of Carboxyl Group",
+          "textbook_page": 244
+        },
+        {
+          "number": "8.7",
+          "title": "Methods of Preparation of Carboxylic Acids",
+          "textbook_page": 245
+        },
+        {
+          "number": "8.8",
+          "title": "Physical Properties",
+          "textbook_page": 249
+        },
+        {
+          "number": "8.9",
+          "title": "Chemical Reactions",
+          "textbook_page": 249
+        },
+        {
+          "number": "8.10",
+          "title": "Uses of Carboxylic Acids",
+          "textbook_page": 254
+        }
+      ],
+      "index_file": "indexes/chapters/ch08.json",
+      "question_count": 324
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Amines",
+      "syllabus": "provided_2026_27_contents",
+      "contents_source": "lech2ps.pdf",
+      "contents_pdf_page": 14,
+      "textbook_start_page": 259,
+      "topics": [
+        {
+          "number": "9.1",
+          "title": "Structure of Amines",
+          "textbook_page": 259
+        },
+        {
+          "number": "9.2",
+          "title": "Classification",
+          "textbook_page": 260
+        },
+        {
+          "number": "9.3",
+          "title": "Nomenclature",
+          "textbook_page": 260
+        },
+        {
+          "number": "9.4",
+          "title": "Preparation of Amines",
+          "textbook_page": 262
+        },
+        {
+          "number": "9.5",
+          "title": "Physical Properties",
+          "textbook_page": 265
+        },
+        {
+          "number": "9.6",
+          "title": "Chemical Reactions",
+          "textbook_page": 266
+        },
+        {
+          "number": "9.7",
+          "title": "Method of Preparation of Diazonium Salts",
+          "textbook_page": 274
+        },
+        {
+          "number": "9.8",
+          "title": "Physical Properties",
+          "textbook_page": 275
+        },
+        {
+          "number": "9.9",
+          "title": "Chemical Reactions",
+          "textbook_page": 275
+        },
+        {
+          "number": "9.10",
+          "title": "Importance of Diazonium Salts in Synthesis of",
+          "textbook_page": 276
+        }
+      ],
+      "index_file": "indexes/chapters/ch09.json",
+      "question_count": 232
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Biomolecules",
+      "syllabus": "provided_2026_27_contents",
+      "contents_source": "lech2ps.pdf",
+      "contents_pdf_page": 14,
+      "textbook_start_page": 281,
+      "topics": [
+        {
+          "number": "10.1",
+          "title": "Carbohydrates",
+          "textbook_page": 281
+        },
+        {
+          "number": "10.2",
+          "title": "Proteins",
+          "textbook_page": 290
+        },
+        {
+          "number": "10.3",
+          "title": "Enzymes",
+          "textbook_page": 295
+        },
+        {
+          "number": "10.4",
+          "title": "Vitamins",
+          "textbook_page": 295
+        },
+        {
+          "number": "10.5",
+          "title": "Nucleic Acids",
+          "textbook_page": 297
+        },
+        {
+          "number": "10.6",
+          "title": "Hormones",
+          "textbook_page": 300
+        }
+      ],
+      "index_file": "indexes/chapters/ch10.json",
+      "question_count": 243
+    },
+    {
+      "id": "legacy-surface-chemistry",
+      "number": null,
+      "title": "Surface Chemistry",
+      "syllabus": "historical_not_in_provided_contents",
+      "topics": [],
+      "index_file": "indexes/chapters/legacy-surface-chemistry.json",
+      "question_count": 20
+    },
+    {
+      "id": "unclassified",
+      "number": null,
+      "title": "Needs chapter classification",
+      "syllabus": "unclassified",
+      "topics": [],
+      "index_file": "indexes/chapters/unclassified.json",
+      "question_count": 0
+    }
+  ],
+  "marks": [
+    {
+      "marks": 1,
+      "index_file": "indexes/marks/1.json",
+      "question_count": 1038
+    },
+    {
+      "marks": 2,
+      "index_file": "indexes/marks/2.json",
+      "question_count": 390
+    },
+    {
+      "marks": 3,
+      "index_file": "indexes/marks/3.json",
+      "question_count": 531
+    },
+    {
+      "marks": 4,
+      "index_file": "indexes/marks/4.json",
+      "question_count": 126
+    },
+    {
+      "marks": 5,
+      "index_file": "indexes/marks/5.json",
+      "question_count": 204
+    }
+  ],
+  "question_types": [
+    {
+      "question_type": "case_based",
+      "index_file": "indexes/question-types/case_based.json",
+      "question_count": 141
+    },
+    {
+      "question_type": "long_answer",
+      "index_file": "indexes/question-types/long_answer.json",
+      "question_count": 189
+    },
+    {
+      "question_type": "mcq",
+      "index_file": "indexes/question-types/mcq.json",
+      "question_count": 1038
+    },
+    {
+      "question_type": "short_answer",
+      "index_file": "indexes/question-types/short_answer.json",
+      "question_count": 531
+    },
+    {
+      "question_type": "very_short_answer",
+      "index_file": "indexes/question-types/very_short_answer.json",
+      "question_count": 390
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2022-56-1-1",
+      "year": 2022,
+      "paper_code": "56/1/1",
+      "series_group": 1,
+      "set": 1,
+      "file": "papers/2022/56-1-1.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 105226,
+      "sha256": "c700c9371b248d3510de9fbac3ebcfb425d2b114399c95f06fc7f0b9ab298245"
+    },
+    {
+      "paper_id": "2022-56-1-2",
+      "year": 2022,
+      "paper_code": "56/1/2",
+      "series_group": 1,
+      "set": 2,
+      "file": "papers/2022/56-1-2.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 105115,
+      "sha256": "402b79ffedcd479bddfdd8940d2446b9bc343a8bb15216912672bad707c41da8"
+    },
+    {
+      "paper_id": "2022-56-1-3",
+      "year": 2022,
+      "paper_code": "56/1/3",
+      "series_group": 1,
+      "set": 3,
+      "file": "papers/2022/56-1-3.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 106795,
+      "sha256": "56dd2580f8531eb05cc41a0da620998b00d45ca3019919950b90fc24799e317e"
+    },
+    {
+      "paper_id": "2022-56-2-1",
+      "year": 2022,
+      "paper_code": "56/2/1",
+      "series_group": 2,
+      "set": 1,
+      "file": "papers/2022/56-2-1.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 103442,
+      "sha256": "d770f6d2f075a56af0c3b8073ace817d8bf1acdd15cfc660ad4bc5c784a26c95"
+    },
+    {
+      "paper_id": "2022-56-2-2",
+      "year": 2022,
+      "paper_code": "56/2/2",
+      "series_group": 2,
+      "set": 2,
+      "file": "papers/2022/56-2-2.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 102906,
+      "sha256": "d4701c3cba5e0cbe45522f301e1eb11d87937674acc511b59ec1c94f37b852dc"
+    },
+    {
+      "paper_id": "2022-56-2-3",
+      "year": 2022,
+      "paper_code": "56/2/3",
+      "series_group": 2,
+      "set": 3,
+      "file": "papers/2022/56-2-3.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 102661,
+      "sha256": "868b360ffd6e08f2e35edfd4e8d0517d5273092ee2da4e2685fd886a87d0b5fa"
+    },
+    {
+      "paper_id": "2022-56-3-1",
+      "year": 2022,
+      "paper_code": "56/3/1",
+      "series_group": 3,
+      "set": 1,
+      "file": "papers/2022/56-3-1.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 105874,
+      "sha256": "e2995267bab11e055d8b9f8de68dcde7403cf99b61fcd1ddfd132ba8b5cf93b6"
+    },
+    {
+      "paper_id": "2022-56-3-2",
+      "year": 2022,
+      "paper_code": "56/3/2",
+      "series_group": 3,
+      "set": 2,
+      "file": "papers/2022/56-3-2.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 105641,
+      "sha256": "a266041ed7f4b02e26d18eccf90f83552162f2189dff5f232382056ab88ee612"
+    },
+    {
+      "paper_id": "2022-56-3-3",
+      "year": 2022,
+      "paper_code": "56/3/3",
+      "series_group": 3,
+      "set": 3,
+      "file": "papers/2022/56-3-3.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 103447,
+      "sha256": "5ba0974fbe4ac30132f006ae049be537b67595b1cd2cdddb3e81b2219284ae03"
+    },
+    {
+      "paper_id": "2022-56-4-1",
+      "year": 2022,
+      "paper_code": "56/4/1",
+      "series_group": 4,
+      "set": 1,
+      "file": "papers/2022/56-4-1.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 113345,
+      "sha256": "452f17754370a8d71b98929dccc49e63146c5bcd94d069f8343f138538c7780e"
+    },
+    {
+      "paper_id": "2022-56-4-2",
+      "year": 2022,
+      "paper_code": "56/4/2",
+      "series_group": 4,
+      "set": 2,
+      "file": "papers/2022/56-4-2.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 111840,
+      "sha256": "ffeb4ee0c87df4b5240a23f84f64090297aa9f08cf20b00e80c568e4f2c6334d"
+    },
+    {
+      "paper_id": "2022-56-4-3",
+      "year": 2022,
+      "paper_code": "56/4/3",
+      "series_group": 4,
+      "set": 3,
+      "file": "papers/2022/56-4-3.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 107722,
+      "sha256": "6d615f4138f81bf450691c0826b153d31752d410169a21194fd511003938ae22"
+    },
+    {
+      "paper_id": "2022-56-5-1",
+      "year": 2022,
+      "paper_code": "56/5/1",
+      "series_group": 5,
+      "set": 1,
+      "file": "papers/2022/56-5-1.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 109036,
+      "sha256": "be706ee075e1c5987197dda9f2ad6f089177038ce540f961ad1dbaaf3c27fb31"
+    },
+    {
+      "paper_id": "2022-56-5-2",
+      "year": 2022,
+      "paper_code": "56/5/2",
+      "series_group": 5,
+      "set": 2,
+      "file": "papers/2022/56-5-2.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 107405,
+      "sha256": "e16fd58be160b8d3797e90d1d6edcad5c458cfa0a078a6b5c38367c4a1638a9e"
+    },
+    {
+      "paper_id": "2022-56-5-3",
+      "year": 2022,
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "file": "papers/2022/56-5-3.json",
+      "question_count": 12,
+      "maximum_marks": 35,
+      "bytes": 109426,
+      "sha256": "59815c440de74bf04f744f9efa0892fb6274ba99d7b4d7d1f033a9fd338f8a38"
+    },
+    {
+      "paper_id": "2023-56-1-1",
+      "year": 2023,
+      "paper_code": "56/1/1",
+      "series_group": 1,
+      "set": 1,
+      "file": "papers/2023/56-1-1.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 236858,
+      "sha256": "bd74cccb01ebd90380b36ea547f012fea42966a8c1999be314dc375ac3299149"
+    },
+    {
+      "paper_id": "2023-56-1-2",
+      "year": 2023,
+      "paper_code": "56/1/2",
+      "series_group": 1,
+      "set": 2,
+      "file": "papers/2023/56-1-2.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 230814,
+      "sha256": "f44b30aac12a38768c1eceebfbcab2fb76605ed56d0fd53a623e8ed0022e370f"
+    },
+    {
+      "paper_id": "2023-56-1-3",
+      "year": 2023,
+      "paper_code": "56/1/3",
+      "series_group": 1,
+      "set": 3,
+      "file": "papers/2023/56-1-3.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 230011,
+      "sha256": "a6c490c278ac147ffd70079cd9b877e8aec3c0184e4b503bcdd34c3f12260415"
+    },
+    {
+      "paper_id": "2023-56-2-1",
+      "year": 2023,
+      "paper_code": "56/2/1",
+      "series_group": 2,
+      "set": 1,
+      "file": "papers/2023/56-2-1.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 229517,
+      "sha256": "45df98042d098249f8f61e627cedda7f7b7face48e4109db3dbbd5a541bb6816"
+    },
+    {
+      "paper_id": "2023-56-2-2",
+      "year": 2023,
+      "paper_code": "56/2/2",
+      "series_group": 2,
+      "set": 2,
+      "file": "papers/2023/56-2-2.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 228182,
+      "sha256": "861bc4c18ebacb33f07a1ad4fc385a34e14ec31e7bdb20237a0864f03eba327b"
+    },
+    {
+      "paper_id": "2023-56-2-3",
+      "year": 2023,
+      "paper_code": "56/2/3",
+      "series_group": 2,
+      "set": 3,
+      "file": "papers/2023/56-2-3.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 224153,
+      "sha256": "146c85a69aa36681b81b9845dba934d4f28277eb4341264d464fb80c47497b0f"
+    },
+    {
+      "paper_id": "2023-56-3-1",
+      "year": 2023,
+      "paper_code": "56/3/1",
+      "series_group": 3,
+      "set": 1,
+      "file": "papers/2023/56-3-1.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 236790,
+      "sha256": "bb82a32b61ef2cc4e1ed42062b3517ac18d15f18165c650f5a784e42416af3b9"
+    },
+    {
+      "paper_id": "2023-56-3-2",
+      "year": 2023,
+      "paper_code": "56/3/2",
+      "series_group": 3,
+      "set": 2,
+      "file": "papers/2023/56-3-2.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 235183,
+      "sha256": "71649553f71eee582a8e4eb6f8aa3798547c379a6fb32a4ae6e4062173215b4c"
+    },
+    {
+      "paper_id": "2023-56-3-3",
+      "year": 2023,
+      "paper_code": "56/3/3",
+      "series_group": 3,
+      "set": 3,
+      "file": "papers/2023/56-3-3.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 233649,
+      "sha256": "a89482de782af12a19944d7eb087fabb04c41728aecfa26380de0f88a5194bf2"
+    },
+    {
+      "paper_id": "2023-56-4-1",
+      "year": 2023,
+      "paper_code": "56/4/1",
+      "series_group": 4,
+      "set": 1,
+      "file": "papers/2023/56-4-1.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 236633,
+      "sha256": "63f3f3fa3f8253f3ae92e479b208b8af5f835cee5cb6c94b4411fe12bc041f8d"
+    },
+    {
+      "paper_id": "2023-56-4-2",
+      "year": 2023,
+      "paper_code": "56/4/2",
+      "series_group": 4,
+      "set": 2,
+      "file": "papers/2023/56-4-2.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 238815,
+      "sha256": "8642c68ed78215daaae370ce4248265129012f82253d9a8d1e2369bcad42d45e"
+    },
+    {
+      "paper_id": "2023-56-4-3",
+      "year": 2023,
+      "paper_code": "56/4/3",
+      "series_group": 4,
+      "set": 3,
+      "file": "papers/2023/56-4-3.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 230417,
+      "sha256": "083041fb37b17e58f86c0ef81cc975e1f61d098171be146a2896d046df035f9d"
+    },
+    {
+      "paper_id": "2023-56-5-1",
+      "year": 2023,
+      "paper_code": "56/5/1",
+      "series_group": 5,
+      "set": 1,
+      "file": "papers/2023/56-5-1.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 246946,
+      "sha256": "d11605e80d0f7d1471d5ab44b9d91e4912308e14760f14700937fd830251a3ef"
+    },
+    {
+      "paper_id": "2023-56-5-2",
+      "year": 2023,
+      "paper_code": "56/5/2",
+      "series_group": 5,
+      "set": 2,
+      "file": "papers/2023/56-5-2.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 243730,
+      "sha256": "96e3ebeeaa44ace2dc5222736bd0ebb9450868bce2326b8f6ac45278b5d4de36"
+    },
+    {
+      "paper_id": "2023-56-5-3",
+      "year": 2023,
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "file": "papers/2023/56-5-3.json",
+      "question_count": 35,
+      "maximum_marks": 70,
+      "bytes": 244111,
+      "sha256": "77531e88b6435340957c9af1eda5b2dd97f62860c535a1de553d683ed204f7f4"
+    },
+    {
+      "paper_id": "2024-56-1-1",
+      "year": 2024,
+      "paper_code": "56/1/1",
+      "series_group": 1,
+      "set": 1,
+      "file": "papers/2024/56-1-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 246559,
+      "sha256": "d5d8a78fa1518e4ab8e24b99a714fe6867ae78a2846a4091a1d0d0cddedb1d2a"
+    },
+    {
+      "paper_id": "2024-56-1-2",
+      "year": 2024,
+      "paper_code": "56/1/2",
+      "series_group": 1,
+      "set": 2,
+      "file": "papers/2024/56-1-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 246242,
+      "sha256": "bab0c9bfbdf7d2cba1d4b9cb377556873c4742d277fc427f3aa231be4dc2ea32"
+    },
+    {
+      "paper_id": "2024-56-1-3",
+      "year": 2024,
+      "paper_code": "56/1/3",
+      "series_group": 1,
+      "set": 3,
+      "file": "papers/2024/56-1-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 244609,
+      "sha256": "89a9ec20ba74f67dc561d2843acdfda4690f3fa60a93e22e01f9dc75c6ed8926"
+    },
+    {
+      "paper_id": "2024-56-2-1",
+      "year": 2024,
+      "paper_code": "56/2/1",
+      "series_group": 2,
+      "set": 1,
+      "file": "papers/2024/56-2-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 232803,
+      "sha256": "eb040a9997ac940c6354a6ff369b9070874555a27f645b17eb0e95f138d8e5e2"
+    },
+    {
+      "paper_id": "2024-56-2-2",
+      "year": 2024,
+      "paper_code": "56/2/2",
+      "series_group": 2,
+      "set": 2,
+      "file": "papers/2024/56-2-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 233319,
+      "sha256": "e3bf83c9bfee14575e646a99cbcf4fea76d5d0149e51ad568710377525bd7f12"
+    },
+    {
+      "paper_id": "2024-56-2-3",
+      "year": 2024,
+      "paper_code": "56/2/3",
+      "series_group": 2,
+      "set": 3,
+      "file": "papers/2024/56-2-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 237031,
+      "sha256": "03a9731fcbc4e316a4ad198f51fad1c0f1feb36200ab8bf359d2f3bdf4805079"
+    },
+    {
+      "paper_id": "2024-56-3-1",
+      "year": 2024,
+      "paper_code": "56/3/1",
+      "series_group": 3,
+      "set": 1,
+      "file": "papers/2024/56-3-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 235150,
+      "sha256": "2c00cb975693858963d8ad634d64316116742457744e7ab2d8a099137c6512f6"
+    },
+    {
+      "paper_id": "2024-56-3-2",
+      "year": 2024,
+      "paper_code": "56/3/2",
+      "series_group": 3,
+      "set": 2,
+      "file": "papers/2024/56-3-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 236217,
+      "sha256": "4a76c490491158fb8248620f5779bb5075dd45ba59f41d30e3639ebea1a01599"
+    },
+    {
+      "paper_id": "2024-56-3-3",
+      "year": 2024,
+      "paper_code": "56/3/3",
+      "series_group": 3,
+      "set": 3,
+      "file": "papers/2024/56-3-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 233862,
+      "sha256": "aca62c4d1b965ef16714ff3bd5bff1560e646cb008dcc70325154727e1a7cb99"
+    },
+    {
+      "paper_id": "2024-56-4-1",
+      "year": 2024,
+      "paper_code": "56/4/1",
+      "series_group": 4,
+      "set": 1,
+      "file": "papers/2024/56-4-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 237065,
+      "sha256": "fab45773bbd7548033a6a1a62d30efefce2c1c429e804f8b71818262864abc58"
+    },
+    {
+      "paper_id": "2024-56-4-2",
+      "year": 2024,
+      "paper_code": "56/4/2",
+      "series_group": 4,
+      "set": 2,
+      "file": "papers/2024/56-4-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 235440,
+      "sha256": "3033ed69ec813114db3678a1998ff1ddf1b1c474501a118a38128bb70a1b2702"
+    },
+    {
+      "paper_id": "2024-56-4-3",
+      "year": 2024,
+      "paper_code": "56/4/3",
+      "series_group": 4,
+      "set": 3,
+      "file": "papers/2024/56-4-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 237758,
+      "sha256": "f778209af23be4e80ec06a972d0880b5711d7e81a0846739976df341e7411148"
+    },
+    {
+      "paper_id": "2024-56-5-1",
+      "year": 2024,
+      "paper_code": "56/5/1",
+      "series_group": 5,
+      "set": 1,
+      "file": "papers/2024/56-5-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 226047,
+      "sha256": "a7e50a475b5bfc9462161cdc050609dc823fed91b6c2e87326f86b9fe121b6bb"
+    },
+    {
+      "paper_id": "2024-56-5-2",
+      "year": 2024,
+      "paper_code": "56/5/2",
+      "series_group": 5,
+      "set": 2,
+      "file": "papers/2024/56-5-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 222295,
+      "sha256": "325cd585105ba151013ec87f5415e3d5ce3121102b558dc979ffdb69b0e437f4"
+    },
+    {
+      "paper_id": "2024-56-5-3",
+      "year": 2024,
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "file": "papers/2024/56-5-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 197101,
+      "sha256": "9814ab9992daff454891d6d3b92fce1a7d1278500a291c84b170606446d91630"
+    },
+    {
+      "paper_id": "2025-56-1-1",
+      "year": 2025,
+      "paper_code": "56/1/1",
+      "series_group": 1,
+      "set": 1,
+      "file": "papers/2025/56-1-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 211188,
+      "sha256": "5b52531a878fed44563c891f4c95c97c5d8ffdfe45ee0f93f33a51e0058b01d8"
+    },
+    {
+      "paper_id": "2025-56-1-2",
+      "year": 2025,
+      "paper_code": "56/1/2",
+      "series_group": 1,
+      "set": 2,
+      "file": "papers/2025/56-1-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 208387,
+      "sha256": "71565588761bcb8976801ab9ddea15d669b48d8a4d12a4f60507ecefb33253b0"
+    },
+    {
+      "paper_id": "2025-56-1-3",
+      "year": 2025,
+      "paper_code": "56/1/3",
+      "series_group": 1,
+      "set": 3,
+      "file": "papers/2025/56-1-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 199678,
+      "sha256": "8df9d0436278368183bd2a6c0b5ee868cd1a3f95064efe8943bd50061c472075"
+    },
+    {
+      "paper_id": "2025-56-2-1",
+      "year": 2025,
+      "paper_code": "56/2/1",
+      "series_group": 2,
+      "set": 1,
+      "file": "papers/2025/56-2-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 217110,
+      "sha256": "9988e4960a5a313500e2bab7aa3624629bfd61350abc4a43f8a115d105fe2c70"
+    },
+    {
+      "paper_id": "2025-56-2-2",
+      "year": 2025,
+      "paper_code": "56/2/2",
+      "series_group": 2,
+      "set": 2,
+      "file": "papers/2025/56-2-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 213724,
+      "sha256": "8d1274cf347b8e42e1ee5e9aaac95710c51bfe175cd3652ecf81157971f7da50"
+    },
+    {
+      "paper_id": "2025-56-2-3",
+      "year": 2025,
+      "paper_code": "56/2/3",
+      "series_group": 2,
+      "set": 3,
+      "file": "papers/2025/56-2-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 219552,
+      "sha256": "a2664829dff4f7cee95a6f8692bfe014a2c54945473067171c951430dfd10aea"
+    },
+    {
+      "paper_id": "2025-56-4-1",
+      "year": 2025,
+      "paper_code": "56/4/1",
+      "series_group": 4,
+      "set": 1,
+      "file": "papers/2025/56-4-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 206588,
+      "sha256": "6865d0ce92403caa5c4f6dd9e26f1839dd7ebd2ca4dfcfc38adeee0f695c0af7"
+    },
+    {
+      "paper_id": "2025-56-4-2",
+      "year": 2025,
+      "paper_code": "56/4/2",
+      "series_group": 4,
+      "set": 2,
+      "file": "papers/2025/56-4-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 206311,
+      "sha256": "ab7ad865b2c5061930346d3b342a00e360515c8529b287bd405aea81e5c45dff"
+    },
+    {
+      "paper_id": "2025-56-4-3",
+      "year": 2025,
+      "paper_code": "56/4/3",
+      "series_group": 4,
+      "set": 3,
+      "file": "papers/2025/56-4-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 205606,
+      "sha256": "a8f6fcb1a84d837f1916576b95b8f5b6661ac750ce08036e9ffaea641d684ea0"
+    },
+    {
+      "paper_id": "2025-56-5-1",
+      "year": 2025,
+      "paper_code": "56/5/1",
+      "series_group": 5,
+      "set": 1,
+      "file": "papers/2025/56-5-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 241585,
+      "sha256": "a49b88ca7ff724dd2a2c6b500b52e88dfff2ed3ba62d51de6f5d2f86cdeecf28"
+    },
+    {
+      "paper_id": "2025-56-5-2",
+      "year": 2025,
+      "paper_code": "56/5/2",
+      "series_group": 5,
+      "set": 2,
+      "file": "papers/2025/56-5-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 234450,
+      "sha256": "e0aa3b672047832aa65fff12d066996c9a513f848b0f4c7e63251e2c6079c4cc"
+    },
+    {
+      "paper_id": "2025-56-5-3",
+      "year": 2025,
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "file": "papers/2025/56-5-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 242667,
+      "sha256": "1b179ef7b38bdb8db39a02a538317d37982ce98ad274fb1da6edf42112c50278"
+    },
+    {
+      "paper_id": "2025-56-6-1",
+      "year": 2025,
+      "paper_code": "56/6/1",
+      "series_group": 6,
+      "set": 1,
+      "file": "papers/2025/56-6-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 215002,
+      "sha256": "620625709527b9893cf80586a0d6dd3a4dfc527b33321745082b9e363d679148"
+    },
+    {
+      "paper_id": "2025-56-6-2",
+      "year": 2025,
+      "paper_code": "56/6/2",
+      "series_group": 6,
+      "set": 2,
+      "file": "papers/2025/56-6-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 216873,
+      "sha256": "911df210ef30ae4dfc854b5e36a6a8a86762644362be50847e34f77c1df33c69"
+    },
+    {
+      "paper_id": "2025-56-6-3",
+      "year": 2025,
+      "paper_code": "56/6/3",
+      "series_group": 6,
+      "set": 3,
+      "file": "papers/2025/56-6-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 218246,
+      "sha256": "016882f0e14b859f431ae24803a5477d9ae8b902a003fa35ad830ffb4e5c9e5c"
+    },
+    {
+      "paper_id": "2025-56-7-1",
+      "year": 2025,
+      "paper_code": "56/7/1",
+      "series_group": 7,
+      "set": 1,
+      "file": "papers/2025/56-7-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 220932,
+      "sha256": "1b4583510557afc620e7ad8a6275f8e3278093c77bae21071cc8814a71a7d032"
+    },
+    {
+      "paper_id": "2025-56-7-2",
+      "year": 2025,
+      "paper_code": "56/7/2",
+      "series_group": 7,
+      "set": 2,
+      "file": "papers/2025/56-7-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 216675,
+      "sha256": "18bf28c06ab4f91a60bc81db72e3c15577952c7081d3f621e12b01fa7d6dfce7"
+    },
+    {
+      "paper_id": "2025-56-7-3",
+      "year": 2025,
+      "paper_code": "56/7/3",
+      "series_group": 7,
+      "set": 3,
+      "file": "papers/2025/56-7-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 213286,
+      "sha256": "83458b3bd41f0ece8981643661f7da4cba187998b8853fa633afc49303379efd"
+    },
+    {
+      "paper_id": "2026-56-1-1",
+      "year": 2026,
+      "paper_code": "56/1/1",
+      "series_group": 1,
+      "set": 1,
+      "file": "papers/2026/56-1-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 236741,
+      "sha256": "5430298d09178fcee0489c8d56a7bc3dd144be329bddf5d48acddf325f241718"
+    },
+    {
+      "paper_id": "2026-56-1-2",
+      "year": 2026,
+      "paper_code": "56/1/2",
+      "series_group": 1,
+      "set": 2,
+      "file": "papers/2026/56-1-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 233492,
+      "sha256": "ddff0440fdb31741bc263371a5290f84eba75a4eae812e7a1d89a47c79d8a6b3"
+    },
+    {
+      "paper_id": "2026-56-1-3",
+      "year": 2026,
+      "paper_code": "56/1/3",
+      "series_group": 1,
+      "set": 3,
+      "file": "papers/2026/56-1-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 238386,
+      "sha256": "7571d811bbd4394c39e03d149c3ac8cb1af463216d192fe0069618ba337c3121"
+    },
+    {
+      "paper_id": "2026-56-2-1",
+      "year": 2026,
+      "paper_code": "56/2/1",
+      "series_group": 2,
+      "set": 1,
+      "file": "papers/2026/56-2-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 240236,
+      "sha256": "4d947e526039b97fac237d38f9cec0045dbb805ac12b86877e3817580c410360"
+    },
+    {
+      "paper_id": "2026-56-2-2",
+      "year": 2026,
+      "paper_code": "56/2/2",
+      "series_group": 2,
+      "set": 2,
+      "file": "papers/2026/56-2-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 237739,
+      "sha256": "23cd3589edc5ab8da75ad33ffa4d3ba546ac8583037ff4d08a261f87428ec5a6"
+    },
+    {
+      "paper_id": "2026-56-2-3",
+      "year": 2026,
+      "paper_code": "56/2/3",
+      "series_group": 2,
+      "set": 3,
+      "file": "papers/2026/56-2-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 238470,
+      "sha256": "861ba092601d18e46d346fdf01843c6b833a202db8851b70516c84ecc76adc1e"
+    },
+    {
+      "paper_id": "2026-56-3-1",
+      "year": 2026,
+      "paper_code": "56/3/1",
+      "series_group": 3,
+      "set": 1,
+      "file": "papers/2026/56-3-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 229302,
+      "sha256": "885090853ba0ac1d7415e0dc2f7170ee61872627862d691484af18fefb4812af"
+    },
+    {
+      "paper_id": "2026-56-3-2",
+      "year": 2026,
+      "paper_code": "56/3/2",
+      "series_group": 3,
+      "set": 2,
+      "file": "papers/2026/56-3-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 230163,
+      "sha256": "097bad9b45640f4077e7788560850a84230b0f3d89bc314fa4fc040603b63fc2"
+    },
+    {
+      "paper_id": "2026-56-3-3",
+      "year": 2026,
+      "paper_code": "56/3/3",
+      "series_group": 3,
+      "set": 3,
+      "file": "papers/2026/56-3-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 234317,
+      "sha256": "f6cc0ff62fff99dc869520fc00fc79e81014527fd4fe680de2782c1705f08485"
+    },
+    {
+      "paper_id": "2026-56-4-1",
+      "year": 2026,
+      "paper_code": "56/4/1",
+      "series_group": 4,
+      "set": 1,
+      "file": "papers/2026/56-4-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 237197,
+      "sha256": "716f208a8d9a6803ff5a2317d5c33747469c4e6122759d2fd82c2b56f8423eb1"
+    },
+    {
+      "paper_id": "2026-56-4-2",
+      "year": 2026,
+      "paper_code": "56/4/2",
+      "series_group": 4,
+      "set": 2,
+      "file": "papers/2026/56-4-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 235217,
+      "sha256": "106cebe40c4dac8bf2594756308aadc629124b78e7359d847541ea2cafab475b"
+    },
+    {
+      "paper_id": "2026-56-4-3",
+      "year": 2026,
+      "paper_code": "56/4/3",
+      "series_group": 4,
+      "set": 3,
+      "file": "papers/2026/56-4-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 237860,
+      "sha256": "e4f53944409afbdb853b8e3e76bbe8bf47a6931a6e5b45faf77193ebad4c3062"
+    },
+    {
+      "paper_id": "2026-56-5-1",
+      "year": 2026,
+      "paper_code": "56/5/1",
+      "series_group": 5,
+      "set": 1,
+      "file": "papers/2026/56-5-1.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 241890,
+      "sha256": "a80f94e371c974c72314f2055545cd4ebe3378a66bfeb212a6d4a166e4f04941"
+    },
+    {
+      "paper_id": "2026-56-5-2",
+      "year": 2026,
+      "paper_code": "56/5/2",
+      "series_group": 5,
+      "set": 2,
+      "file": "papers/2026/56-5-2.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 240754,
+      "sha256": "77b2c15bd5e53dc3546e32324f97a89ab30f8c2426287a880e6c87d6ca489659"
+    },
+    {
+      "paper_id": "2026-56-5-3",
+      "year": 2026,
+      "paper_code": "56/5/3",
+      "series_group": 5,
+      "set": 3,
+      "file": "papers/2026/56-5-3.json",
+      "question_count": 33,
+      "maximum_marks": 70,
+      "bytes": 238032,
+      "sha256": "3c254c0262242985774e5c009e6fce5a5ae768cdbc12f565075fe366897b8811"
+    }
+  ],
+  "limitations": [
+    "All records need human review before video publication.",
+    "Chapter tags are provisional keyword classifications and may span several chapters.",
+    "OCR and native PDF text can lose chemical notation; use the local source images.",
+    "Steps preserve marking-key reading order, not a manually authored pedagogical solution.",
+    "2022 contains Term II papers only; no Term I files were supplied.",
+    "Different sets can repeat questions; stable occurrence IDs preserve each set's provenance."
+  ]
+}

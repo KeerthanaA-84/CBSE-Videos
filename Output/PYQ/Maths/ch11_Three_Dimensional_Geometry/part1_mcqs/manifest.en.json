@@ -1,0 +1,1996 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-12-28T11:42:58.981601+00:00",
+  "subject": "Mathematics",
+  "mode": "pyq",
+  "chapter_id": "ch11",
+  "chapter_number": 11,
+  "chapter_title": "Three Dimensional Geometry",
+  "language": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "scenes_file": "scenes.json",
+  "narration_file": "narration.en.json",
+  "default_merged_filename": "ch11_part1_mcqs.mp4",
+  "clip_count": 54,
+  "total_duration_seconds": 2597.627,
+  "clips": [
+    {
+      "order": 0,
+      "clip_id": "intro",
+      "kind": "intro",
+      "title": "Three Dimensional Geometry",
+      "file": "clips/en/00_intro.mp4",
+      "sha256": "e8b922f9b2b2a483e5d5e877372413d84c96b62830716aea4688fd79dc782dcc",
+      "size_mb": 1.98,
+      "duration_seconds": 16.913,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.83,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "c1666ff8f4f13cfa2fd89e9989b3f270388fe708f582547ac673c436ccce560e"
+    },
+    {
+      "order": 1,
+      "clip_id": "sec_mcq_single",
+      "kind": "section",
+      "title": "Section A: Single-Correct Board MCQs",
+      "file": "clips/en/01_sec_mcq_single.mp4",
+      "sha256": "4bca1c6bcb192e9c60b18fcfa496955ea433dbe52c08ef9dd206958af647c090",
+      "size_mb": 1.55,
+      "duration_seconds": 16.615,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.04,
+        "true_peak_dbtp": -1.88,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "c565ec356b4f8b3cc4d327910ef2c71694052f5ecee74da2d6159269b17bb1bf"
+    },
+    {
+      "order": 2,
+      "clip_id": "math-q-a130ce5b8f3700780f80",
+      "kind": "mcq",
+      "title": "MCQ 01 / 43",
+      "file": "clips/en/02_math-q-a130ce5b8f3700780f80.mp4",
+      "sha256": "0e0046fa1f18ba09837f123a1ec147586a382686f60b7d6a96f15cda18834796",
+      "size_mb": 3.63,
+      "duration_seconds": 50.383,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -0.91,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-1-2-q07",
+          "year": 2023,
+          "paper_code": "65/1/2",
+          "question_number": 7,
+          "marks": 1
+        }
+      ],
+      "content_signature": "3665645b9d71e5f887b3ae30f069f75b44a0c53f0a62e3fde73f6ca1cd8472b1"
+    },
+    {
+      "order": 3,
+      "clip_id": "math-q-297cb84100adb78302fd",
+      "kind": "mcq",
+      "title": "MCQ 02 / 43",
+      "file": "clips/en/03_math-q-297cb84100adb78302fd.mp4",
+      "sha256": "9bcf225e21ad58ee86c734057196fde4e412e24f0283b5d6ab43ba19f1a1582f",
+      "size_mb": 3.01,
+      "duration_seconds": 39.573,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.04,
+        "true_peak_dbtp": -1.44,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-1-3-q02",
+          "year": 2023,
+          "paper_code": "65/1/3",
+          "question_number": 2,
+          "marks": 1
+        }
+      ],
+      "content_signature": "b3404be0d1a7d39a786d4115183eb9df26a9dd5905dbb47e6990178622eb0680"
+    },
+    {
+      "order": 4,
+      "clip_id": "math-q-99b310a96b4678db04e5",
+      "kind": "mcq",
+      "title": "MCQ 03 / 43",
+      "file": "clips/en/04_math-q-99b310a96b4678db04e5.mp4",
+      "sha256": "3e146e04aead87509ac655227b993046a3e065111402e7f255f2fbcf3b6ebf34",
+      "size_mb": 4.33,
+      "duration_seconds": 61.658,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-1-1-q11",
+          "year": 2023,
+          "paper_code": "65/1/1",
+          "question_number": 11,
+          "marks": 1
+        }
+      ],
+      "content_signature": "8e0d0a7447e8912db4e1d221e3e49493d2727bcc7c8ff3bc07389c18d15b75f9"
+    },
+    {
+      "order": 5,
+      "clip_id": "math-q-4ca1b376dd572732e7d6",
+      "kind": "mcq",
+      "title": "MCQ 04 / 43",
+      "file": "clips/en/05_math-q-4ca1b376dd572732e7d6.mp4",
+      "sha256": "71a7923e10b7df459c55a0ceb97ee36aef59b93291716d425e840ce66d132f1f",
+      "size_mb": 4.01,
+      "duration_seconds": 54.091,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.04,
+        "true_peak_dbtp": -1.31,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-2-3-q18",
+          "year": 2023,
+          "paper_code": "65/2/3",
+          "question_number": 18,
+          "marks": 1
+        }
+      ],
+      "content_signature": "76692b1dca7e0a424d7e66c387abab0045d32befeb2a0bc5c19545e2ebe02cf6"
+    },
+    {
+      "order": 6,
+      "clip_id": "math-q-4ee645984e5a290d976c",
+      "kind": "mcq",
+      "title": "MCQ 05 / 43",
+      "file": "clips/en/06_math-q-4ee645984e5a290d976c.mp4",
+      "sha256": "721beaa1bf428dc3865e65a53526079b23055185cbbcfc37f35c3000a0cb5742",
+      "size_mb": 3.58,
+      "duration_seconds": 47.687,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.29,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-2-1-q11",
+          "year": 2023,
+          "paper_code": "65/2/1",
+          "question_number": 11,
+          "marks": 1
+        }
+      ],
+      "content_signature": "4de5c07f6ec4a86afb4f833daa93ec2bca20f351c5ada45711f4a779802835dc"
+    },
+    {
+      "order": 7,
+      "clip_id": "math-q-5cb7e611d88e7d357f20",
+      "kind": "mcq",
+      "title": "MCQ 06 / 43",
+      "file": "clips/en/07_math-q-5cb7e611d88e7d357f20.mp4",
+      "sha256": "0d530c19a8e471f17d4f548f4a90a0068b9817b781366e29e771344ddb4dd84a",
+      "size_mb": 3.92,
+      "duration_seconds": 52.339,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.06,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-2-2-q07",
+          "year": 2023,
+          "paper_code": "65/2/2",
+          "question_number": 7,
+          "marks": 1
+        }
+      ],
+      "content_signature": "3d21be3d544bfb962ef4ca4caa8840ac71f3cf8a8e496aa978f4489a313101e8"
+    },
+    {
+      "order": 8,
+      "clip_id": "math-q-34b12cdd9ed7385f0f22",
+      "kind": "mcq",
+      "title": "MCQ 07 / 43",
+      "file": "clips/en/08_math-q-34b12cdd9ed7385f0f22.mp4",
+      "sha256": "d805bf49b84ddc5b6e8f5c6a612ef56fe1108c84d6d0c6fe47270012359d1e12",
+      "size_mb": 3.48,
+      "duration_seconds": 49.066,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-2-2-q06",
+          "year": 2023,
+          "paper_code": "65/2/2",
+          "question_number": 6,
+          "marks": 1
+        }
+      ],
+      "content_signature": "e4c0805b85c84010abc4e81224afcb166fe4bf523d9711a52ae26207763c7d40"
+    },
+    {
+      "order": 9,
+      "clip_id": "math-q-c177cfe3150f66a6f915",
+      "kind": "mcq",
+      "title": "MCQ 08 / 43",
+      "file": "clips/en/09_math-q-c177cfe3150f66a6f915.mp4",
+      "sha256": "7d9011d67d805daa863777f651a4472ecfc56298dc652fb7bc256e05132b8046",
+      "size_mb": 3.87,
+      "duration_seconds": 51.976,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.11,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-3-2-q06",
+          "year": 2023,
+          "paper_code": "65/3/2",
+          "question_number": 6,
+          "marks": 1
+        }
+      ],
+      "content_signature": "f33458e348003d5f9c3c3a839a2b77f5cc0d6147d701ba055ca49dd39f7244c0"
+    },
+    {
+      "order": 10,
+      "clip_id": "math-q-5b89f602bdd4c57af842",
+      "kind": "mcq",
+      "title": "MCQ 09 / 43",
+      "file": "clips/en/10_math-q-5b89f602bdd4c57af842.mp4",
+      "sha256": "a0bb39fd77402a2eb2420397bf8e1a3ce9c385547b3b46832dd60756e1371122",
+      "size_mb": 3.79,
+      "duration_seconds": 51.501,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.22,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-3-3-q04",
+          "year": 2023,
+          "paper_code": "65/3/3",
+          "question_number": 4,
+          "marks": 1
+        }
+      ],
+      "content_signature": "5370e6615193940e09b216299e43118a49b7c0a2ec72cfb69acce8c2b4dbddd4"
+    },
+    {
+      "order": 11,
+      "clip_id": "math-q-33d2c6efd176d9e08064",
+      "kind": "mcq",
+      "title": "MCQ 10 / 43",
+      "file": "clips/en/11_math-q-33d2c6efd176d9e08064.mp4",
+      "sha256": "314c82693451140622baf730201cd7fe7a40f755d2a88fff1ac6484a39dbbb3d",
+      "size_mb": 3.35,
+      "duration_seconds": 45.373,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-3-1-q13",
+          "year": 2023,
+          "paper_code": "65/3/1",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "content_signature": "1c4697f494a7f9398e726725767cf3c524ec239fe2ae4ec31a9cd2b75a9aeae9"
+    },
+    {
+      "order": 12,
+      "clip_id": "math-q-1cff8cd7fee9cbc5aa00",
+      "kind": "mcq",
+      "title": "MCQ 11 / 43",
+      "file": "clips/en/12_math-q-1cff8cd7fee9cbc5aa00.mp4",
+      "sha256": "8048e24f5d0a74de58db54d6d611ec1a907c958d68d0344cb699ce268bb46b2d",
+      "size_mb": 3.53,
+      "duration_seconds": 50.078,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.12,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-3-2-q09",
+          "year": 2023,
+          "paper_code": "65/3/2",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "content_signature": "b27dd79edba52cb77ac96c721b24dcd1bc92ea0add91840ab535b6e1a3c0bfa1"
+    },
+    {
+      "order": 13,
+      "clip_id": "math-q-7c26663ac9ef103130b2",
+      "kind": "mcq",
+      "title": "MCQ 12 / 43",
+      "file": "clips/en/13_math-q-7c26663ac9ef103130b2.mp4",
+      "sha256": "37bebcc45b1a90a0467eadef8f747dfa14a4c596046460ce1621370d7e3cb9fd",
+      "size_mb": 3.69,
+      "duration_seconds": 50.879,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-4-1-q17",
+          "year": 2023,
+          "paper_code": "65/4/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-2-q15",
+          "year": 2023,
+          "paper_code": "65/4/2",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "content_signature": "c0fdc2a1a8940348780d884cdc3662a1c305d7a2fd7260b9866d1f3e06da2d5b"
+    },
+    {
+      "order": 14,
+      "clip_id": "math-q-0dd95a28bda1c70a3390",
+      "kind": "mcq",
+      "title": "MCQ 13 / 43",
+      "file": "clips/en/14_math-q-0dd95a28bda1c70a3390.mp4",
+      "sha256": "ff22e82365c80beafb9b65ee9a5f1a562236d84037e9e7aaed5652831389d4b3",
+      "size_mb": 3.44,
+      "duration_seconds": 46.292,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.11,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-4-3-q07",
+          "year": 2023,
+          "paper_code": "65/4/3",
+          "question_number": 7,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-1-q14",
+          "year": 2023,
+          "paper_code": "65/4/1",
+          "question_number": 14,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-2-q14",
+          "year": 2023,
+          "paper_code": "65/4/2",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "content_signature": "d11eff739776ea0c98fa3e5b30a88fdc93c4db40190a8126de041440117d8af9"
+    },
+    {
+      "order": 15,
+      "clip_id": "math-q-4d8a5e904cfe24511664",
+      "kind": "mcq",
+      "title": "MCQ 14 / 43",
+      "file": "clips/en/15_math-q-4d8a5e904cfe24511664.mp4",
+      "sha256": "20f86390a40c5b569153dcd56a400d01317e11720f9916e6ef04695e5612dbe9",
+      "size_mb": 3.77,
+      "duration_seconds": 50.353,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.04,
+        "true_peak_dbtp": -1.21,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-4-3-q16",
+          "year": 2023,
+          "paper_code": "65/4/3",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "content_signature": "db1546e6741c4948db105921ff6f3cbbaf4ec3c6366e9db66397626fd7db945b"
+    },
+    {
+      "order": 16,
+      "clip_id": "math-q-4f28097e021586065a72",
+      "kind": "mcq",
+      "title": "MCQ 15 / 43",
+      "file": "clips/en/16_math-q-4f28097e021586065a72.mp4",
+      "sha256": "a79b45cc543df518fb67e3bd6ac706c3ddcacf4a7205824012fb3e32258360f8",
+      "size_mb": 4.0,
+      "duration_seconds": 55.6,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.23,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-5-2-q16",
+          "year": 2023,
+          "paper_code": "65/5/2",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-5-1-q15",
+          "year": 2023,
+          "paper_code": "65/5/1",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-5-3-q17",
+          "year": 2023,
+          "paper_code": "65/5/3",
+          "question_number": 17,
+          "marks": 1
+        }
+      ],
+      "content_signature": "75c70cd8d970fbaac34d5c96b36df8acef04edf6a9f9477a9b38bc28a93a3f3c"
+    },
+    {
+      "order": 17,
+      "clip_id": "math-q-87a63daece85aa8f6b8c",
+      "kind": "mcq",
+      "title": "MCQ 16 / 43",
+      "file": "clips/en/17_math-q-87a63daece85aa8f6b8c.mp4",
+      "sha256": "00407ad2bc6dae624d9014dedb393547f5164a6936d4a76ab776d1fa5cdfddc9",
+      "size_mb": 4.28,
+      "duration_seconds": 62.069,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-5-3-q16",
+          "year": 2023,
+          "paper_code": "65/5/3",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-5-1-q16",
+          "year": 2023,
+          "paper_code": "65/5/1",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-5-2-q15",
+          "year": 2023,
+          "paper_code": "65/5/2",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "content_signature": "d25b1728516ea4f76d4e4c25506fe53aebe3cdfd3473d98cb9e1a1de2c9b000b"
+    },
+    {
+      "order": 18,
+      "clip_id": "math-q-5db007052798b79b3038",
+      "kind": "mcq",
+      "title": "MCQ 17 / 43",
+      "file": "clips/en/18_math-q-5db007052798b79b3038.mp4",
+      "sha256": "7ecef582d3184f4d8b66dba0d5efd32980d41661455f3bdefbe9dfe942cafb95",
+      "size_mb": 3.35,
+      "duration_seconds": 46.443,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-1-q09",
+          "year": 2024,
+          "paper_code": "65/1/1",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-2-q03",
+          "year": 2024,
+          "paper_code": "65/1/2",
+          "question_number": 3,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-3-q15",
+          "year": 2024,
+          "paper_code": "65/1/3",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "content_signature": "328f7669713cb9a1bdb05e7cc2bd1653727a71ef84c2badd27ad9fa1523dbb83"
+    },
+    {
+      "order": 19,
+      "clip_id": "math-q-9f409b83aa30f575c6e8",
+      "kind": "mcq",
+      "title": "MCQ 18 / 43",
+      "file": "clips/en/19_math-q-9f409b83aa30f575c6e8.mp4",
+      "sha256": "c7c9ee7cc445a18e003b874a0732492b28da18acefd35f5f863a3dc2f78e07c1",
+      "size_mb": 2.85,
+      "duration_seconds": 38.173,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.04,
+        "true_peak_dbtp": -1.11,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-1-q16",
+          "year": 2024,
+          "paper_code": "65/1/1",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-2-q10",
+          "year": 2024,
+          "paper_code": "65/1/2",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-3-q04",
+          "year": 2024,
+          "paper_code": "65/1/3",
+          "question_number": 4,
+          "marks": 1
+        }
+      ],
+      "content_signature": "c0423f66b2a3be1755c5135a113540c1e8a0ffcc723a11f8aef13189f124e9df"
+    },
+    {
+      "order": 20,
+      "clip_id": "math-q-35e95c65fb57c26dd76d",
+      "kind": "mcq",
+      "title": "MCQ 19 / 43",
+      "file": "clips/en/20_math-q-35e95c65fb57c26dd76d.mp4",
+      "sha256": "662ab795de00205e463cce603bb349ca6b745de7b70600bed8aea785f0a56df8",
+      "size_mb": 3.57,
+      "duration_seconds": 45.903,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.03,
+        "true_peak_dbtp": -1.63,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-2-2-q12",
+          "year": 2024,
+          "paper_code": "65/2/2",
+          "question_number": 12,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-3-q06",
+          "year": 2024,
+          "paper_code": "65/2/3",
+          "question_number": 6,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-1-q18",
+          "year": 2024,
+          "paper_code": "65/2/1",
+          "question_number": 18,
+          "marks": 1
+        }
+      ],
+      "content_signature": "0f29bf470bde272f3105462119f314671eaa140d7b0054af111ba715740e1d13"
+    },
+    {
+      "order": 21,
+      "clip_id": "math-q-df959246fa056a89f4bb",
+      "kind": "mcq",
+      "title": "MCQ 20 / 43",
+      "file": "clips/en/21_math-q-df959246fa056a89f4bb.mp4",
+      "sha256": "bdb5de7d85239c3561a327533fc5d97424fd0b232ddede02428edd30387cf10e",
+      "size_mb": 3.29,
+      "duration_seconds": 42.755,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -0.94,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-2-1-q09",
+          "year": 2024,
+          "paper_code": "65/2/1",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-2-q03",
+          "year": 2024,
+          "paper_code": "65/2/2",
+          "question_number": 3,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-3-q15",
+          "year": 2024,
+          "paper_code": "65/2/3",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "content_signature": "5de501698fbcee771cb79c91a22c055f2eb43acb6a2a7a9a757b9c1e0c9b27c2"
+    },
+    {
+      "order": 22,
+      "clip_id": "math-q-86a325119bdea5c15300",
+      "kind": "mcq",
+      "title": "MCQ 21 / 43",
+      "file": "clips/en/22_math-q-86a325119bdea5c15300.mp4",
+      "sha256": "bdb8618bc48245fe48c1ed95d8b1c7f4fc8930fcbd51c296fa42e809f4bdbe1b",
+      "size_mb": 3.14,
+      "duration_seconds": 42.923,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.02,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-2-2-q10",
+          "year": 2024,
+          "paper_code": "65/2/2",
+          "question_number": 10,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-3-q04",
+          "year": 2024,
+          "paper_code": "65/2/3",
+          "question_number": 4,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-2-1-q16",
+          "year": 2024,
+          "paper_code": "65/2/1",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "content_signature": "4ca1f8cf3960060da6417dfff7828c84caf435bb787c739b149613b499bf02e8"
+    },
+    {
+      "order": 23,
+      "clip_id": "math-q-e3560a665d590e1a5605",
+      "kind": "mcq",
+      "title": "MCQ 22 / 43",
+      "file": "clips/en/23_math-q-e3560a665d590e1a5605.mp4",
+      "sha256": "7ae31df177d6ca27c34f87c9849b2452b63638e534494d39df356c2c5862d5a9",
+      "size_mb": 4.71,
+      "duration_seconds": 62.242,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.05,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-3-1-q09",
+          "year": 2024,
+          "paper_code": "65/3/1",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-3-2-q15",
+          "year": 2024,
+          "paper_code": "65/3/2",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-3-3-q15",
+          "year": 2024,
+          "paper_code": "65/3/3",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "content_signature": "f84db80fae78ccae09da99bc5c32c431ea9a57adbc737181c94a7a0fb9e61347"
+    },
+    {
+      "order": 24,
+      "clip_id": "math-q-152d653bbf0cac1c1b10",
+      "kind": "mcq",
+      "title": "MCQ 23 / 43",
+      "file": "clips/en/24_math-q-152d653bbf0cac1c1b10.mp4",
+      "sha256": "a6de0e744193b268e570b816929148247a23262d4557267f569b70a10e929d79",
+      "size_mb": 3.27,
+      "duration_seconds": 44.792,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-3-1-q16",
+          "year": 2024,
+          "paper_code": "65/3/1",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-3-2-q04",
+          "year": 2024,
+          "paper_code": "65/3/2",
+          "question_number": 4,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-3-3-q04",
+          "year": 2024,
+          "paper_code": "65/3/3",
+          "question_number": 4,
+          "marks": 1
+        }
+      ],
+      "content_signature": "b4ecf79c2595f845031cc44355114117a4e7f06a6b6ad8f9117c0550c9b04e70"
+    },
+    {
+      "order": 25,
+      "clip_id": "math-q-a884baa3f6759bcf7753",
+      "kind": "mcq",
+      "title": "MCQ 24 / 43",
+      "file": "clips/en/25_math-q-a884baa3f6759bcf7753.mp4",
+      "sha256": "c7c41feefcb4b17c3274983809f0dc1675c8a371a33e2330897f326c4c7fa93b",
+      "size_mb": 4.18,
+      "duration_seconds": 59.756,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.03,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-4-1-q15",
+          "year": 2024,
+          "paper_code": "65/4/1",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-4-2-q01",
+          "year": 2024,
+          "paper_code": "65/4/2",
+          "question_number": 1,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-4-3-q10",
+          "year": 2024,
+          "paper_code": "65/4/3",
+          "question_number": 10,
+          "marks": 1
+        }
+      ],
+      "content_signature": "48d03310c08d7908af804459de6225f9bfd7b1a341985cb1e07474ad86af6a82"
+    },
+    {
+      "order": 26,
+      "clip_id": "math-q-932599df46137a5d2c81",
+      "kind": "mcq",
+      "title": "MCQ 25 / 43",
+      "file": "clips/en/26_math-q-932599df46137a5d2c81.mp4",
+      "sha256": "2a20b2f50598e7e7f64e5d3c59fd3c2c04bb977cd556626ca5b3e99104d9608e",
+      "size_mb": 4.16,
+      "duration_seconds": 56.279,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.01,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-4-3-q14",
+          "year": 2024,
+          "paper_code": "65/4/3",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "content_signature": "425a25c0951d962febdbef4aa0e8bfe1a7d2271b11313a3db60c180fcf33b433"
+    },
+    {
+      "order": 27,
+      "clip_id": "math-q-c1c6fe16f62146e1fcc8",
+      "kind": "mcq",
+      "title": "MCQ 26 / 43",
+      "file": "clips/en/27_math-q-c1c6fe16f62146e1fcc8.mp4",
+      "sha256": "8d6c93950348f1d4410c5e8fe501b186b20037e460caf3b66f2b62781428e442",
+      "size_mb": 3.36,
+      "duration_seconds": 45.597,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.07,
+        "true_peak_dbtp": -1.16,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-4-1-q14",
+          "year": 2024,
+          "paper_code": "65/4/1",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "content_signature": "f274983b16c92d48273b8bcdf71167d9baa611265bec2d557e23feccca302071"
+    },
+    {
+      "order": 28,
+      "clip_id": "math-q-c003f5e5bf29eee5cbbb",
+      "kind": "mcq",
+      "title": "MCQ 27 / 43",
+      "file": "clips/en/28_math-q-c003f5e5bf29eee5cbbb.mp4",
+      "sha256": "b24e09f9c7e0ecf96d23f8bf89c2a5a7741ec87b6cf0df4657384da3d0480b3e",
+      "size_mb": 3.44,
+      "duration_seconds": 47.171,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -15.98,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-5-1-q16",
+          "year": 2024,
+          "paper_code": "65/5/1",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-2-q15",
+          "year": 2024,
+          "paper_code": "65/5/2",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-3-q03",
+          "year": 2024,
+          "paper_code": "65/5/3",
+          "question_number": 3,
+          "marks": 1
+        }
+      ],
+      "content_signature": "cb3af58ea3ee012eb656bee6a9e6b7b8735c23a4fdb03aa5185990a7861a8c32"
+    },
+    {
+      "order": 29,
+      "clip_id": "math-q-18a40858264eb9d5952e",
+      "kind": "mcq",
+      "title": "MCQ 28 / 43",
+      "file": "clips/en/29_math-q-18a40858264eb9d5952e.mp4",
+      "sha256": "c5ac5a2031d708e466793a7c323a733a7a6fe501be775a44f8f02bb479f3d2a9",
+      "size_mb": 4.21,
+      "duration_seconds": 57.514,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -0.85,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-5-1-q17",
+          "year": 2024,
+          "paper_code": "65/5/1",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-3-q04",
+          "year": 2024,
+          "paper_code": "65/5/3",
+          "question_number": 4,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-5-2-q16",
+          "year": 2024,
+          "paper_code": "65/5/2",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "content_signature": "e03fa605e4ff8e351f9dd009c4c00dc74c446966ae5f0f35fe53d663a8dcb221"
+    },
+    {
+      "order": 30,
+      "clip_id": "math-q-0f516de4d96955629566",
+      "kind": "mcq",
+      "title": "MCQ 29 / 43",
+      "file": "clips/en/30_math-q-0f516de4d96955629566.mp4",
+      "sha256": "9b2acc75b5d8d4832430ce7078612304399f2624e261e9a820e0fa6e797d326a",
+      "size_mb": 4.46,
+      "duration_seconds": 61.465,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.03,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2025
+      ],
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-1-q06",
+          "year": 2025,
+          "paper_code": "65/2/1",
+          "question_number": 6,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-2-q02",
+          "year": 2025,
+          "paper_code": "65/2/2",
+          "question_number": 2,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-3-q14",
+          "year": 2025,
+          "paper_code": "65/2/3",
+          "question_number": 14,
+          "marks": 1
+        }
+      ],
+      "content_signature": "83da899f5b0ec2e68467be1b4f02530f5d0dac6ca26c7413eb05e2b8ab768635"
+    },
+    {
+      "order": 31,
+      "clip_id": "math-q-3ed1c19e49cd30b1387a",
+      "kind": "mcq",
+      "title": "MCQ 30 / 43",
+      "file": "clips/en/31_math-q-3ed1c19e49cd30b1387a.mp4",
+      "sha256": "a612427d8edb986069a3b31a446789c9cdca1febf3c6e524c3a2bddabf7661bf",
+      "size_mb": 3.98,
+      "duration_seconds": 52.062,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.12,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2025
+      ],
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-2-q15",
+          "year": 2025,
+          "paper_code": "65/2/2",
+          "question_number": 15,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-1-q09",
+          "year": 2025,
+          "paper_code": "65/2/1",
+          "question_number": 9,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-3-q13",
+          "year": 2025,
+          "paper_code": "65/2/3",
+          "question_number": 13,
+          "marks": 1
+        }
+      ],
+      "content_signature": "4cd1c36bd78dbb27f69540b3780329d43397b47950117bc26635858353215476"
+    },
+    {
+      "order": 32,
+      "clip_id": "math-q-699ca0f10563c934a6d7",
+      "kind": "mcq",
+      "title": "MCQ 31 / 43",
+      "file": "clips/en/32_math-q-699ca0f10563c934a6d7.mp4",
+      "sha256": "baa13efa519ae1741f90eac4964019ca2a0ff50a131b75f64858587a0289fce7",
+      "size_mb": 3.03,
+      "duration_seconds": 38.773,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.07,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2025
+      ],
+      "sources": [
+        {
+          "source_id": "math-2025-65-2-2-q17",
+          "year": 2025,
+          "paper_code": "65/2/2",
+          "question_number": 17,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-1-q13",
+          "year": 2025,
+          "paper_code": "65/2/1",
+          "question_number": 13,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2025-65-2-3-q08",
+          "year": 2025,
+          "paper_code": "65/2/3",
+          "question_number": 8,
+          "marks": 1
+        }
+      ],
+      "content_signature": "17247e14accb79cd788736ca1f1ced2c24dd2f85b52ba06120d148e201dc2b99"
+    },
+    {
+      "order": 33,
+      "clip_id": "math-q-1eff0bf59d80df59098a",
+      "kind": "mcq",
+      "title": "MCQ 32 / 43",
+      "file": "clips/en/33_math-q-1eff0bf59d80df59098a.mp4",
+      "sha256": "260cda341849b449fc47e2c8b3aedb0fe25d5c6af8082420d51a4188d42a82c6",
+      "size_mb": 3.22,
+      "duration_seconds": 43.912,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.69,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2025
+      ],
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-2-q06",
+          "year": 2025,
+          "paper_code": "65/4/2",
+          "question_number": 6,
+          "marks": 1
+        }
+      ],
+      "content_signature": "4916aac830d2c024db830cffcfc3b3b48ed85210ef5b533fe0c9c92dc3c607c5"
+    },
+    {
+      "order": 34,
+      "clip_id": "math-q-26c8badcf0acf2be8296",
+      "kind": "mcq",
+      "title": "MCQ 33 / 43",
+      "file": "clips/en/34_math-q-26c8badcf0acf2be8296.mp4",
+      "sha256": "20ae94953caa7de5d800f681f09716006c1cc1f5b1a121cbce6cb6470bcd4e67",
+      "size_mb": 3.06,
+      "duration_seconds": 39.022,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.02,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2025
+      ],
+      "sources": [
+        {
+          "source_id": "math-2025-65-4-3-q06",
+          "year": 2025,
+          "paper_code": "65/4/3",
+          "question_number": 6,
+          "marks": 1
+        }
+      ],
+      "content_signature": "54919755ffa7fe3438bc2b1b482cb30ea6fbb836db2d59a0b87e9c39114829fe"
+    },
+    {
+      "order": 35,
+      "clip_id": "math-q-37f03e7c9cbaef79ab6c",
+      "kind": "mcq",
+      "title": "MCQ 34 / 43",
+      "file": "clips/en/35_math-q-37f03e7c9cbaef79ab6c.mp4",
+      "sha256": "7f5beb0b66e5be9a5686164d4c449c800c21f67bdc33f001542cedfe9be150c0",
+      "size_mb": 3.21,
+      "duration_seconds": 43.033,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.02,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-2-q09",
+          "year": 2026,
+          "paper_code": "65/1/2",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "content_signature": "4db4242aaed7abb6fd12a8f6a8834d4244ab143f34ffeb4c6b4f0a06dabcaae9"
+    },
+    {
+      "order": 36,
+      "clip_id": "math-q-a8d4648a97e1942d74a9",
+      "kind": "mcq",
+      "title": "MCQ 35 / 43",
+      "file": "clips/en/36_math-q-a8d4648a97e1942d74a9.mp4",
+      "sha256": "af759a8344f8b1c4afa18926eca0f958caf1427f772c6926cb054c305937d69c",
+      "size_mb": 3.49,
+      "duration_seconds": 48.691,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.0,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-1-q16",
+          "year": 2026,
+          "paper_code": "65/1/1",
+          "question_number": 16,
+          "marks": 1
+        }
+      ],
+      "content_signature": "6a49a182332a3b4f38807cd194045ebbf33d16901d067c09bea4e1c243924d75"
+    },
+    {
+      "order": 37,
+      "clip_id": "math-q-e3930e366675785b6664",
+      "kind": "mcq",
+      "title": "MCQ 36 / 43",
+      "file": "clips/en/37_math-q-e3930e366675785b6664.mp4",
+      "sha256": "91ba9f65e2362befaeb2351a6ba85fcf0630b0e4cb37d8ad118d252cc0781496",
+      "size_mb": 3.26,
+      "duration_seconds": 44.389,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -0.9,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-3-q02",
+          "year": 2026,
+          "paper_code": "65/1/3",
+          "question_number": 2,
+          "marks": 1
+        }
+      ],
+      "content_signature": "d488fdbcaee47a62f27fb4cc7ae99e917e8dd56bc616c7ba399b824b98010f93"
+    },
+    {
+      "order": 38,
+      "clip_id": "math-q-7eee2e611bc40fa8a3c9",
+      "kind": "mcq",
+      "title": "MCQ 37 / 43",
+      "file": "clips/en/38_math-q-7eee2e611bc40fa8a3c9.mp4",
+      "sha256": "44d3a0ded8280017eebf6cc3e3eb4e03d5f16350341aa990e5ed73664259ba3c",
+      "size_mb": 3.28,
+      "duration_seconds": 44.668,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.3,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-3-q01",
+          "year": 2026,
+          "paper_code": "65/2/3",
+          "question_number": 1,
+          "marks": 1
+        }
+      ],
+      "content_signature": "68ecea69888420db3d58c2cd8dbcb92d9232b1ec796e9833c8b50974caa50a0f"
+    },
+    {
+      "order": 39,
+      "clip_id": "math-q-3f316b46bd03b7727bc8",
+      "kind": "mcq",
+      "title": "MCQ 38 / 43",
+      "file": "clips/en/39_math-q-3f316b46bd03b7727bc8.mp4",
+      "sha256": "a1d06276f06225e2d9c0dd4f0bc627d8e6b6ec522164d6cfe65fd54d062bf682",
+      "size_mb": 3.79,
+      "duration_seconds": 52.183,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.03,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-1-q15",
+          "year": 2026,
+          "paper_code": "65/2/1",
+          "question_number": 15,
+          "marks": 1
+        }
+      ],
+      "content_signature": "aea573040edcfc205227b8bd5cf74d3568bda981f3a5576ba0ddc69435fe4fec"
+    },
+    {
+      "order": 40,
+      "clip_id": "math-q-a2fca48075ef3611331b",
+      "kind": "mcq",
+      "title": "MCQ 39 / 43",
+      "file": "clips/en/40_math-q-a2fca48075ef3611331b.mp4",
+      "sha256": "0945aaa40720eb0ef9fca637989f10ebc991abed0e1ec838016642d777998932",
+      "size_mb": 3.18,
+      "duration_seconds": 42.565,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.02,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-2-q08",
+          "year": 2026,
+          "paper_code": "65/2/2",
+          "question_number": 8,
+          "marks": 1
+        }
+      ],
+      "content_signature": "bea94521438096b927f39aef43d2b54df7947aa02b4fe8dc5c6e07146af56147"
+    },
+    {
+      "order": 41,
+      "clip_id": "math-q-89e8ba490e5e2513ded0",
+      "kind": "mcq",
+      "title": "MCQ 40 / 43",
+      "file": "clips/en/41_math-q-89e8ba490e5e2513ded0.mp4",
+      "sha256": "01c893ef0389fc2dc76708abc58c54c924742b0fcc8ee15830b5dcb90bc9fd2c",
+      "size_mb": 3.66,
+      "duration_seconds": 51.035,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.1,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-3-1-q17",
+          "year": 2026,
+          "paper_code": "65/3/1",
+          "question_number": 17,
+          "marks": 1
+        }
+      ],
+      "content_signature": "e1c06f74b5391e0dcf15448b8688e4f36473d9aef99a8c49ee8c003f3957692a"
+    },
+    {
+      "order": 42,
+      "clip_id": "math-q-90810763bb8b2844026b",
+      "kind": "mcq",
+      "title": "MCQ 41 / 43",
+      "file": "clips/en/42_math-q-90810763bb8b2844026b.mp4",
+      "sha256": "861a29811d0f97b1197370532431a72aeade013e13cd5b9010f1f9bee480dedb",
+      "size_mb": 3.42,
+      "duration_seconds": 46.371,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.05,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-3-3-q03",
+          "year": 2026,
+          "paper_code": "65/3/3",
+          "question_number": 3,
+          "marks": 1
+        }
+      ],
+      "content_signature": "f96d0cd9743e09fa2aa5a1a3e40180268764bf9cc64418449d91452bf4bcaab8"
+    },
+    {
+      "order": 43,
+      "clip_id": "math-q-bb9434bff668ba529e7c",
+      "kind": "mcq",
+      "title": "MCQ 42 / 43",
+      "file": "clips/en/43_math-q-bb9434bff668ba529e7c.mp4",
+      "sha256": "9e629edbe46ad82f983ad922e7dda9a7e44386e1253ffc290a60d6516ad9430b",
+      "size_mb": 3.15,
+      "duration_seconds": 42.4,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.1,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-3-2-q10",
+          "year": 2026,
+          "paper_code": "65/3/2",
+          "question_number": 10,
+          "marks": 1
+        }
+      ],
+      "content_signature": "6202d4b5bcf1b921c80333dec1e356a5698da8aa4da3dc8b6b3b12f2fd6b7c9b"
+    },
+    {
+      "order": 44,
+      "clip_id": "math-q-70060b7be8c12e35f63b",
+      "kind": "mcq",
+      "title": "MCQ 43 / 43",
+      "file": "clips/en/44_math-q-70060b7be8c12e35f63b.mp4",
+      "sha256": "dfdaea0f66ea94dbf5b1920f9608aee1986f3fcd14cf8923392fb87b252f5113",
+      "size_mb": 3.73,
+      "duration_seconds": 50.046,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.17,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-3-1-q16",
+          "year": 2026,
+          "paper_code": "65/3/1",
+          "question_number": 16,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-3-3-q02",
+          "year": 2026,
+          "paper_code": "65/3/3",
+          "question_number": 2,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-3-2-q09",
+          "year": 2026,
+          "paper_code": "65/3/2",
+          "question_number": 9,
+          "marks": 1
+        }
+      ],
+      "content_signature": "84f7d03edb2cf6d450e92937b3df9d5b8162329b0504f5591688209d85e537c5"
+    },
+    {
+      "order": 45,
+      "clip_id": "sec_ar",
+      "kind": "section",
+      "title": "Section B: Assertion–Reason MCQs",
+      "file": "clips/en/45_sec_ar.mp4",
+      "sha256": "43cdb3bc0cc6e1ba9a363965ae758a234ae645b6ed829f5f2d9286cdd7afd131",
+      "size_mb": 1.63,
+      "duration_seconds": 17.31,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.04,
+        "true_peak_dbtp": -0.96,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "f229928293804f77dca3e1ebc87fd8dcbe85784db7e382451ac15fbbb3899273"
+    },
+    {
+      "order": 46,
+      "clip_id": "math-q-5b064290c8b4674feae2",
+      "kind": "mcq",
+      "title": "A-R 01 / 07",
+      "file": "clips/en/46_math-q-5b064290c8b4674feae2.mp4",
+      "sha256": "f2934cb7f447390e4b0d73325d376efbaa9ffcb5e1ec661936ca739f66a72c5e",
+      "size_mb": 4.83,
+      "duration_seconds": 63.665,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.64,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-1-2-q19",
+          "year": 2023,
+          "paper_code": "65/1/2",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-1-1-q20",
+          "year": 2023,
+          "paper_code": "65/1/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-1-3-q20",
+          "year": 2023,
+          "paper_code": "65/1/3",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "content_signature": "d3e61494c62a7593b1d12c1d23ccd1df3c30a814979dd959dbd5c0b54128bace"
+    },
+    {
+      "order": 47,
+      "clip_id": "math-q-2658204ca76b7aff5813",
+      "kind": "mcq",
+      "title": "A-R 02 / 07",
+      "file": "clips/en/47_math-q-2658204ca76b7aff5813.mp4",
+      "sha256": "d7a410b1ad37c6e15ab8745cea8058e12a358199a7cac0b489d1541a0310ae06",
+      "size_mb": 4.17,
+      "duration_seconds": 52.374,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.04,
+        "true_peak_dbtp": -1.65,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-2-1-q20",
+          "year": 2023,
+          "paper_code": "65/2/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-2-3-q20",
+          "year": 2023,
+          "paper_code": "65/2/3",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-2-2-q19",
+          "year": 2023,
+          "paper_code": "65/2/2",
+          "question_number": 19,
+          "marks": 1
+        }
+      ],
+      "content_signature": "f4aa837a89bfa9d0ec0ee18b0473a8340471434ced60539305a5e1184b9ce9dd"
+    },
+    {
+      "order": 48,
+      "clip_id": "math-q-38eb6158162f5903e33f",
+      "kind": "mcq",
+      "title": "A-R 03 / 07",
+      "file": "clips/en/48_math-q-38eb6158162f5903e33f.mp4",
+      "sha256": "f4bccf90a49503b39a104e968a476fd5c4f8fd596d5ff794c2e92c84f478cb36",
+      "size_mb": 4.96,
+      "duration_seconds": 65.48,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-3-3-q20",
+          "year": 2023,
+          "paper_code": "65/3/3",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-3-2-q19",
+          "year": 2023,
+          "paper_code": "65/3/2",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-3-1-q20",
+          "year": 2023,
+          "paper_code": "65/3/1",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "content_signature": "6e5412449d30cc89709a8043b9667809551dd2e3e771c682e0eb7a2bf9b4d653"
+    },
+    {
+      "order": 49,
+      "clip_id": "math-q-55d773e6d01f6577fbb0",
+      "kind": "mcq",
+      "title": "A-R 04 / 07",
+      "file": "clips/en/49_math-q-55d773e6d01f6577fbb0.mp4",
+      "sha256": "dbe71c2a48c8c8f58fd689f09834cb77517303773e75312281a686b2fef90aef",
+      "size_mb": 4.37,
+      "duration_seconds": 55.3,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.07,
+        "true_peak_dbtp": -1.28,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2023
+      ],
+      "sources": [
+        {
+          "source_id": "math-2023-65-4-3-q19",
+          "year": 2023,
+          "paper_code": "65/4/3",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-2-q20",
+          "year": 2023,
+          "paper_code": "65/4/2",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2023-65-4-1-q20",
+          "year": 2023,
+          "paper_code": "65/4/1",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "content_signature": "3f1d66d894f70b918b003437ba7dc8ad7eb46938852e1fe55bf75021bd1d5566"
+    },
+    {
+      "order": 50,
+      "clip_id": "math-q-6f7e1da80b3fa486c767",
+      "kind": "mcq",
+      "title": "A-R 05 / 07",
+      "file": "clips/en/50_math-q-6f7e1da80b3fa486c767.mp4",
+      "sha256": "8ff291bd65da454f3c13a11b0cbaa8e3b3aa72840f2da304f536eaaef9661187",
+      "size_mb": 4.42,
+      "duration_seconds": 56.691,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.06,
+        "true_peak_dbtp": -1.69,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-1-q20",
+          "year": 2024,
+          "paper_code": "65/1/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-3-q20",
+          "year": 2024,
+          "paper_code": "65/1/3",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2024-65-1-2-q19",
+          "year": 2024,
+          "paper_code": "65/1/2",
+          "question_number": 19,
+          "marks": 1
+        }
+      ],
+      "content_signature": "c2e89469da984da51b838536239aef091acd4a80a2369cfc9e9f7333cfd4313f"
+    },
+    {
+      "order": 51,
+      "clip_id": "math-q-04b8dee87f7d94fe4c39",
+      "kind": "mcq",
+      "title": "A-R 06 / 07",
+      "file": "clips/en/51_math-q-04b8dee87f7d94fe4c39.mp4",
+      "sha256": "eb8f9f46d5bc08b94d2f3cf1fb1b264d9098136266e81c44506997d5b4513220",
+      "size_mb": 4.91,
+      "duration_seconds": 64.869,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.07,
+        "true_peak_dbtp": -1.5,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-1-2-q19",
+          "year": 2026,
+          "paper_code": "65/1/2",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-1-3-q20",
+          "year": 2026,
+          "paper_code": "65/1/3",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-1-1-q20",
+          "year": 2026,
+          "paper_code": "65/1/1",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "content_signature": "675933df567b6031c9abd7fa3cca704c28e2b7c184d2e7c87b6970ca6d4267a6"
+    },
+    {
+      "order": 52,
+      "clip_id": "math-q-6836fb020aff3bb36d67",
+      "kind": "mcq",
+      "title": "A-R 07 / 07",
+      "file": "clips/en/52_math-q-6836fb020aff3bb36d67.mp4",
+      "sha256": "84a5aaa7fb0f472993ecb91988b306a82a01d144669f44344ea4f1cfa3e2b569",
+      "size_mb": 4.06,
+      "duration_seconds": 51.638,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.05,
+        "true_peak_dbtp": -1.02,
+        "sample_rate_hz": 48000
+      },
+      "marks": 1,
+      "years": [
+        2026
+      ],
+      "sources": [
+        {
+          "source_id": "math-2026-65-2-2-q19",
+          "year": 2026,
+          "paper_code": "65/2/2",
+          "question_number": 19,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-2-1-q20",
+          "year": 2026,
+          "paper_code": "65/2/1",
+          "question_number": 20,
+          "marks": 1
+        },
+        {
+          "source_id": "math-2026-65-2-3-q20",
+          "year": 2026,
+          "paper_code": "65/2/3",
+          "question_number": 20,
+          "marks": 1
+        }
+      ],
+      "content_signature": "204f436bab87ba3bf7922ff2eda0efc7efb4c08ecc313991f05b697fe4e32b04"
+    },
+    {
+      "order": 53,
+      "clip_id": "outro",
+      "kind": "outro",
+      "title": "3D Geometry — 1-Mark PYQs Mastered!",
+      "file": "clips/en/53_outro.mp4",
+      "sha256": "9247de2b8094768f4014ee692e82ca0d008f32e368d902173628f32e3fcbee48",
+      "size_mb": 2.43,
+      "duration_seconds": 27.691,
+      "resolution": "1280x720",
+      "fps": 30,
+      "audio": {
+        "integrated_lufs": -16.04,
+        "true_peak_dbtp": -2.05,
+        "sample_rate_hz": 48000
+      },
+      "marks": null,
+      "years": [],
+      "sources": [],
+      "content_signature": "73332cdadbc5fc1707b46c61fef6d6d1d77de549fdb39b58c7749e54c676391b"
+    }
+  ]
+}

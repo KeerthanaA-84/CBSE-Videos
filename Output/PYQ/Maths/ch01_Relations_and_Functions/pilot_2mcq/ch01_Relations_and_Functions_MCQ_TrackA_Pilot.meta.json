@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T10:23:05.579619+00:00",
+  "video_file": "ch01_Relations_and_Functions_MCQ_TrackA_Pilot.mp4",
+  "video_sha256": "99b4d5b32ce2c6838564fc0529f3bcfdfbbb820390491f47ff8970a5fce403bf",
+  "video_size_mb": 26.78,
+  "merge_mode": "lossless_stream_copy",
+  "clip_count": 4,
+  "duration_seconds": 140.51,
+  "resolution": "1920x1080",
+  "fps": "29.99",
+  "chapters": [
+    {
+      "clip_id": "intro",
+      "kind": "intro",
+      "title": "Relations & Functions",
+      "start_seconds": 0.0,
+      "end_seconds": 9.45,
+      "duration_seconds": 9.45,
+      "marks": null,
+      "years": [],
+      "sources": []
+    },
+    {
+      "clip_id": "math-ch01-linear-domain-mcq",
+      "kind": "mcq",
+      "title": "MCQ 01 / 02 — Which description of f is correct?",
+      "start_seconds": 9.45,
+      "end_seconds": 78.77,
+      "duration_seconds": 69.32,
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-1-q01",
+          "year": 2024,
+          "paper_code": "65/1/1",
+          "question_number": 1,
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "clip_id": "math-ch01-singleton-classes-mcq",
+      "kind": "mcq",
+      "title": "MCQ 02 / 02 — How many equivalence classes does R have?",
+      "start_seconds": 78.77,
+      "end_seconds": 131.16,
+      "duration_seconds": 52.39,
+      "marks": 1,
+      "years": [
+        2024
+      ],
+      "sources": [
+        {
+          "source_id": "math-2024-65-1-2-q13",
+          "year": 2024,
+          "paper_code": "65/1/2",
+          "question_number": 13,
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "clip_id": "outro",
+      "kind": "outro",
+      "title": "2 / 2 Board MCQs Mastered",
+      "start_seconds": 131.16,
+      "end_seconds": 140.5,
+      "duration_seconds": 9.34,
+      "marks": null,
+      "years": [],
+      "sources": []
+    }
+  ],
+  "subject": "Mathematics",
+  "mode": "pyq",
+  "language": "en",
+  "chapter_id": "ch01",
+  "chapter_title": "Relations and Functions",
+  "source_manifest": "manifest.en.json",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%"
+}

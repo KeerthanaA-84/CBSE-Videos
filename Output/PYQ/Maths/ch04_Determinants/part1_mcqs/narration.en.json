@@ -1,0 +1,881 @@
+{
+  "schema_version": "2.0.0",
+  "language": "en",
+  "locale": "en-US",
+  "scenes_file": "scenes.json",
+  "voice_profile": {
+    "provider": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz",
+    "target_lufs": -16.0,
+    "true_peak_dbtp": -1.5,
+    "ambient_db": -31.0,
+    "sfx_enabled": true
+  },
+  "voice_instructions": {
+    "tone": "Warm, confident, energetic teacher explaining directly to a CBSE Class 12 student, never robotic or slide-reading.",
+    "pacing": "Brisk and engaging (+8% baseline). Keep MCQ prompts under 15 seconds; keep each proof beat crisp (6 to 12 seconds). Avoid dead air.",
+    "math_reading_rules": [
+      "Spell acronyms clearly when needed (e.g., 'M C Q', 'C B S E', 'N C E R T').",
+      "Read determinant and matrix notation naturally in spoken form ('determinant of A', 'adjoint A', 'A inverse', 'A transpose', 'k to the power n', '3 by 3 matrix').",
+      "Highlight classic board exam traps decisively (order exponent n, negative determinants, plus-minus vs minus-plus, and A inverse B order)."
+    ],
+    "punctuation_rules": [
+      "Use plain ASCII commas and periods for natural pauses; never use Unicode em-dashes, en-dashes, or ellipses so Edge TTS streams reliably."
+    ],
+    "localization_instructions": [
+      "To dub this chapter into another language (e.g., Hindi -> narration.hi.json, Tamil -> narration.ta.json), copy this file, translate ONLY the 'text' values inside 'segments', keep all segment keys identical, and switch 'voice_profile.voice' to an appropriate neural voice.",
+      "Keep mathematical symbols/labels ('Option A', '|A|', 'adj A', 'A⁻¹') aligned with the on-screen visual cards so animations remain synced without editing scenes.json."
+    ]
+  },
+  "pronunciation_glossary": {
+    "CBSE": "C B S E",
+    "MCQs": "M C Qs",
+    "MCQ": "M C Q",
+    "NCERT": "N C E R T"
+  },
+  "segments": {
+    "intro": {
+      "text": "Welcome back to my channel, The Last Bench. Today we solve Class Twelve Maths, Chapter Four: Determinants, Part One. We cover all 46 unique board MCQs and Assertion Reason questions from twenty twenty three to twenty twenty six, spanning 87 paper occurrences, fast, visual, and exam ready.",
+      "voice_note": "Warm, upbeat channel welcome opener leading directly into Chapter 4 Part 1."
+    },
+    "sec_mcq_single.narration": {
+      "text": "Section A: 45 single correct board MCQs. We progress systematically from 2 by 2 and 3 by 3 evaluation and determinant equations, through singular matrices, cofactors, and triangle area, all the way to scalar multiples, adjoint identities, inverses, and system consistency. Lock your answer during the three second countdown."
+    },
+    "math-q-b271360115aed89603d7.beat.0": {
+      "text": "Expand along Row 1 using the alternating signs plus, minus, plus."
+    },
+    "math-q-b271360115aed89603d7.beat.1": {
+      "text": "Each 2 by 2 minor evaluates cleanly to minus 7, minus 9, and minus 2."
+    },
+    "math-q-b271360115aed89603d7.beat.2": {
+      "text": "Multiply and combine: minus 14 plus 63 minus 2 equals 47."
+    },
+    "math-q-b271360115aed89603d7.beat.3": {
+      "text": "Exam trick: whenever a column has all ones, subtract Row 2 from Rows 1 and 3 to create two zeros and solve a single 2 by 2 determinant."
+    },
+    "math-q-b271360115aed89603d7.prompt": {
+      "text": "Question one, twenty twenty three paper. Evaluate the 3 by 3 determinant with rows 2, 7, 1; 1, 1, 1; and 10, 8, 1. Three seconds."
+    },
+    "math-q-b271360115aed89603d7.reveal": {
+      "text": "Answer: Option A, 47. Watch the double negative on the middle term."
+    },
+    "math-q-aae1111fad732f5f4078.beat.0": {
+      "text": "Row 1 already has a zero in the middle, so only two 2 by 2 minors need to be evaluated."
+    },
+    "math-q-aae1111fad732f5f4078.beat.1": {
+      "text": "The first minor is 3 minus 4, which is minus 1. The second minor is 2 minus 1, which is 1."
+    },
+    "math-q-aae1111fad732f5f4078.beat.2": {
+      "text": "That gives minus 6 minus 1, which equals minus 7."
+    },
+    "math-q-aae1111fad732f5f4078.beat.3": {
+      "text": "Exam trap: separate the cofactor position sign from the entry's own minus sign so you never flip minus 1 into plus 1."
+    },
+    "math-q-aae1111fad732f5f4078.prompt": {
+      "text": "Question two, twenty twenty three paper. Evaluate the 3 by 3 determinant with rows 6, 0, minus 1; 2, 1, 4; and 1, 1, 3. Three seconds."
+    },
+    "math-q-aae1111fad732f5f4078.reveal": {
+      "text": "Answer: Option D, minus 7. Always expand along the row or column containing a zero."
+    },
+    "math-q-26984dd2cccd31dff56e.beat.0": {
+      "text": "Before expanding, always scan ratios across rows or columns. Here 8 over 2, 12 over 3, and 16 over 4 are all equal to 4."
+    },
+    "math-q-26984dd2cccd31dff56e.beat.1": {
+      "text": "Factoring 4 out of Column 1 leaves Columns 1 and 2 completely identical."
+    },
+    "math-q-26984dd2cccd31dff56e.beat.2": {
+      "text": "Whenever two columns are identical, the determinant vanishes to zero immediately."
+    },
+    "math-q-26984dd2cccd31dff56e.beat.3": {
+      "text": "Exam trick: spend two seconds checking row and column ratios before expanding any numeric determinant."
+    },
+    "math-q-26984dd2cccd31dff56e.prompt": {
+      "text": "Question three, twenty twenty four paper. Find the value of the determinant with rows 8, 2, 7; 12, 3, 5; and 16, 4, 3. Look closely before expanding. Three seconds."
+    },
+    "math-q-26984dd2cccd31dff56e.reveal": {
+      "text": "Answer: Option A, zero. Column 1 is exactly four times Column 2, so no expansion is needed."
+    },
+    "math-q-d2af3a139b23d18ef804.beat.0": {
+      "text": "Add Row 2 to Row 1. Every single entry in Row 1 becomes x plus y plus z, and the determinant value stays unchanged."
+    },
+    "math-q-d2af3a139b23d18ef804.beat.1": {
+      "text": "Factor x plus y plus z out of Row 1, leaving all ones in both Row 1 and Row 3."
+    },
+    "math-q-d2af3a139b23d18ef804.beat.2": {
+      "text": "Because Row 1 and Row 3 are identical, the determinant is identically zero."
+    },
+    "math-q-d2af3a139b23d18ef804.beat.3": {
+      "text": "Exam trick: cyclic rows above a row of ones almost always sum to a common factor; add the cyclic rows together first."
+    },
+    "math-q-d2af3a139b23d18ef804.prompt": {
+      "text": "Question four, twenty twenty three paper. Find the value of the determinant with Row 1 x plus y, y plus z, z plus x; Row 2 z, x, y; and Row 3 all ones. Three seconds."
+    },
+    "math-q-d2af3a139b23d18ef804.reveal": {
+      "text": "Answer: Option A, zero. Adding Row 2 to Row 1 makes every entry in Row 1 equal to x plus y plus z."
+    },
+    "math-q-32cde68760e428bc7c84.beat.0": {
+      "text": "Multiply the main diagonal and subtract the anti-diagonal product."
+    },
+    "math-q-32cde68760e428bc7c84.beat.1": {
+      "text": "Recognize the two standard cube identities: the first product is x cubed plus 1, and the second is x cubed minus 1."
+    },
+    "math-q-32cde68760e428bc7c84.beat.2": {
+      "text": "Subtracting cancels x cubed completely, leaving 1 minus minus 1, which equals 2."
+    },
+    "math-q-32cde68760e428bc7c84.beat.3": {
+      "text": "Exam trick: plug x equals 0 into the determinant to get 1 minus minus 1 equals 2, which uniquely locks Option B in two seconds."
+    },
+    "math-q-32cde68760e428bc7c84.prompt": {
+      "text": "Question five, twenty twenty four paper, two sets. Evaluate the 2 by 2 determinant with Row 1 x plus 1, x minus 1, and Row 2 x squared plus x plus 1, x squared minus x plus 1. Three seconds."
+    },
+    "math-q-32cde68760e428bc7c84.reveal": {
+      "text": "Answer: Option B, 2. Both diagonal products are textbook sum and difference of cubes identities."
+    },
+    "math-q-3709fbc17254cf4acc83.beat.0": {
+      "text": "Pull a from Column 1, b from Column 2, and c from Column 3. Now k is simply the remaining numeric determinant."
+    },
+    "math-q-3709fbc17254cf4acc83.beat.1": {
+      "text": "Expand along Row 1: minus 1 times zero, minus 1 times minus 2, plus 1 times 2."
+    },
+    "math-q-3709fbc17254cf4acc83.beat.2": {
+      "text": "That simplifies to 0 plus 2 plus 2, giving k equals 4."
+    },
+    "math-q-3709fbc17254cf4acc83.beat.3": {
+      "text": "Exam trick: memorize this classic board identity. Putting minus signs down the main diagonal of an a, b, c matrix always gives 4 a b c."
+    },
+    "math-q-3709fbc17254cf4acc83.prompt": {
+      "text": "Question six, twenty twenty four paper, all three sets. If the determinant with rows minus a, b, c; a, minus b, c; and a, b, minus c equals k a b c, find k. Three seconds."
+    },
+    "math-q-3709fbc17254cf4acc83.reveal": {
+      "text": "Answer: Option D, k equals 4. Factoring a, b, and c from the three columns reduces it to a constant determinant."
+    },
+    "math-q-f4a897dcf586a31d6993.beat.0": {
+      "text": "Delta 1 is a diagonal matrix, so its determinant is simply 1 times 2 times 3, which is 6."
+    },
+    "math-q-f4a897dcf586a31d6993.beat.1": {
+      "text": "In Delta 2, swap Row 1 and Row 2 to make it diagonal. Swapping two rows introduces a minus sign."
+    },
+    "math-q-f4a897dcf586a31d6993.beat.2": {
+      "text": "Now the diagonal product is 12 with a minus sign, giving minus 12, which is minus 2 times Delta 1."
+    },
+    "math-q-f4a897dcf586a31d6993.beat.3": {
+      "text": "Exam trap: never confuse the direction of the factor or drop the minus sign from a row swap. Delta 2 is twice as big and opposite in sign."
+    },
+    "math-q-f4a897dcf586a31d6993.prompt": {
+      "text": "Question seven, twenty twenty six paper, all three sets. Given diagonal determinant Delta 1 with entries 1, 2, 3 and Delta 2 with Rows 1 and 2 swapped and bottom right entry 6, compare Delta 1 and Delta 2. Three seconds."
+    },
+    "math-q-f4a897dcf586a31d6993.reveal": {
+      "text": "Answer: Option B, Delta 2 equals minus 2 times Delta 1. Swapping two rows flips the sign, and doubling Row 3 multiplies by 2."
+    },
+    "math-q-7bbb1e88d9342e5bdeb2.beat.0": {
+      "text": "Write out the 3 by 3 diagonal matrix: 1, 5, and minus 2 on the main diagonal, and zeros everywhere else."
+    },
+    "math-q-7bbb1e88d9342e5bdeb2.beat.1": {
+      "text": "For any diagonal or triangular matrix, the determinant is simply the product of its main diagonal entries."
+    },
+    "math-q-7bbb1e88d9342e5bdeb2.beat.2": {
+      "text": "Multiply 1 times 5 times minus 2 to get minus 10."
+    },
+    "math-q-7bbb1e88d9342e5bdeb2.beat.3": {
+      "text": "Exam trick: this diagonal product shortcut works for upper triangular and lower triangular matrices too, not just diagonal ones."
+    },
+    "math-q-7bbb1e88d9342e5bdeb2.prompt": {
+      "text": "Question eight, twenty twenty five paper, all three sets. A is a 3 by 3 diagonal matrix with diagonal entries 1, 5, and minus 2. What is the determinant of A? Three seconds."
+    },
+    "math-q-7bbb1e88d9342e5bdeb2.reveal": {
+      "text": "Answer: Option B, minus 10. Just multiply the three diagonal entries together."
+    },
+    "math-q-d12b464e33e622529800.beat.0": {
+      "text": "By definition, a skew-symmetric matrix satisfies P transpose equals minus P."
+    },
+    "math-q-d12b464e33e622529800.beat.1": {
+      "text": "Take determinants on both sides. Determinant of P transpose is determinant of P, and pulling minus 1 out of a 3 by 3 matrix gives minus 1 cubed, which is minus 1."
+    },
+    "math-q-d12b464e33e622529800.beat.2": {
+      "text": "So 2 times determinant of P equals 0, forcing alpha to be 0."
+    },
+    "math-q-d12b464e33e622529800.beat.3": {
+      "text": "Exam trap: students find alpha equals zero and rush to click Option A. Always plug alpha back into 2025 to the power zero, which equals 1."
+    },
+    "math-q-d12b464e33e622529800.prompt": {
+      "text": "Question nine, twenty twenty five paper. Let P be a skew-symmetric matrix of order 3 with determinant alpha. What is 2025 raised to the power alpha? Three seconds."
+    },
+    "math-q-d12b464e33e622529800.reveal": {
+      "text": "Answer: Option B, 1. Every odd-order skew-symmetric matrix has determinant zero, and 2025 to the power zero is 1."
+    },
+    "math-q-5c8bbb946a489f41773b.beat.0": {
+      "text": "Multiply down the main diagonal and subtract the anti-diagonal. The two minus signs turn into a plus."
+    },
+    "math-q-5c8bbb946a489f41773b.beat.1": {
+      "text": "Combining both terms gives 2 sin x cos x equals 1, which is simply sin 2x equals 1."
+    },
+    "math-q-5c8bbb946a489f41773b.beat.2": {
+      "text": "Since sin of pi by 2 equals 1, 2x equals pi by 2, which gives x equals pi by 4."
+    },
+    "math-q-5c8bbb946a489f41773b.beat.3": {
+      "text": "Exam trap: do not confuse this with a rotation matrix whose determinant is always 1. Here it equals sin 2x, so only x equals pi by 4 works among the choices."
+    },
+    "math-q-5c8bbb946a489f41773b.prompt": {
+      "text": "Question ten, twenty twenty six paper, all three sets. Find one value of x for which the 2 by 2 determinant with rows cos x, sin x and minus cos x, sin x equals 1. Three seconds."
+    },
+    "math-q-5c8bbb946a489f41773b.reveal": {
+      "text": "Answer: Option B, pi by 4. The determinant simplifies directly to sin 2x equals 1."
+    },
+    "math-q-b403b698aca5dfe7a3dd.beat.0": {
+      "text": "Expand both 2 by 2 determinants. Never equate individual matrix entries when given determinant bars."
+    },
+    "math-q-b403b698aca5dfe7a3dd.beat.1": {
+      "text": "On the left we have 2x squared minus 60. On the right, 18 minus minus 20 equals 38."
+    },
+    "math-q-b403b698aca5dfe7a3dd.beat.2": {
+      "text": "Add 60 to get 2x squared equals 98, divide by 2 to get x squared equals 49, so x equals plus or minus 7."
+    },
+    "math-q-b403b698aca5dfe7a3dd.beat.3": {
+      "text": "Exam trap: two classic mistakes happen here, dropping the minus sign on 7 to pick Option B, or messing up 18 minus minus 20. Always keep both roots."
+    },
+    "math-q-b403b698aca5dfe7a3dd.prompt": {
+      "text": "Question eleven, twenty twenty five paper, all three sets. If the determinant 2x, 5, 12, x equals the determinant 6, minus 5, 4, 3, find x. Three seconds."
+    },
+    "math-q-b403b698aca5dfe7a3dd.reveal": {
+      "text": "Answer: Option C, plus or minus 7. Remember to keep both square roots!"
+    },
+    "math-q-351976b0011b5f75187b.beat.0": {
+      "text": "Expand along Row 3 because it already has two zeros. Only the bottom-right entry 1 survives."
+    },
+    "math-q-351976b0011b5f75187b.beat.1": {
+      "text": "That 2 by 2 minor evaluates to 0 minus 3k, which is minus 3k."
+    },
+    "math-q-351976b0011b5f75187b.beat.2": {
+      "text": "Setting minus 3k equal to plus or minus 6 and dividing by minus 3 flips the plus-minus into minus-plus 2."
+    },
+    "math-q-351976b0011b5f75187b.beat.3": {
+      "text": "Exam trap: CBSE deliberately placed both plus-minus 2 and minus-plus 2 in the options. Dividing by minus 3 reverses the sign order, so Option D is the official key."
+    },
+    "math-q-351976b0011b5f75187b.prompt": {
+      "text": "Question twelve, twenty twenty four paper, two sets. If the determinant with rows 1, 3, 1; k, 0, 1; and 0, 0, 1 equals plus or minus 6, find k. Watch the sign order carefully! Three seconds."
+    },
+    "math-q-351976b0011b5f75187b.reveal": {
+      "text": "Answer: Option D, minus or plus 2. Dividing plus or minus 6 by minus 3 flips the sign symbol to minus or plus 2."
+    },
+    "math-q-0cd8dad18310fceb4988.beat.0": {
+      "text": "Expand along Row 1: alpha times 2 minus 4, minus 3 times 1 minus 1, plus 4 times 4 minus 2 equals 0."
+    },
+    "math-q-0cd8dad18310fceb4988.beat.1": {
+      "text": "The middle term drops out, leaving minus 2 alpha plus 8 equals 0."
+    },
+    "math-q-0cd8dad18310fceb4988.beat.2": {
+      "text": "Solving gives alpha equals 4."
+    },
+    "math-q-0cd8dad18310fceb4988.beat.3": {
+      "text": "Exam trick: look at Columns 1 and 3. Both already have 1 and 1 in Rows 2 and 3, so setting alpha equal to 4 makes them identical and forces the determinant to zero in one second."
+    },
+    "math-q-0cd8dad18310fceb4988.prompt": {
+      "text": "Question thirteen, twenty twenty three paper, two sets. If the determinant with rows alpha, 3, 4; 1, 2, 1; and 1, 4, 1 equals zero, find alpha. Three seconds."
+    },
+    "math-q-0cd8dad18310fceb4988.reveal": {
+      "text": "Answer: Option D, alpha equals 4. Setting alpha equal to 4 makes Column 1 identical to Column 3."
+    },
+    "math-q-383cf259721c8d411629.beat.0": {
+      "text": "Expand along Column 1 because of the zero at the bottom. That gives minus 1 times 3x squared minus 3, minus 1 times 6x minus 12, equals minus 57."
+    },
+    "math-q-383cf259721c8d411629.beat.1": {
+      "text": "Combine like terms and bring minus 57 over to get minus 3x squared minus 6x plus 72 equals 0."
+    },
+    "math-q-383cf259721c8d411629.beat.2": {
+      "text": "Divide through by minus 3 to get x squared plus 2x minus 24 equals 0. By Vieta's formula, the product of roots is c over a, which is minus 24."
+    },
+    "math-q-383cf259721c8d411629.beat.3": {
+      "text": "Exam trick: whenever a board MCQ asks for the product of roots, read c over a straight from the quadratic without wasting time factoring."
+    },
+    "math-q-383cf259721c8d411629.prompt": {
+      "text": "Question fourteen, twenty twenty five paper. Given the 3 by 3 determinant with rows minus 1, 2, 4; 1, x, 1; and 0, 3, 3x equals minus 57, find the product of all possible values of x. Three seconds."
+    },
+    "math-q-383cf259721c8d411629.reveal": {
+      "text": "Answer: Option A, minus 24. Once you simplify to a quadratic, Vieta's formula gives the product directly."
+    },
+    "math-q-7743966a624d8cf2b932.beat.0": {
+      "text": "Expand along Column 1 using its zero. We get minus 1 times 2a squared plus 4, plus 2 times minus 4a minus 20, equals minus 86."
+    },
+    "math-q-7743966a624d8cf2b932.beat.1": {
+      "text": "Simplifying gives minus 2a squared minus 8a minus 44 equals minus 86, so minus 2a squared minus 8a plus 42 equals 0."
+    },
+    "math-q-7743966a624d8cf2b932.beat.2": {
+      "text": "Divide by minus 2 to get a squared plus 4a minus 21 equals 0. The sum of roots is minus b over a, which is minus 4."
+    },
+    "math-q-7743966a624d8cf2b932.beat.3": {
+      "text": "Exam trap: the sum of roots is minus b over a, not plus b over a. Forgetting that minus sign sends you straight into Option A."
+    },
+    "math-q-7743966a624d8cf2b932.prompt": {
+      "text": "Question fifteen, twenty twenty six paper, all three sets. If the determinant with rows minus 1, minus 2, 5; minus 2, a, minus 1; and 0, 4, 2a equals minus 86, find the sum of all possible values of a. Three seconds."
+    },
+    "math-q-7743966a624d8cf2b932.reveal": {
+      "text": "Answer: Option C, minus 4. Expand along Column 1 and read minus b over a from the quadratic."
+    },
+    "math-q-4da8f45b818454991a32.beat.0": {
+      "text": "A singular matrix has determinant zero. Expand the 2 by 2 determinant and set it equal to zero."
+    },
+    "math-q-4da8f45b818454991a32.beat.1": {
+      "text": "Careful with signs: subtracting minus 2 times x minus 1 becomes plus 2x minus 2."
+    },
+    "math-q-4da8f45b818454991a32.beat.2": {
+      "text": "Combining terms gives 5x plus 10 equals 0, so x equals minus 2."
+    },
+    "math-q-4da8f45b818454991a32.beat.3": {
+      "text": "Exam trick: plug x equals minus 2 back into the matrix. Row 1 becomes 2, minus 3, which is the exact negative of Row 2, confirming determinant zero instantly."
+    },
+    "math-q-4da8f45b818454991a32.prompt": {
+      "text": "Question sixteen, twenty twenty five paper. If the 2 by 2 matrix with rows 4 plus x, x minus 1 and minus 2, 3 is singular, find x. Three seconds."
+    },
+    "math-q-4da8f45b818454991a32.reveal": {
+      "text": "Answer: Option C, x equals minus 2. A singular matrix always has determinant zero."
+    },
+    "math-q-5be0c4e7d93c4536b87c.beat.0": {
+      "text": "Since the matrix is singular, set its determinant x times x minus 1, minus 2 times 3, equal to zero."
+    },
+    "math-q-5be0c4e7d93c4536b87c.beat.1": {
+      "text": "Expanding gives the quadratic x squared minus x minus 6 equals zero."
+    },
+    "math-q-5be0c4e7d93c4536b87c.beat.2": {
+      "text": "The product of roots is c over a, which is minus 6. Factoring confirms the roots are 3 and minus 2, whose product is minus 6."
+    },
+    "math-q-5be0c4e7d93c4536b87c.beat.3": {
+      "text": "Exam trick: when the coefficient of x squared is 1, the constant term with its sign is directly the product of roots."
+    },
+    "math-q-5be0c4e7d93c4536b87c.prompt": {
+      "text": "Question seventeen, twenty twenty three paper. If the 2 by 2 matrix x, 2, 3, x minus 1 is singular, find the product of all possible values of x. Three seconds."
+    },
+    "math-q-5be0c4e7d93c4536b87c.reveal": {
+      "text": "Answer: Option B, minus 6. Setting the determinant to zero gives x squared minus x minus 6 equals zero."
+    },
+    "math-q-21cf816996d3846408f0.beat.0": {
+      "text": "A non-singular matrix must have a non-zero determinant."
+    },
+    "math-q-21cf816996d3846408f0.beat.1": {
+      "text": "Expand along Row 1: 1 times 3 minus a, minus 2 times 2 minus 3, plus 1 times 2a minus 9."
+    },
+    "math-q-21cf816996d3846408f0.beat.2": {
+      "text": "Combining terms gives a minus 4 not equal to zero, so a cannot equal 4. That gives all reals minus 4."
+    },
+    "math-q-21cf816996d3846408f0.beat.3": {
+      "text": "Exam trap: students who read too fast see 4 and pick Option C. Remember, singular means equals 4, while non-singular means everything except 4."
+    },
+    "math-q-21cf816996d3846408f0.prompt": {
+      "text": "Question eighteen, twenty twenty three paper, all three sets. If the 3 by 3 matrix with rows 1, 2, 1; 2, 3, 1; and 3, a, 1 is non-singular for a in set A, find set A. Three seconds."
+    },
+    "math-q-21cf816996d3846408f0.reveal": {
+      "text": "Answer: Option D, all real numbers except 4. The determinant equals a minus 4, which must be non-zero."
+    },
+    "math-q-23223979c8064b0aac1d.beat.0": {
+      "text": "Before calculating a single cofactor, check the first subscripts: the elements come from Row 1, while the cofactors come from Row 2."
+    },
+    "math-q-23223979c8064b0aac1d.beat.1": {
+      "text": "By the fundamental cofactor theorem, elements of one row multiplied by cofactors of any other row always sum to zero."
+    },
+    "math-q-23223979c8064b0aac1d.beat.2": {
+      "text": "Since 1 does not equal 2, the sum is zero. Notice minus 28 is the actual determinant, placed there as a trap."
+    },
+    "math-q-23223979c8064b0aac1d.beat.3": {
+      "text": "Exam trick: always compare the element index against the cofactor index first. Mismatched rows or columns mean zero in two seconds flat."
+    },
+    "math-q-23223979c8064b0aac1d.prompt": {
+      "text": "Question nineteen, twenty twenty four paper. For the given 3 by 3 matrix, if A i j denotes the cofactor of element a i j, find a 1 1 A 2 1 plus a 1 2 A 2 2 plus a 1 3 A 2 3. Three seconds."
+    },
+    "math-q-23223979c8064b0aac1d.reveal": {
+      "text": "Answer: Option A, zero. Multiplying elements of Row 1 with cofactors of Row 2 always gives zero, no calculation needed."
+    },
+    "math-q-ab66418fc0416c6aebf4.beat.0": {
+      "text": "Look at the subscripts: elements are from Row 2, while every cofactor is from Row 1."
+    },
+    "math-q-ab66418fc0416c6aebf4.beat.1": {
+      "text": "This expression is literally the determinant of a matrix with Row 2 duplicated into Row 1, which must be zero."
+    },
+    "math-q-ab66418fc0416c6aebf4.beat.2": {
+      "text": "You do not even need to compute the matrix determinant. Option B, zero, is guaranteed."
+    },
+    "math-q-ab66418fc0416c6aebf4.beat.3": {
+      "text": "Exam trick: CBSE alternates between capital A i j and small c i j for cofactors. Always check if the row numbers match before computing anything."
+    },
+    "math-q-ab66418fc0416c6aebf4.prompt": {
+      "text": "Question twenty, twenty twenty four paper. For the given 3 by 3 matrix where c i j is the cofactor of a i j, find a 2 1 c 1 1 plus a 2 2 c 1 2 plus a 2 3 c 1 3. Three seconds."
+    },
+    "math-q-ab66418fc0416c6aebf4.reveal": {
+      "text": "Answer: Option B, zero. Again, Row 2 elements paired with Row 1 cofactors always vanish."
+    },
+    "math-q-76c6789caa9551f8a01d.beat.0": {
+      "text": "By NCERT formula, the area A of a triangle is half the absolute value of the 3 by 3 vertex determinant."
+    },
+    "math-q-76c6789caa9551f8a01d.beat.1": {
+      "text": "Multiply both sides by 2 to get absolute value of Delta equals 2A."
+    },
+    "math-q-76c6789caa9551f8a01d.beat.2": {
+      "text": "Removing the absolute value bars gives Delta equals plus or minus 2A, matching Option B."
+    },
+    "math-q-76c6789caa9551f8a01d.beat.3": {
+      "text": "Exam trap: students often put the 2 on the wrong side and pick plus or minus A by 2. Remember, the determinant is always twice the area."
+    },
+    "math-q-76c6789caa9551f8a01d.prompt": {
+      "text": "Question twenty one, twenty twenty three paper, two sets. If capital A is the area of a triangle with vertices x1 y1, x2 y2, and x3 y3, which determinant relation is correct? Three seconds."
+    },
+    "math-q-76c6789caa9551f8a01d.reveal": {
+      "text": "Answer: Option B, the determinant equals plus or minus 2A."
+    },
+    "math-q-074141a33537ddb1b1ab.beat.0": {
+      "text": "Notice that the vertex coordinates are placed in columns instead of rows, so this matrix is just the transpose of the standard area matrix."
+    },
+    "math-q-074141a33537ddb1b1ab.beat.1": {
+      "text": "Since transposing never changes a determinant, its value is still plus or minus 2 Delta."
+    },
+    "math-q-074141a33537ddb1b1ab.beat.2": {
+      "text": "Squaring both sides squares both the 2 and Delta, giving 4 Delta squared."
+    },
+    "math-q-074141a33537ddb1b1ab.beat.3": {
+      "text": "Exam trap: don't forget to square the 2 along with Delta. Option A forgets to square 2, and Option D forgets to square Delta."
+    },
+    "math-q-074141a33537ddb1b1ab.prompt": {
+      "text": "Question twenty two, twenty twenty three paper, all three sets. If a b, c d, and e f are vertices of triangle ABC with area Delta, find the square of the determinant with rows a c e, b d f, and 1 1 1. Three seconds."
+    },
+    "math-q-074141a33537ddb1b1ab.reveal": {
+      "text": "Answer: Option B, 4 Delta squared. Taking the transpose leaves the determinant unchanged, and squaring plus or minus 2 Delta gives 4 Delta squared."
+    },
+    "math-q-7005b8788d5e12042a93.beat.0": {
+      "text": "Set the vertex determinant equal to plus or minus 2 times 35, which is plus or minus 70."
+    },
+    "math-q-7005b8788d5e12042a93.beat.1": {
+      "text": "Expanding along Row 1, the first term vanishes because 4 minus 4 is zero. That leaves 6 times 5 minus k, plus 20 minus 4k."
+    },
+    "math-q-7005b8788d5e12042a93.beat.2": {
+      "text": "Simplifying gives 50 minus 10k equals plus or minus 70, or 5 minus k equals plus or minus 7. That yields k equals minus 2 and k equals 12."
+    },
+    "math-q-7005b8788d5e12042a93.beat.3": {
+      "text": "Exam trick: two vertices share y equals 4, so the base is horizontal with length absolute value of 5 minus k and height 10. Half times 10 times base equals 35 gives k equals 12 or minus 2 in five seconds."
+    },
+    "math-q-7005b8788d5e12042a93.prompt": {
+      "text": "Question twenty three, twenty twenty three paper. If the area of a triangle with vertices 2 minus 6, 5 4, and k 4 is 35 square units, find k. Remember to use both signs! Three seconds."
+    },
+    "math-q-7005b8788d5e12042a93.reveal": {
+      "text": "Answer: Option D, k equals 12 or minus 2. Using both plus and minus 35 gives two valid triangles."
+    },
+    "math-q-64c2337a247aac899a9f.beat.0": {
+      "text": "Set the vertex determinant equal to plus or minus 2 times 5, which is plus or minus 10."
+    },
+    "math-q-64c2337a247aac899a9f.beat.1": {
+      "text": "Expand along Row 1: 3 times 1 minus k, plus 2, minus 2k equals plus or minus 10, which simplifies to 5 minus 5k."
+    },
+    "math-q-64c2337a247aac899a9f.beat.2": {
+      "text": "Divide by 5 to get 1 minus k equals plus or minus 2, yielding k equals minus 1 and k equals 3."
+    },
+    "math-q-64c2337a247aac899a9f.beat.3": {
+      "text": "Exam trick: points A and B both have y equals 1, giving a horizontal base of length 5. For area 5, height absolute k minus 1 must be 2, so k is 1 plus or minus 2, giving minus 1 and 3."
+    },
+    "math-q-64c2337a247aac899a9f.prompt": {
+      "text": "Question twenty four, twenty twenty six paper, all three sets. If triangle ABC with vertices 3 1, minus 2 1, and 0 k has area 5 square units, find the values of k. Three seconds."
+    },
+    "math-q-64c2337a247aac899a9f.reveal": {
+      "text": "Answer: Option B, minus 1 and 3. Notice AB is horizontal with length 5, so the height must be 2."
+    },
+    "math-q-7f3c73c980e23b677322.beat.0": {
+      "text": "Three points are collinear whenever the area of the triangle they form is zero, so set the determinant to zero."
+    },
+    "math-q-7f3c73c980e23b677322.beat.1": {
+      "text": "Expand along Row 1: 2 times 2, plus 3p, minus 4p equals zero."
+    },
+    "math-q-7f3c73c980e23b677322.beat.2": {
+      "text": "Simplifying gives 4 minus p equals zero, so p equals 4."
+    },
+    "math-q-7f3c73c980e23b677322.beat.3": {
+      "text": "Exam trick: equate slopes for an instant check. Moving from 0, 4 to 2, 3 drops y by 1 when x rises by 2, so dropping y by 2 to reach 2 means x rises by 4, giving p equals 4."
+    },
+    "math-q-7f3c73c980e23b677322.prompt": {
+      "text": "Question twenty five, twenty twenty six paper, all three sets. If points 2 3, 0 4, and p 2 are collinear, find the value of p. Three seconds."
+    },
+    "math-q-7f3c73c980e23b677322.reveal": {
+      "text": "Answer: Option C, p equals 4. Collinear points form a triangle of area zero."
+    },
+    "math-q-cd2dd382050c297fad33.beat.0": {
+      "text": "When you multiply a matrix B by a scalar k, every single one of its n rows gets multiplied by k."
+    },
+    "math-q-cd2dd382050c297fad33.beat.1": {
+      "text": "Taking the determinant lets you pull one factor of k out of each of the n rows."
+    },
+    "math-q-cd2dd382050c297fad33.beat.2": {
+      "text": "Multiplying k by itself n times gives determinant of A equals k to the power n times determinant of B."
+    },
+    "math-q-cd2dd382050c297fad33.beat.3": {
+      "text": "Exam trap: forgetting the exponent n is the single most common mistake in Chapter 4. Always raise the scalar k to the order of the matrix."
+    },
+    "math-q-cd2dd382050c297fad33.prompt": {
+      "text": "Question twenty six, twenty twenty five paper. If A equals k B, where A and B are square matrices of order n and k is a scalar, which determinant formula holds? Three seconds."
+    },
+    "math-q-cd2dd382050c297fad33.reveal": {
+      "text": "Answer: Option B, determinant of A equals k to the power n times determinant of B."
+    },
+    "math-q-8febc09a98380d9a4066.beat.0": {
+      "text": "Since A transpose has order 2, pulling 5 outside the determinant gives 5 squared, which is 25."
+    },
+    "math-q-8febc09a98380d9a4066.beat.1": {
+      "text": "The determinant of A transpose always equals the determinant of A, which is minus 2."
+    },
+    "math-q-8febc09a98380d9a4066.beat.2": {
+      "text": "Multiply 25 by minus 2 to get minus 50."
+    },
+    "math-q-8febc09a98380d9a4066.beat.3": {
+      "text": "Exam trap: Option B, minus 10, catches students who forget to square 5. Always check both the order exponent and the sign of determinant A."
+    },
+    "math-q-8febc09a98380d9a4066.prompt": {
+      "text": "Question twenty seven, twenty twenty four paper. If A is a square matrix of order 2 with determinant minus 2, find the determinant of 5 A transpose. Three seconds."
+    },
+    "math-q-8febc09a98380d9a4066.reveal": {
+      "text": "Answer: Option A, minus 50. Pull out 5 squared and remember transpose leaves the determinant unchanged."
+    },
+    "math-q-07616f43cfbe5f8d2d58.beat.0": {
+      "text": "Using the scalar determinant rule for order 2, determinant of k A equals k squared times determinant of A."
+    },
+    "math-q-07616f43cfbe5f8d2d58.beat.1": {
+      "text": "For non-zero determinant A, we get k squared equals 1, so k can be plus 1 or minus 1."
+    },
+    "math-q-07616f43cfbe5f8d2d58.beat.2": {
+      "text": "Adding the two values plus 1 and minus 1 gives a sum of zero."
+    },
+    "math-q-07616f43cfbe5f8d2d58.beat.3": {
+      "text": "Exam trap: don't forget k equals minus 1. For any even order like 2, both plus 1 and minus 1 work, so their sum is zero."
+    },
+    "math-q-07616f43cfbe5f8d2d58.prompt": {
+      "text": "Question twenty eight, twenty twenty three paper, two sets. If determinant of A equals determinant of k A, where A is a square matrix of order 2, find the sum of all possible values of k. Three seconds."
+    },
+    "math-q-07616f43cfbe5f8d2d58.reveal": {
+      "text": "Answer: Option D, zero. k squared equals 1 gives k equals plus 1 and minus 1, which sum to zero."
+    },
+    "math-q-ada9ba2dbf5cc4a1be10.beat.0": {
+      "text": "The product A B is a 3 by 3 matrix, so pulling out the scalar 2 raises it to the third power, giving 8."
+    },
+    "math-q-ada9ba2dbf5cc4a1be10.beat.1": {
+      "text": "Next, split determinant of A B into determinant of A times determinant of B, which is 3 times 5, or 15."
+    },
+    "math-q-ada9ba2dbf5cc4a1be10.beat.2": {
+      "text": "Multiply 8 by 15 to get 120."
+    },
+    "math-q-ada9ba2dbf5cc4a1be10.beat.3": {
+      "text": "Exam trap: Option A, 30, comes from multiplying 2 times 3 times 5 without cubing the 2. Always check the matrix order first."
+    },
+    "math-q-ada9ba2dbf5cc4a1be10.prompt": {
+      "text": "Question twenty nine, twenty twenty five paper, all three sets. If A and B are square matrices of order 3 with determinant of A equals 3 and determinant of B equals 5, find determinant of 2 A B. Three seconds."
+    },
+    "math-q-ada9ba2dbf5cc4a1be10.reveal": {
+      "text": "Answer: Option B, 120. Pull out 2 cubed, which is 8, and multiply by 3 times 5."
+    },
+    "math-q-b61be681e55c1b737901.beat.0": {
+      "text": "Take the determinant of both sides of the matrix equation M N equals m I."
+    },
+    "math-q-b61be681e55c1b737901.beat.1": {
+      "text": "On the left, split into determinant of M times determinant of N. On the right, since order is 3, determinant of m I is m cubed."
+    },
+    "math-q-b61be681e55c1b737901.beat.2": {
+      "text": "Substitute determinant of M equals m and divide both sides by m to get determinant of N equals m squared."
+    },
+    "math-q-b61be681e55c1b737901.beat.3": {
+      "text": "Exam trick: notice M N equals determinant of M times I means N acts just like adjoint of M, whose determinant for order 3 is immediately m squared."
+    },
+    "math-q-b61be681e55c1b737901.prompt": {
+      "text": "Question thirty, twenty twenty five paper. M and N are square matrices of order 3 such that determinant of M equals m and M N equals m I. Find determinant of N. Three seconds."
+    },
+    "math-q-b61be681e55c1b737901.reveal": {
+      "text": "Answer: Option D, m squared. Taking determinants on both sides gives m times determinant of N equals m cubed."
+    },
+    "math-q-da0a677d0759c920d1de.beat.0": {
+      "text": "Recall that the determinant of an inverse is the reciprocal of the determinant, so determinant of A B inverse is 1 over determinant A times determinant B."
+    },
+    "math-q-da0a677d0759c920d1de.beat.1": {
+      "text": "Substitute determinant A equals 4 and set the fraction equal to 1 over 20."
+    },
+    "math-q-da0a677d0759c920d1de.beat.2": {
+      "text": "Comparing denominators gives 4 times determinant of B equals 20, so determinant of B equals 5."
+    },
+    "math-q-da0a677d0759c920d1de.beat.3": {
+      "text": "Exam trap: there is no scalar multiplier inside the determinant here, so order 3 does not cube anything. Just match 4 times det B equals 20 to get 5."
+    },
+    "math-q-da0a677d0759c920d1de.prompt": {
+      "text": "Question thirty one, twenty twenty five paper. If A and B are 3 by 3 invertible matrices with determinant of A equals 4 and determinant of A B inverse equals 1 by 20, find determinant of B. Three seconds."
+    },
+    "math-q-da0a677d0759c920d1de.reveal": {
+      "text": "Answer: Option D, 5. Determinant of A B inverse is just 1 over determinant A times determinant B."
+    },
+    "math-q-aab0b4e12708337e79a0.beat.0": {
+      "text": "Since A inverse has order 2, pulling out 4 gives 4 squared, which is 16."
+    },
+    "math-q-aab0b4e12708337e79a0.beat.1": {
+      "text": "Next, replace determinant of A inverse with 1 over determinant of A."
+    },
+    "math-q-aab0b4e12708337e79a0.beat.2": {
+      "text": "Substitute determinant A equals 2: 16 divided by 2 equals 8."
+    },
+    "math-q-aab0b4e12708337e79a0.beat.3": {
+      "text": "Exam trap: Option D, 1 by 32, is what you would get if the inverse were on 4 A together. Here 4 is outside the inverse, so 4 squared stays in the numerator, giving 8."
+    },
+    "math-q-aab0b4e12708337e79a0.prompt": {
+      "text": "Question thirty two, twenty twenty three paper. If determinant of A equals 2, where A is a 2 by 2 matrix, what is the determinant of 4 A inverse? Three seconds."
+    },
+    "math-q-aab0b4e12708337e79a0.reveal": {
+      "text": "Answer: Option C, 8. Pull out 4 squared as 16, then divide by determinant of A which is 2."
+    },
+    "math-q-f73f60dde37f59cd84da.beat.0": {
+      "text": "Because A has order 3, pulling scalar 9 out of the determinant gives 9 cubed times determinant of A inverse."
+    },
+    "math-q-f73f60dde37f59cd84da.beat.1": {
+      "text": "Now replace determinant of A inverse with 1 over 9."
+    },
+    "math-q-f73f60dde37f59cd84da.beat.2": {
+      "text": "Subtract exponents: 9 cubed divided by 9 equals 9 squared."
+    },
+    "math-q-f73f60dde37f59cd84da.beat.3": {
+      "text": "Exam trick: whenever the scalar matches the determinant of A, determinant of k A inverse simplifies directly to k to the power n minus 1, which here is 9 squared."
+    },
+    "math-q-f73f60dde37f59cd84da.prompt": {
+      "text": "Question thirty three, twenty twenty five paper. If A is a square matrix of order 3 with determinant 9, what is determinant of 9 A inverse? Three seconds."
+    },
+    "math-q-f73f60dde37f59cd84da.reveal": {
+      "text": "Answer: Option B, 9 squared. Pull out 9 cubed and divide by 9."
+    },
+    "math-q-94168e7076ff632f36a5.beat.0": {
+      "text": "Rewrite A inverse over 2 as the scalar 1 half times A inverse."
+    },
+    "math-q-94168e7076ff632f36a5.beat.1": {
+      "text": "Pull 1 half outside the 3 by 3 determinant as 1 half cubed, which is 1 eighth, times 1 over determinant A."
+    },
+    "math-q-94168e7076ff632f36a5.beat.2": {
+      "text": "Comparing 1 over 8 det A with 1 over k det A gives k equals 8."
+    },
+    "math-q-94168e7076ff632f36a5.beat.3": {
+      "text": "Exam trap: students compute 1 eighth and immediately click Option A. Look closely: k is already in the denominator, so k equals 8, not 1 eighth."
+    },
+    "math-q-94168e7076ff632f36a5.prompt": {
+      "text": "Question thirty four, twenty twenty three paper. If determinant of A inverse divided by 2 equals 1 over k times determinant A, where A is a 3 by 3 matrix, find k. Three seconds."
+    },
+    "math-q-94168e7076ff632f36a5.reveal": {
+      "text": "Answer: Option B, k equals 8. Pulling 1 half out of a 3 by 3 determinant gives 1 over 8."
+    },
+    "math-q-f13e2744077850e22dfc.beat.0": {
+      "text": "Use the 2 by 2 adjoint shortcut: swap a and d on the main diagonal, and flip the signs of b and c."
+    },
+    "math-q-f13e2744077850e22dfc.beat.1": {
+      "text": "Set adjoint A equal to A and match every entry."
+    },
+    "math-q-f13e2744077850e22dfc.beat.2": {
+      "text": "We get d equals a, minus b equals b so b equals 0, and minus c equals c so c equals 0."
+    },
+    "math-q-f13e2744077850e22dfc.beat.3": {
+      "text": "Exam trick: adding all four entries gives a plus 0 plus 0 plus a, which equals 2a. In fact, any 2 by 2 matrix equal to its own adjoint is a scalar matrix a times I."
+    },
+    "math-q-f13e2744077850e22dfc.prompt": {
+      "text": "Question thirty five, twenty twenty four paper, all three sets. Let A be the 2 by 2 matrix a, b, c, d such that adjoint of A equals A. Find a plus b plus c plus d. Three seconds."
+    },
+    "math-q-f13e2744077850e22dfc.reveal": {
+      "text": "Answer: Option A, 2a. Equating adjoint A to A forces b and c to be zero and d to equal a."
+    },
+    "math-q-03d56daa80eb0c3d55e0.beat.0": {
+      "text": "Use the core adjoint determinant formula: determinant of adjoint A equals determinant of A raised to the power n minus 1."
+    },
+    "math-q-03d56daa80eb0c3d55e0.beat.1": {
+      "text": "Substitute order n equals 3 and determinant A equals 5 to get 5 to the power 3 minus 1, or 5 squared."
+    },
+    "math-q-03d56daa80eb0c3d55e0.beat.2": {
+      "text": "5 squared equals 25."
+    },
+    "math-q-03d56daa80eb0c3d55e0.beat.3": {
+      "text": "Exam trap: Option B, 125, is determinant of A times adjoint A, which uses power n. Plain determinant of adjoint A always uses n minus 1, giving 25."
+    },
+    "math-q-03d56daa80eb0c3d55e0.prompt": {
+      "text": "Question thirty six, twenty twenty five paper, all three sets. Let A be a square matrix of order 3 with determinant 5. What is the determinant of adjoint A? Three seconds."
+    },
+    "math-q-03d56daa80eb0c3d55e0.reveal": {
+      "text": "Answer: Option C, 25. Determinant of adjoint A is determinant of A raised to n minus 1, which is 5 squared."
+    },
+    "math-q-0873870c66ffdbee87cc.beat.0": {
+      "text": "For a 3 by 3 matrix, determinant of adjoint A equals determinant of A squared."
+    },
+    "math-q-0873870c66ffdbee87cc.beat.1": {
+      "text": "Set determinant of A squared equal to 64. Remember, vertical bars on a matrix mean determinant, which can be negative."
+    },
+    "math-q-0873870c66ffdbee87cc.beat.2": {
+      "text": "Taking square roots yields both plus 8 and minus 8."
+    },
+    "math-q-0873870c66ffdbee87cc.beat.3": {
+      "text": "Exam trap: students often confuse determinant bars with absolute value bars and choose 8 only. A determinant can be negative, so both 8 and minus 8 are valid."
+    },
+    "math-q-0873870c66ffdbee87cc.prompt": {
+      "text": "Question thirty seven, twenty twenty three paper, all three sets. Let A be a 3 by 3 matrix such that determinant of adjoint A equals 64. What is the determinant of A? Three seconds."
+    },
+    "math-q-0873870c66ffdbee87cc.reveal": {
+      "text": "Answer: Option D, 8 or minus 8. Taking the square root of 64 gives both positive and negative 8."
+    },
+    "math-q-e4940dd52fdb6334860e.beat.0": {
+      "text": "Adjoint A is also a 2 by 2 matrix, so pulling out 4 gives 4 squared, which is 16."
+    },
+    "math-q-e4940dd52fdb6334860e.beat.1": {
+      "text": "For order 2, determinant of adjoint A is determinant of A to the power 2 minus 1, which is just 4."
+    },
+    "math-q-e4940dd52fdb6334860e.beat.2": {
+      "text": "Multiply 16 by 4 to get 64."
+    },
+    "math-q-e4940dd52fdb6334860e.beat.3": {
+      "text": "Exam trap: always check whether the matrix has order 2 or order 3 before using k to the n times det A to the n minus 1."
+    },
+    "math-q-e4940dd52fdb6334860e.prompt": {
+      "text": "Question thirty eight, twenty twenty five paper. If A is a square matrix of order 2 with determinant 4, find the determinant of 4 adjoint A. Three seconds."
+    },
+    "math-q-e4940dd52fdb6334860e.reveal": {
+      "text": "Answer: Option B, 64. Pull out 4 squared as 16, and for order 2, determinant of adjoint A equals determinant of A, which is 4."
+    },
+    "math-q-46ebf01067ea26327f70.beat.0": {
+      "text": "Row 1 already has two zeros! Expanding along Row 1 gives minus 2 times minus 2 minus 3, which is minus 2 times minus 5, equals 10."
+    },
+    "math-q-46ebf01067ea26327f70.beat.1": {
+      "text": "Recall that A times adjoint A equals determinant A times I 3, so its determinant is determinant A cubed."
+    },
+    "math-q-46ebf01067ea26327f70.beat.2": {
+      "text": "Cubing 10 gives 1000."
+    },
+    "math-q-46ebf01067ea26327f70.beat.3": {
+      "text": "Exam trick: immediately eliminate Options A and B because a determinant is always a single number, never a matrix with I."
+    },
+    "math-q-46ebf01067ea26327f70.prompt": {
+      "text": "Question thirty nine, twenty twenty four paper. Given the 3 by 3 matrix A with Row 1 minus 2, 0, 0; Row 2 1, 2, 3; and Row 3 5, 1, minus 1, find the determinant of A times adjoint A. Three seconds."
+    },
+    "math-q-46ebf01067ea26327f70.reveal": {
+      "text": "Answer: Option D, 1000. First find determinant of A equals 10, then cube it because A has order 3."
+    },
+    "math-q-bff0ef1cf6cf77d2dd85.beat.0": {
+      "text": "By the fundamental adjoint identity, A times adjoint A equals determinant A times the identity matrix. So determinant of A is immediately 3."
+    },
+    "math-q-bff0ef1cf6cf77d2dd85.beat.1": {
+      "text": "For order 3, determinant of adjoint A equals determinant of A squared, which is 3 squared or 9."
+    },
+    "math-q-bff0ef1cf6cf77d2dd85.beat.2": {
+      "text": "Adding them together: 3 plus 9 equals 12."
+    },
+    "math-q-bff0ef1cf6cf77d2dd85.beat.3": {
+      "text": "Exam trick: whenever CBSE gives A times adjoint A equals k I, read determinant A equals k directly off the diagonal without taking any cube roots."
+    },
+    "math-q-bff0ef1cf6cf77d2dd85.prompt": {
+      "text": "Question forty, twenty twenty three paper, all three sets. If A times adjoint A equals the 3 by 3 diagonal matrix with 3 on the diagonal, find determinant of A plus determinant of adjoint A. Three seconds."
+    },
+    "math-q-bff0ef1cf6cf77d2dd85.reveal": {
+      "text": "Answer: Option A, 12. Comparing with determinant A times I 3 gives determinant A equals 3, adjoint determinant equals 9, and 3 plus 9 is 12."
+    },
+    "math-q-d0ff324897e08bd74877.beat.0": {
+      "text": "Match A times adjoint A equals determinant A times I 3 with 2026 I 3. That gives determinant of A equals 2026 immediately."
+    },
+    "math-q-d0ff324897e08bd74877.beat.1": {
+      "text": "Since the matrix has order 3, determinant of adjoint A is determinant of A squared."
+    },
+    "math-q-d0ff324897e08bd74877.beat.2": {
+      "text": "Substituting 2026 gives 2026 squared, Option D."
+    },
+    "math-q-d0ff324897e08bd74877.beat.3": {
+      "text": "Exam trick: whenever CBSE drops the current exam year like 2026 into a matrix, it is testing a pure 1-line identity. Don't multiply big numbers."
+    },
+    "math-q-d0ff324897e08bd74877.prompt": {
+      "text": "Question forty one, twenty twenty six paper. If A times adjoint A equals 2026 times the 3 by 3 identity matrix, find the determinant of adjoint A. Three seconds."
+    },
+    "math-q-d0ff324897e08bd74877.reveal": {
+      "text": "Answer: Option D, 2026 squared. Read determinant A equals 2026 off the diagonal, then square it for order 3."
+    },
+    "math-q-d7da139defa73a8048dc.beat.0": {
+      "text": "Comparing B times adjoint B with determinant B times I 3 gives determinant of B equals 1 third directly."
+    },
+    "math-q-d7da139defa73a8048dc.beat.1": {
+      "text": "The determinant of B inverse is simply the reciprocal of determinant B."
+    },
+    "math-q-d7da139defa73a8048dc.beat.2": {
+      "text": "Taking the reciprocal of 1 third gives 3."
+    },
+    "math-q-d7da139defa73a8048dc.beat.3": {
+      "text": "Exam trap: Option A is determinant B and Option B is determinant of adjoint B. Always check whether the question asks for adjoint or inverse."
+    },
+    "math-q-d7da139defa73a8048dc.prompt": {
+      "text": "Question forty two, twenty twenty six paper. If B times adjoint B equals 1 third times the 3 by 3 identity matrix, find the determinant of B inverse. Three seconds."
+    },
+    "math-q-d7da139defa73a8048dc.reveal": {
+      "text": "Answer: Option C, 3. Determinant of B is 1 third, so its reciprocal is 3."
+    },
+    "math-q-1ff3afe8f4f3123dac87.beat.0": {
+      "text": "By definition, a non-singular matrix has a non-zero determinant and therefore has an inverse. So Options C and D are both true."
+    },
+    "math-q-1ff3afe8f4f3123dac87.beat.1": {
+      "text": "Check Option B: adjoint of A inverse equals determinant of A inverse times A, which is A over determinant A, the exact inverse of adjoint A. So B is also true."
+    },
+    "math-q-1ff3afe8f4f3123dac87.beat.2": {
+      "text": "Look at Option A: determinant of adjoint A equals determinant A to the n minus 1. Since determinant A is non-zero, adjoint A cannot be singular."
+    },
+    "math-q-1ff3afe8f4f3123dac87.beat.3": {
+      "text": "Exam trick: whenever A is non-singular, its inverse, its transpose, and its adjoint are all guaranteed to be non-singular as well."
+    },
+    "math-q-1ff3afe8f4f3123dac87.prompt": {
+      "text": "Question forty three, twenty twenty six paper, all three sets. If A is a non-singular matrix, which of the four statements is NOT true? Three seconds."
+    },
+    "math-q-1ff3afe8f4f3123dac87.reveal": {
+      "text": "Answer: Option A, adjoint A is singular is false. Because determinant A is non-zero, determinant of adjoint A is also non-zero."
+    },
+    "math-q-129163fd8d411b158ef9.beat.0": {
+      "text": "Test Option A with A equals B equals I. The left side is 2 I inverse, which is half I, while the right side is I plus I, which is 2 I. Clearly false!"
+    },
+    "math-q-129163fd8d411b158ef9.beat.1": {
+      "text": "Option B is the standard reversal law for invertible products, which is true."
+    },
+    "math-q-129163fd8d411b158ef9.beat.2": {
+      "text": "Option C rearranges the inverse formula directly, and Option D states determinant of inverse equals reciprocal determinant. Both are true."
+    },
+    "math-q-129163fd8d411b158ef9.beat.3": {
+      "text": "Exam trick: when hunting for a false matrix identity, test A equals B equals 1 by 1 scalar 1. Here 1 over 1 plus 1 is half, not 2."
+    },
+    "math-q-129163fd8d411b158ef9.prompt": {
+      "text": "Question forty four, twenty twenty five paper, all three sets. If A and B are invertible matrices, which of these four statements is NOT correct? Three seconds."
+    },
+    "math-q-129163fd8d411b158ef9.reveal": {
+      "text": "Answer: Option A. Matrix inverse never distributes over addition, just like 1 over a plus b is not 1 over a plus 1 over b."
+    },
+    "math-q-29f55d049aa71f0d8279.beat.0": {
+      "text": "Watch the brilliant trap in Option A! Multiplying A X equals B on the left by A inverse gives X equals A inverse B, NOT B A inverse. So Option A is false!"
+    },
+    "math-q-29f55d049aa71f0d8279.beat.1": {
+      "text": "Option C is clearly false because non-zero determinant guarantees a unique solution. Option B is also wrong because adjoint A times B equals zero does not force inconsistency."
+    },
+    "math-q-29f55d049aa71f0d8279.beat.2": {
+      "text": "By NCERT's exact consistency chart, when determinant A is zero and adjoint A times B is zero, the system may have infinitely many solutions or no solution at all."
+    },
+    "math-q-29f55d049aa71f0d8279.beat.3": {
+      "text": "Exam trap: nine out of ten rushed students pick Option A without spotting B A inverse instead of A inverse B. Always check matrix multiplication order."
+    },
+    "math-q-29f55d049aa71f0d8279.prompt": {
+      "text": "Question forty five, twenty twenty five paper. A system of linear equations is written as A X equals B. Read every option very carefully for order and consistency rules. Three seconds."
+    },
+    "math-q-29f55d049aa71f0d8279.reveal": {
+      "text": "Answer: Option D. When determinant A equals zero and adjoint A times B equals zero, the system may be consistent with infinitely many solutions or inconsistent."
+    },
+    "sec_ar.narration": {
+      "text": "Section B: Assertion and Reason from the twenty twenty four board papers. Always check Assertion and Reason independently first, then verify whether the Reason directly proves the Assertion."
+    },
+    "math-q-bff674eb11e7deb71450.beat.0": {
+      "text": "Expand determinant A along Row 1. The middle minor is minus cos theta plus cos theta, which vanishes to zero."
+    },
+    "math-q-bff674eb11e7deb71450.beat.1": {
+      "text": "The first and third terms are identical, combining neatly into 2 times 1 plus cos squared theta."
+    },
+    "math-q-bff674eb11e7deb71450.beat.2": {
+      "text": "Now use Reason R: since cos theta ranges from minus 1 to 1 on zero to 2 pi, cos squared theta ranges from 0 to 1, forcing determinant A onto the exact closed interval 2 to 4."
+    },
+    "math-q-bff674eb11e7deb71450.beat.3": {
+      "text": "Exam trick: this is a famous NCERT determinant. Because Reason R's range of cos theta is the exact step that produces the bounds 2 to 4, it is the correct explanation, locking Option A."
+    },
+    "math-q-bff674eb11e7deb71450.prompt": {
+      "text": "Assertion Reason question one, twenty twenty four paper, all three sets. Assertion A: for the 3 by 3 cosine matrix A with theta in zero to 2 pi, determinant of A lies in the closed interval 2 to 4. Reason R: cos theta lies in minus 1 to 1 for all theta in zero to 2 pi. Three seconds."
+    },
+    "math-q-bff674eb11e7deb71450.reveal": {
+      "text": "Answer: Option A. Both Assertion and Reason are true, and Reason directly explains the bounds 2 to 4."
+    },
+    "outro": {
+      "text": "That wraps up all 46 unique Chapter Four Determinants 1-mark board questions, covering 87 paper occurrences from twenty twenty three to twenty twenty six. Keep the four golden laws on your fingertips: scalar power k to the n, adjoint power n minus 1, mismatched row cofactors equal zero, and always use plus or minus 2 times area. See you in Part Two for 2-mark questions!"
+    }
+  }
+}
